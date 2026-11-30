@@ -9,7 +9,7 @@ and kinds of video at the top, away from the bottom ones, always within your var
 
 ## Outbreak Diary
 
-Subscribers **37** (+3 in 8 days) · views **6,587** (+915) · 68 videos
+Subscribers **37** (+4 in 7 days) · views **6,587** (+858) · 68 videos
 
 | Group | Videos | Avg views at 2 days | Avg views now | Likes per 100 views | Comments |
 |---|---|---|---|---|---|
@@ -31,7 +31,7 @@ Videos of the last 14 days, newest first:
 
 | Date | Title | What | Views at 2 days | Views now | Likes | Comments |
 |---|---|---|---|---|---|---|
-| 2026-11-29 | The Nine O'Clock Horde / Outbreak Stories · Zombie Survival Story #sho | special (found): The Nine O'Clock Horde | - | 24 | 1 | 0 |
+| 2026-11-29 | The Nine O'Clock Horde / Outbreak Stories · Zombie Survival Story #sho | special (found): The Nine O'Clock Horde | - | 25 | 1 | 0 |
 | 2026-11-28 | Do Not Say Goodnight / Outbreak Stories · Zombie Survival Story #short | special (found): Do Not Say Goodnight | 15 | 15 | 1 | 0 |
 | 2026-11-28 | Two Roads, One Whistle / Outbreak Stories · Zombie Survival Story #sho | special (story): Two Roads, One Whistle | - | 11 | 0 | 0 |
 | 2026-11-27 | The Voice in the Vent / Outbreak Stories · Zombie Survival Story #shor | special (found): The Voice in the Vent | 13 | 13 | 0 | 0 |
@@ -61,7 +61,7 @@ Videos of the last 14 days, newest first:
 
 ## Brain Snack Quiz
 
-Subscribers **11** (+0 in 8 days) · views **9,037** (+894) · 39 videos
+Subscribers **11** (+0 in 7 days) · views **9,037** (+729) · 39 videos
 
 | Group | Videos | Avg views at 2 days | Avg views now | Likes per 100 views | Comments |
 |---|---|---|---|---|---|
@@ -69,10 +69,10 @@ Subscribers **11** (+0 in 8 days) · views **9,037** (+894) · 39 videos
 | format: mystery | 2 | 420 | 420 | 0.5 | 1 |
 | format: myth | 2 | 192 | 192 | 1.0 | 0 |
 | format: real | 2 | 188 | 186 | 1.1 | 0 |
-| old template quizzes | 23 | 156 | 242 | 2.1 | 15 |
+| format: teaser | 2 | 178 | 177 | 0.8 | 0 |
+| old template quizzes | 23 | 175 | 242 | 2.1 | 15 |
 | format: whatif | 2 | 130 | 129 | 1.2 | 0 |
 | format: why | 2 | 105 | 108 | 1.4 | 0 |
-| format: teaser | 1 | 48 | 47 | 2.1 | 0 |
 | format: origin | 1 | 7 | 7 | 14.3 | 0 |
 
 Videos of the last 14 days, newest first:
@@ -80,8 +80,8 @@ Videos of the last 14 days, newest first:
 | Date | Title | What | Views at 2 days | Views now | Likes | Comments |
 |---|---|---|---|---|---|---|
 | 2026-11-29 | Capitals Quiz 🧠 Can You Get 5/5? #shorts | old template quiz | - | 72 | 0 | 0 |
-| 2026-11-28 | Can You Fix the Mislabeled Pen Boxes? 🧠 #shorts | teaser snack, topic work | - | 307 | 2 | 0 |
-| 2026-11-27 | Inventions Quiz 🧠 How Many Can You Get? #shorts | old template quiz | 21 | 21 | 1 | 0 |
+| 2026-11-28 | Can You Fix the Mislabeled Pen Boxes? 🧠 #shorts | teaser snack, topic work | 307 | 307 | 2 | 0 |
+| 2026-11-27 | Inventions Quiz 🧠 How Many Can You Get? #shorts | old template quiz | - | 21 | 1 | 0 |
 | 2026-11-26 | Guess the Flag! 🌍 Can You Get 5/5? #shorts | old template quiz | 12 | 12 | 0 | 0 |
 | 2026-11-25 | Where Would You End Up If You Fell Through Earth? 🧠 #shorts | whatif snack, topic earth | 61 | 61 | 1 | 0 |
 | 2026-11-24 | Music Quiz 🧠 Can You Get 5/5? #shorts | old template quiz | 3 | 3 | 0 | 0 |
@@ -92,11 +92,10 @@ Videos of the last 14 days, newest first:
 | 2026-11-19 | Who Tracked Mud Through Your Hotel Lobby? 🧠 #shorts | mystery snack, topic travel | 25 | 26 | 0 | 0 |
 | 2026-11-18 | Can You Guess How Your Fridge Gets Cold? 🧠 #shorts | how snack, topic home | 92 | 91 | 1 | 0 |
 | 2026-11-17 | Why Do Onions Make You Cry? 🧠 #shorts | why snack, topic food | 145 | 145 | 2 | 0 |
-| 2026-11-16 | Why Is Your Keyboard Laid Out Like That? 🧠 #shorts | origin snack, topic technology | 7 | 7 | 1 | 0 |
 
 ## Bubbly Kids TV
 
-Subscribers **23** (+11 in 8 days) · views **5,742** (+2,562) · 67 videos
+Subscribers **23** (+11 in 7 days) · views **5,742** (+2,441) · 67 videos
 
 | Group | Videos | Avg views at 2 days | Avg views now | Likes per 100 views | Comments |
 |---|---|---|---|---|---|
@@ -104,7 +103,6 @@ Subscribers **23** (+11 in 8 days) · views **5,742** (+2,562) · 67 videos
 | story: learning | 3 | 228 | 251 | 0.3 | 0 |
 | story: feelings | 2 | 108 | 172 | 0.3 | 0 |
 | story: funny | 2 | 70 | 79 | 0.0 | 0 |
-| story: adventure | 3 | 57 | 80 | 0.0 | 0 |
 | story: adventure/funny | 1 | 32 | 58 | 1.7 | 0 |
 | weekly compilations | 2 | 16 | 104 | 1.0 | 0 |
 | story Shorts | 8 | 16 | 30 | 0.4 | 0 |
@@ -112,6 +110,7 @@ Subscribers **23** (+11 in 8 days) · views **5,742** (+2,562) · 67 videos
 | story: bedtime/feelings | 1 | 10 | 22 | 0.0 | 0 |
 | old formats | 37 | 9 | 75 | 2.3 | 0 |
 | story: ? | 1 | 8 | 143 | 1.4 | 0 |
+| story: adventure | 3 | 8 | 81 | 0.0 | 0 |
 | story: adventure/bedtime | 1 | - | 44 | 0.0 | 0 |
 | other | 1 | - | 11 | 27.3 | 0 |
 
@@ -119,7 +118,7 @@ Videos of the last 14 days, newest first:
 
 | Date | Title | What | Views at 2 days | Views now | Likes | Comments |
 |---|---|---|---|---|---|---|
-| 2026-11-27 | Sheep's Windy Scarf / Animated Story for Kids / Bubbly Kids TV | adventure story (1 story) | 155 | 155 | 0 | 0 |
+| 2026-11-27 | Sheep's Windy Scarf / Animated Story for Kids / Bubbly Kids TV | adventure story (1 story) | - | 156 | 0 | 0 |
 | 2026-11-26 | Pig's Sleepy Count / Animated Story for Kids / Bubbly Kids TV | bedtime story (1 story) | 581 | 618 | 0 | 0 |
 | 2026-11-25 | Lion's Loud and Quiet Day / Animated Story for Kids / Bubbly Kids TV | feelings story (1 story) | 193 | 308 | 1 | 0 |
 | 2026-11-24 | Pig's Wobbly Tower / Animated Story for Kids / Bubbly Kids TV | funny story (1 story) | 127 | 143 | 0 | 0 |
@@ -132,4 +131,3 @@ Videos of the last 14 days, newest first:
 | 2026-11-18 | Lion's Hiccup Sounds / Animated Story for Kids / Bubbly Kids TV | funny story (1 story) | 13 | 15 | 0 | 0 |
 | 2026-11-17 | Chick's Birthday Basket / Animated Story for Kids / Bubbly Kids TV | learning story (1 story) | 5 | 22 | 0 | 0 |
 | 2026-11-16 | Duck Joins the Game 🎈 Kids Story #shorts | Short from the kindness story | 9 | 12 | 0 | 0 |
-| 2026-11-16 | Duck Joins the Game / Animated Story for Kids / Bubbly Kids TV | kindness story (1 story) | - | 17 | 0 | 0 |
