@@ -9,7 +9,7 @@ and kinds of video at the top, away from the bottom ones, always within your var
 
 ## Outbreak Diary
 
-Subscribers **37** (+0 in 8 days) · views **6,613** (+70) · 68 videos
+Subscribers **37** (+0 in 7 days) · views **6,613** (+26) · 68 videos
 
 | Group | Videos | Avg views at 2 days | Avg views now | Likes per 100 views | Comments |
 |---|---|---|---|---|---|
@@ -46,18 +46,18 @@ Videos of the last 14 days, newest first:
 
 ## Brain Snack Quiz
 
-Subscribers **11** (+0 in 8 days) · views **9,420** (+461) · 46 videos
+Subscribers **11** (+0 in 7 days) · views **9,420** (+383) · 46 videos
 
 | Group | Videos | Avg views at 2 days | Avg views now | Likes per 100 views | Comments |
 |---|---|---|---|---|---|
-| format: how | 2 | 497 | 491 | 0.7 | 0 |
 | format: mystery | 2 | 420 | 422 | 0.5 | 1 |
+| format: how | 3 | 343 | 339 | 0.7 | 0 |
 | format: myth | 2 | 192 | 194 | 1.0 | 0 |
 | format: real | 2 | 188 | 188 | 1.1 | 0 |
 | format: teaser | 2 | 178 | 179 | 0.8 | 0 |
 | format: origin | 2 | 138 | 138 | 0.7 | 0 |
+| old template quizzes | 27 | 132 | 210 | 2.1 | 15 |
 | format: whatif | 2 | 130 | 131 | 1.1 | 0 |
-| old template quizzes | 27 | 120 | 210 | 2.1 | 15 |
 | format: why | 3 | 77 | 80 | 1.2 | 0 |
 
 Videos of the last 14 days, newest first:
@@ -65,8 +65,8 @@ Videos of the last 14 days, newest first:
 | Date | Title | What | Views at 2 days | Views now | Likes | Comments |
 |---|---|---|---|---|---|---|
 | 2026-12-06 | True or False: Science Facts 🧠 #shorts | old template quiz | - | 2 | 0 | 0 |
-| 2026-12-05 | What Do You Think Keeps Your Flask Coffee Hot? 🧠 #shorts | how snack, topic home | - | 34 | 0 | 0 |
-| 2026-12-04 | True or False: Ocean Facts 🧠 #shorts | old template quiz | 1 | 1 | 0 | 0 |
+| 2026-12-05 | What Do You Think Keeps Your Flask Coffee Hot? 🧠 #shorts | how snack, topic home | 34 | 34 | 0 | 0 |
+| 2026-12-04 | True or False: Ocean Facts 🧠 #shorts | old template quiz | - | 1 | 0 | 0 |
 | 2026-12-03 | True or False? Plant Facts ✅❌ #shorts | old template quiz | 0 | 0 | 0 | 0 |
 | 2026-12-02 | Why Do You Think the Ocean Is Salty? 🧠 #shorts | why snack, topic ocean | 22 | 22 | 0 | 0 |
 | 2026-12-01 | Dinosaur Quiz 🧠 Test Your Brain! #shorts | old template quiz | 22 | 22 | 0 | 0 |
@@ -77,11 +77,10 @@ Videos of the last 14 days, newest first:
 | 2026-11-26 | Guess the Flag! 🌍 Can You Get 5/5? #shorts | old template quiz | 12 | 13 | 0 | 0 |
 | 2026-11-25 | Where Would You End Up If You Fell Through Earth? 🧠 #shorts | whatif snack, topic earth | 61 | 63 | 1 | 0 |
 | 2026-11-24 | Music Quiz 🧠 Can You Get 5/5? #shorts | old template quiz | 3 | 4 | 0 | 0 |
-| 2026-11-23 | Would You Know What to Do If a Lift Stops? 🧠 #shorts | real snack, topic city | 57 | 53 | 0 | 0 |
 
 ## Bubbly Kids TV
 
-Subscribers **24** (+2 in 8 days) · views **5,908** (+351) · 67 videos
+Subscribers **24** (+1 in 7 days) · views **5,908** (+166) · 67 videos
 
 | Group | Videos | Avg views at 2 days | Avg views now | Likes per 100 views | Comments |
 |---|---|---|---|---|---|
@@ -108,4 +107,3 @@ Videos of the last 14 days, newest first:
 | 2026-11-26 | Pig's Sleepy Count / Animated Story for Kids / Bubbly Kids TV | bedtime story (1 story) | 581 | 618 | 0 | 0 |
 | 2026-11-25 | Lion's Loud and Quiet Day / Animated Story for Kids / Bubbly Kids TV | feelings story (1 story) | 193 | 311 | 1 | 0 |
 | 2026-11-24 | Pig's Wobbly Tower / Animated Story for Kids / Bubbly Kids TV | funny story (1 story) | 127 | 145 | 0 | 0 |
-| 2026-11-23 | Bunny's Garden Week / Animated Story for Kids / Bubbly Kids TV | learning story (1 story) | 671 | 695 | 1 | 0 |
