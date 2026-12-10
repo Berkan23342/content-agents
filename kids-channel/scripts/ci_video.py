@@ -103,8 +103,15 @@ def main():
     if a.kind == "due":
         print(" ".join(due(date)))
         return
+    failed = []
     for kind in due(date) if a.kind == "auto" else [a.kind]:
-        make(kind, date, not a.no_upload)
+        try:  # a missing daily story must not stop the Sunday compilation (it did on 2026-11-29)
+            make(kind, date, not a.no_upload)
+        except SystemExit as e:
+            print(f"{kind}: {e}", flush=True)
+            failed.append(kind)
+    if failed:
+        raise SystemExit(f"failed: {' '.join(failed)}")
 
 
 if __name__ == "__main__":
