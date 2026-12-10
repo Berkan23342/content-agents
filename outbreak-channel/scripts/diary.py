@@ -33,7 +33,7 @@ sys.path.insert(0, os.path.join(os.path.dirname(ROOT), "shared"))
 import audio  # noqa: E402
 from episode import SR, Builder, mix  # noqa: E402
 import dread  # noqa: E402,F401  (registers the horror sounds)
-from diarycheck import DiaryError, check_against, check_episode, sfx_name  # noqa: E402
+from diarycheck import MINI_PARTS, DiaryError, check_against, check_episode, sfx_name  # noqa: E402
 from captions import chunks_for  # noqa: E402
 
 BUILD = os.path.join(ROOT, "build")
@@ -242,13 +242,25 @@ def build(spec, series):
     b.music_gain = 0.2
     n = spec["episode"]
     finale = bool(series.get("finale")) and n == series["finale"]
-    props = {"durationInFrames": b.f(b.t), "day": n, "series": series["name"], "label": series.get("label"),
+    mini = spec.get("mini") if series.get("label") else None  # one part of a three-part story (since 2026-12-11)
+    props = {"durationInFrames": b.f(b.t), "day": n, "label": series.get("label"),
+             "series": f"{mini['name']} · Part {mini['part']}/{MINI_PARTS}" if mini else series["name"],
+             "mini": {"part": mini["part"], "of": MINI_PARTS} if mini else None,
              "grade": series.get("grade"), "title": spec["title"], "frame": frame, "tagline": series.get("tagline"),
              "finale": finale, "beats": beats, "chunks": chunks, "endAt": b.f(sting_at + 0.6),
              "vote": spec.get("vote"), "voted": voted_badge(spec)}
-    title = video_title(series, n, spec["title"])
+    title = mini_title(mini, spec["title"]) if mini else video_title(series, n, spec["title"])
     first = day_one_url(series) if n > 1 and not series.get("label") else None
-    if series.get("label"):
+    if mini:
+        start = part_one_url(mini["name"]) if mini["part"] > 1 else None
+        if mini["part"] == 1:
+            where = [f"Part 1 of {MINI_PARTS} of a new story. Part 2 comes out tomorrow."]
+        elif mini["part"] < MINI_PARTS:
+            where = [f"Part {mini['part']} of {MINI_PARTS}. The last part comes out tomorrow."
+                     + (f" Start from Part 1: {start}" if start else "")]
+        else:
+            where = [f"The last part of {mini['name']}." + (f" Watch it from Part 1: {start}" if start else "")]
+    elif series.get("label"):
         where = []
     elif n == 1:
         where = [f"Day 1 of a brand-new story. {series['about']}"]
@@ -291,6 +303,29 @@ def voted_badge(spec):
     if not voted or not sum(voted.get("votes", {}).values()):
         return None
     return {"pick": voted["pick"], "votes": voted["votes"]}
+
+
+def mini_title(mini, title):
+    """ "The Ferry Line · Part 1/3: Last Boat Out | Zombie Survival Story #shorts" (the part's own title is dropped
+    when the whole would be longer than YouTube's 100 characters)."""
+    head, tail = f"{mini['name']} · Part {mini['part']}/{MINI_PARTS}", " | Zombie Survival Story #shorts"
+    full = f"{head}: {title}{tail}"
+    return full if len(full) <= 100 else head + tail
+
+
+def part_one_url(name):
+    """The YouTube link of Part 1 of the mini-serial called `name`, from the uploaded list (None before it is out)."""
+    for path in glob.glob(os.path.join(STORY, "specials", "used", "*", "*.json")):
+        try:
+            mini = json.load(open(path)).get("mini") or {}
+        except json.JSONDecodeError:
+            continue
+        if mini.get("name") == name and mini.get("part") == 1:
+            vid = f"{os.path.basename(os.path.dirname(path))}-{os.path.basename(path).split('-')[0]}.mp4 "
+            for line in open(LOG) if os.path.exists(LOG) else []:
+                if line.startswith(vid) and "https://" in line:
+                    return line.split()[1]
+    return None
 
 
 def video_title(series, day, title):

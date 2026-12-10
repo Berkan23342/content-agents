@@ -67,6 +67,7 @@ export type DiaryProps = {
 	frame?: Frame;
 	tagline?: string | null; // one line for viewers who land in the middle of a story
 	finale?: boolean; // the story's last day
+	mini?: {part: number; of: number} | null; // one part of a three-part story (since 2026-12-11)
 	vote?: {question: string; options: string[]; decides: number} | null; // this part asks the viewers to choose
 	voted?: {pick: string; votes: Record<string, number>} | null; // this part follows what the viewers chose
 	film?: boolean; // inside the full-story video: no header, no end card, no sound of its own
@@ -243,7 +244,7 @@ const Header: React.FC<{day: number; series: string; label?: string | null; tagl
 	);
 };
 
-const EndCard: React.FC<{day: number; endAt: number; label?: string | null; frame: Frame; finale?: boolean; vote?: DiaryProps['vote']}> = ({day, endAt, label, frame, finale, vote}) => {
+const EndCard: React.FC<{day: number; endAt: number; label?: string | null; frame: Frame; finale?: boolean; vote?: DiaryProps['vote']; mini?: DiaryProps['mini']}> = ({day, endAt, label, frame, finale, vote, mini}) => {
 	const f = useCurrentFrame() - endAt;
 	if (f < 0) return null;
 	if (vote) {
@@ -263,13 +264,14 @@ const EndCard: React.FC<{day: number; endAt: number; label?: string | null; fram
 			</AbsoluteFill>
 		);
 	}
-	const text = finale ? 'THE END' : frame === 'broadcast' ? 'END OF TRANSMISSION' : frame === 'camcorder' ? 'RECORDING STOPPED' : label ? 'THE END...?' : 'TO BE CONTINUED...';
+	const more = mini && mini.part < mini.of; // a mini-serial goes on tomorrow
+	const text = finale || (mini && !more) ? 'THE END' : frame === 'broadcast' ? 'END OF TRANSMISSION' : frame === 'camcorder' ? 'RECORDING STOPPED' : more ? 'TO BE CONTINUED...' : label ? 'THE END...?' : 'TO BE CONTINUED...';
 	const shown = Math.floor(clamp(f / 30) * text.length);
 	return (
 		<AbsoluteFill style={{background: `rgba(0,0,0,${0.75 * clamp(f / 12)})`}}>
 			<div style={{position: 'absolute', top: 760, width: '100%', textAlign: 'center', fontFamily: FRAMES[frame].title, fontSize: 76, color: FRAMES[frame].paper}}>{text.slice(0, shown)}</div>
 			<div style={{position: 'absolute', top: 900, width: '100%', textAlign: 'center', fontFamily: anton, fontSize: 84, color: C.red, opacity: clamp((f - 34) / 8)}}>
-				{label || finale ? 'FOLLOW FOR THE NEXT STORY' : `FOLLOW FOR DAY ${day + 1}`}
+				{more ? `PART ${mini.part + 1} TOMORROW` : label || finale ? 'FOLLOW FOR THE NEXT STORY' : `FOLLOW FOR DAY ${day + 1}`}
 			</div>
 		</AbsoluteFill>
 	);
@@ -343,7 +345,7 @@ const Broadcast: React.FC<{title: string}> = ({title}) => {
 };
 
 // ---------------------------------------------------------------- composition
-export const Diary: React.FC<DiaryProps> = ({beats, chunks, audio, day, series, label, grade, title, endAt, frame = 'diary', tagline, finale, vote, voted, film}) => {
+export const Diary: React.FC<DiaryProps> = ({beats, chunks, audio, day, series, label, grade, title, endAt, frame = 'diary', tagline, finale, vote, voted, film, mini}) => {
 	const f = useCurrentFrame();
 	return (
 		<AbsoluteFill style={{background: '#000'}}>
@@ -358,7 +360,7 @@ export const Diary: React.FC<DiaryProps> = ({beats, chunks, audio, day, series, 
 			{frame === 'camcorder' ? <Camcorder day={day} label={label} /> : frame === 'journal' ? <Journal /> : frame === 'broadcast' ? <Broadcast title={title} /> : null}
 			{film ? null : <Header day={day} series={series} label={label} tagline={tagline} frame={frame} voted={voted} />}
 			<Captions chunks={chunks} frame={frame} />
-			{film ? null : <EndCard day={day} endAt={endAt} label={label} frame={frame} finale={finale} vote={vote} />}
+			{film ? null : <EndCard day={day} endAt={endAt} label={label} frame={frame} finale={finale} vote={vote} mini={mini} />}
 			{audio ? <Audio src={staticFile(audio)} /> : null}
 		</AbsoluteFill>
 	);

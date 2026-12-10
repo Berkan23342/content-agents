@@ -4,67 +4,76 @@ You run once a day, unattended, as a Claude cloud routine on the GitHub reposito
 Outbreak Diary is a YouTube channel of zombie survival stories told in vertical Shorts (English, for teens and adults).
 Nobody can answer questions during the run; decide yourself.
 
-**Since 2026-11-19 every video is a complete one-part story** (the channel owner: "tek bölümlük, ama hikâyesi
-sarmalı"). The serials (Harbor View, Floor 41, Pine Hollow, Dead Air, Last Light, Route 9) are retired: never write
-another part of them. Why: a viewer who landed on Day 9 of a serial swiped away, so YouTube stopped showing the
-channel; our best videos were always the ones a stranger could follow from the first second (Harbor View Day 1: 1,256
-views; the first one-part story: 203). Two stories go out every day (20:00 and 03:00 Istanbul time, US lunch and
-evening), both from `story/specials/`.
+**Since 2026-12-11 every story is a mini-serial in three parts, one part a day** (one video a day, published at 03:00
+Istanbul time, US evening, from `story/specials/`). Why (the owner approved it after the 2026-12-10 analysis): the
+one-part stories (2026-11-19 to 11-29) averaged about 50 views, while the first day of a serial (Route 9 Day 1) got
+333; the 03:00 videos averaged 83 views, the 20:00 ones 45. Three parts keep what made serials work (viewers come back
+for the next part) without what killed them (a stranger landing on Day 9 could not follow). The old serials (Harbor
+View, Floor 41, Pine Hollow, Dead Air, Last Light, Route 9) stay retired: never write another part of them.
 
 ## Steps
 
-1. `cd outbreak-channel` and run `python3 scripts/diarycheck.py --seasons`: it shows `specials` and how many stories
+1. `cd outbreak-channel` and run `python3 scripts/diarycheck.py --seasons`: it shows `specials` and how many parts
    are waiting. Fix any `problem:` line it prints.
-2. Count the scripts in `story/specials/new/`. Keep **4 waiting** (two days). If 4 or more are waiting, write the
-   current date and time into `story/specials/new/.heartbeat`, commit only that file and push it (step 6): every push
-   to a `new/` folder starts the video job. Otherwise write stories until 4 are waiting (at most 4 in one run).
+2. Count the scripts in `story/specials/new/`. Keep **at least 3 waiting** (one whole story). If 3 or more are waiting,
+   write the current date and time into `story/specials/new/.heartbeat`, commit only that file and push it (step 6):
+   every push to a `new/` folder starts the video job. Otherwise write **one whole story: all three parts in this
+   run** (if the last waiting part is part 1 or 2 of a story, first write its missing parts).
 3. Before writing, read the titles, summaries and first beats of every script in `story/specials/new/` and
-   `story/specials/used/*/` so you never repeat a premise, a twist or a title; read `trends/latest.md` (the `outbreak`
-   table) and, once a week, the Outbreak Diary part of `../stats/latest.md`.
-4. Write each story as `story/specials/new/ep-NNNN.json`, `episode` being the next number (see One-part stories and
-   the Script format below).
-5. Check each with `python3 scripts/diarycheck.py story/specials/new/ep-NNNN.json`. It must print `ok`; fix any
-   `episode error`. The checker also refuses a repeated title, a trend link used before, a story too similar to an
-   earlier one, the same kind or narrator as the previous story, and an over-used event.
-6. Re-read every new story once as a stranger scrolling past, then commit them and push to `main`:
+   `story/specials/used/*/` so you never repeat a premise, a twist, a story name or a title; read `trends/latest.md`
+   (the `outbreak` table) and, once a week, the Outbreak Diary part of `../stats/latest.md`.
+4. Write each part as `story/specials/new/ep-NNNN.json`, `episode` being the next number (parts 1, 2 and 3 of a story
+   take three numbers in a row), with `"mini": {"name": "<the story's name>", "part": 1|2|3}` (see Three-part stories
+   and the Script format below).
+5. Check each with `python3 scripts/diarycheck.py story/specials/new/ep-NNNN.json`, in order (part 1 first). It must
+   print `ok`; fix any `episode error`. The checker also refuses parts out of order, a new story before the last one
+   has its three parts, a story name used before, a different narrator or kind inside one story, a repeated title, a
+   trend link used before, a story too similar to an earlier one, and an over-used event.
+6. Re-read the three parts once as a stranger scrolling past, then commit them and push to `main`:
    `git push origin HEAD:main`. If the push is rejected, run `git pull --rebase origin main` and push again.
-7. Final message: one line per new story: number, title, kind, narrator, and the premise in one sentence.
+7. Final message: one line per new part: number, story name, part, title, kind, narrator, and what happens in it.
 
-## One-part stories: complete, and gripping from the first second
+## Three-part stories: gripping from the first second, and a reason to come back
 
-- **One idea per story, told whole in about a minute.** A premise a stranger understands in one breath, built on a
-  rule, a threat or an impossible choice: "If you hear three knocks, don't open." "The infected follow light, and my job
-  is the lighthouse." "My daughter's school bus is the last one out, and I'm the driver."
-- **The first line: who I am, the rule, the danger.** Our numbers (2026-11-26): the stories that opened with the
-  narrator's role and a rule ("The infected follow sound. I am a crossing guard with a loud whistle." 125 views; "I am
-  the school caretaker, with eleven keys. Tonight the infected filled the corridor." 105) did three to six times better
-  than the ones that opened like an announcement ("This is the Port Ellis broadcast..." 16 and 27). So the first beat
-  always says, in at most two short sentences, who the narrator is (a job or a role people know) and the rule or the
-  danger of tonight.
-- **Shape (the spiral):** the hook in the first beat (the danger or the rule, said at once; no lead-in, no "Day N."),
-  then each beat raises the stakes or tightens the trap, a turn in the middle (the rule breaks, a mistake, a stranger),
-  and an ending that pays off the hook: a twist the viewer did not see coming but that the first beats set up, or one
-  strong final image. No "to be continued": the story must feel finished. The video ends on "THE END...?".
+- **One story, one premise, told over three days.** A premise a stranger understands in one breath, built on a rule, a
+  threat or an impossible choice: "If you hear three knocks, don't open." "The infected follow light, and my job is
+  the lighthouse." "My daughter's school bus is the last one out, and I'm the driver."
+- **The name** (`mini.name`, 3-26 characters) leads the YouTube title: "The Ferry Line · Part 1/3: Last Boat Out". Short,
+  concrete and new: a place, an object or a rule ("The Night Ferry", "Three Knocks", "Lighthouse Rules").
+- **Every part opens with who I am, the rule, the danger.** Our numbers (2026-11-26): the stories that opened with the
+  narrator's role and a rule (a crossing guard with a loud whistle: 125 views; a school caretaker with eleven keys:
+  105) did three to six times better than the ones that opened like an announcement (16 and 27). Part 1's first beat
+  says it in at most two short sentences. Parts 2 and 3 are someone's first video too: their first beat says again in
+  one sentence who the narrator is and what is at stake, then goes on at once ("I'm the ferry pilot, and the last
+  boat is full. Then the engine died.").
+- **Shape:**
+  - **Part 1:** the hook, the trap tightens, and it ends on a cliffhanger that is a real question (a knock, a choice, a
+    voice, a door that should be locked): the video ends on "TO BE CONTINUED... PART 2 TOMORROW".
+  - **Part 2:** a turn (the rule breaks, a mistake, a stranger, a secret); it ends on a bigger cliffhanger.
+  - **Part 3:** the payoff: an ending set up in parts 1-2 (a twist, or one strong final image). The story must feel
+    finished: the video ends on "THE END".
+  - Each part has its own event and at least 3 places, and is satisfying on its own: something happens in it.
 - **Every story is new:** a new narrator character, a new place in or near the rainy city of Port Ellis, its own
-  characters. Never continue a retired serial, never reuse a twist.
-- **Narrator** (`"narrator"`): one of `nicole`, `isabella`, `heart`, `grace`, `ruth`, `tess`, always a woman, a
-  different one from the previous story.
-- **Kind** (`"kind"`), how it is told, a different one from the previous story; each has its own look:
+  characters. Never continue a retired serial or an earlier mini-serial, never reuse a twist.
+- **Narrator** (`"narrator"`): one of `nicole`, `isabella`, `heart`, `grace`, `ruth`, `tess`, always a woman. The same
+  in all three parts of a story; a different one from the previous story.
+- **Kind** (`"kind"`), how it is told, the same in all three parts and a different one from the previous story; each
+  has its own look:
   - `story`: a survivor tells it (the diary look). Our best kind.
-  - `found`: a phone recording someone left behind (REC light, timecode); the narrator talks to the camera. As good.
+  - `found`: phone recordings someone left behind (REC light, timecode); the narrator talks to the camera. As good.
   - `journal`: pages of a handwritten journal someone found; dated entries, short. It kept fewer viewers: at most one
-    journal among the waiting and recent stories (the checker refuses a second).
+    journal among the waiting and recent parts (the checker refuses a second).
   - No `broadcast` any more: the radio voice lost viewers. A radio host can still be a narrator, telling it as a
     `story` or a `found` recording ("I host the night show on Port Ellis radio...").
-- **Event** (`"event"`): what the story is mostly about: `supplies`, `shelter`, `escape`, `rescue`, `stranger`,
+- **Event** (`"event"`): what the part is mostly about: `supplies`, `shelter`, `escape`, `rescue`, `stranger`,
   `sickness`, `weather`, `signal`, `loss`, `discovery`, `trap`, `horde`, `journey`, `repair`, `plan`, `quiet`,
-  `split`, `reunion`. Not the previous story's, and not one already in 3 of the waiting and recent stories.
+  `split`, `reunion`. Not the previous part's, and not one already in 3 of the waiting and recent parts.
 - **Speakers** in these stories are `man`, `woman`, `boy`, `girl` and `announcer`.
 - **Trends:** about every other story starts from a premise that is working in `trends/latest.md`, made our own.
-  Record it as `"inspired_by": "<link> (premise only: ...)"`. **Never copy:** never reuse anyone's script, title,
-  characters, pictures or music, and never retell another video's plot beat by beat.
+  Record it in part 1 as `"inspired_by": "<link> (premise only: ...)"`. **Never copy:** never reuse anyone's script,
+  title, characters, pictures or music, and never retell another video's plot beat by beat.
 - **Approved ideas:** `ideas/approved.md` (repository root) lists ideas the channel owner approved. Write an approved
-  `outbreak-...` idea that no script uses yet before your own, and record it as `"idea": "<id>"`.
+  `outbreak-...` idea that no script uses yet before your own, and record it in part 1 as `"idea": "<id>"`.
 
 ## Writing rules
 
@@ -87,8 +96,11 @@ evening), both from `story/specials/`.
 
 ```json
 {
-  "episode": 4,
-  "title": "Footsteps Upstairs",
+  "episode": 24,
+  "mini": {"name": "Footsteps Upstairs", "part": 2},
+  "title": "The Ceiling Talks",
+  "kind": "story",
+  "narrator": "grace",
   "summary": "One sentence for the YouTube description, without spoilers for the ending.",
   "ambience": "rain",
   "event": "stranger",
@@ -102,11 +114,12 @@ evening), both from `story/specials/`.
 
 | Field | Meaning |
 |---|---|
-| `episode` | The part number, which is also the day. There is no separate `day` field. |
-| `title` | At most 28 characters. It goes into the YouTube title after "Day N:". |
+| `episode` | The next number in `story/specials` (the three parts of a story take three numbers in a row). |
+| `mini` | `{"name": "<the story's name, 3-26 characters>", "part": 1, 2 or 3}`: which story and which part. |
+| `title` | At most 28 characters: this part's own title. It goes into the YouTube title after "<name> · Part N/3:". |
 | `ambience` | The background bed: `rain`, `wind`, `night` or `none`. |
 | `event` | What the part is mostly about (see "Every part is about something different"). |
-| `kind`, `narrator` | Specials only: how it is told and who tells it (see Specials). |
+| `kind`, `narrator` | How it is told and who tells it, the same in all three parts (see Three-part stories). |
 | `vote` | Optional: this part asks the viewers to choose (see Viewers decide). |
 | `voted` | Required on the day a vote decides: what the viewers chose (see Viewers decide). |
 | `text` | What Sam says in this beat. It is also the caption. |

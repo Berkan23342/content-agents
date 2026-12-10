@@ -358,11 +358,65 @@ def check_variety(path, spec):
             raise DiaryError(f"almost the same places as the previous part ({sorted(last)}); take the story somewhere new")
     if previous and previous.get("event") == spec["event"]:
         raise DiaryError(f"the previous part was also '{spec['event']}'; make this day about something else")
-    if previous and special:
+    if special:
+        check_mini(path, spec, previous)
+    same_story = previous and (spec.get("mini") or {}).get("part", 1) > 1
+    if previous and special and not same_story:
         if previous.get("kind") == spec["kind"]:
             raise DiaryError(f"the previous special was also a '{spec['kind']}'; tell this one another way")
         if previous.get("narrator") == spec["narrator"]:
             raise DiaryError(f"the previous special was also told by {spec['narrator']}; pick another narrator")
+
+
+# Since 2026-12-11 the channel posts one video a day, and every story is a mini-serial of MINI_PARTS parts on
+# consecutive days (the owner: "hepsini yap", after the 12-10 analysis: one-part stories averaged about 50 views, the
+# first day of a serial got 333). A part carries "mini": {"name": "<the story's name>", "part": 1|2|3}.
+MINI_PARTS = 3
+MINI_SINCE = 23  # the first specials episode that must be a mini part (episodes 1-22 were one-part stories)
+
+
+def check_mini(path, spec, previous):
+    """A special from MINI_SINCE on is one part of a three-part story: parts come in order, one story at a time, told
+    by the same narrator in the same way, and each story has a name of its own. Raises DiaryError."""
+    mini = spec.get("mini")
+    if spec["episode"] < MINI_SINCE and not mini:
+        return
+    if not isinstance(mini, dict) or not isinstance(mini.get("name"), str) or not isinstance(mini.get("part"), int):
+        raise DiaryError('every story is now told in 3 parts: add "mini": {"name": "<story name>", "part": 1, 2 or 3}')
+    name, part = mini["name"].strip(), mini["part"]
+    if not 3 <= len(name) <= 26:
+        raise DiaryError("the mini-serial's name must be 3-26 characters (it leads the YouTube title)")
+    if not 1 <= part <= MINI_PARTS:
+        raise DiaryError(f"'part' must be 1 to {MINI_PARTS}")
+    prev = (previous or {}).get("mini") or {}
+    open_story = prev and prev.get("part", MINI_PARTS) < MINI_PARTS
+    if part == 1:
+        if open_story:
+            raise DiaryError(f"'{prev.get('name')}' has only {prev.get('part')} of {MINI_PARTS} parts; finish it before "
+                             "starting a new story")
+        for p, o in _all_specials(path):
+            if ((o.get("mini") or {}).get("name") or "").strip().lower() == name.lower():
+                raise DiaryError(f"the name '{name}' is already used by {os.path.relpath(p, ROOT)}; pick a new one")
+        return
+    if prev.get("name", "").strip() != name or prev.get("part") != part - 1:
+        raise DiaryError(f"part {part} of '{name}' must come right after part {part - 1} of the same story "
+                         f"(the previous episode is {prev.get('name') or 'not a mini-serial'} part {prev.get('part')})")
+    if previous.get("narrator") != spec.get("narrator") or previous.get("kind") != spec.get("kind"):
+        raise DiaryError(f"all parts of '{name}' are told by the same narrator in the same way: narrator "
+                         f"'{previous.get('narrator')}', kind '{previous.get('kind')}'")
+
+
+def _all_specials(path):
+    """Every specials script, waiting or published, except `path`."""
+    out = []
+    for p in glob.glob(os.path.join(ROOT, "story", "specials", "new", "*.json")) + \
+            glob.glob(os.path.join(ROOT, "story", "specials", "used", "*", "*.json")):
+        if os.path.abspath(p) != os.path.abspath(path):
+            try:
+                out.append((p, json.load(open(p))))
+            except json.JSONDecodeError:
+                continue
+    return out
 
 
 def estimate_seconds(total_words):
