@@ -1,0 +1,1030 @@
+{
+ "title": "Turtle's Six Apples",
+ "lesson": "Asking for help and helping others",
+ "kind": "kindness",
+ "theme": "helping",
+ "summary": "Turtle must bring six apples to the snack party, drops them, and learns to ask Bunny, Cow and Duck for help, counting by twos.",
+ "cast": [
+  "turtle",
+  "bunny",
+  "cow",
+  "duck"
+ ],
+ "calm": false,
+ "shots": [
+  {
+   "bg": "pond",
+   "actors": [
+    {
+     "name": "turtle",
+     "x": 500
+    },
+    {
+     "name": "duck",
+     "x": 1350
+    }
+   ],
+   "props": [
+    {
+     "id": "sack",
+     "icon": "gift",
+     "color": "#FFC92E",
+     "x": 760,
+     "y": 830,
+     "size": 150
+    }
+   ],
+   "steps": [
+    {
+     "say": "On a cold bright morning, Turtle woke up by the pond."
+    },
+    {
+     "line": "turtle",
+     "text": "Today is the snack party. I will bring six red apples!",
+     "bubble": "Six red apples!",
+     "act": "jump"
+    },
+    {
+     "line": "duck",
+     "text": "Quack! That is a lot. Can I help you?",
+     "bubble": "Can I help?",
+     "act": "wave"
+    },
+    {
+     "line": "turtle",
+     "text": "No, thank you. I am slow, but I can do it.",
+     "bubble": "I can do it!"
+    },
+    {
+     "say": "Duck waved goodbye. Turtle set off to the forest, step by slow step."
+    },
+    {
+     "move": "turtle",
+     "x": 900,
+     "speed": 120
+    },
+    {
+     "pause": 0.5
+    },
+    {
+     "say": "Can you walk slowly like Turtle? Step, step, step!"
+    },
+    {
+     "line": "duck",
+     "text": "Good luck, Turtle! Quack, quack!",
+     "bubble": "Good luck!",
+     "act": "wave"
+    },
+    {
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "bg": "forest",
+   "actors": [
+    {
+     "name": "turtle",
+     "x": 600
+    }
+   ],
+   "props": [
+    {
+     "id": "a1",
+     "icon": "apple",
+     "color": "#FF3B3B",
+     "x": 760,
+     "y": 300,
+     "size": 130
+    },
+    {
+     "id": "a2",
+     "icon": "apple",
+     "color": "#FF3B3B",
+     "x": 925,
+     "y": 300,
+     "size": 130
+    },
+    {
+     "id": "a3",
+     "icon": "apple",
+     "color": "#FF3B3B",
+     "x": 1090,
+     "y": 300,
+     "size": 130
+    },
+    {
+     "id": "a4",
+     "icon": "apple",
+     "color": "#FF3B3B",
+     "x": 1255,
+     "y": 300,
+     "size": 130
+    },
+    {
+     "id": "a5",
+     "icon": "apple",
+     "color": "#FF3B3B",
+     "x": 1420,
+     "y": 300,
+     "size": 130
+    },
+    {
+     "id": "a6",
+     "icon": "apple",
+     "color": "#FF3B3B",
+     "x": 1585,
+     "y": 300,
+     "size": 130
+    }
+   ],
+   "steps": [
+    {
+     "say": "In the forest, a tall tree held lots of red apples."
+    },
+    {
+     "line": "turtle",
+     "text": "Here they are. Can you count them with me?",
+     "bubble": "Count with me!",
+     "act": "wave"
+    },
+    {
+     "say": "One."
+    },
+    {
+     "hide": "a1"
+    },
+    {
+     "sfx": "pop"
+    },
+    {
+     "say": "Two."
+    },
+    {
+     "hide": "a2"
+    },
+    {
+     "sfx": "pop"
+    },
+    {
+     "say": "Three."
+    },
+    {
+     "hide": "a3"
+    },
+    {
+     "sfx": "pop"
+    },
+    {
+     "say": "Four."
+    },
+    {
+     "hide": "a4"
+    },
+    {
+     "sfx": "pop"
+    },
+    {
+     "say": "Five."
+    },
+    {
+     "hide": "a5"
+    },
+    {
+     "sfx": "pop"
+    },
+    {
+     "say": "Six!"
+    },
+    {
+     "hide": "a6"
+    },
+    {
+     "sfx": "ding"
+    },
+    {
+     "prop": "pile",
+     "icon": "apple",
+     "color": "#FF3B3B",
+     "x": 900,
+     "y": 830,
+     "size": 260
+    },
+    {
+     "line": "turtle",
+     "text": "Six red apples. Now I must carry them all.",
+     "bubble": "Carry them all!",
+     "act": "jump"
+    },
+    {
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "bg": "forest",
+   "actors": [
+    {
+     "name": "turtle",
+     "x": 500
+    }
+   ],
+   "props": [
+    {
+     "id": "p1",
+     "icon": "apple",
+     "color": "#FF3B3B",
+     "x": 700,
+     "y": 830,
+     "size": 130
+    },
+    {
+     "id": "p2",
+     "icon": "apple",
+     "color": "#FF3B3B",
+     "x": 820,
+     "y": 830,
+     "size": 130
+    },
+    {
+     "id": "p3",
+     "icon": "apple",
+     "color": "#FF3B3B",
+     "x": 940,
+     "y": 830,
+     "size": 130
+    },
+    {
+     "id": "p4",
+     "icon": "apple",
+     "color": "#FF3B3B",
+     "x": 1060,
+     "y": 830,
+     "size": 130
+    },
+    {
+     "id": "p5",
+     "icon": "apple",
+     "color": "#FF3B3B",
+     "x": 1180,
+     "y": 830,
+     "size": 130
+    },
+    {
+     "id": "p6",
+     "icon": "apple",
+     "color": "#FF3B3B",
+     "x": 1300,
+     "y": 830,
+     "size": 130
+    }
+   ],
+   "steps": [
+    {
+     "say": "Turtle tried to carry all six apples at once. Wobble, wobble, wobble."
+    },
+    {
+     "act": "all",
+     "kind": "shake"
+    },
+    {
+     "sfx": "boing"
+    },
+    {
+     "prop_move": "p1",
+     "x": 1500,
+     "y": 830,
+     "dur": 1.0
+    },
+    {
+     "prop_move": "p2",
+     "x": 1600,
+     "y": 830,
+     "dur": 1.0
+    },
+    {
+     "prop_move": "p3",
+     "x": 1400,
+     "y": 830,
+     "dur": 1.0
+    },
+    {
+     "say": "Oh no! The apples rolled away down the hill."
+    },
+    {
+     "line": "turtle",
+     "text": "Oh dear. I am too slow. Now what?",
+     "bubble": "Oh dear...",
+     "act": "shake"
+    },
+    {
+     "enter": "bunny",
+     "x": 1000,
+     "side": "right",
+     "speed": 800
+    },
+    {
+     "say": "Boing, boing! Bunny came hopping by."
+    },
+    {
+     "arrive": "bunny"
+    },
+    {
+     "line": "bunny",
+     "text": "Hello, Turtle! Why are you sad?",
+     "bubble": "Why so sad?",
+     "act": "wave"
+    },
+    {
+     "line": "turtle",
+     "text": "My apples rolled away, and I cannot carry them.",
+     "bubble": "Apples rolled away.",
+     "act": "shake"
+    },
+    {
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "bg": "garden",
+   "actors": [
+    {
+     "name": "bunny",
+     "x": 600
+    },
+    {
+     "name": "turtle",
+     "x": 1000
+    }
+   ],
+   "props": [
+    {
+     "id": "g1",
+     "icon": "apple",
+     "color": "#FF3B3B",
+     "x": 1300,
+     "y": 830,
+     "size": 130
+    },
+    {
+     "id": "g2",
+     "icon": "apple",
+     "color": "#FF3B3B",
+     "x": 1450,
+     "y": 830,
+     "size": 130
+    },
+    {
+     "id": "g3",
+     "icon": "apple",
+     "color": "#FF3B3B",
+     "x": 1600,
+     "y": 830,
+     "size": 130
+    }
+   ],
+   "steps": [
+    {
+     "say": "Bunny and Turtle followed the rolling apples into a sunny garden."
+    },
+    {
+     "line": "bunny",
+     "text": "Look! Three round red apples by the carrots.",
+     "bubble": "Round red apples!",
+     "act": "jump"
+    },
+    {
+     "say": "One, two, three. Can you count them with me?"
+    },
+    {
+     "hide": "g1"
+    },
+    {
+     "sfx": "pop"
+    },
+    {
+     "say": "One."
+    },
+    {
+     "hide": "g2"
+    },
+    {
+     "sfx": "pop"
+    },
+    {
+     "say": "Two."
+    },
+    {
+     "hide": "g3"
+    },
+    {
+     "sfx": "pop"
+    },
+    {
+     "say": "Three!"
+    },
+    {
+     "line": "turtle",
+     "text": "Apples are round, like a ball. They roll, roll, roll.",
+     "bubble": "Round like a ball!",
+     "act": "wave"
+    },
+    {
+     "line": "bunny",
+     "text": "That is why they rolled. Next time, we use a sack.",
+     "bubble": "Use a sack!",
+     "act": "spin"
+    },
+    {
+     "prop": "sk",
+     "icon": "gift",
+     "color": "#FFC92E",
+     "x": 900,
+     "y": 830,
+     "size": 170
+    },
+    {
+     "say": "They put the apples in the yellow sack. Plop, plop, plop."
+    },
+    {
+     "sfx": "boing"
+    },
+    {
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "bg": "forest",
+   "actors": [
+    {
+     "name": "turtle",
+     "x": 600
+    },
+    {
+     "name": "bunny",
+     "x": 1050
+    }
+   ],
+   "props": [
+    {
+     "id": "b1",
+     "icon": "apple",
+     "color": "#FF3B3B",
+     "x": 1300,
+     "y": 830,
+     "size": 130
+    },
+    {
+     "id": "b2",
+     "icon": "apple",
+     "color": "#FF3B3B",
+     "x": 1420,
+     "y": 830,
+     "size": 130
+    },
+    {
+     "id": "b3",
+     "icon": "apple",
+     "color": "#FF3B3B",
+     "x": 1540,
+     "y": 830,
+     "size": 130
+    }
+   ],
+   "steps": [
+    {
+     "line": "bunny",
+     "text": "Let us help each other! I can carry two apples.",
+     "bubble": "I carry two!",
+     "act": "jump"
+    },
+    {
+     "line": "turtle",
+     "text": "I can carry two apples too. That is four!",
+     "bubble": "Two and two!",
+     "act": "spin"
+    },
+    {
+     "prop": "gift1",
+     "icon": "apple",
+     "color": "#FF3B3B",
+     "x": 680,
+     "y": 420,
+     "size": 120
+    },
+    {
+     "prop": "gift2",
+     "icon": "apple",
+     "color": "#FF3B3B",
+     "x": 1130,
+     "y": 420,
+     "size": 120
+    },
+    {
+     "say": "Two apples for Turtle. Two apples for Bunny. Two and two make four."
+    },
+    {
+     "line": "bunny",
+     "text": "But there are two more apples left.",
+     "bubble": "Two more left!",
+     "act": "shake"
+    },
+    {
+     "line": "turtle",
+     "text": "We need another friend. Who can help?",
+     "bubble": "Who can help?"
+    },
+    {
+     "say": "They walked together to the farm, side by side."
+    },
+    {
+     "sfx": "whoosh"
+    },
+    {
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "bg": "farm",
+   "actors": [
+    {
+     "name": "cow",
+     "x": 1300
+    },
+    {
+     "name": "turtle",
+     "x": 900
+    },
+    {
+     "name": "bunny",
+     "x": 1600
+    }
+   ],
+   "props": [
+    {
+     "id": "h1",
+     "icon": "apple",
+     "color": "#FF3B3B",
+     "x": 1000,
+     "y": 420,
+     "size": 110
+    }
+   ],
+   "steps": [
+    {
+     "say": "At the farm, kind Cow was eating hay in the sun."
+    },
+    {
+     "pause": 0.2
+    },
+    {
+     "line": "cow",
+     "text": "Moo! Hello, friends. Those are big, round apples.",
+     "bubble": "Moo! Nice apples!",
+     "act": "wave"
+    },
+    {
+     "line": "turtle",
+     "text": "Cow, can you carry the last two apples, please?",
+     "bubble": "Please help us?"
+    },
+    {
+     "line": "cow",
+     "text": "Moo, of course! Helping is my favorite thing.",
+     "bubble": "Moo! I will help!",
+     "act": "jump"
+    },
+    {
+     "prop": "cw1",
+     "icon": "apple",
+     "color": "#FF3B3B",
+     "x": 1250,
+     "y": 420,
+     "size": 120
+    },
+    {
+     "prop": "cw2",
+     "icon": "apple",
+     "color": "#FF3B3B",
+     "x": 1380,
+     "y": 420,
+     "size": 120
+    },
+    {
+     "say": "Now Cow had two apples. Two, four, six! Can you count by twos?"
+    },
+    {
+     "sfx": "ding"
+    },
+    {
+     "line": "bunny",
+     "text": "Two, four, six! All six apples are safe.",
+     "bubble": "Two, four, six!",
+     "act": "spin"
+    },
+    {
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "bg": "pond",
+   "actors": [
+    {
+     "name": "cow",
+     "x": 220
+    },
+    {
+     "name": "bunny",
+     "x": 520
+    },
+    {
+     "name": "turtle",
+     "x": 800
+    },
+    {
+     "name": "duck",
+     "x": 1400
+    }
+   ],
+   "props": [
+    {
+     "id": "w1",
+     "icon": "drop",
+     "color": "#2F8CFF",
+     "x": 1100,
+     "y": 830,
+     "size": 120
+    }
+   ],
+   "steps": [
+    {
+     "say": "On the way, the friends came back to the pond. A puddle of ice shone on the path."
+    },
+    {
+     "sfx": "tick"
+    },
+    {
+     "line": "duck",
+     "text": "Quack! Hello again. The path is slippery today.",
+     "bubble": "Slippery path!",
+     "act": "wave"
+    },
+    {
+     "line": "bunny",
+     "text": "Careful, everyone. Slow and steady, like Turtle.",
+     "bubble": "Slow and steady.",
+     "act": "jump"
+    },
+    {
+     "say": "Now Turtle went first. Slow is good on ice. Tap, tap, tap."
+    },
+    {
+     "move": "turtle",
+     "x": 930,
+     "speed": 120
+    },
+    {
+     "line": "turtle",
+     "text": "I know the way. Follow me, friends!",
+     "bubble": "Follow me!",
+     "act": "wave"
+    },
+    {
+     "line": "duck",
+     "text": "Can I carry something? I want to help too!",
+     "bubble": "I want to help!",
+     "act": "jump"
+    },
+    {
+     "say": "Duck took one apple on her back. Four friends were now helping Turtle."
+    },
+    {
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "bg": "beach",
+   "actors": [
+    {
+     "name": "cow",
+     "x": 500
+    },
+    {
+     "name": "turtle",
+     "x": 900
+    },
+    {
+     "name": "bunny",
+     "x": 1300
+    }
+   ],
+   "props": [
+    {
+     "id": "sh1",
+     "icon": "star",
+     "color": "#FFC92E",
+     "x": 1100,
+     "y": 300,
+     "size": 150
+    }
+   ],
+   "steps": [
+    {
+     "say": "The path turned to the beach. The sand was warm, and the sea went swish, swish."
+    },
+    {
+     "line": "cow",
+     "text": "Moo! The sea is big, and the shells are small.",
+     "bubble": "Big and small!",
+     "act": "wave"
+    },
+    {
+     "line": "bunny",
+     "text": "Big and small are opposites. Can you find more?",
+     "bubble": "Find opposites!",
+     "act": "jump"
+    },
+    {
+     "line": "turtle",
+     "text": "The sun is up high. The sand is down low.",
+     "bubble": "Up and down!",
+     "act": "spin"
+    },
+    {
+     "say": "Up and down, high and low. The friends sang a little walking song."
+    },
+    {
+     "line": "cow",
+     "text": "Moo, moo, moo, we walk and sing. Helping hands are a happy thing.",
+     "bubble": "Helping hands!",
+     "act": "jump"
+    },
+    {
+     "sfx": "sparkle"
+    },
+    {
+     "line": "turtle",
+     "text": "We are nearly there. I can see the playground.",
+     "bubble": "Nearly there!",
+     "act": "wave"
+    },
+    {
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "bg": "playground",
+   "actors": [
+    {
+     "name": "turtle",
+     "x": 700
+    },
+    {
+     "name": "bunny",
+     "x": 1000
+    }
+   ],
+   "props": [
+    {
+     "id": "t1",
+     "icon": "cake",
+     "color": "#FFC92E",
+     "x": 1400,
+     "y": 830,
+     "size": 160
+    }
+   ],
+   "steps": [
+    {
+     "say": "Soon they reached the playground. Bunny and Turtle looked around."
+    },
+    {
+     "line": "bunny",
+     "text": "Look, a long red slide and a big, small swing.",
+     "bubble": "Slide and swing!",
+     "act": "wave"
+    },
+    {
+     "line": "turtle",
+     "text": "Slide is long. The swing seat is short. Opposites!",
+     "bubble": "Long and short!",
+     "act": "spin"
+    },
+    {
+     "say": "Long and short, big and small. Can you say the opposites with me?"
+    },
+    {
+     "pause": 0.5
+    },
+    {
+     "say": "The friends set the six apples on the party table."
+    },
+    {
+     "prop": "s1",
+     "icon": "apple",
+     "color": "#FF3B3B",
+     "x": 1250,
+     "y": 830,
+     "size": 110
+    },
+    {
+     "prop": "s2",
+     "icon": "apple",
+     "color": "#FF3B3B",
+     "x": 1350,
+     "y": 830,
+     "size": 110
+    },
+    {
+     "prop": "s3",
+     "icon": "apple",
+     "color": "#FF3B3B",
+     "x": 1450,
+     "y": 830,
+     "size": 110
+    },
+    {
+     "sfx": "pop"
+    },
+    {
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "actors": [
+    {
+     "name": "turtle",
+     "x": 500
+    },
+    {
+     "name": "cow",
+     "x": 850
+    },
+    {
+     "name": "duck",
+     "x": 1200
+    },
+    {
+     "name": "bunny",
+     "x": 1550
+    }
+   ],
+   "props": [
+    {
+     "id": "r1",
+     "icon": "apple",
+     "color": "#FF3B3B",
+     "x": 700,
+     "y": 300,
+     "size": 130
+    },
+    {
+     "id": "r2",
+     "icon": "apple",
+     "color": "#FF3B3B",
+     "x": 865,
+     "y": 300,
+     "size": 130
+    },
+    {
+     "id": "r3",
+     "icon": "apple",
+     "color": "#FF3B3B",
+     "x": 1030,
+     "y": 300,
+     "size": 130
+    },
+    {
+     "id": "r4",
+     "icon": "apple",
+     "color": "#FF3B3B",
+     "x": 1195,
+     "y": 300,
+     "size": 130
+    },
+    {
+     "id": "r5",
+     "icon": "apple",
+     "color": "#FF3B3B",
+     "x": 1360,
+     "y": 300,
+     "size": 130
+    },
+    {
+     "id": "r6",
+     "icon": "apple",
+     "color": "#FF3B3B",
+     "x": 1525,
+     "y": 300,
+     "size": 130
+    }
+   ],
+   "steps": [
+    {
+     "say": "At the party, everyone sat in a circle. Turtle counted the apples again."
+    },
+    {
+     "line": "turtle",
+     "text": "One, two, three, four, five, six. All here!",
+     "bubble": "All six are here!",
+     "act": "jump"
+    },
+    {
+     "line": "cow",
+     "text": "Moo! Two apples for me and Bunny.",
+     "bubble": "Two for us!"
+    },
+    {
+     "line": "duck",
+     "text": "Quack! Two for me and Turtle.",
+     "bubble": "Two for us!"
+    },
+    {
+     "say": "Then Bunny cut the last two apples into four tiny pieces. Everyone got a piece."
+    },
+    {
+     "sfx": "sparkle"
+    },
+    {
+     "line": "bunny",
+     "text": "Turtle, you did not carry them alone.",
+     "bubble": "Not alone!",
+     "act": "wave"
+    },
+    {
+     "line": "turtle",
+     "text": "Thank you, friends. Helping makes the day happy.",
+     "bubble": "Thank you, friends!",
+     "act": "spin"
+    },
+    {
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "bg": "garden",
+   "actors": [
+    {
+     "name": "turtle",
+     "x": 700
+    },
+    {
+     "name": "bunny",
+     "x": 1100
+    }
+   ],
+   "props": [
+    {
+     "id": "f1",
+     "icon": "heart",
+     "color": "#FF6FB5",
+     "x": 900,
+     "y": 300,
+     "size": 160
+    }
+   ],
+   "steps": [
+    {
+     "say": "Late in the day, Turtle and Bunny walked home through the garden."
+    },
+    {
+     "line": "bunny",
+     "text": "Next time, I will ask for help too.",
+     "bubble": "Ask for help.",
+     "act": "jump"
+    },
+    {
+     "line": "turtle",
+     "text": "Yes! When we help, everything feels lighter.",
+     "bubble": "Helping is light!",
+     "act": "spin"
+    },
+    {
+     "say": "Turtle learned that asking for help, and giving help, makes hard jobs easy. Two and two and two."
+    },
+    {
+     "act": "all",
+     "kind": "spin"
+    },
+    {
+     "sfx": "ding"
+    },
+    {
+     "say": "The end!"
+    },
+    {
+     "pause": 0.8
+    }
+   ]
+  }
+ ]
+}
