@@ -1,0 +1,8 @@
+{"type": "trivia", "title": "Language Quiz",
+ "questions": [
+  {"q": "How many letters are in the English alphabet?", "options": ["24", "25", "26", "27"], "answer": 2},
+  {"q": "How do you say \"thank you\" in French?", "options": ["Merci", "Gracias", "Danke", "Grazie"], "answer": 0},
+  {"q": "Which writing system does Russian use?", "options": ["Latin", "Greek", "Arabic", "Cyrillic"], "answer": 3},
+  {"q": "Which of these languages is written right to left?", "options": ["Korean", "Arabic", "Hindi", "Japanese"], "answer": 1},
+  {"q": "What is Esperanto?", "options": ["A dead language", "An Italian dialect", "A planned world language", "A code for computers"], "answer": 2}
+ ]}

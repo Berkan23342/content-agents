@@ -1,0 +1,13 @@
+{
+  "format": "mystery",
+  "title": "Who Drank Your Flatmate's Oat Milk?",
+  "summary": "Three flatmates, one empty carton and a few small clues. Can you work out who finished the oat milk before the morning?",
+  "topic": "home",
+  "beats": [
+    {"text": "The oat milk carton is empty, and one of three flatmates drank it. Can you spot who?", "visual": {"kind": "hook", "emoji": "🥛", "text": "Who drank the oat milk?"}},
+    {"text": "Meet the suspects: Maya, who went running at dawn. Leo, who cannot stand oat milk. Priya, who slept in.", "hl": ["Maya", "Leo", "Priya"], "visual": {"kind": "suspects", "items": [{"emoji": "🏃", "label": "Maya"}, {"emoji": "🙅", "label": "Leo"}, {"emoji": "😴", "label": "Priya"}]}},
+    {"text": "The clues: the carton is cold and wet. A spoon with porridge sits in the sink. Her shoes are still by the door.", "hl": ["porridge", "shoes"], "visual": {"kind": "clues", "items": [{"emoji": "🧊", "label": "Carton still cold"}, {"emoji": "🥣", "label": "Porridge spoon"}, {"emoji": "👟", "label": "Running shoes by door"}]}},
+    {"text": "Time's up. Who finished it?", "reveal": "Priya! Maya's shoes are by the door, so she never ran. And Leo hates oat milk, so he would not drink it.", "hl": ["Priya"], "visual": {"kind": "choice", "question": "Who drank the oat milk?", "options": [{"emoji": "🏃", "label": "Maya"}, {"emoji": "🙅", "label": "Leo"}, {"emoji": "😴", "label": "Priya"}], "answer": 2}},
+    {"text": "Porridge fits her late breakfast. The cold carton was just opened.", "visual": {"kind": "suspects", "items": [{"emoji": "🏃", "label": "Maya"}, {"emoji": "🙅", "label": "Leo"}, {"emoji": "😴", "label": "Priya"}], "pick": 2}}
+  ]
+}

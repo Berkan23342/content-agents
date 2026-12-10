@@ -1,0 +1,14 @@
+{
+  "format": "myth",
+  "title": "Would You Believe Lightning Strikes Twice?",
+  "summary": "Everyone says lightning never strikes the same place twice. Is that a myth or a fact? Here is what scientists have found.",
+  "topic": "weather",
+  "beats": [
+    {"text": "Lightning never strikes the same place twice. Is that a myth or a fact? Pause and guess!", "visual": {"kind": "hook", "emoji": "⚡", "text": "Lightning never strikes twice?"}},
+    {"text": "Think about a very tall tower in a big storm. Would lightning ignore it after one hit?", "hl": ["tall tower"], "visual": {"kind": "emoji", "emoji": "🗼", "label": "A tall tower", "motion": "float"}},
+    {"text": "Time's up. Myth or fact?", "reveal": "Myth! Lightning often strikes the same place again, especially tall, pointed things.", "hl": ["Myth"], "visual": {"kind": "choice", "question": "Never strikes the same place twice?", "options": [{"emoji": "🙅", "label": "Myth"}, {"emoji": "✅", "label": "Fact"}], "answer": 0}},
+    {"text": "Scientists who study storms have recorded tall buildings struck many times in a single year.", "visual": {"kind": "pair", "a": {"emoji": "💬", "label": "Never twice"}, "b": {"emoji": "🌩️", "label": "Many times a year"}, "vs": true}},
+    {"text": "Lightning follows the easiest path to the ground, so the same tall spot is picked again and again.", "hl": ["easiest path"], "visual": {"kind": "steps", "items": [{"emoji": "⛈️", "label": "Storm builds charge"}, {"emoji": "🏢", "label": "Tall point nearby"}, {"emoji": "⚡", "label": "Strike repeats"}]}},
+    {"text": "Bonus: one flash can even hit the same spot several times in a split second.", "visual": {"kind": "fact", "emoji": "⏱️", "text": "One lightning flash often contains several strokes along the same path."}}
+  ]
+}

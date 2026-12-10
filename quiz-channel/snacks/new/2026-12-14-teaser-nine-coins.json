@@ -1,0 +1,14 @@
+{
+  "format": "teaser",
+  "title": "Which Coin Is Heavy? Can You Find It?",
+  "summary": "Nine coins look identical, but one is heavier. With a balance scale and only two weighings, can you find it?",
+  "topic": "money",
+  "beats": [
+    {"text": "Nine identical coins, but one is heavier. You have a balance scale. How many weighings do you need?", "visual": {"kind": "hook", "emoji": "🪙", "text": "Find the heavy coin!"}},
+    {"text": "The scale has two pans. It tells you which side is heavier, or if both sides match.", "hl": ["two pans"], "visual": {"kind": "pair", "a": {"emoji": "⚖️", "label": "Balance scale"}, "b": {"emoji": "🪙", "label": "9 coins"}, "vs": false}},
+    {"text": "Think in groups, not single coins.", "visual": {"kind": "clues", "items": [{"emoji": "🪙", "label": "Three groups"}, {"emoji": "3️⃣", "label": "Three coins each"}]}},
+    {"text": "Time's up. How many weighings?", "reveal": "Only two! Groups of three give the answer in the first weighing.", "hl": ["two"], "visual": {"kind": "choice", "question": "Weighings needed?", "options": [{"emoji": "2️⃣", "label": "Two"}, {"emoji": "3️⃣", "label": "Three"}, {"emoji": "4️⃣", "label": "Four"}], "answer": 0}},
+    {"text": "Weigh group one against group two. The heavier pan holds the coin. If they match, it is in group three.", "hl": ["heavier pan"], "visual": {"kind": "steps", "items": [{"emoji": "⚖️", "label": "Group 1 vs group 2"}, {"emoji": "👆", "label": "Heavier group wins"}, {"emoji": "⚖️", "label": "Coin vs coin"}, {"emoji": "🏆", "label": "Heavy coin found"}]}},
+    {"text": "Then weigh two coins from that group. Heavier is the one; if they match, it is the third.", "visual": {"kind": "fact", "emoji": "💡", "text": "Splitting into three groups, not two, is the trick."}}
+  ]
+}
