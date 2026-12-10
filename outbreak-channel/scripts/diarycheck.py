@@ -395,7 +395,9 @@ def check_mini(path, spec, previous):
             raise DiaryError(f"'{prev.get('name')}' has only {prev.get('part')} of {MINI_PARTS} parts; finish it before "
                              "starting a new story")
         for p, o in _all_specials(path):
-            if ((o.get("mini") or {}).get("name") or "").strip().lower() == name.lower():
+            other = o.get("mini") or {}
+            own_later_part = other.get("part", 1) > 1 and o.get("episode", 0) > spec["episode"]
+            if (other.get("name") or "").strip().lower() == name.lower() and not own_later_part:
                 raise DiaryError(f"the name '{name}' is already used by {os.path.relpath(p, ROOT)}; pick a new one")
         return
     if prev.get("name", "").strip() != name or prev.get("part") != part - 1:
