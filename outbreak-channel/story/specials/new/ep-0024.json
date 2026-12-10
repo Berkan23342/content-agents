@@ -1,0 +1,127 @@
+{
+  "episode": 24,
+  "mini": {
+    "name": "Foghorn Rules",
+    "part": 2
+  },
+  "title": "The Boy Below",
+  "summary": "Two voices on the radio, and only one of them is telling the truth. The keeper goes looking in her own building.",
+  "ambience": "night",
+  "event": "stranger",
+  "kind": "story",
+  "narrator": "nicole",
+  "beats": [
+    {
+      "scene": "radio",
+      "text": "I keep the foghorn, and two voices claimed the same boat. One was lying.",
+      "hl": [
+        "lying"
+      ],
+      "mode": "voice",
+      "sfx": [
+        "static"
+      ]
+    },
+    {
+      "scene": "stairwell",
+      "text": "The boy's voice wasn't on the radio. It echoed up the stairs, from below me.",
+      "hl": [
+        "from below me"
+      ],
+      "zombies": true,
+      "cam": "push"
+    },
+    {
+      "scene": "hallway",
+      "text": "The bell cellar door, always locked, stood open a hand's width.",
+      "hl": [
+        "open"
+      ],
+      "light": "flicker",
+      "sfx": [
+        "creak"
+      ]
+    },
+    {
+      "scene": "room",
+      "text": "A man sat by a tape player. He wasn't hiding. He was waiting.",
+      "hl": [
+        "tape player"
+      ],
+      "light": "candle",
+      "guest": "leo"
+    },
+    {
+      "scene": "room",
+      "text": "Pell. The boy was a recording, his little brother, from before. A trick.",
+      "hl": [
+        "recording"
+      ],
+      "light": "candle",
+      "speaker": "man",
+      "cam": "still"
+    },
+    {
+      "scene": "street",
+      "text": "Six of his people were trapped inland. My horn would draw the dead off their road.",
+      "hl": [
+        "trapped"
+      ],
+      "zombies": 9,
+      "fog": true
+    },
+    {
+      "scene": "supplies",
+      "text": "Six lives or forty. He asked me to choose.",
+      "hl": [
+        "choose"
+      ],
+      "items": [
+        "flashlight",
+        "battery",
+        "walkie",
+        "rope"
+      ]
+    },
+    {
+      "scene": "phone",
+      "text": "The walkie lit up. The real woman. Keeper, we're scraping rock. Now.",
+      "hl": [
+        "Now"
+      ],
+      "screen": "message",
+      "lines": [
+        "BOAT",
+        "Hull is scraping rock."
+      ],
+      "battery": 9,
+      "sfx": [
+        "buzz"
+      ]
+    },
+    {
+      "scene": "rooftop",
+      "text": "I ran up. The fog had thinned. Below, pale faces were turning.",
+      "hl": [
+        "pale faces"
+      ],
+      "fire": false,
+      "sfx": [
+        "whoosh"
+      ]
+    },
+    {
+      "scene": "lake",
+      "text": "Out in the white, a horn sounded. I hadn't touched mine. Whose was it?",
+      "hl": [
+        "Whose was it"
+      ],
+      "zombies": 3,
+      "fog": true,
+      "sfx": [
+        "thunder@0.5"
+      ],
+      "hold": 1.0
+    }
+  ]
+}

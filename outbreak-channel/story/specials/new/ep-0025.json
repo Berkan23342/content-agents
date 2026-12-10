@@ -1,0 +1,126 @@
+{
+  "episode": 25,
+  "mini": {
+    "name": "Foghorn Rules",
+    "part": 3
+  },
+  "title": "Sound on the Water",
+  "summary": "The keeper finally has a plan to save the boat without calling the dead. It needs one nervous stranger.",
+  "ambience": "rain",
+  "event": "plan",
+  "kind": "story",
+  "narrator": "nicole",
+  "beats": [
+    {
+      "scene": "rooftop",
+      "text": "I keep the foghorn, and the dead were circling my pier. Time to be clever.",
+      "hl": [
+        "clever"
+      ],
+      "fire": false,
+      "sfx": [
+        "whoosh"
+      ]
+    },
+    {
+      "scene": "lake",
+      "text": "The dead follow sound, not people. So I'd give them a sound out on the water.",
+      "hl": [
+        "sound"
+      ],
+      "zombies": 2,
+      "fog": true
+    },
+    {
+      "scene": "supplies",
+      "text": "The horn runs on air. A hose, a drum, a rope.",
+      "hl": [
+        "rope"
+      ],
+      "items": [
+        "rope",
+        "battery",
+        "flashlight",
+        "keys"
+      ]
+    },
+    {
+      "scene": "room",
+      "text": "Pell nodded and carried the drum, clutching his tape player.",
+      "hl": [
+        "nodded"
+      ],
+      "light": "candle",
+      "speaker": "man",
+      "guest": "leo"
+    },
+    {
+      "scene": "lake",
+      "text": "We rigged it to a buoy and cut it loose. The horn wheezed into the fog.",
+      "hl": [
+        "buoy"
+      ],
+      "canoe": true,
+      "zombies": 1,
+      "fog": true,
+      "sfx": [
+        "whoosh"
+      ]
+    },
+    {
+      "scene": "street",
+      "text": "The dead turned as one and shuffled off the pier, following the horn out.",
+      "hl": [
+        "following"
+      ],
+      "zombies": 12,
+      "fog": true,
+      "cam": "pull"
+    },
+    {
+      "scene": "rooftop",
+      "text": "I blinked the lamp. Long, short, long.",
+      "hl": [
+        "long, short, long"
+      ],
+      "fire": false,
+      "flare": true
+    },
+    {
+      "scene": "radio",
+      "text": "The woman came back, laughing. We see you. We see the light.",
+      "hl": [
+        "We see you"
+      ],
+      "mode": "voice",
+      "speaker": "woman",
+      "sfx": [
+        "static"
+      ]
+    },
+    {
+      "scene": "phone",
+      "text": "Pell played his brother's tape one last time. He let it go.",
+      "hl": [
+        "let it go"
+      ],
+      "screen": "message",
+      "lines": [
+        "TAPE",
+        "Deleted."
+      ],
+      "battery": 3
+    },
+    {
+      "scene": "lake",
+      "text": "Forty people stepped onto my pier at dawn. One small horn kept calling far out.",
+      "hl": [
+        "Forty people"
+      ],
+      "zombies": 0,
+      "tone": "dawn",
+      "fog": true,
+      "cam": "pull"
+    }
+  ]
+}

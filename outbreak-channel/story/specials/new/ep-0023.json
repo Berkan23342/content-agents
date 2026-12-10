@@ -1,0 +1,119 @@
+{
+  "episode": 23,
+  "mini": {
+    "name": "Foghorn Rules",
+    "part": 1
+  },
+  "title": "Never Sound the Horn",
+  "summary": "A foghorn keeper has one rule: never sound the horn, because the dead follow sound. Then a lost boat begs for it.",
+  "ambience": "wind",
+  "event": "signal",
+  "kind": "story",
+  "narrator": "nicole",
+  "beats": [
+    {
+      "scene": "rooftop",
+      "text": "I keep the harbour foghorn. My rule: never sound it. The dead follow sound.",
+      "hl": [
+        "never sound it"
+      ],
+      "fire": false,
+      "sfx": [
+        "whoosh"
+      ]
+    },
+    {
+      "scene": "radio",
+      "text": "Tonight a lost boat called me. Forty people aboard. They begged for the horn.",
+      "hl": [
+        "forty people"
+      ],
+      "mode": "voice",
+      "sfx": [
+        "static"
+      ]
+    },
+    {
+      "scene": "lake",
+      "text": "Without it, they'd hit the rocks by dawn.",
+      "hl": [
+        "rocks"
+      ],
+      "zombies": 0,
+      "fog": true
+    },
+    {
+      "scene": "street",
+      "text": "With it, every dead thing in town would walk to my pier.",
+      "hl": [
+        "walk to my pier"
+      ],
+      "zombies": 10,
+      "fog": true,
+      "cam": "still"
+    },
+    {
+      "scene": "supplies",
+      "text": "My whole plan: one flashlight, one nearly flat battery.",
+      "hl": [
+        "nearly flat"
+      ],
+      "items": [
+        "flashlight",
+        "battery",
+        "radio",
+        "keys"
+      ]
+    },
+    {
+      "scene": "stairwell",
+      "text": "A silent lamp, then? Fog swallows light.",
+      "hl": [
+        "fog swallows light"
+      ],
+      "zombies": true
+    },
+    {
+      "scene": "radio",
+      "text": "A boy cut in. Please! My sister's on that boat. Sound it!",
+      "hl": [
+        "Please"
+      ],
+      "mode": "voice",
+      "speaker": "boy",
+      "hold": 0.8
+    },
+    {
+      "scene": "rooftop",
+      "text": "I climbed to the horn house. My hand found the lever.",
+      "hl": [
+        "lever"
+      ],
+      "fire": false,
+      "cam": "push"
+    },
+    {
+      "scene": "radio",
+      "text": "Then a woman, calm. Don't. I'm on that boat. I never called you.",
+      "hl": [
+        "I never called you"
+      ],
+      "mode": "voice",
+      "speaker": "woman",
+      "sfx": [
+        "static@0.3"
+      ],
+      "hold": 1.0
+    },
+    {
+      "scene": "lake",
+      "text": "So who was the boy? And where was he calling from?",
+      "hl": [
+        "who was the boy"
+      ],
+      "zombies": 0,
+      "fog": true,
+      "cam": "pull"
+    }
+  ]
+}
