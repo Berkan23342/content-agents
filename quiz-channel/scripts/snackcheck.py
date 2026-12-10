@@ -28,13 +28,21 @@ PLAN_START = dt.date(2026, 11, 20)
 # 2026-11-26: the flags days became trivia days (a flags quiz got 1 view in 2 days; trivia quizzes 160+)
 DAY_PLAN = ["trivia", "snack", "trivia", "snack", "trivia", "snack", "trivia"]
 ROTATION_BEFORE_PLAN = 11  # Brain Snack days from FIRST_DAY up to PLAN_START (the next one continues the turn)
+# 2026-12-10 analysis: since 11-19 Brain Snacks averaged about 243 views (a mystery 1,074, a myth 370, a teaser 309, an
+# origin 269), trivia quizzes about 58 and true/false packs 1-4. So from 2026-12-11 five Brain Snack days and two trivia
+# days a week (never two trivia days in a row), and the strongest formats come twice as often (the owner: "hepsini yap").
+PLAN2_START = dt.date(2026, 12, 11)
+DAY_PLAN2 = ["snack", "snack", "trivia", "snack", "snack", "trivia", "snack"]
+ROTATION2 = ["mystery", "myth", "teaser", "origin", "why", "mystery", "myth", "teaser", "origin", "real", "how", "whatif"]
 
 
 def kind_of_day(date):
     """'snack', 'trivia' or 'flags': what the channel posts on this day."""
     d = dt.date.fromisoformat(date)
+    if d >= PLAN2_START:
+        return DAY_PLAN2[(d - PLAN2_START).days % len(DAY_PLAN2)]
     return "snack" if d < PLAN_START else DAY_PLAN[(d - PLAN_START).days % len(DAY_PLAN)]
-FORMATS = set(ROTATION)
+FORMATS = set(ROTATION) | set(ROTATION2)
 # what a snack is about; the same topic at most twice among the waiting scripts and the last few used ones
 TOPICS = {
     "body", "mind", "health", "space", "earth", "weather", "ocean", "nature", "animals", "food", "technology",
@@ -237,6 +245,9 @@ def format_for(date):
     d = dt.date.fromisoformat(date)
     if d < PLAN_START:
         return ROTATION[(d - FIRST_DAY).days % len(ROTATION)]
+    if d >= PLAN2_START:
+        snack_days = sum(1 for k in range((d - PLAN2_START).days) if DAY_PLAN2[k % len(DAY_PLAN2)] == "snack")
+        return ROTATION2[snack_days % len(ROTATION2)]
     snack_days = sum(1 for k in range((d - PLAN_START).days) if DAY_PLAN[k % len(DAY_PLAN)] == "snack")
     return ROTATION[(ROTATION_BEFORE_PLAN + snack_days) % len(ROTATION)]
 

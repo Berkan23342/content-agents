@@ -302,9 +302,7 @@ def build(day, slot, fmt):
     pack_path, pack = None, None
     if fmt in ("trivia", "truefalse"):
         pack_path, pack = take_pack(fmt, day.isoformat(), slot)
-        if not pack and fmt == "trivia":  # no trivia pack waiting: a true-or-false pack before the weaker flags quiz
-            pack_path, pack = take_pack("truefalse", day.isoformat(), slot)
-            fmt = "truefalse" if pack else fmt
+        # no trivia pack waiting: a flags quiz (true/false packs are no longer a fallback: they got 1-4 views, 2026-12-10)
         if not pack:
             print(f"no {fmt} pack in quizzes/new, making a {'flags' if fmt == 'trivia' else 'math'} quiz instead")
             fmt = "flags" if fmt == "trivia" else "math"

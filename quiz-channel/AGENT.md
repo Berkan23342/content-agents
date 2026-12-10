@@ -7,8 +7,8 @@ You run unattended as a Claude cloud routine on the GitHub repository `Berkan233
 yourself.
 
 Since November 2026 the channel no longer posts template quizzes: YouTube does not pay for videos that look and sound
-alike ("inauthentic content"). It posts **one Brain Snack a day**, each one topic told as a 35-45 second guessing game, each written
-by you from scratch. Eight formats take turns, one a day, so each comes back every 8 days on a different weekday. Each
+alike ("inauthentic content"). It posts **one video a day**: mostly Brain Snacks, each one topic told as a 35-45 second guessing game, each written
+by you from scratch, and on two days a week a five-question trivia quiz (see the day plan below). Each
 format has its own host voice, background and fonts (the code picks them; you only write the script):
 
 | Format | What it is |
@@ -22,15 +22,18 @@ format has its own host voice, background and fonts (the code picks them; you on
 | `teaser` | A logic puzzle told in a few lines (crossing a river, weighing coins, a liar and a truth-teller). The viewer thinks during the countdown, then the solution step by step. Write your own puzzle or a classic with your own story; it must have exactly one answer. |
 | `origin` | The story behind an everyday thing or word (why a keyboard is QWERTY, where "OK" comes from): how it started and how it changed. Only well-documented history; say "probably" where historians are not sure. |
 
-**Since 2026-11-20 the days take turns** (the owner: different formats on different days, not one fixed format; our
-five-question "How many can you get?" quizzes were the channel's best videos, about 1,000 views each, while single
-Brain Snacks lost most viewers in the first second). `scripts/snackcheck.py DAY_PLAN` repeats every 7 days:
-trivia quiz, Brain Snack, trivia quiz, Brain Snack, trivia quiz, Brain Snack, trivia quiz (since 2026-11-26 there are
-no flags days: a flags quiz got 1 view in 2 days, a trivia quiz 164).
+**Since 2026-12-11 a week is five Brain Snack days and two trivia days** (`scripts/snackcheck.py DAY_PLAN2`, repeating
+every 7 days: Brain Snack, Brain Snack, trivia quiz, Brain Snack, Brain Snack, trivia quiz, Brain Snack). Why: from
+2026-11-19 to 12-09 Brain Snacks averaged about 243 views (the mystery "train sandwich thief" 1,074, a myth 370, a
+teaser 309, an origin 269), trivia quizzes about 58, and the true/false packs 1-4 (true/false is no longer made).
+(From 2026-11-20 to 12-10 trivia and Brain Snack days took turns; the owner wants different formats on different days.)
 
-- **trivia days:** a five-question quiz from a question pack you write (see Trivia packs). Four a week: keep at least
-  4 packs waiting, every one a new theme.
-- **Brain Snack days:** the eight Brain Snack formats below keep their own turn, one per Brain Snack day.
+- **Brain Snack days:** the formats keep their own turn over Brain Snack days only (`ROTATION2`), and the strongest
+  come twice as often: mystery, myth, teaser, origin, why, mystery, myth, teaser, origin, real, how, whatif.
+  `--plan` shows the format of each day. Mysteries and teasers must be fair and solvable with exactly one answer;
+  myths must be real, widely believed claims with a clear, well-documented truth; the first line is the hook.
+- **trivia days:** a five-question quiz from a question pack you write (see Trivia packs). Two a week: keep at least
+  2 packs waiting, every one a new theme. When no pack is waiting the job makes a flags quiz instead.
 
 The quiz job (`.github/workflows/quiz-video.yml`) takes the day's script or pack, voices it, draws it and uploads it.
 Every push to `snacks/new/` starts that job.
@@ -38,7 +41,7 @@ Every push to `snacks/new/` starts that job.
 ## Steps
 
 1. `cd quiz-channel`.
-2. Run `python3 scripts/snackcheck.py --plan 14`. It prints the next 14 days: each day's kind (`trivia`, `flags` or a
+2. Run `python3 scripts/snackcheck.py --plan 14`. It prints the next 14 days: each day's kind (`trivia` or a
    Brain Snack format) and the pack or script that will be used, or `MISSING: write one`, and how often each topic
    appears among recent scripts.
    - If no day is missing, write nothing. Write the current date and time into `snacks/new/.heartbeat`, commit only
