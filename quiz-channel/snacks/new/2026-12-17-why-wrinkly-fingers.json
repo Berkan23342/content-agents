@@ -1,0 +1,14 @@
+{
+  "format": "why",
+  "title": "Why Do Your Fingers Go Wrinkly in the Bath?",
+  "summary": "Your fingertips prune up after a long soak, but not because the skin swells up like a sponge. Your nerves do it.",
+  "topic": "body",
+  "beats": [
+    {"text": "Why do your fingers go wrinkly after a long bath? Is it swelling skin, your nerves, or shrinking skin?", "visual": {"kind": "hook", "emoji": "🛁", "text": "Why wrinkly fingers?"}},
+    {"text": "Most people say skin soaks up water like a sponge.", "visual": {"kind": "emoji", "emoji": "🧽", "label": "Sponge idea", "motion": "bounce"}},
+    {"text": "Doctors noticed something odd: if the nerves to a finger are damaged, it does not wrinkle at all.", "hl": ["nerves"], "visual": {"kind": "pair", "a": {"emoji": "🖐️", "label": "Healthy nerves"}, "b": {"emoji": "🩹", "label": "Damaged nerves"}, "vs": true}},
+    {"text": "Time's up. What really causes it?", "reveal": "Your nerves! They tighten tiny blood vessels, and the skin pulls into folds.", "hl": ["nerves"], "visual": {"kind": "choice", "question": "What wrinkles your fingers?", "options": [{"emoji": "🧽", "label": "Swelling skin"}, {"emoji": "🧠", "label": "Your nerves"}, {"emoji": "📉", "label": "Shrinking skin"}], "answer": 1}},
+    {"text": "So it is not skin damage. It is your body doing something on purpose.", "visual": {"kind": "steps", "items": [{"emoji": "💧", "label": "Wet for minutes"}, {"emoji": "🧠", "label": "Nerves react"}, {"emoji": "🖐️", "label": "Fingertips fold"}]}},
+    {"text": "Scientists think the ridges may help you grip wet things, like tyre treads on a rainy road.", "visual": {"kind": "fact", "emoji": "🤝", "text": "The folds may give you a better grip on wet objects."}}
+  ]
+}

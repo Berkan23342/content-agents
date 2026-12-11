@@ -1,0 +1,14 @@
+{
+  "format": "origin",
+  "title": "Do You Know Why Clocks Run Clockwise?",
+  "summary": "Clocks turn the way they do for a reason that goes back to shadows on the ground. The story of the sundial and the first mechanical clocks.",
+  "topic": "history",
+  "beats": [
+    {"text": "Why do clock hands turn to the right and not left? Was it the sun, a king, or a random choice?", "visual": {"kind": "hook", "emoji": "🕰️", "text": "Why clockwise?"}},
+    {"text": "Before clocks, people read time from a shadow.", "hl": ["shadow"], "visual": {"kind": "emoji", "emoji": "🌞", "label": "A sundial", "motion": "float"}},
+    {"text": "In the northern half of the world, the sun moves left to right across the sky.", "visual": {"kind": "pair", "a": {"emoji": "🌅", "label": "Morning"}, "b": {"emoji": "🌇", "label": "Evening"}, "vs": false}},
+    {"text": "Time's up. Where did the direction come from?", "reveal": "The sun! A sundial's shadow moves to the right, and clocks copied it.", "hl": ["sun"], "visual": {"kind": "choice", "question": "Where did clockwise come from?", "options": [{"emoji": "☀️", "label": "The sun"}, {"emoji": "👑", "label": "A king"}, {"emoji": "🎲", "label": "A random choice"}], "answer": 0}},
+    {"text": "Europe's first mechanical clocks copied the shadow's path, so people read them at once.", "visual": {"kind": "steps", "items": [{"emoji": "🌞", "label": "Shadow moves right"}, {"emoji": "⚙️", "label": "First clocks"}, {"emoji": "🕰️", "label": "Hands copy it"}]}},
+    {"text": "Had clocks been invented in the southern half, they would probably run the other way.", "visual": {"kind": "fact", "emoji": "🌏", "text": "South of the equator, a sundial's shadow turns left."}}
+  ]
+}

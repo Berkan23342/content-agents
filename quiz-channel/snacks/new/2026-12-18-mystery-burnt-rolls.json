@@ -1,0 +1,13 @@
+{
+  "format": "mystery",
+  "title": "Can You Find Who Burned the Bread Rolls?",
+  "summary": "The restaurant's morning rolls came out black. Three colleagues, three clues, one fair answer.",
+  "topic": "work",
+  "beats": [
+    {"text": "A restaurant kitchen, 10 a.m. The rolls are burnt and the oven timer is off. Was it Ivo, Mara or Leo?", "visual": {"kind": "hook", "emoji": "🍞", "text": "Who burned the rolls?"}},
+    {"text": "Three people were in the kitchen this morning.", "visual": {"kind": "suspects", "items": [{"emoji": "🧑‍🍳", "label": "Ivo, at the market"}, {"emoji": "🧑‍🍳", "label": "Mara, shaped the dough"}, {"emoji": "🧽", "label": "Leo, at the sink"}]}},
+    {"text": "Clue one: a dry, floury handprint sits on the timer button. Clue two: Ivo's market receipt says 9:15.", "hl": ["floury handprint"], "visual": {"kind": "clues", "items": [{"emoji": "🖐️", "label": "Dry flour on timer"}, {"emoji": "🧾", "label": "Ivo's receipt 9:15"}, {"emoji": "💦", "label": "Leo's hands soaking wet"}]}},
+    {"text": "Time's up. Who switched off the timer?", "reveal": "Mara! Only her hands were floury and dry. Ivo was away and Leo's wet hands would leave paste.", "hl": ["Mara"], "visual": {"kind": "choice", "question": "Who switched off the timer?", "options": [{"emoji": "🧑‍🍳", "label": "Ivo"}, {"emoji": "🧑‍🍳", "label": "Mara"}, {"emoji": "🧽", "label": "Leo"}], "answer": 1}},
+    {"text": "Mara bumped the button while reaching for a tray. She just forgot to check it.", "visual": {"kind": "suspects", "items": [{"emoji": "🧑‍🍳", "label": "Ivo"}, {"emoji": "🧑‍🍳", "label": "Mara"}, {"emoji": "🧽", "label": "Leo"}], "pick": 1}}
+  ]
+}

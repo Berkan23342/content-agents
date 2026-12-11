@@ -1,0 +1,8 @@
+{"type": "trivia", "title": "Sports Quiz",
+ "questions": [
+  {"q": "How many players from one team are on the pitch in a football match?", "options": ["9", "10", "11", "12"], "answer": 2},
+  {"q": "How often are the Summer Olympic Games held?", "options": ["Every year", "Every two years", "Every three years", "Every four years"], "answer": 3},
+  {"q": "In tennis, what is a score of zero called?", "options": ["Love", "Nil", "Zero", "Duck"], "answer": 0},
+  {"q": "How many squares are on a chess board?", "options": ["32", "64", "81", "100"], "answer": 1},
+  {"q": "About how long is a marathon?", "options": ["32.195 km", "40.000 km", "42.195 km", "50.000 km"], "answer": 2}
+ ]}
