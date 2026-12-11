@@ -1,0 +1,120 @@
+{
+  "episode": 27,
+  "mini": {
+    "name": "The Rooftop Hive",
+    "part": 2
+  },
+  "title": "The Smoke Is Wrong",
+  "ambience": "night",
+  "summary": "The stranger says the beekeeper's rule is backwards, and proves it on the stairs. By morning, something is missing.",
+  "event": "discovery",
+  "beats": [
+    {
+      "scene": "rooftop",
+      "text": "I'm the beekeeper, smoke was my rule, and a stranger just called it wrong.",
+      "hl": [
+        "wrong"
+      ],
+      "fire": false
+    },
+    {
+      "scene": "rooftop",
+      "text": "Her name is Marta. Smoke doesn't scare the dead, she says. The hum does.",
+      "hl": [
+        "The hum"
+      ],
+      "speaker": "woman",
+      "fire": false
+    },
+    {
+      "scene": "stairwell",
+      "text": "I don't believe her. We carry a hive down and stop the smoke.",
+      "hl": [
+        "stop the smoke"
+      ],
+      "zombies": true
+    },
+    {
+      "scene": "stairwell",
+      "text": "The sleepy bees barely murmur. The dead surge up the steps.",
+      "hl": [
+        "surge"
+      ],
+      "zombies": true,
+      "alarm": true,
+      "sfx": [
+        "groan"
+      ]
+    },
+    {
+      "scene": "hallway",
+      "text": "Marta shakes the box. The hive roars, and the dead fall back.",
+      "hl": [
+        "roars"
+      ],
+      "light": "flicker",
+      "zombie": true,
+      "sfx": [
+        "buzz@0.3"
+      ]
+    },
+    {
+      "scene": "kitchen",
+      "text": "My rule starved them. Nightly smoke left the hive too weak to hum.",
+      "hl": [
+        "too weak"
+      ],
+      "power": false,
+      "cans": 3
+    },
+    {
+      "scene": "rooftop",
+      "text": "Our last strong hive has a failing queen. The hum dies in days.",
+      "hl": [
+        "failing queen"
+      ],
+      "fire": false,
+      "tone": "dusk"
+    },
+    {
+      "scene": "supplies",
+      "text": "Marta knows a harbour apiary with a healthy queen. We go at dawn.",
+      "hl": [
+        "harbour"
+      ],
+      "items": [
+        "backpack",
+        "rope",
+        "flashlight",
+        "map",
+        "keys"
+      ]
+    },
+    {
+      "scene": "rooftop",
+      "text": "At dawn the last hive's lid is open. The queen is gone.",
+      "hl": [
+        "queen is gone"
+      ],
+      "fire": false,
+      "tone": "dawn",
+      "hold": 0.8
+    },
+    {
+      "scene": "phone",
+      "text": "Marta's bag is gone too. Did she steal our last hope, or carry it away?",
+      "hl": [
+        "steal"
+      ],
+      "screen": "nosignal",
+      "lines": [
+        "NO SIGNAL",
+        "Marta?"
+      ],
+      "battery": 9,
+      "hold": 1.0
+    }
+  ],
+  "kind": "found",
+  "narrator": "isabella"
+}

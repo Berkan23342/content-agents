@@ -1,0 +1,118 @@
+{
+  "episode": 26,
+  "mini": {
+    "name": "The Rooftop Hive",
+    "part": 1
+  },
+  "title": "Keep the Smoker Lit",
+  "ambience": "wind",
+  "summary": "A rooftop beekeeper has one rule to keep eleven neighbours safe: keep the smoker lit. The fuel is almost gone.",
+  "event": "supplies",
+  "beats": [
+    {
+      "scene": "rooftop",
+      "text": "I'm the rooftop beekeeper. One rule: keep the smoker lit, or the dead climb up.",
+      "hl": [
+        "smoker lit"
+      ],
+      "fire": false
+    },
+    {
+      "scene": "stairwell",
+      "text": "Smoke and bee hum drift downstairs. The dead stop at the seventh floor.",
+      "hl": [
+        "seventh floor"
+      ],
+      "zombies": true,
+      "sfx": [
+        "groan@1.5"
+      ]
+    },
+    {
+      "scene": "room",
+      "text": "Eleven neighbours sleep up here with four hives. They call me Queen B.",
+      "hl": [
+        "Queen B"
+      ],
+      "light": "candle"
+    },
+    {
+      "scene": "supplies",
+      "text": "The smoker burns burlap. Two sacks left. Three nights.",
+      "hl": [
+        "Two sacks"
+      ],
+      "items": [
+        "can:3",
+        "water:2",
+        "candle",
+        "backpack",
+        "flashlight"
+      ]
+    },
+    {
+      "scene": "lobby",
+      "text": "At dusk I go down for more. The glass is black with pressing hands.",
+      "hl": [
+        "pressing hands"
+      ],
+      "zombies": 4,
+      "light": "flicker",
+      "sfx": [
+        "thud@0.8"
+      ]
+    },
+    {
+      "scene": "supermarket",
+      "text": "Aisle nine. A dozen of them shuffle close. I hum low, like my bees, to steady myself.",
+      "hl": [
+        "hum low"
+      ],
+      "zombies": 3,
+      "light": "flicker"
+    },
+    {
+      "scene": "supermarket",
+      "text": "They drift away from me. I don't ask why. I grab four sacks and run.",
+      "hl": [
+        "drift away"
+      ],
+      "zombies": 2,
+      "light": "flicker",
+      "cam": "left"
+    },
+    {
+      "scene": "rooftop",
+      "text": "I light the smoker. All four hives go quiet at once.",
+      "hl": [
+        "quiet"
+      ],
+      "fire": false,
+      "hold": 0.8
+    },
+    {
+      "scene": "rooftop",
+      "text": "Behind the hives stands a woman. I know all eleven neighbours.",
+      "hl": [
+        "stands"
+      ],
+      "fire": false,
+      "flare": true,
+      "hold": 0.8
+    },
+    {
+      "scene": "rooftop",
+      "text": "Who is the twelfth?",
+      "hl": [
+        "twelfth"
+      ],
+      "fire": false,
+      "hold": 1.0,
+      "sfx": [
+        "heartbeat"
+      ]
+    }
+  ],
+  "kind": "found",
+  "narrator": "isabella"
+}

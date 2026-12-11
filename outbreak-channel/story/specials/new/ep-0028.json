@@ -1,0 +1,124 @@
+{
+  "episode": 28,
+  "mini": {
+    "name": "The Rooftop Hive",
+    "part": 3
+  },
+  "title": "The Hum Goes Down",
+  "ambience": "rain",
+  "summary": "A note, a long walk through the streets, and a hum big enough to carry a whole roof to safety.",
+  "event": "escape",
+  "beats": [
+    {
+      "scene": "phone",
+      "text": "I'm the beekeeper, and my queen is gone. Marta's note: Gone for the harbour. Keep humming.",
+      "hl": [
+        "Keep humming"
+      ],
+      "screen": "message",
+      "lines": [
+        "MARTA",
+        "Gone for the harbour. Keep humming."
+      ],
+      "battery": 6
+    },
+    {
+      "scene": "street",
+      "text": "I take the strongest hive in a handcart, into the rain.",
+      "hl": [
+        "handcart"
+      ],
+      "zombies": 9,
+      "fog": true
+    },
+    {
+      "scene": "street",
+      "text": "I hum, low and steady. The dead part around me like water round a stone.",
+      "hl": [
+        "hum"
+      ],
+      "zombies": 12,
+      "cam": "pull",
+      "sfx": [
+        "whoosh@1.0"
+      ]
+    },
+    {
+      "scene": "subway",
+      "text": "In the subway car my bees roar louder than any siren.",
+      "hl": [
+        "roar"
+      ],
+      "zombies": 4,
+      "light": "off"
+    },
+    {
+      "scene": "skybridge",
+      "text": "The glass bridge cracks under my cart. I cross, humming.",
+      "hl": [
+        "cracks"
+      ],
+      "zombies": 3,
+      "light": "flicker",
+      "cracks": true,
+      "sfx": [
+        "creak"
+      ]
+    },
+    {
+      "scene": "lake",
+      "text": "At the harbour, Marta is trapped on a dock. A hundred dead crowd the planks.",
+      "hl": [
+        "trapped"
+      ],
+      "zombies": 8,
+      "fog": true,
+      "tone": "dusk"
+    },
+    {
+      "scene": "lake",
+      "text": "I lift the lid. The hive thunders. The dead flow off the dock like smoke.",
+      "hl": [
+        "thunders"
+      ],
+      "zombies": 0,
+      "fog": true,
+      "sfx": [
+        "buzz@0.5"
+      ],
+      "cam": "pull"
+    },
+    {
+      "scene": "rooftop",
+      "text": "Marta holds up a tiny cage. The new queen walks free. We carry her home.",
+      "hl": [
+        "new queen"
+      ],
+      "fire": false,
+      "speaker": "woman",
+      "tone": "dawn"
+    },
+    {
+      "scene": "rooftop",
+      "text": "Eleven neighbours cheer. No dead climbs past the seventh floor.",
+      "hl": [
+        "seventh floor"
+      ],
+      "fire": false,
+      "tone": "dawn"
+    },
+    {
+      "scene": "rooftop",
+      "text": "No smoke. Only the hum, rising over Hollis Market like a song.",
+      "hl": [
+        "hum"
+      ],
+      "fire": false,
+      "tone": "dawn",
+      "cam": "pull",
+      "hold": 1.0
+    }
+  ],
+  "kind": "found",
+  "narrator": "isabella"
+}
