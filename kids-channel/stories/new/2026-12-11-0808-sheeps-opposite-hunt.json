@@ -1,0 +1,803 @@
+{
+ "title": "Sheep's Opposite Hunt",
+ "lesson": "Trying again, and learning opposites",
+ "kind": "learning",
+ "theme": "play",
+ "summary": "Sheep wants a gold star from Owl, so she hunts for five pairs of opposites at the park, beach, in the rain and on the playground, with Cow's help.",
+ "cast": [
+  "sheep",
+  "owl",
+  "cow"
+ ],
+ "calm": false,
+ "shots": [
+  {
+   "bg": "park",
+   "actors": [
+    {
+     "name": "sheep",
+     "x": 600
+    }
+   ],
+   "props": [
+    {
+     "id": "star",
+     "icon": "star",
+     "color": "#FFC92E",
+     "x": 1500,
+     "y": 300,
+     "size": 160
+    }
+   ],
+   "steps": [
+    {
+     "say": "Once upon a time, Sheep wanted a shiny gold star."
+    },
+    {
+     "line": "sheep",
+     "text": "Baa! How do I win the star?",
+     "bubble": "Win the star?",
+     "act": "jump"
+    },
+    {
+     "enter": "owl",
+     "x": 1250,
+     "side": "right",
+     "speed": 700,
+     "fly": true
+    },
+    {
+     "say": "Wise Owl swooped in with a game."
+    },
+    {
+     "arrive": "owl"
+    },
+    {
+     "line": "owl",
+     "text": "Find five pairs of opposites. Then the star is yours!",
+     "bubble": "Five opposites!",
+     "act": "wave"
+    },
+    {
+     "line": "sheep",
+     "text": "What is an opposite?",
+     "bubble": "What is that?",
+     "act": "shake"
+    },
+    {
+     "line": "owl",
+     "text": "Big and small. Hot and cold. They are very different!",
+     "bubble": "Different things!"
+    },
+    {
+     "sfx": "ding"
+    },
+    {
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "actors": [
+    {
+     "name": "sheep",
+     "x": 500
+    },
+    {
+     "name": "owl",
+     "x": 1300,
+     "fly": true,
+     "y": 450
+    }
+   ],
+   "props": [
+    {
+     "id": "tree",
+     "icon": "tree",
+     "color": "#3CC75A",
+     "x": 1000,
+     "y": 760,
+     "size": 420
+    },
+    {
+     "id": "leaf",
+     "icon": "leaf",
+     "color": "#FF8A1F",
+     "x": 1500,
+     "y": 830,
+     "size": 70
+    }
+   ],
+   "steps": [
+    {
+     "say": "Sheep looked around the park. She saw a great big tree."
+    },
+    {
+     "line": "sheep",
+     "text": "This tree is big! Is it an opposite?",
+     "bubble": "Big tree!",
+     "act": "jump"
+    },
+    {
+     "line": "owl",
+     "text": "Yes! But an opposite needs a partner. What is the opposite of big?",
+     "bubble": "Opposite of big?"
+    },
+    {
+     "say": "Sheep looked down. A tiny leaf lay on the grass."
+    },
+    {
+     "prop_move": "leaf",
+     "x": 700,
+     "y": 830,
+     "dur": 0.9
+    },
+    {
+     "line": "sheep",
+     "text": "Small! Big and small!",
+     "bubble": "Big and small!",
+     "act": "spin"
+    },
+    {
+     "sfx": "sparkle"
+    },
+    {
+     "line": "owl",
+     "text": "One pair! Can you say it with me? Big, small!",
+     "bubble": "Big, small!"
+    },
+    {
+     "say": "Sheep counted on her hoof. One pair down, four to go."
+    },
+    {
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "bg": "beach",
+   "actors": [
+    {
+     "name": "sheep",
+     "x": 500
+    },
+    {
+     "name": "cow",
+     "x": 1200
+    }
+   ],
+   "props": [
+    {
+     "id": "icecream",
+     "icon": "icecream",
+     "color": "#FF6FB5",
+     "x": 900,
+     "y": 830,
+     "size": 150
+    }
+   ],
+   "steps": [
+    {
+     "say": "Next, Sheep went to the sunny beach."
+    },
+    {
+     "pause": 0.1
+    },
+    {
+     "line": "cow",
+     "text": "Moo! Hello Sheep. I brought an ice cream!",
+     "bubble": "Ice cream!",
+     "act": "wave"
+    },
+    {
+     "line": "sheep",
+     "text": "I am hunting opposites. Can you help me?",
+     "bubble": "Help me hunt?"
+    },
+    {
+     "line": "cow",
+     "text": "Moo! I will try. Feel the sand. It is hot!",
+     "bubble": "Hot sand!",
+     "act": "shake"
+    },
+    {
+     "prop_move": "icecream",
+     "x": 1500,
+     "y": 830,
+     "dur": 1.0
+    },
+    {
+     "say": "They put their feet in the sea. Splash! The water was cold."
+    },
+    {
+     "sfx": "splash"
+    },
+    {
+     "line": "sheep",
+     "text": "Hot sand and cold sea! Hot and cold!",
+     "bubble": "Hot and cold!",
+     "act": "spin"
+    },
+    {
+     "line": "cow",
+     "text": "Moo! That is two pairs!",
+     "bubble": "Two pairs!",
+     "act": "jump"
+    },
+    {
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "bg": "beach",
+   "actors": [
+    {
+     "name": "sheep",
+     "x": 500
+    },
+    {
+     "name": "cow",
+     "x": 1250
+    }
+   ],
+   "props": [
+    {
+     "id": "kite",
+     "icon": "kite",
+     "color": "#9B5CFF",
+     "x": 900,
+     "y": 300,
+     "size": 170
+    }
+   ],
+   "steps": [
+    {
+     "say": "A kite danced high in the sky above the beach."
+    },
+    {
+     "line": "cow",
+     "text": "Moo! Look up! The kite is up high!",
+     "bubble": "Kite is up!",
+     "act": "jump"
+    },
+    {
+     "prop_move": "kite",
+     "x": 900,
+     "y": 800,
+     "dur": 1.6
+    },
+    {
+     "say": "The wind stopped. The kite floated down, down, down."
+    },
+    {
+     "line": "sheep",
+     "text": "Now the kite is down! Up and down!",
+     "bubble": "Up and down!",
+     "act": "spin"
+    },
+    {
+     "sfx": "whoosh"
+    },
+    {
+     "line": "cow",
+     "text": "Moo! Three pairs! Say it with me. Up, down!",
+     "bubble": "Up, down!"
+    },
+    {
+     "say": "Sheep and Cow clapped. Three pairs found. Two to go."
+    },
+    {
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "bg": "rain",
+   "actors": [
+    {
+     "name": "sheep",
+     "x": 500
+    }
+   ],
+   "props": [
+    {
+     "id": "umb",
+     "icon": "umbrella",
+     "color": "#FF3B3B",
+     "x": 1200,
+     "y": 500,
+     "size": 300
+    }
+   ],
+   "steps": [
+    {
+     "say": "Drip, drop! Rain began to fall. Sheep ran to find shelter."
+    },
+    {
+     "enter": "cow",
+     "x": 1100,
+     "side": "right",
+     "speed": 700
+    },
+    {
+     "arrive": "cow"
+    },
+    {
+     "line": "cow",
+     "text": "Moo! Come under my umbrella, Sheep!",
+     "bubble": "Under here!",
+     "act": "wave"
+    },
+    {
+     "move": "sheep",
+     "x": 850,
+     "speed": 500
+    },
+    {
+     "arrive": "sheep"
+    },
+    {
+     "line": "sheep",
+     "text": "Baa! My wool is wet. But under here I am dry!",
+     "bubble": "Wet and dry!",
+     "act": "shake"
+    },
+    {
+     "line": "cow",
+     "text": "Wet and dry! Is that a pair?",
+     "bubble": "Is it a pair?"
+    },
+    {
+     "line": "sheep",
+     "text": "Yes! Wet, dry. That makes four!",
+     "bubble": "That is four!",
+     "act": "jump"
+    },
+    {
+     "sfx": "ding"
+    },
+    {
+     "say": "Four pairs found. Sheep did a happy little dance."
+    },
+    {
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "bg": "rain",
+   "actors": [
+    {
+     "name": "sheep",
+     "x": 600
+    },
+    {
+     "name": "cow",
+     "x": 1200
+    }
+   ],
+   "props": [
+    {
+     "id": "rainbow",
+     "icon": "rainbow",
+     "color": "#FFC92E",
+     "x": 1000,
+     "y": 300,
+     "size": 320
+    }
+   ],
+   "steps": [
+    {
+     "say": "But the last pair was hard to find. Sheep felt stuck."
+    },
+    {
+     "line": "sheep",
+     "text": "Baa. I cannot think of one more.",
+     "bubble": "I am stuck.",
+     "act": "shake"
+    },
+    {
+     "line": "cow",
+     "text": "Moo. Let us think. What do we see?",
+     "bubble": "Let us think."
+    },
+    {
+     "say": "Sheep tried to think of a pair, but her ideas were all the same."
+    },
+    {
+     "line": "sheep",
+     "text": "Round and round? That is not an opposite.",
+     "bubble": "Not a pair!",
+     "act": "shake"
+    },
+    {
+     "line": "cow",
+     "text": "Try again. Sheep, never give up!",
+     "bubble": "Try again!",
+     "act": "wave"
+    },
+    {
+     "prop": "rainbow",
+     "icon": "rainbow",
+     "color": "#FFC92E",
+     "x": 1000,
+     "y": 300,
+     "size": 320
+    },
+    {
+     "sfx": "sparkle"
+    },
+    {
+     "say": "The rain stopped. A rainbow shone in the sky."
+    },
+    {
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "bg": "garden",
+   "actors": [
+    {
+     "name": "sheep",
+     "x": 600
+    },
+    {
+     "name": "cow",
+     "x": 1250
+    }
+   ],
+   "props": [
+    {
+     "id": "c1",
+     "icon": "carrot",
+     "color": "#FF8A1F",
+     "x": 1500,
+     "y": 300,
+     "size": 110
+    },
+    {
+     "id": "c2",
+     "icon": "carrot",
+     "color": "#FF8A1F",
+     "x": 1665,
+     "y": 300,
+     "size": 110
+    },
+    {
+     "id": "c3",
+     "icon": "carrot",
+     "color": "#FF8A1F",
+     "x": 1830,
+     "y": 300,
+     "size": 110
+    },
+    {
+     "id": "a1",
+     "icon": "apple",
+     "color": "#FF3B3B",
+     "x": 300,
+     "y": 300,
+     "size": 110
+    }
+   ],
+   "steps": [
+    {
+     "say": "The friends walked to the garden to practice their pairs."
+    },
+    {
+     "line": "cow",
+     "text": "Moo! Look. Many carrots, and one apple.",
+     "bubble": "Many and one!",
+     "act": "wave"
+    },
+    {
+     "line": "sheep",
+     "text": "Can you count the carrots with me? One, two, three!",
+     "bubble": "One, two, three!",
+     "act": "jump"
+    },
+    {
+     "sfx": "tick"
+    },
+    {
+     "line": "cow",
+     "text": "Three carrots is many. One apple is few.",
+     "bubble": "Many and few!"
+    },
+    {
+     "line": "sheep",
+     "text": "Baa! Many and few. That is a pair too!",
+     "bubble": "Another pair!",
+     "act": "spin"
+    },
+    {
+     "say": "Then Sheep ate one crunchy carrot. Now two were left, and she giggled."
+    },
+    {
+     "hide": "c3"
+    },
+    {
+     "sfx": "pop"
+    },
+    {
+     "line": "cow",
+     "text": "Moo! Full tummy, empty plate! Full and empty!",
+     "bubble": "Full, empty!",
+     "act": "spin"
+    },
+    {
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "bg": "playground",
+   "actors": [
+    {
+     "name": "sheep",
+     "x": 500
+    },
+    {
+     "name": "cow",
+     "x": 1100
+    },
+    {
+     "name": "owl",
+     "x": 1500,
+     "fly": true,
+     "y": 500
+    }
+   ],
+   "props": [],
+   "steps": [
+    {
+     "say": "The friends went to the playground to think."
+    },
+    {
+     "line": "owl",
+     "text": "Hoo hoo! Listen. Is my voice loud or quiet?",
+     "bubble": "Loud or quiet?"
+    },
+    {
+     "line": "owl",
+     "text": "HOO HOO HOO!",
+     "bubble": "LOUD!",
+     "act": "spin"
+    },
+    {
+     "line": "owl",
+     "text": "hoo, hoo.",
+     "bubble": "quiet..."
+    },
+    {
+     "line": "sheep",
+     "text": "Loud and quiet! That is the fifth pair!",
+     "bubble": "Fifth pair!",
+     "act": "jump"
+    },
+    {
+     "sfx": "whoop"
+    },
+    {
+     "line": "cow",
+     "text": "Moo! We found five pairs together!",
+     "bubble": "Five pairs!",
+     "act": "spin"
+    },
+    {
+     "act": "all",
+     "kind": "jump"
+    },
+    {
+     "say": "Sheep tried the slide. Whee! Fast. Then she walked back up, slow."
+    },
+    {
+     "line": "sheep",
+     "text": "Fast and slow! Oh, that is a sixth pair!",
+     "bubble": "Fast and slow!",
+     "act": "spin"
+    },
+    {
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "bg": "underwater",
+   "actors": [
+    {
+     "name": "sheep",
+     "x": 600
+    },
+    {
+     "name": "owl",
+     "x": 1400,
+     "fly": true,
+     "y": 450
+    }
+   ],
+   "props": [
+    {
+     "id": "fish",
+     "icon": "fish",
+     "color": "#FF8A1F",
+     "x": 1100,
+     "y": 500,
+     "size": 150
+    }
+   ],
+   "steps": [
+    {
+     "say": "Owl had one more surprise. A dream trip under the sea!"
+    },
+    {
+     "line": "owl",
+     "text": "Look! Fish swim near the top. Some swim deep down.",
+     "bubble": "Near and far!",
+     "act": "wave"
+    },
+    {
+     "prop_move": "fish",
+     "x": 300,
+     "y": 700,
+     "dur": 1.5
+    },
+    {
+     "line": "sheep",
+     "text": "Baa! Near and far! Wow, so many pairs!",
+     "bubble": "So many pairs!",
+     "act": "spin"
+    },
+    {
+     "sfx": "splash"
+    },
+    {
+     "line": "owl",
+     "text": "Hoo hoo! The whole world is full of opposites.",
+     "bubble": "Full of pairs!"
+    },
+    {
+     "say": "Sheep looked all around. Open shells and closed shells. Full bubbles and empty ones."
+    },
+    {
+     "pause": 0.6
+    }
+   ]
+  },
+  {
+   "bg": "dusk",
+   "actors": [
+    {
+     "name": "sheep",
+     "x": 500
+    },
+    {
+     "name": "owl",
+     "x": 1200,
+     "fly": true,
+     "y": 480
+    },
+    {
+     "name": "cow",
+     "x": 1600
+    }
+   ],
+   "props": [
+    {
+     "id": "star",
+     "icon": "star",
+     "color": "#FFC92E",
+     "x": 1000,
+     "y": 350,
+     "size": 200
+    }
+   ],
+   "steps": [
+    {
+     "say": "At sunset, Owl brought out the shiny gold star."
+    },
+    {
+     "line": "owl",
+     "text": "Sheep, you found five pairs. Say them for me.",
+     "bubble": "Say them all!"
+    },
+    {
+     "line": "sheep",
+     "text": "Big, small. Hot, cold. Up, down. Wet, dry. Loud, quiet!",
+     "bubble": "All five pairs!",
+     "act": "jump"
+    },
+    {
+     "line": "cow",
+     "text": "Moo! And you tried again when you were stuck!",
+     "bubble": "Well done, Sheep!",
+     "act": "spin"
+    },
+    {
+     "prop_move": "star",
+     "x": 520,
+     "y": 420,
+     "dur": 1.2
+    },
+    {
+     "sfx": "ding"
+    },
+    {
+     "line": "sheep",
+     "text": "Thank you, friends! I could not do it alone.",
+     "bubble": "Thank you!",
+     "act": "wave"
+    },
+    {
+     "say": "Sheep hugged the star. It was shiny and bright."
+    },
+    {
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "bg": "bedroom",
+   "actors": [
+    {
+     "name": "sheep",
+     "x": 900
+    }
+   ],
+   "props": [
+    {
+     "id": "star",
+     "icon": "star",
+     "color": "#FFC92E",
+     "x": 600,
+     "y": 430,
+     "size": 160
+    },
+    {
+     "id": "moon",
+     "icon": "moon",
+     "color": "#FFE9A8",
+     "x": 1000,
+     "y": 250,
+     "size": 150
+    }
+   ],
+   "steps": [
+    {
+     "say": "That night, Sheep went to her cozy bedroom."
+    },
+    {
+     "line": "sheep",
+     "text": "The moon is up. The sun is down.",
+     "bubble": "Moon up, sun down.",
+     "act": "wave"
+    },
+    {
+     "line": "sheep",
+     "text": "Day is gone. Night is here. Awake, asleep.",
+     "bubble": "Awake, asleep.",
+     "act": "sleep"
+    },
+    {
+     "pause": 0.3
+    },
+    {
+     "say": "Sheep tucked her star beside her pillow and closed her sleepy eyes."
+    },
+    {
+     "say": "Little ones, can you find the opposites around you? Big and small? Hot and cold?"
+    },
+    {
+     "say": "Goodnight, everyone. The end!",
+     "slow": true
+    },
+    {
+     "pause": 1.0
+    }
+   ]
+  }
+ ]
+}
