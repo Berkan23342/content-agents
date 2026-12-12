@@ -1,0 +1,13 @@
+{
+  "format": "origin",
+  "title": "Would You Guess Where Salary Comes From?",
+  "summary": "The word salary goes back to ancient Rome and a very ordinary kitchen item. Can you guess it?",
+  "topic": "money",
+  "beats": [
+    {"text": "The word salary comes from ancient Rome. Was it salt, sand or silver?", "visual": {"kind": "hook", "emoji": "💰", "text": "Where does salary come from?"}},
+    {"text": "In Rome, soldiers and officials were paid for their work. Latin has a word, salarium, that is the root of ours.", "hl": ["salarium"], "visual": {"kind": "emoji", "emoji": "🏛️", "label": "Ancient Rome", "motion": "float"}},
+    {"text": "Time's up. What is the root?", "reveal": "Salt! Salarium is linked to the Latin word for salt.", "hl": ["Salt"], "visual": {"kind": "choice", "question": "What is salarium linked to?", "options": [{"emoji": "🧂", "label": "Salt"}, {"emoji": "🏖️", "label": "Sand"}, {"emoji": "🥈", "label": "Silver"}], "answer": 0}},
+    {"text": "Salt was valuable for keeping food fresh. Probably, pay was meant to buy salt, or was sometimes paid in it.", "hl": ["Probably"], "visual": {"kind": "steps", "items": [{"emoji": "🧂", "label": "Salt keeps food"}, {"emoji": "🪙", "label": "Pay for salt"}, {"emoji": "📜", "label": "Word salarium"}, {"emoji": "💼", "label": "Today's salary"}]}},
+    {"text": "Historians still debate the exact story, but the link to salt is clear.", "visual": {"kind": "fact", "emoji": "🧂", "text": "Salad and sauce also trace back to the Latin word for salt."}}
+  ]
+}

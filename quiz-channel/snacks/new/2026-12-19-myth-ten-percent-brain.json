@@ -1,0 +1,14 @@
+{
+  "format": "myth",
+  "title": "Is It True You Use Only 10% of Your Brain?",
+  "summary": "A famous belief says we use just 10 percent of our brain. Brain scans show what is really going on.",
+  "topic": "mind",
+  "beats": [
+    {"text": "You only use ten percent of your brain. Myth or fact? Pause and guess!", "visual": {"kind": "hook", "emoji": "🧠", "text": "Only 10% of your brain?"}},
+    {"text": "Scientists scan the brain while people talk, move, sleep and solve puzzles.", "hl": ["scan"], "visual": {"kind": "steps", "items": [{"emoji": "🗣️", "label": "Talking"}, {"emoji": "🏃", "label": "Moving"}, {"emoji": "😴", "label": "Sleeping"}]}},
+    {"text": "Time's up. Myth or fact?", "reveal": "Myth! Over a whole day, you use nearly all of your brain.", "hl": ["Myth"], "visual": {"kind": "choice", "question": "Do we use only 10% of the brain?", "options": [{"emoji": "🙅", "label": "Myth"}, {"emoji": "✅", "label": "Fact"}], "answer": 0}},
+    {"text": "Different tasks light up different areas, and even in sleep, many areas stay busy.", "hl": ["different areas"], "visual": {"kind": "pair", "a": {"emoji": "🙅", "label": "Only 10% used"}, "b": {"emoji": "✅", "label": "Nearly all used"}, "vs": true}},
+    {"text": "Damage to almost any small area causes some problem. A useless part would not.", "visual": {"kind": "emoji", "emoji": "🧩", "label": "Every part counts", "motion": "bounce"}},
+    {"text": "Your brain is about two percent of your weight, yet it burns around twenty percent of your energy.", "hl": ["twenty percent"], "visual": {"kind": "fact", "emoji": "⚡", "text": "Your brain uses about 20% of your body's energy."}}
+  ]
+}

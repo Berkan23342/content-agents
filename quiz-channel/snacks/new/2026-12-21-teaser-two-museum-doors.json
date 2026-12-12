@@ -1,0 +1,13 @@
+{
+  "format": "teaser",
+  "title": "What Would You Ask to Find the Exit?",
+  "summary": "Two guards, two doors, one question. One guard always lies, the other always tells the truth. Can you find the way out?",
+  "topic": "art",
+  "beats": [
+    {"text": "Two doors in a museum, one is the exit. Two guards, one always lies. You get one question. What do you ask?", "visual": {"kind": "hook", "emoji": "🚪", "text": "One question to escape!"}},
+    {"text": "You do not know which guard lies. Both know which door is the exit.", "hl": ["Both know"], "visual": {"kind": "pair", "a": {"emoji": "😇", "label": "Always honest"}, "b": {"emoji": "🤥", "label": "Always lies"}, "vs": true}},
+    {"text": "Ask one guard what the other guard would say.", "visual": {"kind": "clues", "items": [{"emoji": "🗣️", "label": "Ask guard A"}, {"emoji": "💭", "label": "What would guard B say?"}]}},
+    {"text": "Time's up. Which door do you take?", "reveal": "The opposite of what you hear! Both answers are lies about the exit.", "hl": ["opposite"], "visual": {"kind": "choice", "question": "Which door do you pick?", "options": [{"emoji": "👂", "label": "The one named"}, {"emoji": "🔄", "label": "The other door"}], "answer": 1}},
+    {"text": "If you ask the honest guard, he truthfully reports the liar's lie. Ask the liar, and he lies about the honest answer.", "visual": {"kind": "steps", "items": [{"emoji": "😇", "label": "Honest reports a lie"}, {"emoji": "🤥", "label": "Liar lies about truth"}, {"emoji": "🚪", "label": "Both name the wrong door"}, {"emoji": "🔄", "label": "Take the other"}]}}
+  ]
+}
