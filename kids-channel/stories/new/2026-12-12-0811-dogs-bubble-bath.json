@@ -1,0 +1,837 @@
+{
+ "title": "Dog's Bubble Bath",
+ "lesson": "Washing up with three easy steps",
+ "kind": "funny",
+ "theme": "health",
+ "summary": "Muddy Dog gets so many soap bubbles that he looks like a fluffy cloud, and Sheep, Frog and Cow count bubbles while he sneezes his way clean.",
+ "cast": [
+  "dog",
+  "sheep",
+  "frog",
+  "cow"
+ ],
+ "calm": false,
+ "shots": [
+  {
+   "bg": "garden",
+   "actors": [
+    {
+     "name": "dog",
+     "x": 700
+    }
+   ],
+   "props": [],
+   "steps": [
+    {
+     "say": "Splash! Dog jumped into the mud in the garden. Muddy, muddy Dog!"
+    },
+    {
+     "enter": "sheep",
+     "x": 1350,
+     "side": "right"
+    },
+    {
+     "say": "Sheep came by. She saw the brown, muddy dog."
+    },
+    {
+     "arrive": "sheep"
+    },
+    {
+     "line": "sheep",
+     "text": "Baa! Dog, you are all brown. Time for a bath!",
+     "bubble": "Time for a bath!",
+     "act": "wave"
+    },
+    {
+     "line": "dog",
+     "text": "Woof. A bath? Okay, okay!",
+     "bubble": "A bath? Okay!",
+     "act": "shake"
+    },
+    {
+     "sfx": "whoosh"
+    },
+    {
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "bg": "garden",
+   "actors": [
+    {
+     "name": "dog",
+     "x": 600
+    },
+    {
+     "name": "sheep",
+     "x": 1100
+    }
+   ],
+   "props": [],
+   "steps": [
+    {
+     "say": "Sheep poured water and soap. Bubbles, bubbles, bubbles!"
+    },
+    {
+     "prop": "b1",
+     "icon": "balloon",
+     "color": "#9B5CFF",
+     "x": 800,
+     "y": 300,
+     "size": 120,
+     "float": true
+    },
+    {
+     "sfx": "pop"
+    },
+    {
+     "prop": "b2",
+     "icon": "balloon",
+     "color": "#2F8CFF",
+     "x": 965,
+     "y": 300,
+     "size": 120,
+     "float": true
+    },
+    {
+     "sfx": "pop"
+    },
+    {
+     "prop": "b3",
+     "icon": "balloon",
+     "color": "#3CC75A",
+     "x": 1130,
+     "y": 300,
+     "size": 120,
+     "float": true
+    },
+    {
+     "sfx": "pop"
+    },
+    {
+     "line": "sheep",
+     "text": "Baa! Can you count the bubbles with me?",
+     "bubble": "Count with me!",
+     "act": "wave"
+    },
+    {
+     "say": "One, two, three bubbles! Well done!"
+    },
+    {
+     "line": "dog",
+     "text": "Woof! Scrub my back. Scrub, scrub, scrub!",
+     "bubble": "Scrub, scrub!",
+     "act": "spin"
+    },
+    {
+     "say": "The more Sheep scrubbed, the more the bubbles grew."
+    },
+    {
+     "sfx": "whoop"
+    },
+    {
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "bg": "garden",
+   "actors": [
+    {
+     "name": "dog",
+     "x": 700
+    },
+    {
+     "name": "sheep",
+     "x": 1250,
+     "size": 380
+    }
+   ],
+   "props": [],
+   "steps": [
+    {
+     "say": "Sheep scrubbed with a big sponge. Foam climbed up, up, up!"
+    },
+    {
+     "line": "sheep",
+     "text": "Baa! Dog, where did you go?",
+     "bubble": "Where are you?",
+     "act": "shake"
+    },
+    {
+     "line": "dog",
+     "text": "Woof! I am in here, under the foam.",
+     "bubble": "I am in here!",
+     "act": "shake"
+    },
+    {
+     "say": "Now Dog was a big white fluffy pile of bubbles!"
+    },
+    {
+     "line": "sheep",
+     "text": "Baa! Hee hee! You look like a sheep!",
+     "bubble": "Like a sheep!",
+     "act": "spin"
+    },
+    {
+     "say": "Then Dog gave a big wiggle. Bubbles flew everywhere!"
+    },
+    {
+     "sfx": "splash"
+    },
+    {
+     "act": "all",
+     "kind": "spin"
+    },
+    {
+     "pause": 0.6
+    }
+   ]
+  },
+  {
+   "bg": "garden",
+   "actors": [
+    {
+     "name": "dog",
+     "x": 500
+    },
+    {
+     "name": "sheep",
+     "x": 1100,
+     "size": 380
+    }
+   ],
+   "props": [],
+   "steps": [
+    {
+     "say": "Dog shook and shook. Foam flew over the carrots and the fence."
+    },
+    {
+     "line": "sheep",
+     "text": "Baa! Come back, Dog! The bath is not finished!",
+     "bubble": "Come back!",
+     "act": "shake"
+    },
+    {
+     "line": "dog",
+     "text": "Woof! The bubbles tickle! I cannot stop!",
+     "bubble": "They tickle!",
+     "act": "spin"
+    },
+    {
+     "sfx": "boing"
+    },
+    {
+     "say": "Dog ran around the garden. Round and round and round."
+    },
+    {
+     "line": "sheep",
+     "text": "Baa! One lap, two laps, three laps. Count with me!",
+     "bubble": "Count the laps!",
+     "act": "wave"
+    },
+    {
+     "say": "Round one, round two, round three! Then whoosh, out of the gate he went."
+    },
+    {
+     "sfx": "whoosh"
+    },
+    {
+     "act": "all",
+     "kind": "jump"
+    },
+    {
+     "pause": 0.6
+    }
+   ]
+  },
+  {
+   "bg": "pond",
+   "actors": [
+    {
+     "name": "dog",
+     "x": 300
+    },
+    {
+     "name": "frog",
+     "x": 1300,
+     "size": 330
+    }
+   ],
+   "props": [],
+   "steps": [
+    {
+     "say": "Dog ran to the pond to wash off the bubbles. Whoosh, whoosh!"
+    },
+    {
+     "line": "dog",
+     "text": "Woof! It is me, Dog!",
+     "bubble": "It is me, Dog!",
+     "act": "wave"
+    },
+    {
+     "line": "frog",
+     "text": "Ribbit! You said woof. But you look like a cloud!",
+     "bubble": "A cloud?",
+     "act": "shake"
+    },
+    {
+     "say": "Frog jumped back. A talking cloud on four paws!"
+    },
+    {
+     "line": "dog",
+     "text": "Woof! Help me rinse. Splash me, please.",
+     "bubble": "Splash me, please!",
+     "act": "wave"
+    },
+    {
+     "sfx": "splash"
+    },
+    {
+     "say": "Frog splashed one time. Two times. Three times!"
+    },
+    {
+     "sfx": "splash"
+    },
+    {
+     "pause": 0.6
+    }
+   ]
+  },
+  {
+   "bg": "pond",
+   "actors": [
+    {
+     "name": "dog",
+     "x": 500
+    },
+    {
+     "name": "frog",
+     "x": 1250,
+     "size": 330
+    }
+   ],
+   "props": [],
+   "steps": [
+    {
+     "say": "Splash, splash, splash! Some bubbles floated off."
+    },
+    {
+     "prop": "c1",
+     "icon": "drop",
+     "color": "#2F8CFF",
+     "x": 760,
+     "y": 330,
+     "size": 120,
+     "float": true
+    },
+    {
+     "prop": "c2",
+     "icon": "drop",
+     "color": "#2F8CFF",
+     "x": 925,
+     "y": 330,
+     "size": 120,
+     "float": true
+    },
+    {
+     "prop": "c3",
+     "icon": "drop",
+     "color": "#2F8CFF",
+     "x": 1090,
+     "y": 330,
+     "size": 120,
+     "float": true
+    },
+    {
+     "prop": "c4",
+     "icon": "drop",
+     "color": "#2F8CFF",
+     "x": 1255,
+     "y": 330,
+     "size": 120,
+     "float": true
+    },
+    {
+     "line": "frog",
+     "text": "Ribbit! Four drops. Can you count them?",
+     "bubble": "Count the drops!",
+     "act": "wave"
+    },
+    {
+     "say": "One, two, three, four drops of water!"
+    },
+    {
+     "line": "dog",
+     "text": "Woof! Now I am clean. But my ears are still full of foam.",
+     "bubble": "Foamy ears!",
+     "act": "shake"
+    },
+    {
+     "pause": 0.6
+    }
+   ]
+  },
+  {
+   "bg": "beach",
+   "actors": [
+    {
+     "name": "dog",
+     "x": 600
+    },
+    {
+     "name": "duck",
+     "x": 1200,
+     "size": 360
+    }
+   ],
+   "props": [],
+   "steps": [
+    {
+     "say": "After the pond, Dog still had foam on his tail. He ran to the beach."
+    },
+    {
+     "line": "duck",
+     "text": "Quack! Is that a snowman with a tail?",
+     "bubble": "A snowman?",
+     "act": "jump"
+    },
+    {
+     "line": "dog",
+     "text": "Woof! No, Duck. It is me, and I am nearly clean!",
+     "bubble": "Nearly clean!",
+     "act": "wave"
+    },
+    {
+     "say": "A wave came in. Splash! It washed the foam from his tail."
+    },
+    {
+     "sfx": "splash"
+    },
+    {
+     "prop": "w1",
+     "icon": "star",
+     "color": "#FFC92E",
+     "x": 780,
+     "y": 300,
+     "size": 110,
+     "float": true
+    },
+    {
+     "prop": "w2",
+     "icon": "star",
+     "color": "#FFC92E",
+     "x": 945,
+     "y": 300,
+     "size": 110,
+     "float": true
+    },
+    {
+     "prop": "w3",
+     "icon": "star",
+     "color": "#FFC92E",
+     "x": 1110,
+     "y": 300,
+     "size": 110,
+     "float": true
+    },
+    {
+     "prop": "w4",
+     "icon": "star",
+     "color": "#FFC92E",
+     "x": 1275,
+     "y": 300,
+     "size": 110,
+     "float": true
+    },
+    {
+     "prop": "w5",
+     "icon": "star",
+     "color": "#FFC92E",
+     "x": 1440,
+     "y": 300,
+     "size": 110,
+     "float": true
+    },
+    {
+     "line": "duck",
+     "text": "Quack! I see sparkles on the water. Count them with me!",
+     "bubble": "Count the sparkles!",
+     "act": "wave"
+    },
+    {
+     "say": "One, two, three, four, five sparkles! Five shiny sparkles on the sea."
+    },
+    {
+     "line": "dog",
+     "text": "Woof! My tail is clean, but my ears are still foamy.",
+     "bubble": "Ears are foamy!",
+     "act": "shake"
+    },
+    {
+     "line": "duck",
+     "text": "Quack! Let us find your friends. They will help.",
+     "bubble": "Find your friends!",
+     "act": "jump"
+    },
+    {
+     "pause": 0.6
+    }
+   ]
+  },
+  {
+   "bg": "farm",
+   "actors": [
+    {
+     "name": "cow",
+     "x": 600
+    }
+   ],
+   "props": [
+    {
+     "id": "milk",
+     "icon": "egg",
+     "color": "#FFFFFF",
+     "x": 900,
+     "y": 830,
+     "size": 120
+    }
+   ],
+   "steps": [
+    {
+     "say": "Dog trotted to the farm to dry in the sun. Cow was at the barn."
+    },
+    {
+     "enter": "dog",
+     "x": 1250,
+     "side": "right",
+     "speed": 500
+    },
+    {
+     "arrive": "dog"
+    },
+    {
+     "line": "dog",
+     "text": "Woof! No, I am Dog!",
+     "bubble": "No, I am Dog!",
+     "act": "shake"
+    },
+    {
+     "line": "cow",
+     "text": "Moo! But your ears are puffy clouds. How funny!",
+     "bubble": "Cloud ears!",
+     "act": "spin"
+    },
+    {
+     "say": "Then Dog sneezed. Ah, ah, ah-choo!"
+    },
+    {
+     "sfx": "pop"
+    },
+    {
+     "act": "all",
+     "kind": "jump"
+    },
+    {
+     "say": "A bubble popped out of his nose! It floated up and away."
+    },
+    {
+     "prop": "nb",
+     "icon": "balloon",
+     "color": "#9B5CFF",
+     "x": 1250,
+     "y": 300,
+     "size": 120,
+     "float": true
+    },
+    {
+     "pause": 0.6
+    }
+   ]
+  },
+  {
+   "bg": "farm",
+   "actors": [
+    {
+     "name": "cow",
+     "x": 600
+    },
+    {
+     "name": "dog",
+     "x": 1250
+    }
+   ],
+   "props": [],
+   "steps": [
+    {
+     "line": "cow",
+     "text": "Moo! Sneeze again, Dog! I want to count the bubbles.",
+     "bubble": "Sneeze again!",
+     "act": "wave"
+    },
+    {
+     "line": "dog",
+     "text": "Woof! Ah, ah, ah-choo!",
+     "bubble": "Ah-choo!",
+     "act": "shake"
+    },
+    {
+     "prop": "n1",
+     "icon": "balloon",
+     "color": "#FF6FB5",
+     "x": 1100,
+     "y": 300,
+     "size": 110,
+     "float": true
+    },
+    {
+     "prop": "n2",
+     "icon": "balloon",
+     "color": "#FFC92E",
+     "x": 1260,
+     "y": 300,
+     "size": 110,
+     "float": true
+    },
+    {
+     "say": "Two bubbles, one pink and one yellow!"
+    },
+    {
+     "line": "dog",
+     "text": "Woof! Ah, ah, ah-choo!",
+     "bubble": "Ah-choo!",
+     "act": "shake"
+    },
+    {
+     "prop": "n3",
+     "icon": "balloon",
+     "color": "#3CC75A",
+     "x": 1420,
+     "y": 300,
+     "size": 110,
+     "float": true
+    },
+    {
+     "say": "Three bubbles! Pink, yellow and green."
+    },
+    {
+     "line": "cow",
+     "text": "Moo! Can you count them with me? One, two, three!",
+     "bubble": "One, two, three!",
+     "act": "spin"
+    },
+    {
+     "sfx": "sparkle"
+    },
+    {
+     "pause": 0.6
+    }
+   ]
+  },
+  {
+   "bg": "playground",
+   "actors": [
+    {
+     "name": "dog",
+     "x": 900
+    },
+    {
+     "name": "sheep",
+     "x": 500,
+     "size": 380
+    }
+   ],
+   "props": [],
+   "steps": [
+    {
+     "say": "Dog and Cow went to the playground. Sheep was waiting there."
+    },
+    {
+     "enter": "cow",
+     "x": 1450,
+     "side": "right"
+    },
+    {
+     "arrive": "cow"
+    },
+    {
+     "line": "sheep",
+     "text": "Baa! Dog, you ran away. You were not finished!",
+     "bubble": "Not finished!",
+     "act": "shake"
+    },
+    {
+     "line": "dog",
+     "text": "Woof! Sorry, Sheep. I ran when the foam was funny.",
+     "bubble": "Sorry, Sheep!",
+     "act": "shake"
+    },
+    {
+     "line": "sheep",
+     "text": "Baa. That is okay. Let us wash behind your ears.",
+     "bubble": "Behind your ears!",
+     "act": "wave"
+    },
+    {
+     "say": "Sheep had a soft towel. Rub, rub, rub!"
+    },
+    {
+     "act": "all",
+     "kind": "jump"
+    },
+    {
+     "sfx": "whoosh"
+    },
+    {
+     "pause": 0.6
+    }
+   ]
+  },
+  {
+   "bg": "playground",
+   "actors": [
+    {
+     "name": "dog",
+     "x": 900
+    },
+    {
+     "name": "sheep",
+     "x": 500,
+     "size": 380
+    },
+    {
+     "name": "cow",
+     "x": 1450,
+     "size": 380
+    }
+   ],
+   "props": [
+    {
+     "id": "s1",
+     "icon": "drop",
+     "color": "#2F8CFF",
+     "x": 700,
+     "y": 300,
+     "size": 120
+    },
+    {
+     "id": "s2",
+     "icon": "star",
+     "color": "#FFC92E",
+     "x": 960,
+     "y": 300,
+     "size": 120
+    },
+    {
+     "id": "s3",
+     "icon": "sun",
+     "color": "#FF8A1F",
+     "x": 1220,
+     "y": 300,
+     "size": 120
+    }
+   ],
+   "steps": [
+    {
+     "say": "Sheep taught the bath steps. Can you count them?"
+    },
+    {
+     "line": "sheep",
+     "text": "Baa! One, wet. Two, scrub. Three, rinse.",
+     "bubble": "Wet, scrub, rinse!",
+     "act": "wave"
+    },
+    {
+     "line": "dog",
+     "text": "Woof! Now I will do the steps myself next time.",
+     "bubble": "I can do it!",
+     "act": "spin"
+    },
+    {
+     "say": "Dog was warm and soft and not one bit muddy."
+    },
+    {
+     "sfx": "ding"
+    },
+    {
+     "pause": 0.6
+    }
+   ]
+  },
+  {
+   "bg": "garden",
+   "actors": [
+    {
+     "name": "dog",
+     "x": 600
+    },
+    {
+     "name": "sheep",
+     "x": 1000,
+     "size": 380
+    },
+    {
+     "name": "cow",
+     "x": 1400,
+     "size": 380
+    }
+   ],
+   "props": [
+    {
+     "id": "pud",
+     "icon": "drop",
+     "color": "#8B5A2B",
+     "x": 1000,
+     "y": 850,
+     "size": 150
+    }
+   ],
+   "steps": [
+    {
+     "say": "Back in the garden, Dog saw one last little puddle of mud."
+    },
+    {
+     "line": "dog",
+     "text": "Woof! Just a tiny peek.",
+     "bubble": "Just a peek!",
+     "act": "wave"
+    },
+    {
+     "line": "sheep",
+     "text": "Baa! Dog! No, no, no!",
+     "bubble": "No, no, no!",
+     "act": "shake"
+    },
+    {
+     "line": "cow",
+     "text": "Moo! Look, Dog. A clean dog is a happy dog.",
+     "bubble": "Clean is happy!",
+     "act": "wave"
+    },
+    {
+     "say": "Dog looked at the mud. He looked at his clean paws."
+    },
+    {
+     "hide": "pud"
+    },
+    {
+     "sfx": "sparkle"
+    },
+    {
+     "say": "Everyone laughed. Ha, ha, ha! A clean, happy dog."
+    },
+    {
+     "say": "The end!"
+    },
+    {
+     "act": "all",
+     "kind": "spin"
+    },
+    {
+     "pause": 1.0
+    }
+   ]
+  }
+ ]
+}
