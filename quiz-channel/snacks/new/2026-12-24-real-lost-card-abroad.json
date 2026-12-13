@@ -1,0 +1,13 @@
+{
+  "format": "real",
+  "title": "Your Bank Card Vanishes Abroad. What Do You Do First?",
+  "summary": "You reach for your card on a trip and it is gone. The safest first move is to lock it, not to search for an hour.",
+  "topic": "travel",
+  "beats": [
+    {"text": "You are abroad, and your bank card is gone. Do you search everywhere, lock it, or ask a stranger for help?", "visual": {"kind": "hook", "emoji": "💳", "text": "Card gone abroad?"}},
+    {"text": "Every minute counts, because anyone could try to use it.", "hl": ["minute"], "visual": {"kind": "emoji", "emoji": "⏱️", "label": "Time is ticking", "motion": "shake"}},
+    {"text": "Time's up. What comes first?", "reveal": "Lock the card! Use your banking app or call your bank. Searching can wait.", "hl": ["Lock"], "visual": {"kind": "choice", "question": "What do you do first?", "options": [{"emoji": "🔍", "label": "Search everywhere"}, {"emoji": "🔒", "label": "Lock the card"}, {"emoji": "🧑", "label": "Ask a stranger"}], "answer": 1}},
+    {"text": "A locked card can usually be unlocked again if you find it.", "visual": {"kind": "steps", "items": [{"emoji": "📱", "label": "Open banking app"}, {"emoji": "🔒", "label": "Freeze the card"}, {"emoji": "📞", "label": "Call your bank"}]}},
+    {"text": "Never share your PIN with anyone, even someone who says they work for the bank.", "visual": {"kind": "fact", "emoji": "🤫", "text": "Real banks never ask for your PIN. Keep it to yourself."}}
+  ]
+}

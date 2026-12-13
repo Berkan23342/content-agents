@@ -1,0 +1,8 @@
+{"type": "trivia", "title": "Transport Quiz",
+ "questions": [
+  {"q": "How many wheels does a standard bicycle have?", "options": ["Two", "Three", "Four", "One"], "answer": 0},
+  {"q": "What colour light means stop at a traffic light?", "options": ["Green", "Amber", "Blue", "Red"], "answer": 3},
+  {"q": "Which vehicle runs on rails and is often pulled by a locomotive?", "options": ["Tram bus", "Train", "Ferry", "Glider"], "answer": 1},
+  {"q": "What do pilots call the part of an airport where planes take off and land?", "options": ["Terminal", "Hangar", "Runway", "Gate"], "answer": 2},
+  {"q": "Which fuel is a diesel engine designed to burn?", "options": ["Diesel fuel", "Coal", "Hydrogen", "Ethanol only"], "answer": 0}
+ ]}
