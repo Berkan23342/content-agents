@@ -1,0 +1,111 @@
+{
+  "episode": 30,
+  "mini": {
+    "name": "The Mirror Hall",
+    "part": 2
+  },
+  "title": "The Woman Behind Glass",
+  "kind": "story",
+  "narrator": "grace",
+  "summary": "A stranger steps out of a mirror, and a boy runs into the dark to save the lights.",
+  "ambience": "night",
+  "event": "split",
+  "beats": [
+    {
+      "scene": "office",
+      "text": "I'm the museum guard, and a woman just stepped out of a mirror.",
+      "hl": [
+        "out of a mirror"
+      ],
+      "light": "flicker"
+    },
+    {
+      "scene": "hallway",
+      "text": "Her name is Vale. It's one-way glass, she says. Her old vault runs behind it.",
+      "hl": [
+        "one-way glass"
+      ],
+      "speaker": "woman",
+      "light": "flicker"
+    },
+    {
+      "scene": "hallway",
+      "text": "The mirrors only work while the basement generator runs. And it's dying.",
+      "hl": [
+        "generator",
+        "dying"
+      ],
+      "light": "flicker"
+    },
+    {
+      "scene": "stairwell",
+      "text": "Pim, the boy, ran down to fix it before anyone could stop him.",
+      "hl": [
+        "ran down"
+      ],
+      "zombies": true,
+      "sfx": [
+        "steps@0.3"
+      ]
+    },
+    {
+      "scene": "lobby",
+      "text": "Down in the dark, glass shattered. One mirror gone. The dead looked up.",
+      "hl": [
+        "glass shattered"
+      ],
+      "zombies": 4,
+      "broken": true,
+      "sfx": [
+        "glass@0.3"
+      ],
+      "alarm": true
+    },
+    {
+      "scene": "lobby",
+      "text": "They poured through the doors, and the lights died with a click.",
+      "hl": [
+        "lights died"
+      ],
+      "zombies": 4,
+      "light": "off",
+      "sfx": [
+        "click@0.8"
+      ]
+    },
+    {
+      "scene": "hallway",
+      "text": "I shielded eleven strangers with one pocket mirror. Vale held the door.",
+      "hl": [
+        "pocket mirror"
+      ],
+      "light": "off",
+      "zombie": true,
+      "flashlight": true
+    },
+    {
+      "scene": "door",
+      "text": "Then the banging stopped. Silence. A whisper under the door: Miss?",
+      "hl": [
+        "Miss"
+      ],
+      "shadow": true,
+      "speaker": "boy",
+      "hold": 0.8
+    },
+    {
+      "scene": "phone",
+      "text": "On my phone, one message from Pim's number. Four words. They're not dead. Listen.",
+      "hl": [
+        "Listen"
+      ],
+      "screen": "message",
+      "lines": [
+        "PIM",
+        "They're not dead. Listen."
+      ],
+      "battery": 7,
+      "hold": 1.1
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "episode": 31,
+  "mini": {
+    "name": "The Mirror Hall",
+    "part": 3
+  },
+  "title": "Frozen by Their Faces",
+  "kind": "story",
+  "narrator": "grace",
+  "summary": "A boy's message changes everything the guard believed about the dead.",
+  "ambience": "rain",
+  "event": "rescue",
+  "beats": [
+    {
+      "scene": "phone",
+      "text": "I'm the museum guard, and Pim says the dead are not what they seem.",
+      "hl": [
+        "not what they seem"
+      ],
+      "screen": "message",
+      "lines": [
+        "PIM",
+        "They're not dead. Listen."
+      ],
+      "battery": 5
+    },
+    {
+      "scene": "lobby",
+      "text": "The dead stood still among broken mirrors. Pim sat among them.",
+      "hl": [
+        "Pim sat"
+      ],
+      "zombies": 4,
+      "light": "off",
+      "sfx": [
+        "drip@0.5"
+      ]
+    },
+    {
+      "scene": "hallway",
+      "text": "He held up a shard. Each time they saw themselves, they stopped.",
+      "hl": [
+        "shard"
+      ],
+      "speaker": "boy",
+      "light": "off",
+      "flashlight": true
+    },
+    {
+      "scene": "elevator",
+      "text": "Vale and I carried the last tall mirror down.",
+      "hl": [
+        "last tall mirror"
+      ],
+      "doors": "closed",
+      "floor": 2,
+      "power": false
+    },
+    {
+      "scene": "supplies",
+      "text": "Mirrors, rope, flashlights. Vale's plan: lead them out by their reflections.",
+      "hl": [
+        "lead them out"
+      ],
+      "items": [
+        "rope",
+        "flashlight",
+        "keys",
+        "backpack",
+        "candle"
+      ]
+    },
+    {
+      "scene": "lobby",
+      "text": "We walked the mirror forward. A hundred dead followed their own faces.",
+      "hl": [
+        "own faces"
+      ],
+      "zombies": 4,
+      "light": "flicker",
+      "cam": "pull"
+    },
+    {
+      "scene": "street",
+      "text": "Through the doors, down the street, onto the pier. Nobody breathed.",
+      "hl": [
+        "pier"
+      ],
+      "zombies": 12,
+      "fog": true,
+      "tone": "dusk"
+    },
+    {
+      "scene": "lake",
+      "text": "We tipped the mirror against the rail. They stood facing the sea. Frozen.",
+      "hl": [
+        "Frozen"
+      ],
+      "zombies": 8,
+      "fog": true,
+      "sfx": [
+        "thud@0.5"
+      ]
+    },
+    {
+      "scene": "rooftop",
+      "text": "Back inside, Pim smiled. Twelve of us, and every bulb lit again.",
+      "hl": [
+        "every bulb"
+      ],
+      "fire": false,
+      "tone": "dawn"
+    },
+    {
+      "scene": "hallway",
+      "text": "Now the hall glows all night. The dead outside still stare at themselves.",
+      "hl": [
+        "still stare"
+      ],
+      "light": "on",
+      "tone": "dawn",
+      "hold": 1.0,
+      "cam": "pull"
+    }
+  ]
+}

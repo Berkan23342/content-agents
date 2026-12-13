@@ -1,0 +1,103 @@
+{
+  "episode": 29,
+  "mini": {
+    "name": "The Mirror Hall",
+    "part": 1
+  },
+  "title": "Keep the Mirrors Lit",
+  "kind": "story",
+  "narrator": "grace",
+  "summary": "A night guard's one rule keeps twelve strangers alive, until a mirror smiles back.",
+  "ambience": "night",
+  "event": "trap",
+  "beats": [
+    {
+      "scene": "lobby",
+      "text": "I'm the night guard of Port Ellis Museum. One rule: keep the mirror hall lit, or the dead come in.",
+      "hl": [
+        "mirror hall"
+      ],
+      "zombies": 4,
+      "light": "flicker"
+    },
+    {
+      "scene": "lobby",
+      "text": "They freeze when they see their own faces. I learned that by accident.",
+      "hl": [
+        "freeze"
+      ],
+      "zombies": 4,
+      "sfx": [
+        "groan@0.3"
+      ]
+    },
+    {
+      "scene": "room",
+      "text": "Twelve strangers sleep behind me. Nobody touches a single bulb.",
+      "hl": [
+        "single bulb"
+      ],
+      "light": "lamp"
+    },
+    {
+      "scene": "hallway",
+      "text": "Then the bulbs began to die, one by one, down the hall.",
+      "hl": [
+        "die"
+      ],
+      "light": "flicker",
+      "sfx": [
+        "click@0.5",
+        "buzz@1.0"
+      ],
+      "alarm": true
+    },
+    {
+      "scene": "office",
+      "text": "On the cameras, six dead stood at the glass, staring at themselves.",
+      "hl": [
+        "staring"
+      ],
+      "light": "flicker",
+      "zombie": true
+    },
+    {
+      "scene": "stairwell",
+      "text": "I grabbed a spare bulb and ran up. Small footsteps followed.",
+      "hl": [
+        "footsteps"
+      ],
+      "zombies": true,
+      "sfx": [
+        "steps@0.4"
+      ]
+    },
+    {
+      "scene": "hallway",
+      "text": "A boy tugged my sleeve. Miss, the girl in the big mirror is waving.",
+      "hl": [
+        "waving"
+      ],
+      "speaker": "boy",
+      "light": "flicker"
+    },
+    {
+      "scene": "hallway",
+      "text": "I looked. Only my own tired face looked back. Then it smiled. I wasn't smiling.",
+      "hl": [
+        "smiled"
+      ],
+      "light": "flicker",
+      "hold": 0.9
+    },
+    {
+      "scene": "room",
+      "text": "I pressed my palm to the cold glass. Another hand pressed back. Who hides inside a mirror?",
+      "hl": [
+        "hides inside a mirror"
+      ],
+      "light": "off",
+      "hold": 1.1
+    }
+  ]
+}
