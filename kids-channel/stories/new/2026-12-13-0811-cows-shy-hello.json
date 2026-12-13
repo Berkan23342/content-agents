@@ -1,0 +1,845 @@
+{
+ "title": "Cow's Shy Hello",
+ "lesson": "Shy feelings are okay: breathe, smile and say hello",
+ "kind": "feelings",
+ "theme": "friendship",
+ "summary": "Cow is shy in her new place until Dog teaches her three steps to say hello, and she meets Cat and Duck.",
+ "cast": [
+  "cow",
+  "dog",
+  "cat",
+  "duck"
+ ],
+ "calm": false,
+ "shots": [
+  {
+   "bg": "day",
+   "actors": [
+    {
+     "name": "cow",
+     "x": 700
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "icon": "gift",
+     "color": "#FF6FB5",
+     "x": 1100,
+     "y": 830,
+     "size": 140
+    }
+   ],
+   "steps": [
+    {
+     "say": "Moo! Cow moved to a new place today. Everything was new."
+    },
+    {
+     "line": "cow",
+     "text": "Moo. So many new faces. My tummy feels wobbly.",
+     "bubble": "Wobbly tummy",
+     "act": "shake"
+    },
+    {
+     "say": "Cow felt shy. Shy is a small, hiding feeling."
+    },
+    {
+     "line": "cow",
+     "text": "I want to say hello. But my voice is gone!",
+     "bubble": "Voice is gone!",
+     "act": "shake"
+    },
+    {
+     "say": "Cow had a plan. Say hello to three new friends."
+    },
+    {
+     "line": "cow",
+     "text": "One, two, three friends. Can you count with me?",
+     "bubble": "Three friends!"
+    },
+    {
+     "prop": "n1",
+     "icon": "star",
+     "color": "#FFC92E",
+     "x": 800,
+     "y": 300,
+     "size": 120
+    },
+    {
+     "prop": "n2",
+     "icon": "star",
+     "color": "#FFC92E",
+     "x": 965,
+     "y": 300,
+     "size": 120
+    },
+    {
+     "prop": "n3",
+     "icon": "star",
+     "color": "#FFC92E",
+     "x": 1130,
+     "y": 300,
+     "size": 120
+    },
+    {
+     "sfx": "ding"
+    },
+    {
+     "say": "Three stars for three new friends. Off Cow went."
+    },
+    {
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "bg": "forest",
+   "actors": [
+    {
+     "name": "cow",
+     "x": 500
+    }
+   ],
+   "props": [
+    {
+     "id": "red",
+     "icon": "apple",
+     "color": "#FF3B3B",
+     "x": 1000,
+     "y": 830,
+     "size": 140
+    }
+   ],
+   "steps": [
+    {
+     "say": "In the forest, Cow saw a cat. Cat had a red apple."
+    },
+    {
+     "enter": "cat",
+     "x": 1300,
+     "side": "right",
+     "speed": 600
+    },
+    {
+     "arrive": "cat"
+    },
+    {
+     "say": "Cow wanted to say hello. But her feet would not walk."
+    },
+    {
+     "line": "cow",
+     "text": "H... h... hel...",
+     "bubble": "H... h... hel...",
+     "act": "shake"
+    },
+    {
+     "say": "Her hello was so quiet. It was like a tiny mouse."
+    },
+    {
+     "line": "cat",
+     "text": "Meow? Did someone say something?",
+     "bubble": "Who said that?"
+    },
+    {
+     "say": "Cow hid behind the big tree. Her cheeks felt hot."
+    },
+    {
+     "move": "cow",
+     "x": 150,
+     "dur": 1.5
+    },
+    {
+     "line": "cow",
+     "text": "I am too shy. I will go away.",
+     "bubble": "Too shy",
+     "act": "shake"
+    },
+    {
+     "say": "Cat did not hear. Cat ate the red apple and went home."
+    },
+    {
+     "leave": "cat",
+     "side": "right"
+    },
+    {
+     "pause": 0.6
+    }
+   ]
+  },
+  {
+   "bg": "beach",
+   "actors": [
+    {
+     "name": "cow",
+     "x": 600
+    }
+   ],
+   "props": [
+    {
+     "id": "sh1",
+     "icon": "star",
+     "color": "#FF8A1F",
+     "x": 1200,
+     "y": 860,
+     "size": 120
+    }
+   ],
+   "steps": [
+    {
+     "say": "Cow walked to the beach. The waves went swish, swish."
+    },
+    {
+     "line": "cow",
+     "text": "My first hello did not work. I feel sad.",
+     "bubble": "Feeling sad",
+     "act": "shake"
+    },
+    {
+     "enter": "dog",
+     "x": 1300,
+     "side": "right",
+     "speed": 650
+    },
+    {
+     "say": "Woof! A dog came running along the sand."
+    },
+    {
+     "arrive": "dog"
+    },
+    {
+     "line": "dog",
+     "text": "Woof! Hello! You look a little sad.",
+     "bubble": "You look sad",
+     "act": "wave"
+    },
+    {
+     "line": "cow",
+     "text": "I am shy. My hello is stuck inside.",
+     "bubble": "Hello is stuck",
+     "act": "shake"
+    },
+    {
+     "line": "dog",
+     "text": "Shy is okay. Lots of us feel shy.",
+     "bubble": "Shy is okay"
+    },
+    {
+     "line": "dog",
+     "text": "Here is a trick. Hello has three steps.",
+     "bubble": "Three steps!",
+     "act": "jump"
+    },
+    {
+     "say": "Dog showed the steps. Can you do them too?"
+    },
+    {
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "bg": "beach",
+   "actors": [
+    {
+     "name": "cow",
+     "x": 600
+    },
+    {
+     "name": "dog",
+     "x": 1100
+    }
+   ],
+   "props": [],
+   "steps": [
+    {
+     "line": "dog",
+     "text": "Step one. Take a big, slow breath.",
+     "bubble": "Big breath"
+    },
+    {
+     "prop": "s1",
+     "icon": "star",
+     "color": "#FF3B3B",
+     "x": 800,
+     "y": 300,
+     "size": 120
+    },
+    {
+     "line": "cow",
+     "text": "Breathe in. Breathe out. That is one.",
+     "bubble": "One!"
+    },
+    {
+     "line": "dog",
+     "text": "Step two. Smile and wave your hand.",
+     "bubble": "Smile and wave",
+     "act": "wave"
+    },
+    {
+     "prop": "s2",
+     "icon": "star",
+     "color": "#2F8CFF",
+     "x": 965,
+     "y": 300,
+     "size": 120
+    },
+    {
+     "line": "cow",
+     "text": "A smile and a wave. That is two.",
+     "bubble": "Two!",
+     "act": "wave"
+    },
+    {
+     "line": "dog",
+     "text": "Step three. Say hello, nice and soft.",
+     "bubble": "Say hello"
+    },
+    {
+     "prop": "s3",
+     "icon": "star",
+     "color": "#FFC92E",
+     "x": 1130,
+     "y": 300,
+     "size": 120
+    },
+    {
+     "line": "cow",
+     "text": "Hello. That is three!",
+     "bubble": "Three!",
+     "act": "jump"
+    },
+    {
+     "sfx": "sparkle"
+    },
+    {
+     "say": "Red, blue and yellow stars. One for each step."
+    },
+    {
+     "line": "dog",
+     "text": "You did it! Let us find your friends.",
+     "bubble": "You did it!",
+     "act": "spin"
+    },
+    {
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "bg": "beach",
+   "actors": [
+    {
+     "name": "cow",
+     "x": 500
+    },
+    {
+     "name": "dog",
+     "x": 900
+    }
+   ],
+   "props": [],
+   "steps": [
+    {
+     "say": "Cow and Dog looked for a gift. Something small and kind."
+    },
+    {
+     "prop": "shell",
+     "icon": "star",
+     "color": "#FF6FB5",
+     "x": 1300,
+     "y": 830,
+     "size": 140
+    },
+    {
+     "line": "cow",
+     "text": "A pink starfish! A gift for a friend.",
+     "bubble": "A pink gift!",
+     "act": "jump"
+    },
+    {
+     "prop_move": "shell",
+     "x": 500,
+     "y": 420,
+     "dur": 1.0
+    },
+    {
+     "sfx": "pop"
+    },
+    {
+     "say": "Cow held it up high. She felt a little braver."
+    },
+    {
+     "line": "dog",
+     "text": "Gifts help hellos. Come on, Cow!",
+     "bubble": "Come on!",
+     "act": "wave"
+    },
+    {
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "bg": "playground",
+   "actors": [
+    {
+     "name": "cow",
+     "x": 600
+    },
+    {
+     "name": "dog",
+     "x": 950
+    }
+   ],
+   "props": [
+    {
+     "id": "gift2",
+     "icon": "star",
+     "color": "#FF6FB5",
+     "x": 650,
+     "y": 420,
+     "size": 120
+    }
+   ],
+   "steps": [
+    {
+     "say": "At the playground, a cat sat on the slide."
+    },
+    {
+     "enter": "cat",
+     "x": 1450,
+     "side": "right",
+     "speed": 600
+    },
+    {
+     "arrive": "cat"
+    },
+    {
+     "line": "cat",
+     "text": "Meow. Hello, Dog.",
+     "bubble": "Hello, Dog",
+     "act": "wave"
+    },
+    {
+     "say": "Cow's knees went wobbly. Her breath went fast."
+    },
+    {
+     "line": "cow",
+     "text": "Big breath in. Big breath out.",
+     "bubble": "Big breath",
+     "act": "shake"
+    },
+    {
+     "line": "cow",
+     "text": "Hello, Cat. This pink star is for you.",
+     "bubble": "Pink star for you",
+     "act": "wave"
+    },
+    {
+     "prop_move": "gift2",
+     "x": 1450,
+     "y": 420,
+     "dur": 1.0
+    },
+    {
+     "sfx": "sparkle"
+    },
+    {
+     "line": "cat",
+     "text": "Oh! Thank you! I am Cat. I like pink!",
+     "bubble": "I like pink!",
+     "act": "spin"
+    },
+    {
+     "say": "Hello number one. Cow did it! Is that one star or two?"
+    },
+    {
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "bg": "playground",
+   "actors": [
+    {
+     "name": "cow",
+     "x": 500
+    },
+    {
+     "name": "cat",
+     "x": 900
+    },
+    {
+     "name": "dog",
+     "x": 1300
+    }
+   ],
+   "props": [],
+   "steps": [
+    {
+     "line": "cat",
+     "text": "Cow, come and play on the swings!",
+     "bubble": "Let us swing!",
+     "act": "jump"
+    },
+    {
+     "line": "cow",
+     "text": "Yes! Up we go. Swish, swish, swish!",
+     "bubble": "Swish, swish!",
+     "act": "spin"
+    },
+    {
+     "say": "Up, up, up went the swings. Cow laughed out loud."
+    },
+    {
+     "sfx": "whoosh"
+    },
+    {
+     "line": "cat",
+     "text": "Now we need a number three friend.",
+     "bubble": "Friend three?"
+    },
+    {
+     "line": "dog",
+     "text": "Over there! A little duck by the pond.",
+     "bubble": "A duck!"
+    },
+    {
+     "say": "Cow looked at the duck. Her tummy went wobbly again."
+    },
+    {
+     "line": "cow",
+     "text": "It is hard again. Shy came back.",
+     "bubble": "Shy came back",
+     "act": "shake"
+    },
+    {
+     "line": "cat",
+     "text": "That is okay. Shy comes and goes.",
+     "bubble": "Shy goes away"
+    },
+    {
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "bg": "pond",
+   "actors": [
+    {
+     "name": "cow",
+     "x": 450
+    },
+    {
+     "name": "cat",
+     "x": 750
+    }
+   ],
+   "props": [
+    {
+     "id": "blue",
+     "icon": "drop",
+     "color": "#2F8CFF",
+     "x": 300,
+     "y": 830,
+     "size": 120
+    }
+   ],
+   "steps": [
+    {
+     "say": "Cow walked to the pond, one step, two steps, three steps."
+    },
+    {
+     "enter": "duck",
+     "x": 1300,
+     "side": "right",
+     "speed": 500
+    },
+    {
+     "arrive": "duck"
+    },
+    {
+     "say": "The little duck sat by the blue water."
+    },
+    {
+     "line": "duck",
+     "text": "Quack. I am new here, too.",
+     "bubble": "I am new too",
+     "act": "shake"
+    },
+    {
+     "say": "Cow stopped. Duck was shy as well!"
+    },
+    {
+     "line": "cow",
+     "text": "Oh! I am new here, too.",
+     "bubble": "Me too!",
+     "act": "jump"
+    },
+    {
+     "line": "duck",
+     "text": "Really? I did not know what to say.",
+     "bubble": "What to say?"
+    },
+    {
+     "line": "cow",
+     "text": "Do the three steps. Breathe, smile, hello.",
+     "bubble": "Breathe, smile, hello"
+    },
+    {
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "bg": "pond",
+   "actors": [
+    {
+     "name": "cow",
+     "x": 450
+    },
+    {
+     "name": "duck",
+     "x": 900
+    }
+   ],
+   "props": [],
+   "steps": [
+    {
+     "line": "duck",
+     "text": "Big breath in. Big breath out.",
+     "bubble": "Big breath"
+    },
+    {
+     "prop": "d1",
+     "icon": "star",
+     "color": "#FF3B3B",
+     "x": 800,
+     "y": 300,
+     "size": 120
+    },
+    {
+     "line": "duck",
+     "text": "A smile and a wave. Hello, Cow!",
+     "bubble": "Hello, Cow!",
+     "act": "wave"
+    },
+    {
+     "prop": "d2",
+     "icon": "star",
+     "color": "#2F8CFF",
+     "x": 965,
+     "y": 300,
+     "size": 120
+    },
+    {
+     "line": "cow",
+     "text": "Hello, Duck! I am Cow. Moo!",
+     "bubble": "Hello, Duck!",
+     "act": "wave"
+    },
+    {
+     "prop": "d3",
+     "icon": "star",
+     "color": "#FFC92E",
+     "x": 1130,
+     "y": 300,
+     "size": 120
+    },
+    {
+     "sfx": "ding"
+    },
+    {
+     "say": "Red, blue, yellow. Three steps, three stars, one new friend."
+    },
+    {
+     "line": "duck",
+     "text": "Now we are two shy friends together.",
+     "bubble": "Two friends!",
+     "act": "spin"
+    },
+    {
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "bg": "garden",
+   "actors": [
+    {
+     "name": "cow",
+     "x": 500
+    },
+    {
+     "name": "duck",
+     "x": 850
+    },
+    {
+     "name": "cat",
+     "x": 1200
+    },
+    {
+     "name": "dog",
+     "x": 1550
+    }
+   ],
+   "props": [
+    {
+     "id": "c1",
+     "icon": "carrot",
+     "color": "#FF8A1F",
+     "x": 600,
+     "y": 830,
+     "size": 140
+    },
+    {
+     "id": "c2",
+     "icon": "carrot",
+     "color": "#FF8A1F",
+     "x": 800,
+     "y": 830,
+     "size": 140
+    },
+    {
+     "id": "c3",
+     "icon": "carrot",
+     "color": "#FF8A1F",
+     "x": 1000,
+     "y": 830,
+     "size": 140
+    }
+   ],
+   "steps": [
+    {
+     "say": "The four friends went to the garden. Dog found a snack."
+    },
+    {
+     "line": "dog",
+     "text": "Look! Orange carrots. Count them with me!",
+     "bubble": "Count carrots!",
+     "act": "jump"
+    },
+    {
+     "line": "cat",
+     "text": "One carrot, two carrots, three carrots!",
+     "bubble": "1, 2, 3!"
+    },
+    {
+     "line": "duck",
+     "text": "Three orange carrots. One for each of us.",
+     "bubble": "Three carrots"
+    },
+    {
+     "say": "But there were four friends. Oh dear!"
+    },
+    {
+     "line": "cow",
+     "text": "Let us share. We can cut one in two.",
+     "bubble": "Let us share",
+     "act": "wave"
+    },
+    {
+     "sfx": "pop"
+    },
+    {
+     "line": "dog",
+     "text": "Kind Cow! Sharing makes it fair.",
+     "bubble": "Sharing is fair",
+     "act": "spin"
+    },
+    {
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "bg": "dusk",
+   "actors": [
+    {
+     "name": "cow",
+     "x": 600
+    },
+    {
+     "name": "duck",
+     "x": 950
+    }
+   ],
+   "props": [],
+   "steps": [
+    {
+     "say": "The sun went down. Pink and orange filled the sky."
+    },
+    {
+     "line": "cow",
+     "text": "Today I said hello three times.",
+     "bubble": "Three hellos!"
+    },
+    {
+     "line": "duck",
+     "text": "And I said hello one time.",
+     "bubble": "My hello!"
+    },
+    {
+     "line": "cow",
+     "text": "My shy tummy is not wobbly now.",
+     "bubble": "Calm tummy"
+    },
+    {
+     "line": "duck",
+     "text": "Tomorrow, let us say hello again.",
+     "bubble": "Hello again!",
+     "act": "wave"
+    },
+    {
+     "say": "A shy feeling is okay. Breathe, smile, and say hello."
+    },
+    {
+     "act": "all",
+     "kind": "jump"
+    },
+    {
+     "sfx": "sparkle"
+    },
+    {
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "bg": "night",
+   "actors": [
+    {
+     "name": "cow",
+     "x": 800
+    }
+   ],
+   "props": [
+    {
+     "id": "m",
+     "icon": "moon",
+     "color": "#FFC92E",
+     "x": 1300,
+     "y": 250,
+     "size": 200
+    }
+   ],
+   "steps": [
+    {
+     "say": "That night, Cow looked up at the moon. She felt proud."
+    },
+    {
+     "line": "cow",
+     "text": "Hello, moon. I am not so shy now.",
+     "bubble": "Hello, moon!",
+     "act": "wave"
+    },
+    {
+     "say": "Cow knew her three steps. Breathe, smile, hello."
+    },
+    {
+     "say": "Good night, Cow. The end!"
+    }
+   ]
+  }
+ ]
+}
