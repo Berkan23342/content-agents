@@ -1,0 +1,520 @@
+{
+ "title": "Chick's Cosy Bed",
+ "lesson": "Everyone has a bed that is just right for them",
+ "kind": "bedtime",
+ "theme": "animals",
+ "summary": "Sleepy Little Chick visits the burrow, the barn and the pond to find a bed, counting beds and stars, until Bunny helps her remember her own soft nest at home.",
+ "cast": [
+  "chick",
+  "bunny",
+  "cow",
+  "frog"
+ ],
+ "calm": true,
+ "shots": [
+  {
+   "bg": "dusk",
+   "actors": [
+    {
+     "name": "chick",
+     "x": 700
+    }
+   ],
+   "props": [
+    {
+     "id": "moon",
+     "icon": "moon",
+     "color": "#FFC92E",
+     "x": 1500,
+     "y": 260,
+     "size": 200
+    }
+   ],
+   "steps": [
+    {
+     "say": "Once upon a time, the sun went down and the sky turned pink.",
+     "slow": true
+    },
+    {
+     "line": "chick",
+     "text": "Yawn! I am sleepy. But where is my bed?",
+     "bubble": "Where is my bed?",
+     "act": "shake"
+    },
+    {
+     "say": "Little Chick looked here. She looked there. Her bed was gone!",
+     "slow": true
+    },
+    {
+     "line": "chick",
+     "text": "Can you help me look? Let's find a cosy bed.",
+     "bubble": "Let's look!",
+     "act": "jump"
+    },
+    {
+     "say": "Chick set off, tip, tap, tip, tap, to ask her friends.",
+     "slow": true
+    }
+   ]
+  },
+  {
+   "bg": "garden",
+   "actors": [
+    {
+     "name": "chick",
+     "x": 500
+    }
+   ],
+   "props": [
+    {
+     "id": "carrot",
+     "icon": "carrot",
+     "color": "#FF8A1F",
+     "x": 1500,
+     "y": 830,
+     "size": 150
+    }
+   ],
+   "steps": [
+    {
+     "say": "First, Chick walked into the garden, where the carrots sleep.",
+     "slow": true
+    },
+    {
+     "enter": "bunny",
+     "x": 1100,
+     "side": "right",
+     "speed": 450
+    },
+    {
+     "arrive": "bunny"
+    },
+    {
+     "line": "bunny",
+     "text": "Hello Chick. Why do you look so sleepy?",
+     "bubble": "Sleepy Chick?",
+     "act": "wave"
+    },
+    {
+     "line": "chick",
+     "text": "I cannot find my bed. Where do you sleep, Bunny?",
+     "bubble": "Where do you sleep?"
+    },
+    {
+     "line": "bunny",
+     "text": "I sleep in a burrow, deep under the ground. It is warm and dark.",
+     "bubble": "A warm burrow",
+     "act": "spin"
+    },
+    {
+     "say": "Chick peeked into the burrow. It was lovely, but it was far too big and dark.",
+     "slow": true
+    },
+    {
+     "line": "chick",
+     "text": "Thank you, Bunny. A burrow is not for me.",
+     "bubble": "Not for me",
+     "act": "shake"
+    },
+    {
+     "line": "bunny",
+     "text": "Try the barn. Cow has a big, soft bed of hay.",
+     "bubble": "Try the barn!",
+     "act": "wave"
+    },
+    {
+     "say": "Chick said goodbye and went on to the farm.",
+     "slow": true
+    }
+   ]
+  },
+  {
+   "bg": "farm",
+   "actors": [
+    {
+     "name": "chick",
+     "x": 900
+    }
+   ],
+   "props": [
+    {
+     "id": "hay",
+     "icon": "star",
+     "color": "#FFC92E",
+     "x": 300,
+     "y": 830,
+     "size": 140
+    }
+   ],
+   "steps": [
+    {
+     "say": "At the farm, the barn doors stood open. Someone was yawning.",
+     "slow": true
+    },
+    {
+     "enter": "cow",
+     "x": 1400,
+     "side": "right",
+     "speed": 450
+    },
+    {
+     "arrive": "cow"
+    },
+    {
+     "line": "cow",
+     "text": "Moo. Hello, Chick. I am so sleepy.",
+     "bubble": "Moo! Sleepy.",
+     "act": "wave"
+    },
+    {
+     "line": "chick",
+     "text": "Cow, where is your bed?",
+     "bubble": "Where is your bed?"
+    },
+    {
+     "line": "cow",
+     "text": "My bed is made of hay. It is big, soft and a little bit scratchy.",
+     "bubble": "Big, soft hay",
+     "act": "spin"
+    },
+    {
+     "say": "Chick sat in the hay. It tickled her feathers. She giggled, tee hee.",
+     "slow": true
+    },
+    {
+     "line": "chick",
+     "text": "It is too scratchy for a little chick.",
+     "bubble": "A bit scratchy",
+     "act": "shake"
+    },
+    {
+     "line": "cow",
+     "text": "Moo. Then ask Frog. Frog likes a cool, wet bed.",
+     "bubble": "Ask Frog!",
+     "act": "jump"
+    },
+    {
+     "say": "Cow gave a big yawn. Can you yawn with us? Yaaawn! That is one.",
+     "slow": true
+    },
+    {
+     "say": "Chick thanked Cow and walked down to the pond.",
+     "slow": true
+    }
+   ]
+  },
+  {
+   "bg": "pond",
+   "actors": [
+    {
+     "name": "chick",
+     "x": 500
+    },
+    {
+     "name": "frog",
+     "x": 1400
+    }
+   ],
+   "props": [
+    {
+     "id": "leaf",
+     "icon": "leaf",
+     "color": "#3CC75A",
+     "x": 1400,
+     "y": 900,
+     "size": 170
+    }
+   ],
+   "steps": [
+    {
+     "say": "By the pond, the water was calm and the first stars peeked out.",
+     "slow": true
+    },
+    {
+     "line": "frog",
+     "text": "Ribbit. Hello, Chick. You look tired.",
+     "bubble": "Ribbit! Hello!",
+     "act": "wave"
+    },
+    {
+     "line": "chick",
+     "text": "I am. Where do you sleep, Frog?",
+     "bubble": "Where do you sleep?"
+    },
+    {
+     "line": "frog",
+     "text": "I sleep on a big green leaf, right on the water. Rock, rock, rock.",
+     "bubble": "A leaf boat",
+     "act": "spin"
+    },
+    {
+     "say": "Chick looked at the water. It was wet and splashy. Brrr, it was too cold!",
+     "slow": true
+    },
+    {
+     "line": "chick",
+     "text": "Thank you, Frog. But my feet do not like water.",
+     "bubble": "Too wet for me",
+     "act": "shake"
+    },
+    {
+     "line": "frog",
+     "text": "Ribbit. Do you know what all our beds have? Let us count.",
+     "bubble": "Let us count!",
+     "act": "jump"
+    },
+    {
+     "say": "Burrow, hay, leaf. One, two, three beds. Can you count them with me?",
+     "slow": true
+    },
+    {
+     "line": "frog",
+     "text": "Every bed is a different shape and place. Yours is too.",
+     "bubble": "Yours is too!"
+    },
+    {
+     "say": "Chick smiled. Now she knew what to look for. A bed that is just right for her.",
+     "slow": true
+    }
+   ]
+  },
+  {
+   "bg": "playground",
+   "actors": [
+    {
+     "name": "chick",
+     "x": 800
+    },
+    {
+     "name": "bunny",
+     "x": 1150
+    }
+   ],
+   "props": [
+    {
+     "id": "ball",
+     "icon": "ball",
+     "color": "#2F8CFF",
+     "x": 1000,
+     "y": 830,
+     "size": 130
+    }
+   ],
+   "steps": [
+    {
+     "say": "Bunny hopped after Chick. Together they came to the playground.",
+     "slow": true
+    },
+    {
+     "line": "bunny",
+     "text": "Maybe your bed is here. Let us look together.",
+     "bubble": "Look together",
+     "act": "jump"
+    },
+    {
+     "say": "They looked at the slide. It was tall and hard. Not a good bed.",
+     "slow": true
+    },
+    {
+     "line": "chick",
+     "text": "A slide is for sliding, not for sleeping.",
+     "bubble": "Not for sleeping",
+     "act": "shake"
+    },
+    {
+     "say": "They looked at the swings. Swing, swing, swing. Those were too wobbly.",
+     "slow": true
+    },
+    {
+     "line": "bunny",
+     "text": "Swings are wobbly. A bed must be still.",
+     "bubble": "A bed is still",
+     "act": "wave"
+    },
+    {
+     "line": "chick",
+     "text": "Yawn! Bunny, I am so sleepy. Can we yawn together?",
+     "bubble": "Yawn together?"
+    },
+    {
+     "say": "One big yawn, two big yawns, three big yawns. Can you yawn with us?",
+     "slow": true
+    },
+    {
+     "line": "bunny",
+     "text": "Four yawns, five yawns. Now we are both sleepy.",
+     "bubble": "Five yawns!",
+     "act": "spin"
+    },
+    {
+     "say": "Bunny took Chick's wing, and they walked on into the night.",
+     "slow": true
+    }
+   ]
+  },
+  {
+   "bg": "night",
+   "actors": [
+    {
+     "name": "chick",
+     "x": 700
+    },
+    {
+     "name": "bunny",
+     "x": 1100
+    }
+   ],
+   "props": [
+    {
+     "id": "star1",
+     "icon": "star",
+     "color": "#FFC92E",
+     "x": 500,
+     "y": 250,
+     "size": 110
+    },
+    {
+     "id": "star2",
+     "icon": "star",
+     "color": "#FFC92E",
+     "x": 900,
+     "y": 200,
+     "size": 110
+    },
+    {
+     "id": "star3",
+     "icon": "star",
+     "color": "#FFC92E",
+     "x": 1300,
+     "y": 250,
+     "size": 110
+    }
+   ],
+   "steps": [
+    {
+     "say": "Night came. The moon was out, and three stars shone above.",
+     "slow": true
+    },
+    {
+     "line": "chick",
+     "text": "Where can my bed be? I am so tired.",
+     "bubble": "I am so tired",
+     "act": "shake"
+    },
+    {
+     "say": "Can you count the stars? One, two, three. Three little stars.",
+     "slow": true
+    },
+    {
+     "line": "bunny",
+     "text": "Chick, I think I know. What is a bed for little chicks?",
+     "bubble": "What is a chick bed?",
+     "act": "wave"
+    },
+    {
+     "line": "chick",
+     "text": "A chick sleeps in a nest, soft and round.",
+     "bubble": "A soft, round nest!",
+     "act": "jump"
+    },
+    {
+     "line": "bunny",
+     "text": "Yes! A nest. Now, where did you leave yours?",
+     "bubble": "Where is it?"
+    },
+    {
+     "line": "chick",
+     "text": "Under the window, next to my bookshelf!",
+     "bubble": "By my window!",
+     "act": "spin"
+    },
+    {
+     "say": "Chick and Bunny walked home together in the moonlight, tip, tap, tip, tap.",
+     "slow": true
+    }
+   ]
+  },
+  {
+   "bg": "bedroom",
+   "actors": [
+    {
+     "name": "chick",
+     "x": 700
+    },
+    {
+     "name": "bunny",
+     "x": 1050
+    }
+   ],
+   "props": [
+    {
+     "id": "nest",
+     "icon": "nest",
+     "color": "#B9803B",
+     "x": 1500,
+     "y": 830,
+     "size": 300
+    }
+   ],
+   "steps": [
+    {
+     "say": "In the bedroom, the moon looked in through the window.",
+     "slow": true
+    },
+    {
+     "line": "bunny",
+     "text": "Look, Chick. Is that a nest I see?",
+     "bubble": "Is that a nest?",
+     "act": "jump"
+    },
+    {
+     "line": "chick",
+     "text": "Yes! My very own little nest.",
+     "bubble": "My own nest!",
+     "act": "spin"
+    },
+    {
+     "say": "Chick had been looking everywhere, and her cosy bed was right at home.",
+     "slow": true
+    },
+    {
+     "prop_move": "nest",
+     "x": 1500,
+     "y": 830,
+     "dur": 0.6
+    },
+    {
+     "line": "chick",
+     "text": "Thank you for helping me, Bunny.",
+     "bubble": "Thank you!",
+     "act": "wave"
+    },
+    {
+     "line": "bunny",
+     "text": "You are welcome. Every friend has a cosy bed.",
+     "bubble": "A bed for all",
+     "act": "wave"
+    },
+    {
+     "say": "Chick climbed in. It was soft and round and warm, just right.",
+     "slow": true
+    },
+    {
+     "say": "Bunny tucked her in. One, two, three soft pats, and she was snug.",
+     "slow": true
+    },
+    {
+     "line": "chick",
+     "text": "Goodnight, Bunny. Goodnight, moon.",
+     "bubble": "Goodnight!",
+     "act": "sleep"
+    },
+    {
+     "say": "And Little Chick was fast asleep. Goodnight, everyone. The end!",
+     "slow": true,
+     "gap": 1.0
+    }
+   ]
+  }
+ ]
+}
