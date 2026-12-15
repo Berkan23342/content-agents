@@ -1,0 +1,775 @@
+{
+ "title": "Dog's Echo Adventure",
+ "lesson": "A mystery can be your own echo, so look and listen before you worry",
+ "kind": "adventure",
+ "theme": "sounds",
+ "summary": "Dog hears a voice copying him and follows it through the forest, beach, pond and garden with Frog and Owl, counting the quieter replies, until the farm barn shows it is an echo.",
+ "cast": [
+  "dog",
+  "frog",
+  "owl"
+ ],
+ "calm": false,
+ "shots": [
+  {
+   "bg": "playground",
+   "actors": [
+    {
+     "name": "dog",
+     "x": 900
+    }
+   ],
+   "props": [
+    {
+     "id": "ball",
+     "icon": "ball",
+     "color": "#2F8CFF",
+     "x": 600,
+     "y": 830,
+     "size": 140
+    }
+   ],
+   "steps": [
+    {
+     "say": "Once upon a time, Dog stood on the playground and gave a big shout."
+    },
+    {
+     "line": "dog",
+     "text": "Hello! Woof, woof!",
+     "bubble": "Hello!",
+     "act": "jump"
+    },
+    {
+     "sfx": "whoop"
+    },
+    {
+     "say": "Far away, a tiny voice said the same thing back. Hello, woof, woof!"
+    },
+    {
+     "line": "dog",
+     "text": "Who said that? Someone is copying me!",
+     "bubble": "Who is that?",
+     "act": "shake"
+    },
+    {
+     "enter": "frog",
+     "x": 1400,
+     "side": "right",
+     "speed": 600
+    },
+    {
+     "say": "Frog hopped over, boing, boing, to see what was wrong."
+    },
+    {
+     "arrive": "frog"
+    },
+    {
+     "line": "frog",
+     "text": "Ribbit. Dog, why do you look so puzzled?",
+     "bubble": "Why puzzled?",
+     "act": "wave"
+    },
+    {
+     "line": "dog",
+     "text": "A secret voice copies me. Will you help me find it?",
+     "bubble": "Help me find it?",
+     "act": "jump"
+    },
+    {
+     "line": "frog",
+     "text": "Yes! Let us follow the voice together.",
+     "bubble": "Let's go!",
+     "act": "spin"
+    },
+    {
+     "say": "So off they went, to find the secret voice."
+    }
+   ]
+  },
+  {
+   "bg": "forest",
+   "actors": [
+    {
+     "name": "dog",
+     "x": 600
+    },
+    {
+     "name": "frog",
+     "x": 1000
+    }
+   ],
+   "props": [
+    {
+     "id": "leaf",
+     "icon": "leaf",
+     "color": "#3CC75A",
+     "x": 1300,
+     "y": 830,
+     "size": 140
+    }
+   ],
+   "steps": [
+    {
+     "say": "First, they walked into the big, green forest."
+    },
+    {
+     "line": "dog",
+     "text": "Hello! Woof, woof!",
+     "bubble": "Hello!",
+     "act": "jump"
+    },
+    {
+     "sfx": "pop"
+    },
+    {
+     "say": "Hello, woof, woof! said the voice, but a little bit quieter."
+    },
+    {
+     "line": "frog",
+     "text": "I heard it! Can you count the voices with me?",
+     "bubble": "Count with me!",
+     "act": "wave"
+    },
+    {
+     "line": "frog",
+     "text": "That is one voice. One!",
+     "bubble": "One!"
+    },
+    {
+     "enter": "owl",
+     "x": 1500,
+     "side": "right",
+     "speed": 450
+    },
+    {
+     "say": "Then Owl glided down from a high branch, whoo, whoo."
+    },
+    {
+     "arrive": "owl"
+    },
+    {
+     "line": "owl",
+     "text": "Whoo is shouting in my forest?",
+     "bubble": "Whoo is shouting?",
+     "act": "wave"
+    },
+    {
+     "line": "dog",
+     "text": "I am looking for a secret voice that copies me.",
+     "bubble": "A secret voice!",
+     "act": "shake"
+    },
+    {
+     "line": "owl",
+     "text": "Try the beach. Big places make big voices. Go!",
+     "bubble": "Try the beach!",
+     "act": "spin"
+    },
+    {
+     "say": "Dog and Frog said thank you, and hurried on."
+    }
+   ]
+  },
+  {
+   "bg": "beach",
+   "actors": [
+    {
+     "name": "dog",
+     "x": 500
+    },
+    {
+     "name": "frog",
+     "x": 900
+    }
+   ],
+   "props": [
+    {
+     "id": "star",
+     "icon": "star",
+     "color": "#FF8A1F",
+     "x": 1400,
+     "y": 830,
+     "size": 140
+    }
+   ],
+   "steps": [
+    {
+     "say": "Next, they ran across the warm, yellow sand to the beach."
+    },
+    {
+     "line": "dog",
+     "text": "Hello! Woof, woof!",
+     "bubble": "Hello!",
+     "act": "jump"
+    },
+    {
+     "sfx": "whoosh"
+    },
+    {
+     "say": "The sea answered with a soft whisper. Hello, woof, woof."
+    },
+    {
+     "line": "frog",
+     "text": "That is two voices. Two! Can you count them with me?",
+     "bubble": "Two!",
+     "act": "spin"
+    },
+    {
+     "line": "dog",
+     "text": "The voice is smaller now. It must be shy.",
+     "bubble": "It is shy",
+     "act": "shake"
+    },
+    {
+     "say": "They looked behind the umbrella. They looked under the sand. Nobody was there."
+    },
+    {
+     "line": "frog",
+     "text": "Nobody here. Let us ask the water.",
+     "bubble": "Ask the water",
+     "act": "wave"
+    },
+    {
+     "line": "dog",
+     "text": "Good idea. Let us try the pond.",
+     "bubble": "To the pond!",
+     "act": "jump"
+    },
+    {
+     "say": "So they trotted and hopped away from the sea."
+    }
+   ]
+  },
+  {
+   "bg": "pond",
+   "actors": [
+    {
+     "name": "dog",
+     "x": 400
+    },
+    {
+     "name": "frog",
+     "x": 1300
+    }
+   ],
+   "props": [
+    {
+     "id": "flower",
+     "icon": "flower",
+     "color": "#FF6FB5",
+     "x": 700,
+     "y": 830,
+     "size": 140
+    }
+   ],
+   "steps": [
+    {
+     "say": "The pond was quiet. Ripples danced on the water."
+    },
+    {
+     "line": "dog",
+     "text": "Hello! Woof, woof!",
+     "bubble": "Hello!",
+     "act": "jump"
+    },
+    {
+     "sfx": "splash"
+    },
+    {
+     "say": "Hello, woof, woof, said the voice, even quieter than before."
+    },
+    {
+     "line": "frog",
+     "text": "Three voices! The voice gets smaller each time.",
+     "bubble": "Three!",
+     "act": "spin"
+    },
+    {
+     "line": "dog",
+     "text": "Then it must be far away. Is it very small?",
+     "bubble": "Very small?",
+     "act": "shake"
+    },
+    {
+     "line": "frog",
+     "text": "Maybe it is hiding. Let us look everywhere.",
+     "bubble": "Look everywhere",
+     "act": "wave"
+    },
+    {
+     "say": "They peeked in the reeds and under the lily pads."
+    },
+    {
+     "pause": 0.8
+    },
+    {
+     "line": "dog",
+     "text": "I do not see anyone. I feel a little sad.",
+     "bubble": "A little sad",
+     "act": "shake"
+    },
+    {
+     "say": "Just then, Owl flew in with the evening breeze."
+    }
+   ]
+  },
+  {
+   "bg": "garden",
+   "actors": [
+    {
+     "name": "dog",
+     "x": 500
+    },
+    {
+     "name": "frog",
+     "x": 900
+    }
+   ],
+   "props": [
+    {
+     "id": "carrot",
+     "icon": "carrot",
+     "color": "#FF8A1F",
+     "x": 1500,
+     "y": 830,
+     "size": 140
+    }
+   ],
+   "steps": [
+    {
+     "say": "Dog and Frog tried the garden next. The fence stood tall and straight."
+    },
+    {
+     "enter": "owl",
+     "x": 1400,
+     "side": "right",
+     "speed": 500
+    },
+    {
+     "arrive": "owl"
+    },
+    {
+     "line": "owl",
+     "text": "Whoo, whoo! Do not be sad. I have an idea.",
+     "bubble": "I have an idea",
+     "act": "wave"
+    },
+    {
+     "line": "owl",
+     "text": "Say something loud, then something quiet. Listen well.",
+     "bubble": "Loud, then quiet",
+     "act": "jump"
+    },
+    {
+     "line": "dog",
+     "text": "Hello! Woof, woof! That was loud.",
+     "bubble": "Loud!",
+     "act": "jump"
+    },
+    {
+     "say": "Hello, woof, woof! The garden answered, loud too."
+    },
+    {
+     "line": "dog",
+     "text": "Hello... woof... That was quiet.",
+     "bubble": "Quiet...",
+     "act": "shake"
+    },
+    {
+     "say": "Hello, woof... said the voice. It was quiet too!"
+    },
+    {
+     "line": "frog",
+     "text": "Ribbit! The voice does what Dog does!",
+     "bubble": "It copies me!",
+     "act": "spin"
+    },
+    {
+     "line": "owl",
+     "text": "That is the first clue. Keep thinking, my friends.",
+     "bubble": "Good clue!",
+     "act": "wave"
+    }
+   ]
+  },
+  {
+   "bg": "day",
+   "actors": [
+    {
+     "name": "dog",
+     "x": 500
+    },
+    {
+     "name": "frog",
+     "x": 900
+    },
+    {
+     "name": "owl",
+     "x": 1350
+    }
+   ],
+   "props": [
+    {
+     "id": "sun",
+     "icon": "sun",
+     "color": "#FFC92E",
+     "x": 1500,
+     "y": 260,
+     "size": 200
+    }
+   ],
+   "steps": [
+    {
+     "say": "The three friends sat on a green hill and thought hard."
+    },
+    {
+     "line": "owl",
+     "text": "Voices that copy us. Where do they live? Think, think.",
+     "bubble": "Where do they live?",
+     "act": "wave"
+    },
+    {
+     "line": "frog",
+     "text": "They live where there are big, hard walls.",
+     "bubble": "Big walls?",
+     "act": "jump"
+    },
+    {
+     "line": "dog",
+     "text": "Like the big red barn on the farm!",
+     "bubble": "The barn!",
+     "act": "spin"
+    },
+    {
+     "say": "Dog wagged his tail so fast that it made a breeze."
+    },
+    {
+     "line": "owl",
+     "text": "Let us count the places we visited. Count with me!",
+     "bubble": "Count with me!",
+     "act": "wave"
+    },
+    {
+     "line": "owl",
+     "text": "The forest, the beach, the pond. That is three places.",
+     "bubble": "Three places!",
+     "act": "spin"
+    },
+    {
+     "line": "frog",
+     "text": "And the garden makes four! The barn will be five.",
+     "bubble": "Four, five!",
+     "act": "jump"
+    },
+    {
+     "say": "Off they went to the farm, one, two, three, four, five."
+    },
+    {
+     "sfx": "ding"
+    }
+   ]
+  },
+  {
+   "bg": "farm",
+   "actors": [
+    {
+     "name": "dog",
+     "x": 900
+    },
+    {
+     "name": "frog",
+     "x": 1300
+    },
+    {
+     "name": "owl",
+     "x": 1650
+    }
+   ],
+   "props": [
+    {
+     "id": "hay",
+     "icon": "star",
+     "color": "#FFC92E",
+     "x": 1500,
+     "y": 830,
+     "size": 140
+    }
+   ],
+   "steps": [
+    {
+     "say": "At the farm, the big red barn stood tall and quiet."
+    },
+    {
+     "line": "frog",
+     "text": "Dog, stand close to the barn. Then shout.",
+     "bubble": "Shout, Dog!",
+     "act": "wave"
+    },
+    {
+     "line": "dog",
+     "text": "Hello! Woof, woof!",
+     "bubble": "Hello!",
+     "act": "jump"
+    },
+    {
+     "sfx": "boing"
+    },
+    {
+     "say": "From inside the barn came a big, round voice. Hello, woof, woof!"
+    },
+    {
+     "line": "dog",
+     "text": "I heard it! It sounds so close now.",
+     "bubble": "So close!",
+     "act": "spin"
+    },
+    {
+     "line": "owl",
+     "text": "This is an echo. A sound that bounces back to you.",
+     "bubble": "An echo!",
+     "act": "wave"
+    },
+    {
+     "line": "dog",
+     "text": "An echo? It is not a secret voice at all?",
+     "bubble": "Not a secret?",
+     "act": "shake"
+    },
+    {
+     "line": "frog",
+     "text": "No. It is your own voice, coming back to say hello.",
+     "bubble": "Your own voice!",
+     "act": "spin"
+    },
+    {
+     "say": "Dog tilted his head, and then he began to giggle."
+    }
+   ]
+  },
+  {
+   "bg": "farm",
+   "actors": [
+    {
+     "name": "dog",
+     "x": 700
+    },
+    {
+     "name": "frog",
+     "x": 1100
+    },
+    {
+     "name": "owl",
+     "x": 1500
+    }
+   ],
+   "props": [
+    {
+     "id": "gift",
+     "icon": "gift",
+     "color": "#9B5CFF",
+     "x": 300,
+     "y": 830,
+     "size": 140
+    }
+   ],
+   "steps": [
+    {
+     "line": "dog",
+     "text": "I love my echo! Let us make it say more.",
+     "bubble": "Say more!",
+     "act": "jump"
+    },
+    {
+     "say": "Frog said, Ribbit! The barn said, Ribbit, ribbit!"
+    },
+    {
+     "sfx": "boing"
+    },
+    {
+     "say": "Owl said, Whoo! The barn said, Whoo, whoo!"
+    },
+    {
+     "sfx": "whoop"
+    },
+    {
+     "line": "owl",
+     "text": "Can you count the echoes? One for Frog, one for Owl.",
+     "bubble": "Count the echoes!",
+     "act": "wave"
+    },
+    {
+     "line": "frog",
+     "text": "One, two echoes. Two voices bounced back to us.",
+     "bubble": "One, two!",
+     "act": "spin"
+    },
+    {
+     "line": "dog",
+     "text": "Now a quiet one. Whisper, whisper.",
+     "bubble": "Whisper!",
+     "act": "shake"
+    },
+    {
+     "say": "Whisper, whisper, said Dog. Whisper, whisper, said the barn."
+    },
+    {
+     "line": "owl",
+     "text": "Loud sounds come back loud. Soft sounds come back soft.",
+     "bubble": "Loud and soft",
+     "act": "wave"
+    },
+    {
+     "line": "frog",
+     "text": "Echoes are fun. They are like a friendly game.",
+     "bubble": "A friendly game",
+     "act": "spin"
+    }
+   ]
+  },
+  {
+   "bg": "playground",
+   "actors": [
+    {
+     "name": "dog",
+     "x": 700
+    },
+    {
+     "name": "frog",
+     "x": 1100
+    },
+    {
+     "name": "owl",
+     "x": 1500
+    }
+   ],
+   "props": [
+    {
+     "id": "ball",
+     "icon": "ball",
+     "color": "#FF3B3B",
+     "x": 900,
+     "y": 830,
+     "size": 140
+    }
+   ],
+   "steps": [
+    {
+     "say": "The friends skipped back to the playground to play."
+    },
+    {
+     "line": "dog",
+     "text": "Frog, shout your name. Let us see what happens.",
+     "bubble": "Shout your name!",
+     "act": "wave"
+    },
+    {
+     "line": "frog",
+     "text": "Ribbit! I am Frog!",
+     "bubble": "I am Frog!",
+     "act": "jump"
+    },
+    {
+     "say": "Faintly, from the far hills, came the answer. I am Frog!"
+    },
+    {
+     "line": "frog",
+     "text": "That is my echo! It is just for me.",
+     "bubble": "My echo!",
+     "act": "spin"
+    },
+    {
+     "line": "owl",
+     "text": "Whoo, whoo! Every voice has its own echo.",
+     "bubble": "Everyone has one",
+     "act": "wave"
+    },
+    {
+     "line": "dog",
+     "text": "Thank you both for helping me. You are good friends.",
+     "bubble": "Thank you!",
+     "act": "jump"
+    },
+    {
+     "line": "frog",
+     "text": "We like helping. Helping is lots of fun.",
+     "bubble": "Helping is fun",
+     "act": "spin"
+    },
+    {
+     "say": "They all shouted together, and the hills shouted back."
+    }
+   ]
+  },
+  {
+   "bg": "dusk",
+   "actors": [
+    {
+     "name": "dog",
+     "x": 700
+    },
+    {
+     "name": "frog",
+     "x": 1100
+    },
+    {
+     "name": "owl",
+     "x": 1500
+    }
+   ],
+   "props": [
+    {
+     "id": "moon",
+     "icon": "moon",
+     "color": "#FFC92E",
+     "x": 1500,
+     "y": 260,
+     "size": 200
+    }
+   ],
+   "steps": [
+    {
+     "say": "Soon the sun went down, and the sky turned pink and gold."
+    },
+    {
+     "line": "owl",
+     "text": "It is time to go home. Say good night, my friends.",
+     "bubble": "Say good night",
+     "act": "wave"
+    },
+    {
+     "line": "dog",
+     "text": "Good night! Woof, woof!",
+     "bubble": "Good night!",
+     "act": "wave"
+    },
+    {
+     "say": "Good night, woof, woof, said the echo, so softly."
+    },
+    {
+     "line": "frog",
+     "text": "Good night, Dog. Good night, Owl. Ribbit!",
+     "bubble": "Good night!",
+     "act": "wave"
+    },
+    {
+     "say": "Today, Dog learned that a secret voice can be his very own echo."
+    },
+    {
+     "line": "dog",
+     "text": "Next time I will not be scared of a voice. I will say hello.",
+     "bubble": "Say hello",
+     "act": "jump"
+    },
+    {
+     "say": "The friends walked home, happy and warm. The end!"
+    },
+    {
+     "sfx": "sparkle"
+    },
+    {
+     "pause": 1.0
+    }
+   ]
+  }
+ ]
+}
