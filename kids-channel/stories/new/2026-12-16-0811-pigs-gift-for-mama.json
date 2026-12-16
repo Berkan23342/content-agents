@@ -1,0 +1,879 @@
+{
+ "title": "Pig's Gift for Mama",
+ "lesson": "Sharing and helping make gifts special",
+ "kind": "kindness",
+ "theme": "family",
+ "summary": "Pig wants five flowers for Mama's birthday, shares with sad Duck, and friends help each other find gifts.",
+ "cast": [
+  "pig",
+  "duck",
+  "cat"
+ ],
+ "calm": false,
+ "shots": [
+  {
+   "bg": "garden",
+   "actors": [
+    {
+     "name": "pig",
+     "x": 700
+    }
+   ],
+   "props": [
+    {
+     "id": "f1",
+     "icon": "flower",
+     "color": "#FF6FB5",
+     "x": 1100,
+     "y": 830,
+     "size": 140
+    },
+    {
+     "id": "f2",
+     "icon": "flower",
+     "color": "#FFC92E",
+     "x": 1300,
+     "y": 830,
+     "size": 140
+    },
+    {
+     "id": "f3",
+     "icon": "flower",
+     "color": "#9B5CFF",
+     "x": 1500,
+     "y": 830,
+     "size": 140
+    }
+   ],
+   "steps": [
+    {
+     "say": "Once upon a time, Pig woke up with a happy plan."
+    },
+    {
+     "say": "The sun was warm, and the birds sang tweet, tweet, tweet."
+    },
+    {
+     "line": "pig",
+     "text": "I love my mama so much. She hugs me every day.",
+     "bubble": "I love Mama",
+     "act": "wave"
+    },
+    {
+     "line": "pig",
+     "text": "Oink! It is Mama's birthday. I will make a gift!",
+     "bubble": "A gift!",
+     "act": "jump"
+    },
+    {
+     "say": "Pig wanted to pick pretty flowers. Can you count them with me?"
+    },
+    {
+     "line": "pig",
+     "text": "One pink flower. Two yellow flowers. Three purple flowers!",
+     "bubble": "One, two, three!",
+     "act": "spin"
+    },
+    {
+     "sfx": "sparkle"
+    },
+    {
+     "line": "pig",
+     "text": "Three is not enough. Mama needs five!",
+     "bubble": "Need five!",
+     "act": "shake"
+    },
+    {
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "bg": "garden",
+   "actors": [
+    {
+     "name": "pig",
+     "x": 600
+    }
+   ],
+   "props": [
+    {
+     "id": "f1",
+     "icon": "flower",
+     "color": "#FF6FB5",
+     "x": 1000,
+     "y": 830,
+     "size": 140
+    },
+    {
+     "id": "f2",
+     "icon": "flower",
+     "color": "#FFC92E",
+     "x": 1200,
+     "y": 830,
+     "size": 140
+    },
+    {
+     "id": "f3",
+     "icon": "flower",
+     "color": "#9B5CFF",
+     "x": 1400,
+     "y": 830,
+     "size": 140
+    }
+   ],
+   "steps": [
+    {
+     "say": "Then, quack, quack! A sad little duck waddled in."
+    },
+    {
+     "enter": "duck",
+     "x": 1000,
+     "side": "right",
+     "speed": 520
+    },
+    {
+     "arrive": "duck"
+    },
+    {
+     "line": "duck",
+     "text": "Quack. Today is my Mama's birthday too.",
+     "bubble": "Mama's birthday",
+     "act": "shake"
+    },
+    {
+     "line": "duck",
+     "text": "But I have no gift. I am so sad.",
+     "bubble": "No gift...",
+     "act": "shake"
+    },
+    {
+     "line": "pig",
+     "text": "Oh no! I have three flowers. Let us share!",
+     "bubble": "Let's share!",
+     "act": "wave"
+    },
+    {
+     "say": "Pig gave one flower to Duck. Now Pig had two, and Duck had one."
+    },
+    {
+     "prop_move": "f3",
+     "x": 1100,
+     "y": 830,
+     "dur": 1.0
+    },
+    {
+     "sfx": "pop"
+    },
+    {
+     "line": "duck",
+     "text": "Thank you, Pig! You are so kind.",
+     "bubble": "Thank you!",
+     "act": "spin"
+    },
+    {
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "bg": "beach",
+   "actors": [
+    {
+     "name": "pig",
+     "x": 600
+    },
+    {
+     "name": "duck",
+     "x": 1000
+    }
+   ],
+   "props": [],
+   "steps": [
+    {
+     "say": "The two friends wanted more gifts. So off they went to the beach!"
+    },
+    {
+     "line": "duck",
+     "text": "Look! Shells on the sand. Let us count them.",
+     "bubble": "Count shells!",
+     "act": "jump"
+    },
+    {
+     "prop": "s1",
+     "icon": "star",
+     "color": "#FF8A1F",
+     "x": 1300,
+     "y": 830,
+     "size": 120
+    },
+    {
+     "sfx": "pop"
+    },
+    {
+     "prop": "s2",
+     "icon": "star",
+     "color": "#FF6FB5",
+     "x": 1450,
+     "y": 830,
+     "size": 120
+    },
+    {
+     "sfx": "pop"
+    },
+    {
+     "say": "One orange shell. Two pink shells. Can you count along?"
+    },
+    {
+     "line": "pig",
+     "text": "One, two! Two shells for us!",
+     "bubble": "One, two!",
+     "act": "wave"
+    },
+    {
+     "say": "Splash! A big wave came and took the shells away."
+    },
+    {
+     "sfx": "splash"
+    },
+    {
+     "hide": "s1"
+    },
+    {
+     "hide": "s2"
+    },
+    {
+     "line": "pig",
+     "text": "Oh dear. The sea took our shells.",
+     "bubble": "Shells gone!",
+     "act": "shake"
+    },
+    {
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "bg": "beach",
+   "actors": [
+    {
+     "name": "pig",
+     "x": 600
+    },
+    {
+     "name": "duck",
+     "x": 1000
+    }
+   ],
+   "props": [],
+   "steps": [
+    {
+     "line": "duck",
+     "text": "Do not be sad, Pig. Let us try again.",
+     "bubble": "Try again",
+     "act": "wave"
+    },
+    {
+     "say": "They looked and looked, and found a smooth round stone."
+    },
+    {
+     "prop": "st",
+     "icon": "ball",
+     "color": "#9B5CFF",
+     "x": 1400,
+     "y": 830,
+     "size": 120
+    },
+    {
+     "sfx": "pop"
+    },
+    {
+     "line": "pig",
+     "text": "A round stone! Round like a ball.",
+     "bubble": "Round stone!",
+     "act": "jump"
+    },
+    {
+     "say": "Then a cat came by with a bucket. Meow, meow!"
+    },
+    {
+     "enter": "cat",
+     "x": 1500,
+     "side": "right",
+     "speed": 600
+    },
+    {
+     "arrive": "cat"
+    },
+    {
+     "line": "cat",
+     "text": "Meow. Why do you look so sad?",
+     "bubble": "Why sad?",
+     "act": "wave"
+    },
+    {
+     "line": "pig",
+     "text": "We want gifts for our Mamas.",
+     "bubble": "Gifts for Mama",
+     "act": "wave"
+    },
+    {
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "bg": "beach",
+   "actors": [
+    {
+     "name": "pig",
+     "x": 500
+    },
+    {
+     "name": "duck",
+     "x": 900
+    },
+    {
+     "name": "cat",
+     "x": 1400
+    }
+   ],
+   "props": [],
+   "steps": [
+    {
+     "line": "cat",
+     "text": "I have an idea. Gifts can be made with love!",
+     "bubble": "Make a gift!",
+     "act": "jump"
+    },
+    {
+     "say": "Cat showed them how to paint the stone with bright colors."
+    },
+    {
+     "line": "cat",
+     "text": "Red, yellow and blue. Can you say the colors?",
+     "bubble": "Name colors!",
+     "act": "wave"
+    },
+    {
+     "prop": "c1",
+     "icon": "heart",
+     "color": "#FF3B3B",
+     "x": 1000,
+     "y": 300,
+     "size": 120
+    },
+    {
+     "sfx": "pop"
+    },
+    {
+     "prop": "c2",
+     "icon": "sun",
+     "color": "#FFC92E",
+     "x": 1165,
+     "y": 300,
+     "size": 120
+    },
+    {
+     "sfx": "pop"
+    },
+    {
+     "prop": "c3",
+     "icon": "drop",
+     "color": "#2F8CFF",
+     "x": 1330,
+     "y": 300,
+     "size": 120
+    },
+    {
+     "sfx": "pop"
+    },
+    {
+     "line": "duck",
+     "text": "Red, yellow, blue! Three pretty colors!",
+     "bubble": "Red, yellow, blue",
+     "act": "spin"
+    },
+    {
+     "line": "pig",
+     "text": "Now the stone looks like a rainbow!",
+     "bubble": "Rainbow stone!",
+     "act": "jump"
+    },
+    {
+     "say": "Cat dipped a brush in red paint. Swish, swish, swish!"
+    },
+    {
+     "line": "cat",
+     "text": "Red like a heart. Red is for love.",
+     "bubble": "Red is love",
+     "act": "wave"
+    },
+    {
+     "say": "Then yellow like the sun. Swish, swish, swish!"
+    },
+    {
+     "line": "duck",
+     "text": "Yellow is warm and bright. I like yellow!",
+     "bubble": "Yellow!",
+     "act": "jump"
+    },
+    {
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "bg": "pond",
+   "actors": [
+    {
+     "name": "duck",
+     "x": 500
+    },
+    {
+     "name": "cat",
+     "x": 850
+    }
+   ],
+   "props": [],
+   "steps": [
+    {
+     "say": "Next, they went to the pond to look for more things."
+    },
+    {
+     "enter": "pig",
+     "x": 200,
+     "side": "left",
+     "speed": 500
+    },
+    {
+     "arrive": "pig"
+    },
+    {
+     "line": "duck",
+     "text": "Quack! Tall green reeds by the water.",
+     "bubble": "Tall reeds!",
+     "act": "wave"
+    },
+    {
+     "line": "cat",
+     "text": "Tall and short. Which one is tall?",
+     "bubble": "Tall or short?",
+     "act": "wave"
+    },
+    {
+     "prop": "r1",
+     "icon": "leaf",
+     "color": "#3CC75A",
+     "x": 1200,
+     "y": 600,
+     "size": 260
+    },
+    {
+     "sfx": "pop"
+    },
+    {
+     "prop": "r2",
+     "icon": "leaf",
+     "color": "#3CC75A",
+     "x": 1450,
+     "y": 720,
+     "size": 140
+    },
+    {
+     "sfx": "pop"
+    },
+    {
+     "line": "pig",
+     "text": "The big one is tall. The little one is short!",
+     "bubble": "Tall and short",
+     "act": "jump"
+    },
+    {
+     "line": "duck",
+     "text": "I will pick one tall reed to help us.",
+     "bubble": "Tall reed",
+     "act": "wave"
+    },
+    {
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "bg": "pond",
+   "actors": [
+    {
+     "name": "pig",
+     "x": 300
+    },
+    {
+     "name": "duck",
+     "x": 650
+    },
+    {
+     "name": "cat",
+     "x": 1000
+    }
+   ],
+   "props": [],
+   "steps": [
+    {
+     "say": "Oh no! A little frog was stuck on a lily pad. Ribbit, ribbit!"
+    },
+    {
+     "enter": "frog",
+     "x": 1400,
+     "side": "right",
+     "speed": 520
+    },
+    {
+     "arrive": "frog"
+    },
+    {
+     "line": "frog",
+     "text": "Ribbit. My lily pad drifted away. Help me!",
+     "bubble": "Help me!",
+     "act": "shake"
+    },
+    {
+     "line": "pig",
+     "text": "We can help! Everyone pull the reed!",
+     "bubble": "Pull, pull!",
+     "act": "jump"
+    },
+    {
+     "say": "One, two, three, pull! They pulled the lily pad back to the bank."
+    },
+    {
+     "sfx": "whoosh"
+    },
+    {
+     "act": "all",
+     "kind": "jump"
+    },
+    {
+     "line": "frog",
+     "text": "Thank you, kind friends! Here is a gift!",
+     "bubble": "A gift!",
+     "act": "spin"
+    },
+    {
+     "prop": "fl",
+     "icon": "flower",
+     "color": "#FF3B3B",
+     "x": 1250,
+     "y": 830,
+     "size": 150
+    },
+    {
+     "sfx": "pop"
+    },
+    {
+     "sfx": "sparkle"
+    },
+    {
+     "line": "pig",
+     "text": "A red flower! Now I have three flowers!",
+     "bubble": "Three!",
+     "act": "jump"
+    },
+    {
+     "say": "They all tugged together. Pulling is easier with friends."
+    },
+    {
+     "line": "cat",
+     "text": "Many hands make work light. Pull, pull, pull!",
+     "bubble": "Pull together",
+     "act": "jump"
+    },
+    {
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "bg": "playground",
+   "actors": [
+    {
+     "name": "pig",
+     "x": 700
+    },
+    {
+     "name": "duck",
+     "x": 1000
+    },
+    {
+     "name": "cat",
+     "x": 1300
+    }
+   ],
+   "props": [],
+   "steps": [
+    {
+     "say": "The friends walked to the playground. They sat down to rest."
+    },
+    {
+     "line": "duck",
+     "text": "Pig, you helped me. Now I want to help you.",
+     "bubble": "Let me help",
+     "act": "wave"
+    },
+    {
+     "line": "duck",
+     "text": "Let us find two more flowers!",
+     "bubble": "Two more!",
+     "act": "jump"
+    },
+    {
+     "say": "Under the slide, they spotted a bright yellow flower and a blue one."
+    },
+    {
+     "prop": "y1",
+     "icon": "flower",
+     "color": "#FFC92E",
+     "x": 300,
+     "y": 830,
+     "size": 130
+    },
+    {
+     "sfx": "pop"
+    },
+    {
+     "prop": "y2",
+     "icon": "flower",
+     "color": "#2F8CFF",
+     "x": 420,
+     "y": 830,
+     "size": 130
+    },
+    {
+     "sfx": "pop"
+    },
+    {
+     "line": "pig",
+     "text": "Four flowers, five flowers! Count with me!",
+     "bubble": "Count to five",
+     "act": "spin"
+    },
+    {
+     "say": "One, two, three, four, five. Five pretty flowers for Mama!"
+    },
+    {
+     "sfx": "ding"
+    },
+    {
+     "say": "The sun began to go down. The sky turned pink and gold."
+    },
+    {
+     "line": "cat",
+     "text": "Soon it will be time to go home.",
+     "bubble": "Time to go",
+     "act": "wave"
+    },
+    {
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "bg": "day",
+   "actors": [
+    {
+     "name": "pig",
+     "x": 600
+    },
+    {
+     "name": "duck",
+     "x": 1000
+    }
+   ],
+   "props": [],
+   "steps": [
+    {
+     "say": "Pig's heart was full. But Duck still had only one flower."
+    },
+    {
+     "line": "pig",
+     "text": "Duck, I have five flowers. You take two.",
+     "bubble": "Take two!",
+     "act": "wave"
+    },
+    {
+     "line": "duck",
+     "text": "But they are your gift for Mama.",
+     "bubble": "Your gift...",
+     "act": "shake"
+    },
+    {
+     "line": "pig",
+     "text": "Sharing makes the gift bigger. Three for me, three for you!",
+     "bubble": "Share!",
+     "act": "jump"
+    },
+    {
+     "say": "Pig gave away two flowers. Now Pig had three, and Duck had three too."
+    },
+    {
+     "sfx": "sparkle"
+    },
+    {
+     "line": "duck",
+     "text": "Oh Pig! Thank you, thank you!",
+     "bubble": "Thank you!",
+     "act": "spin"
+    },
+    {
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "bg": "garden",
+   "actors": [
+    {
+     "name": "pig",
+     "x": 600
+    },
+    {
+     "name": "duck",
+     "x": 1000
+    },
+    {
+     "name": "cat",
+     "x": 1400
+    }
+   ],
+   "props": [],
+   "steps": [
+    {
+     "say": "On the way home, they passed the garden once more."
+    },
+    {
+     "line": "cat",
+     "text": "Look! A big heart of flowers.",
+     "bubble": "Big heart!",
+     "act": "jump"
+    },
+    {
+     "say": "They counted the petals on the flowers, one by one, all together."
+    },
+    {
+     "line": "pig",
+     "text": "One, two, three, four, five petals!",
+     "bubble": "Five petals",
+     "act": "spin"
+    },
+    {
+     "line": "duck",
+     "text": "Every flower has five. Just like Pig's gift!",
+     "bubble": "Five again!",
+     "act": "jump"
+    },
+    {
+     "say": "The friends laughed. Then they hurried home, hand in hand."
+    },
+    {
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "bg": "bedroom",
+   "actors": [
+    {
+     "name": "pig",
+     "x": 500
+    }
+   ],
+   "props": [
+    {
+     "id": "g1",
+     "icon": "flower",
+     "color": "#FF6FB5",
+     "x": 900,
+     "y": 420,
+     "size": 170
+    }
+   ],
+   "steps": [
+    {
+     "say": "Back at home, Pig gave Mama a big hug and a pretty gift."
+    },
+    {
+     "enter": "cow",
+     "x": 1000,
+     "side": "right",
+     "speed": 520
+    },
+    {
+     "arrive": "cow"
+    },
+    {
+     "line": "cow",
+     "text": "Moo! How lovely. Thank you, my dear.",
+     "bubble": "Moo! Lovely!",
+     "act": "spin"
+    },
+    {
+     "line": "pig",
+     "text": "Happy birthday, Mama! I love you!",
+     "bubble": "Happy birthday!",
+     "act": "jump"
+    },
+    {
+     "sfx": "ding"
+    },
+    {
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "bg": "pond",
+   "actors": [
+    {
+     "name": "duck",
+     "x": 500
+    },
+    {
+     "name": "pig",
+     "x": 900
+    }
+   ],
+   "props": [],
+   "steps": [
+    {
+     "say": "By the pond, Duck gave Mama Duck her flowers too."
+    },
+    {
+     "line": "duck",
+     "text": "Quack! Happy birthday, Mama!",
+     "bubble": "Happy birthday!",
+     "act": "spin"
+    },
+    {
+     "line": "pig",
+     "text": "Kind friends make gifts big.",
+     "bubble": "Be kind",
+     "act": "wave"
+    },
+    {
+     "say": "Pig and Duck smiled. Sharing and helping are the best gifts of all."
+    },
+    {
+     "act": "all",
+     "kind": "jump"
+    },
+    {
+     "sfx": "sparkle"
+    },
+    {
+     "say": "The end!"
+    },
+    {
+     "pause": 0.8
+    }
+   ]
+  }
+ ]
+}
