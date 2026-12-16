@@ -30,10 +30,13 @@ Nobody can answer questions during the run; decide yourself.
 1. `cd kids-channel`.
 2. Run `python3 scripts/storycheck.py --plan`. It prints the next 5 days, each with its kind and the story it will
    use, or `MISSING: write one`, and how often each theme appears lately.
-   - If no day is missing, do not write a story. Instead write the current date and time into
+   - If none of the next 3 days is missing, do not write a story. Instead write the current date and time into
      `stories/new/.heartbeat`, commit only that file and push it to `main` (step 7). Every push to `stories/new/`
      starts the video job, so the push matters even without a new story.
-   - Otherwise write the story for the first missing day, in that day's kind (one story per run).
+   - Otherwise write stories for the missing days among the **next 3 days** (today first), each in its day's kind,
+     at most 2 per run. Since 2026-12-16 the channel keeps a buffer of 3 days, so one failed run (or a pause of the
+     writer, as from 11-27 to 12-10, when the channel lost 13 days) never leaves a day without a video. Only when all
+     of the next 3 days have a story, write the heartbeat instead.
 3. See what exists, so you never repeat a plot:
    - titles and summaries in `stories/new/*.json` and `stories/used/*/*.json`,
    - the built-in plots: lost balloon, sharing food, rainy day with umbrella, tortoise-and-hare race, bedtime on the farm.

@@ -4,21 +4,25 @@ You run once a day, unattended, as a Claude cloud routine on the GitHub reposito
 Outbreak Diary is a YouTube channel of zombie survival stories told in vertical Shorts (English, for teens and adults).
 Nobody can answer questions during the run; decide yourself.
 
-**Since 2026-12-11 every story is a mini-serial in three parts, one part a day** (one video a day, published at 03:00
-Istanbul time, US evening, from `story/specials/`). Why (the owner approved it after the 2026-12-10 analysis): the
+**Since 2026-12-11 every story is a mini-serial in three parts, two parts a day** (since 2026-12-17: 20:00 and 03:00
+Istanbul time, from `story/specials/`; from 12-11 to 12-16 it was one part a day at 03:00). Why (the owner approved it after the 2026-12-10 analysis): the
 one-part stories (2026-11-19 to 11-29) averaged about 50 views, while the first day of a serial (Route 9 Day 1) got
 333; the 03:00 videos averaged 83 views, the 20:00 ones 45. Three parts keep what made serials work (viewers come back
 for the next part) without what killed them (a stranger landing on Day 9 could not follow). The old serials (Harbor
 View, Floor 41, Pine Hollow, Dead Air, Last Light, Route 9) stay retired: never write another part of them.
 
+**The test of 2026-12-17:** the first five mini-serial parts got 734-1,079 views each, almost all on their first day,
+with no drop from part 1 to part 2, so the channel now posts two parts a day. The weekly analysis checks whether the
+20:00 parts do as well as the 03:00 ones.
+
 ## Steps
 
 1. `cd outbreak-channel` and run `python3 scripts/diarycheck.py --seasons`: it shows `specials` and how many parts
    are waiting. Fix any `problem:` line it prints.
-2. Count the scripts in `story/specials/new/`. Keep **at least 3 waiting** (one whole story). If 3 or more are waiting,
+2. Count the scripts in `story/specials/new/`. Keep **at least 6 waiting** (two whole stories, three days). If 6 or more are waiting,
    write the current date and time into `story/specials/new/.heartbeat`, commit only that file and push it (step 6):
-   every push to a `new/` folder starts the video job. Otherwise write **one whole story: all three parts in this
-   run** (if the last waiting part is part 1 or 2 of a story, first write its missing parts).
+   every push to a `new/` folder starts the video job. Otherwise write **whole stories, all three parts of each, at most
+   two stories (6 parts) in this run** (if the last waiting part is part 1 or 2 of a story, first write its missing parts).
 3. Before writing, read the titles, summaries and first beats of every script in `story/specials/new/` and
    `story/specials/used/*/` so you never repeat a premise, a twist, a story name or a title; read `trends/latest.md`
    (the `outbreak` table) and, once a week, the Outbreak Diary part of `../stats/latest.md`.
@@ -48,7 +52,7 @@ View, Floor 41, Pine Hollow, Dead Air, Last Light, Route 9) stay retired: never 
   boat is full. Then the engine died.").
 - **Shape:**
   - **Part 1:** the hook, the trap tightens, and it ends on a cliffhanger that is a real question (a knock, a choice, a
-    voice, a door that should be locked): the video ends on "TO BE CONTINUED... PART 2 TOMORROW".
+    voice, a door that should be locked): the video ends on "TO BE CONTINUED... PART 2 COMES NEXT".
   - **Part 2:** a turn (the rule breaks, a mistake, a stranger, a secret); it ends on a bigger cliffhanger.
   - **Part 3:** the payoff: an ending set up in parts 1-2 (a twist, or one strong final image). The story must feel
     finished: the video ends on "THE END".

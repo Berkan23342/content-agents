@@ -181,11 +181,11 @@
     "name": "Outbreak Stories",
     "slot": "e1",
     "publish": [
-      1,
-      "03:00"
+      0,
+      "20:00"
     ],
     "label": "SPECIAL",
-    "about": "Zombie survival stories in three parts, one part a day.",
+    "about": "Zombie survival stories in three parts, two parts a day.",
     "narrator": "heart",
     "cast": [
       "man",
@@ -195,6 +195,12 @@
       "announcer"
     ],
     "grade": "#b3201d",
-    "frame": "diary"
+    "frame": "diary",
+    "extra_slots": {
+      "e2": [
+        1,
+        "03:00"
+      ]
+    }
   }
 ]

@@ -30,6 +30,9 @@ teaser 309, an origin 269), trivia quizzes about 58, and the true/false packs 1-
 
 - **Brain Snack days:** the formats keep their own turn over Brain Snack days only (`ROTATION2`), and the strongest
   come twice as often: mystery, myth, teaser, origin, why, mystery, myth, teaser, origin, real, how, whatif.
+  **From 2026-12-23 (`ROTATION3`) 6 of every 10 are a mystery or a myth** (the 12-16 analysis: mysteries and myths
+  got 739-1,079 views, an origin 122, a teaser 96): mystery, myth, teaser, mystery, myth, origin, mystery, myth, why,
+  real.
   `--plan` shows the format of each day. Mysteries and teasers must be fair and solvable with exactly one answer;
   myths must be real, widely believed claims with a clear, well-documented truth; the first line is the hook.
 - **trivia days:** a five-question quiz from a question pack you write (see Trivia packs). Two a week: keep at least

@@ -34,6 +34,10 @@ ROTATION_BEFORE_PLAN = 11  # Brain Snack days from FIRST_DAY up to PLAN_START (t
 PLAN2_START = dt.date(2026, 12, 11)
 DAY_PLAN2 = ["snack", "snack", "trivia", "snack", "snack", "trivia", "snack"]
 ROTATION2 = ["mystery", "myth", "teaser", "origin", "why", "mystery", "myth", "teaser", "origin", "real", "how", "whatif"]
+# 2026-12-16 weekly analysis: mysteries and myths got 739-1,079 views, origin 122, teaser 96, trivia 150. From
+# 2026-12-23 (the days before it were already written) 6 of every 10 Brain Snacks are a mystery or a myth.
+ROT3_START = dt.date(2026, 12, 23)
+ROTATION3 = ["mystery", "myth", "teaser", "mystery", "myth", "origin", "mystery", "myth", "why", "real"]
 
 
 def kind_of_day(date):
@@ -42,7 +46,7 @@ def kind_of_day(date):
     if d >= PLAN2_START:
         return DAY_PLAN2[(d - PLAN2_START).days % len(DAY_PLAN2)]
     return "snack" if d < PLAN_START else DAY_PLAN[(d - PLAN_START).days % len(DAY_PLAN)]
-FORMATS = set(ROTATION) | set(ROTATION2)
+FORMATS = set(ROTATION) | set(ROTATION2) | set(ROTATION3)
 # what a snack is about; the same topic at most twice among the waiting scripts and the last few used ones
 TOPICS = {
     "body", "mind", "health", "space", "earth", "weather", "ocean", "nature", "animals", "food", "technology",
@@ -245,6 +249,10 @@ def format_for(date):
     d = dt.date.fromisoformat(date)
     if d < PLAN_START:
         return ROTATION[(d - FIRST_DAY).days % len(ROTATION)]
+    if d >= ROT3_START:
+        snack_days = sum(1 for k in range((d - ROT3_START).days)
+                         if kind_of_day((ROT3_START + dt.timedelta(days=k)).isoformat()) == "snack")
+        return ROTATION3[snack_days % len(ROTATION3)]
     if d >= PLAN2_START:
         snack_days = sum(1 for k in range((d - PLAN2_START).days) if DAY_PLAN2[k % len(DAY_PLAN2)] == "snack")
         return ROTATION2[snack_days % len(ROTATION2)]
