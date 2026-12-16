@@ -284,7 +284,7 @@ HOOKS = {
     "math": (["QUICK", "MATH!"], "Quick math! Can you solve all five?"),
 }
 TITLES = {
-    "flags": ["Guess the Flag! 🌍 Can You Get 5/5?", "Flag Quiz 🌍 How Many Can You Name?", "Can You Guess These Flags? 🌍 Easy to Hard"],
+    "flags": ["Guess the Flag! 🌍 Can You Get 5/5?", "Flag Quiz 🌍 How Many Can You Name?"],  # "Can You Guess These Flags? 🌍 Easy to Hard" got 1 and 0 views (11-22, 12-10)
     "math": ["Quick Math Quiz 🧮 Can You Solve All 5?", "Math Challenge 🧮 Easy to Hard", "Can You Solve These in 3 Seconds? 🧮"],
     "trivia": ["{t} 🧠 Can You Get 5/5?", "{t} 🧠 How Many Can You Get?", "{t} 🧠 Test Your Brain!"],
     "truefalse": ["True or False? {t} ✅❌", "True or False: {t} 🧠", "{t}: True or False? ✅❌"],

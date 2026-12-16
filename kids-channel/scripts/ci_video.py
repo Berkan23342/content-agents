@@ -10,6 +10,7 @@ also go out together in one long video at 10:00 (--weekly), for watch time. YouT
 (learn, fun, short1, short2) can still be made by hand.
 """
 import argparse
+import glob
 import datetime as dt
 import os
 import subprocess
@@ -36,6 +37,11 @@ def video_id(kind, date):
 def due(date):
     """The day's story and its Short; on Sundays also the week's stories in one video (last, so the daily ones go first)."""
     todo = [k for k in DAILY if not uploaded(video_id(k, date))]
+    # GitHub sometimes starts the afternoon runs 8-10 hours late, after midnight in Istanbul: the day's story is
+    # written at 08:00, so before 10:00 a missing story is not an error yet (it was, 2 failures a night, 12-10..12-15)
+    early = date == dt.datetime.now(TZ).date().isoformat() and dt.datetime.now(TZ).hour < 10
+    if early and not glob.glob(os.path.join(ROOT, "stories", "new", "*.json")):
+        todo = [k for k in todo if k != "story"]
     if dt.date.fromisoformat(date).weekday() == 6 and not uploaded(video_id("weekly", date)):
         todo.append("weekly")
     return todo
