@@ -1,0 +1,116 @@
+{
+  "episode": 33,
+  "mini": {
+    "name": "Last Bus Home",
+    "part": 2
+  },
+  "title": "Twelve Under the Seats",
+  "kind": "found",
+  "narrator": "ruth",
+  "summary": "A hidden passenger, a fever and the one rule the driver breaks. Then someone blocks the road.",
+  "ambience": "rain",
+  "event": "sickness",
+  "beats": [
+    {
+      "scene": "subway",
+      "text": "I drive the last bus, eleven kids aboard. The twelfth is under the seats.",
+      "hl": [
+        "twelfth"
+      ],
+      "zombies": 0,
+      "light": "flicker"
+    },
+    {
+      "scene": "subway",
+      "text": "Her name is Wren. Tomas, her brother, hid her. Her skin is hot as a stove.",
+      "hl": [
+        "hot as a stove"
+      ],
+      "light": "off",
+      "speaker": "boy"
+    },
+    {
+      "scene": "phone",
+      "text": "Tomas whispers: She isn't bitten. She is sick. Nobody takes sick kids on the ferry.",
+      "hl": [
+        "isn't bitten"
+      ],
+      "screen": "message",
+      "lines": [
+        "TOMAS",
+        "She isn't bitten. Please."
+      ],
+      "battery": 7
+    },
+    {
+      "scene": "street",
+      "text": "My rule says never stop. Wren's breath says otherwise. I turn toward the hospital.",
+      "hl": [
+        "turn"
+      ],
+      "zombies": 7,
+      "fog": true,
+      "sfx": [
+        "whoosh@0.5"
+      ]
+    },
+    {
+      "scene": "hospital",
+      "text": "The corridor is dark. Dead ones sway by the gurneys. I tiptoe in, past them.",
+      "hl": [
+        "tiptoe"
+      ],
+      "zombies": 4,
+      "light": "flicker"
+    },
+    {
+      "scene": "supplies",
+      "text": "One shelf, one bottle: fever medicine. I take it and run.",
+      "hl": [
+        "fever medicine"
+      ],
+      "items": [
+        "medkit",
+        "water",
+        "flashlight"
+      ],
+      "sfx": [
+        "glass@0.8"
+      ]
+    },
+    {
+      "scene": "subway",
+      "text": "Wren drinks. Her cheeks cool. She whispers: Is this the way to Dad?",
+      "hl": [
+        "Dad"
+      ],
+      "light": "off",
+      "speaker": "girl"
+    },
+    {
+      "scene": "gas_station",
+      "text": "Ahead, a red flare burns across the road. A man stands in its light.",
+      "hl": [
+        "red flare"
+      ],
+      "zombies": 1,
+      "light": "off",
+      "car": true,
+      "alarm": true,
+      "sfx": [
+        "siren@0.5"
+      ]
+    },
+    {
+      "scene": "gas_station",
+      "text": "He raises one hand. Bus stops here. Orders. Who is he? TO BE CONTINUED...",
+      "hl": [
+        "Orders"
+      ],
+      "light": "off",
+      "alarm": true,
+      "hold": 1.2,
+      "speaker": "man"
+    }
+  ]
+}

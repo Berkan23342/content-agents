@@ -1,0 +1,118 @@
+{
+  "episode": 32,
+  "mini": {
+    "name": "Last Bus Home",
+    "part": 1
+  },
+  "title": "Count the Heads",
+  "kind": "found",
+  "narrator": "ruth",
+  "summary": "A night bus driver, eleven kids and a rule that cannot bend: never stop between stops. Then the count comes out wrong.",
+  "ambience": "rain",
+  "event": "journey",
+  "beats": [
+    {
+      "scene": "subway",
+      "text": "Recording. I drive the last bus out of Port Ellis. My rule: never stop between stops.",
+      "hl": [
+        "never stop"
+      ],
+      "zombies": 2,
+      "light": "flicker"
+    },
+    {
+      "scene": "school",
+      "text": "Eleven kids from the school are aboard. The dead step into the road in front of a stopped bus.",
+      "hl": [
+        "Eleven kids"
+      ],
+      "zombies": 3,
+      "light": "flicker"
+    },
+    {
+      "scene": "street",
+      "text": "I roll through them slowly. The mirrors shake. Nobody screams. They are good kids.",
+      "hl": [
+        "good kids"
+      ],
+      "zombies": 8,
+      "fog": true,
+      "sfx": [
+        "thud@1.0"
+      ]
+    },
+    {
+      "scene": "gas_station",
+      "text": "Stop one. Doors open, doors shut. I count heads, like always. Eleven.",
+      "hl": [
+        "Eleven"
+      ],
+      "zombies": 2,
+      "light": "flicker",
+      "sfx": [
+        "click@1.5"
+      ]
+    },
+    {
+      "scene": "supermarket",
+      "text": "Stop two. The kids want snacks. I say no. The shelves are bare anyway.",
+      "hl": [
+        "bare"
+      ],
+      "empty": true,
+      "zombies": 1,
+      "light": "flicker"
+    },
+    {
+      "scene": "street",
+      "text": "The pier is nine miles away. The last ferry leaves at midnight.",
+      "hl": [
+        "midnight"
+      ],
+      "zombies": 5,
+      "rain": true,
+      "hold": 0.8
+    },
+    {
+      "scene": "subway",
+      "text": "Back on the road, I count again, because I always count. Twelve.",
+      "hl": [
+        "Twelve"
+      ],
+      "zombies": 0,
+      "light": "off",
+      "hold": 1.0,
+      "sfx": [
+        "heartbeat"
+      ]
+    },
+    {
+      "scene": "phone",
+      "text": "I check the camera above my mirror. Eleven kids. And one small shape on the back seat floor.",
+      "hl": [
+        "small shape"
+      ],
+      "screen": "message",
+      "lines": [
+        "BUS CAM",
+        "Back row, floor.",
+        "Something is breathing."
+      ],
+      "battery": 9,
+      "sfx": [
+        "static"
+      ]
+    },
+    {
+      "scene": "subway",
+      "text": "Who is hiding under my seats? TO BE CONTINUED...",
+      "hl": [
+        "hiding"
+      ],
+      "zombies": 0,
+      "light": "off",
+      "cam": "push",
+      "hold": 1.2
+    }
+  ]
+}

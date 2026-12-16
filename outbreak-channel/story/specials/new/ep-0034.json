@@ -1,0 +1,115 @@
+{
+  "episode": 34,
+  "mini": {
+    "name": "Last Bus Home",
+    "part": 3
+  },
+  "title": "The Last Ferry",
+  "kind": "found",
+  "narrator": "ruth",
+  "summary": "The last bus reaches the water with every child counted, and the rule that held the night together is finally broken.",
+  "ambience": "rain",
+  "event": "reunion",
+  "beats": [
+    {
+      "scene": "gas_station",
+      "text": "I drive the last bus, twelve kids aboard, and a man in the road says stop.",
+      "hl": [
+        "stop"
+      ],
+      "zombies": 1,
+      "light": "flicker",
+      "alarm": true
+    },
+    {
+      "scene": "subway",
+      "text": "I break my only other rule. I open the doors for him.",
+      "hl": [
+        "open the doors"
+      ],
+      "light": "off",
+      "sfx": [
+        "click@0.5"
+      ]
+    },
+    {
+      "scene": "subway",
+      "text": "He sees Wren. Dad, she says. He has been holding the last ferry for her.",
+      "hl": [
+        "holding the last ferry"
+      ],
+      "light": "flicker",
+      "speaker": "girl"
+    },
+    {
+      "scene": "street",
+      "text": "The dead come up the road behind us. Dad says: Six minutes.",
+      "hl": [
+        "six minutes"
+      ],
+      "zombies": 12,
+      "fog": true,
+      "speaker": "man"
+    },
+    {
+      "scene": "street",
+      "text": "He takes the wheel beside me. We drive, nine miles, never stopping once.",
+      "hl": [
+        "never stopping"
+      ],
+      "zombies": 10,
+      "rain": true,
+      "sfx": [
+        "whoosh@0.8"
+      ]
+    },
+    {
+      "scene": "lobby",
+      "text": "The pier gates are chained. The horn sounds. Tomas pushes them open.",
+      "hl": [
+        "horn"
+      ],
+      "zombies": 3,
+      "broken": true,
+      "light": "flicker",
+      "sfx": [
+        "glass@0.8"
+      ]
+    },
+    {
+      "scene": "lake",
+      "text": "The ferry waits, its lights on the black water. Twelve kids walk up the ramp.",
+      "hl": [
+        "Twelve kids"
+      ],
+      "zombies": 2,
+      "canoe": false,
+      "sfx": [
+        "steps@0.5"
+      ]
+    },
+    {
+      "scene": "supplies",
+      "text": "I count them one last time. Twelve, plus a father. And me. Thirteen.",
+      "hl": [
+        "Thirteen"
+      ],
+      "items": [
+        "keys",
+        "flashlight",
+        "medkit"
+      ],
+      "hold": 0.8
+    },
+    {
+      "scene": "lake",
+      "text": "The ferry pulls away. The bus stays on the pier, its headlights still on. THE END.",
+      "hl": [
+        "THE END"
+      ],
+      "zombies": 6,
+      "cam": "pull",
+      "hold": 1.2
+    }
+  ]
+}
