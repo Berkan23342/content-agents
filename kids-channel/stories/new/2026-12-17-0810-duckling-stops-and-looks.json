@@ -1,0 +1,819 @@
+{
+ "title": "Duckling Stops and Looks",
+ "lesson": "Stop, look and listen before crossing the road",
+ "kind": "learning",
+ "theme": "safety",
+ "summary": "Duckling fetches three red apples from the market, learns Stop-Look-Listen from Dog, counts to three to cross, and teaches Cow too.",
+ "cast": [
+  "duck",
+  "dog",
+  "cow"
+ ],
+ "calm": false,
+ "idea": "kids-2026w51-3",
+ "shots": [
+  {
+   "bg": "farm",
+   "actors": [
+    {
+     "name": "duck",
+     "x": 800
+    }
+   ],
+   "props": [
+    {
+     "id": "b",
+     "icon": "gift",
+     "color": "#FF8A1F",
+     "x": 1300,
+     "y": 830,
+     "size": 150
+    }
+   ],
+   "steps": [
+    {
+     "say": "Once upon a time, a little duckling woke up early with a big job to do."
+    },
+    {
+     "line": "duck",
+     "text": "Quack! Mama needs three red apples from the market.",
+     "bubble": "Three apples!",
+     "act": "jump"
+    },
+    {
+     "say": "Mama gave Duckling a little basket. It was orange, like the sun."
+    },
+    {
+     "line": "duck",
+     "text": "I will walk fast. Quack, quack, quack!",
+     "bubble": "Quack, quack!",
+     "act": "spin"
+    },
+    {
+     "say": "Duckling waddled out of the farm and down the path. Waddle, waddle, waddle."
+    },
+    {
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "bg": "day",
+   "actors": [
+    {
+     "name": "duck",
+     "x": 600
+    }
+   ],
+   "props": [],
+   "steps": [
+    {
+     "say": "Soon Duckling came to a wide lane. It was grey, with a white line in the middle."
+    },
+    {
+     "line": "duck",
+     "text": "The market is on the other side! I will run!",
+     "bubble": "I will run!",
+     "act": "jump"
+    },
+    {
+     "enter": "dog",
+     "x": 1500,
+     "side": "right",
+     "speed": 620
+    },
+    {
+     "arrive": "dog"
+    },
+    {
+     "line": "dog",
+     "text": "Woof! Stop, little duckling. Stop right there!",
+     "bubble": "Stop! Woof!",
+     "act": "shake"
+    },
+    {
+     "say": "Whoosh! A big blue van zoomed along the lane."
+    },
+    {
+     "prop": "van",
+     "icon": "van",
+     "color": "#2F8CFF",
+     "x": 300,
+     "y": 830,
+     "size": 260
+    },
+    {
+     "prop_move": "van",
+     "x": 1700,
+     "y": 830,
+     "dur": 1.4
+    },
+    {
+     "sfx": "whoosh"
+    },
+    {
+     "pause": 0.8
+    },
+    {
+     "hide": "van"
+    },
+    {
+     "line": "duck",
+     "text": "Oh my! The van was so fast.",
+     "bubble": "So fast!",
+     "act": "shake"
+    },
+    {
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "bg": "day",
+   "actors": [
+    {
+     "name": "duck",
+     "x": 600
+    },
+    {
+     "name": "dog",
+     "x": 1100
+    }
+   ],
+   "props": [],
+   "steps": [
+    {
+     "line": "dog",
+     "text": "Quack-safe rule: Stop. Look. Listen. Then go.",
+     "bubble": "Stop. Look. Listen.",
+     "act": "wave"
+    },
+    {
+     "say": "Dog showed Duckling what to do. First, stop your feet. Stop!"
+    },
+    {
+     "act": "all",
+     "kind": "shake"
+    },
+    {
+     "line": "dog",
+     "text": "Now look left. Look right. What do you see?",
+     "bubble": "Look left, right",
+     "act": "wave"
+    },
+    {
+     "line": "duck",
+     "text": "I see the grey lane. I see a white line.",
+     "bubble": "Grey lane",
+     "act": "wave"
+    },
+    {
+     "line": "dog",
+     "text": "Now listen. Do you hear a van?",
+     "bubble": "Listen...",
+     "act": "wave"
+    },
+    {
+     "say": "Shhh. Duckling listened very, very hard."
+    },
+    {
+     "pause": 1.0
+    },
+    {
+     "line": "duck",
+     "text": "I hear a bird. I do not hear a van!",
+     "bubble": "No van!",
+     "act": "jump"
+    },
+    {
+     "line": "dog",
+     "text": "Good! Now count three, and walk.",
+     "bubble": "Count to three",
+     "act": "wave"
+    },
+    {
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "bg": "day",
+   "actors": [
+    {
+     "name": "duck",
+     "x": 600
+    },
+    {
+     "name": "dog",
+     "x": 1100
+    }
+   ],
+   "props": [
+    {
+     "id": "n1",
+     "icon": "star",
+     "color": "#FFC92E",
+     "x": 800,
+     "y": 300,
+     "size": 140
+    },
+    {
+     "id": "n2",
+     "icon": "star",
+     "color": "#FFC92E",
+     "x": 965,
+     "y": 300,
+     "size": 140
+    },
+    {
+     "id": "n3",
+     "icon": "star",
+     "color": "#FFC92E",
+     "x": 1130,
+     "y": 300,
+     "size": 140
+    }
+   ],
+   "steps": [
+    {
+     "say": "Can you count with Duckling? One, two, three."
+    },
+    {
+     "line": "duck",
+     "text": "One. Two. Three. Walk, walk, walk!",
+     "bubble": "One, two, three!",
+     "act": "spin"
+    },
+    {
+     "say": "Duckling and Dog crossed the lane. Safe and sound!"
+    },
+    {
+     "sfx": "ding"
+    },
+    {
+     "act": "all",
+     "kind": "jump"
+    },
+    {
+     "line": "dog",
+     "text": "Well done! You stopped, looked and listened.",
+     "bubble": "Well done!",
+     "act": "wave"
+    },
+    {
+     "line": "duck",
+     "text": "Thank you, Dog! Come to the market with me!",
+     "bubble": "Come with me!",
+     "act": "wave"
+    },
+    {
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "actors": [
+    {
+     "name": "duck",
+     "x": 500
+    },
+    {
+     "name": "dog",
+     "x": 900
+    }
+   ],
+   "props": [],
+   "steps": [
+    {
+     "say": "Next, the two friends walked through the big green park."
+    },
+    {
+     "say": "The trees were tall. The path was long. Waddle, waddle, woof!"
+    },
+    {
+     "line": "dog",
+     "text": "The market is just after the park gate.",
+     "bubble": "Market is near",
+     "act": "wave"
+    },
+    {
+     "enter": "cow",
+     "x": 1500,
+     "side": "right",
+     "speed": 460
+    },
+    {
+     "arrive": "cow"
+    },
+    {
+     "line": "cow",
+     "text": "Moo. Hello, friends. I am too scared to cross the path.",
+     "bubble": "Moo... scared",
+     "act": "shake"
+    },
+    {
+     "line": "duck",
+     "text": "Do not worry, Cow. I know a safe rule!",
+     "bubble": "Safe rule!",
+     "act": "jump"
+    },
+    {
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "actors": [
+    {
+     "name": "duck",
+     "x": 500
+    },
+    {
+     "name": "dog",
+     "x": 900
+    },
+    {
+     "name": "cow",
+     "x": 1400
+    }
+   ],
+   "props": [],
+   "steps": [
+    {
+     "line": "duck",
+     "text": "First, stop your feet, like this. Stop!",
+     "bubble": "Stop!",
+     "act": "shake"
+    },
+    {
+     "line": "cow",
+     "text": "Stop. Moo. My feet are stopped.",
+     "bubble": "Feet stopped",
+     "act": "shake"
+    },
+    {
+     "line": "duck",
+     "text": "Now look left, and look right.",
+     "bubble": "Look, look!",
+     "act": "wave"
+    },
+    {
+     "line": "cow",
+     "text": "I look left. I look right. I see a red ball.",
+     "bubble": "A red ball!",
+     "act": "wave"
+    },
+    {
+     "say": "A red ball rolled across the path. Bounce, bounce, bounce."
+    },
+    {
+     "prop": "ball",
+     "icon": "ball",
+     "color": "#FF3B3B",
+     "x": 1000,
+     "y": 830,
+     "size": 130
+    },
+    {
+     "prop_move": "ball",
+     "x": 300,
+     "y": 830,
+     "dur": 1.5
+    },
+    {
+     "sfx": "boing"
+    },
+    {
+     "line": "dog",
+     "text": "Wait! Do not run after the ball. Stop first.",
+     "bubble": "Ball can wait",
+     "act": "shake"
+    },
+    {
+     "line": "duck",
+     "text": "Right! A ball can wait. We cannot.",
+     "bubble": "Ball can wait",
+     "act": "wave"
+    },
+    {
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "actors": [
+    {
+     "name": "duck",
+     "x": 500
+    },
+    {
+     "name": "dog",
+     "x": 900
+    },
+    {
+     "name": "cow",
+     "x": 1400
+    }
+   ],
+   "props": [],
+   "steps": [
+    {
+     "line": "duck",
+     "text": "Now listen, Cow. Do you hear anything?",
+     "bubble": "Listen...",
+     "act": "wave"
+    },
+    {
+     "say": "Shhh. They all listened. Not a sound, except a tiny bee. Buzz!"
+    },
+    {
+     "pause": 1.0
+    },
+    {
+     "line": "cow",
+     "text": "Only a bee. Moo. All is quiet.",
+     "bubble": "All quiet",
+     "act": "wave"
+    },
+    {
+     "line": "duck",
+     "text": "Then count three, and walk. One, two, three!",
+     "bubble": "One, two, three!",
+     "act": "spin"
+    },
+    {
+     "act": "all",
+     "kind": "jump"
+    },
+    {
+     "sfx": "ding"
+    },
+    {
+     "say": "The three friends crossed the path. One duck, one dog, one cow. That makes three!"
+    },
+    {
+     "line": "cow",
+     "text": "Thank you, Duckling. You are so clever!",
+     "bubble": "Thank you!",
+     "act": "spin"
+    },
+    {
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "bg": "garden",
+   "actors": [
+    {
+     "name": "duck",
+     "x": 500
+    },
+    {
+     "name": "dog",
+     "x": 900
+    },
+    {
+     "name": "cow",
+     "x": 1350
+    }
+   ],
+   "props": [
+    {
+     "id": "a1",
+     "icon": "apple",
+     "color": "#FF3B3B",
+     "x": 1000,
+     "y": 830,
+     "size": 140
+    },
+    {
+     "id": "a2",
+     "icon": "apple",
+     "color": "#FF3B3B",
+     "x": 1165,
+     "y": 830,
+     "size": 140
+    },
+    {
+     "id": "a3",
+     "icon": "apple",
+     "color": "#FF3B3B",
+     "x": 1330,
+     "y": 830,
+     "size": 140
+    }
+   ],
+   "steps": [
+    {
+     "say": "At last they reached the market, with its fence and its bright vegetables."
+    },
+    {
+     "line": "duck",
+     "text": "Look! Red apples, all in a row. Let us count!",
+     "bubble": "Count apples!",
+     "act": "jump"
+    },
+    {
+     "line": "duck",
+     "text": "One red apple. Two red apples. Three red apples!",
+     "bubble": "One, two, three!",
+     "act": "spin"
+    },
+    {
+     "sfx": "sparkle"
+    },
+    {
+     "say": "The kind farmer gave Duckling three shiny red apples. Can you count them?"
+    },
+    {
+     "prop_move": "a1",
+     "x": 600,
+     "y": 420,
+     "dur": 1.0
+    },
+    {
+     "prop_move": "a2",
+     "x": 700,
+     "y": 420,
+     "dur": 1.0
+    },
+    {
+     "prop_move": "a3",
+     "x": 800,
+     "y": 420,
+     "dur": 1.0
+    },
+    {
+     "line": "duck",
+     "text": "Three red apples for Mama. Quack, quack!",
+     "bubble": "Three apples!",
+     "act": "jump"
+    },
+    {
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "bg": "garden",
+   "actors": [
+    {
+     "name": "duck",
+     "x": 500
+    },
+    {
+     "name": "dog",
+     "x": 900
+    },
+    {
+     "name": "cow",
+     "x": 1350
+    }
+   ],
+   "props": [
+    {
+     "id": "c1",
+     "icon": "carrot",
+     "color": "#FF8A1F",
+     "x": 1100,
+     "y": 830,
+     "size": 130
+    },
+    {
+     "id": "c2",
+     "icon": "carrot",
+     "color": "#FF8A1F",
+     "x": 1250,
+     "y": 830,
+     "size": 130
+    }
+   ],
+   "steps": [
+    {
+     "line": "dog",
+     "text": "Now we have apples. What colors do you see?",
+     "bubble": "What colors?",
+     "act": "wave"
+    },
+    {
+     "line": "cow",
+     "text": "Red apples. Orange carrots. Green leaves. Moo!",
+     "bubble": "Red, orange, green",
+     "act": "wave"
+    },
+    {
+     "line": "duck",
+     "text": "And my basket is orange too!",
+     "bubble": "Orange basket",
+     "act": "wave"
+    },
+    {
+     "say": "Cow bought two carrots, and Dog bought a big bone. Everyone was happy."
+    },
+    {
+     "pause": 0.6
+    },
+    {
+     "line": "dog",
+     "text": "The way home has a crossing too, you know.",
+     "bubble": "One more lane",
+     "act": "wave"
+    },
+    {
+     "line": "duck",
+     "text": "I know! Stop, look, listen, count three.",
+     "bubble": "I know the rule!",
+     "act": "jump"
+    },
+    {
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "bg": "day",
+   "actors": [
+    {
+     "name": "duck",
+     "x": 600
+    },
+    {
+     "name": "dog",
+     "x": 1000
+    },
+    {
+     "name": "cow",
+     "x": 1400
+    }
+   ],
+   "props": [
+    {
+     "id": "van",
+     "icon": "van",
+     "color": "#2F8CFF",
+     "x": 150,
+     "y": 830,
+     "size": 260
+    }
+   ],
+   "steps": [
+    {
+     "say": "They came back to the grey lane. And here came the blue van again!"
+    },
+    {
+     "prop_move": "van",
+     "x": 900,
+     "y": 830,
+     "dur": 1.2
+    },
+    {
+     "sfx": "whoosh"
+    },
+    {
+     "line": "duck",
+     "text": "Stop, everyone! Stop our feet!",
+     "bubble": "Stop!",
+     "act": "shake"
+    },
+    {
+     "prop_move": "van",
+     "x": 1900,
+     "y": 830,
+     "dur": 1.2
+    },
+    {
+     "sfx": "whoosh"
+    },
+    {
+     "hide": "van"
+    },
+    {
+     "line": "duck",
+     "text": "Look left. Look right. The van has gone.",
+     "bubble": "Van has gone",
+     "act": "wave"
+    },
+    {
+     "pause": 0.8
+    },
+    {
+     "line": "cow",
+     "text": "I do not hear anything. Moo.",
+     "bubble": "Nothing to hear",
+     "act": "wave"
+    },
+    {
+     "line": "duck",
+     "text": "Count with me! One, two, three, walk!",
+     "bubble": "One, two, three!",
+     "act": "spin"
+    },
+    {
+     "act": "all",
+     "kind": "jump"
+    },
+    {
+     "sfx": "ding"
+    },
+    {
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "bg": "farm",
+   "actors": [
+    {
+     "name": "duck",
+     "x": 800
+    },
+    {
+     "name": "dog",
+     "x": 1150
+    },
+    {
+     "name": "cow",
+     "x": 1500
+    }
+   ],
+   "props": [
+    {
+     "id": "a1",
+     "icon": "apple",
+     "color": "#FF3B3B",
+     "x": 1000,
+     "y": 300,
+     "size": 140
+    },
+    {
+     "id": "a2",
+     "icon": "apple",
+     "color": "#FF3B3B",
+     "x": 1100,
+     "y": 300,
+     "size": 140
+    },
+    {
+     "id": "a3",
+     "icon": "apple",
+     "color": "#FF3B3B",
+     "x": 1200,
+     "y": 300,
+     "size": 140
+    }
+   ],
+   "steps": [
+    {
+     "say": "Safe and sound, they all came back to the farm. Mama was waiting at the barn."
+    },
+    {
+     "line": "duck",
+     "text": "Mama, I have three red apples for you!",
+     "bubble": "Three red apples!",
+     "act": "jump"
+    },
+    {
+     "say": "Mama hugged her duckling. She was so proud of the careful little duck."
+    },
+    {
+     "line": "duck",
+     "text": "Mama, I stopped, I looked, and I listened.",
+     "bubble": "Stop. Look. Listen.",
+     "act": "wave"
+    },
+    {
+     "line": "dog",
+     "text": "And she taught Cow the rule too. Woof!",
+     "bubble": "Woof woof!",
+     "act": "jump"
+    },
+    {
+     "line": "cow",
+     "text": "Moo! Stop, look, listen. Now I know.",
+     "bubble": "Now I know",
+     "act": "spin"
+    },
+    {
+     "say": "Remember, little friends, when you reach a road, stop, look, listen, and hold a grown-up's hand."
+    },
+    {
+     "act": "all",
+     "kind": "spin"
+    },
+    {
+     "sfx": "sparkle"
+    },
+    {
+     "say": "The end!"
+    },
+    {
+     "pause": 0.8
+    }
+   ]
+  }
+ ]
+}

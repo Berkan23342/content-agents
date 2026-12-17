@@ -1,0 +1,680 @@
+{
+ "title": "Sheep's Wobbly Snow Hat",
+ "lesson": "Asking friends for help, and laughing together",
+ "kind": "funny",
+ "theme": "helping",
+ "summary": "Sheep's giant woolly hat keeps sliding over her eyes until Pig and Frog help her tie it on with a bow.",
+ "cast": [
+  "sheep",
+  "pig",
+  "frog"
+ ],
+ "calm": false,
+ "idea": "kids-2026w51-4",
+ "shots": [
+  {
+   "bg": "day",
+   "actors": [
+    {
+     "name": "sheep",
+     "x": 800
+    }
+   ],
+   "props": [
+    {
+     "id": "hat",
+     "icon": "crown",
+     "color": "#FF3B3B",
+     "x": 1300,
+     "y": 830,
+     "size": 180
+    }
+   ],
+   "steps": [
+    {
+     "say": "One chilly morning, Sheep got a brand new hat. It was big, red and woolly."
+    },
+    {
+     "line": "sheep",
+     "text": "Baa! Look at my new hat. It is so warm!",
+     "bubble": "My new hat!",
+     "act": "spin"
+    },
+    {
+     "say": "But the hat was much too big. Wobble, wobble, wobble!"
+    },
+    {
+     "sfx": "boing"
+    },
+    {
+     "line": "sheep",
+     "text": "Baa? I cannot see. Where did the hill go?",
+     "bubble": "Cannot see!",
+     "act": "shake"
+    },
+    {
+     "say": "The hat slid down, down, down, over Sheep's eyes."
+    },
+    {
+     "line": "sheep",
+     "text": "It is dark in here! Is it night already?",
+     "bubble": "Is it night?",
+     "act": "shake"
+    },
+    {
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "bg": "day",
+   "actors": [
+    {
+     "name": "sheep",
+     "x": 700
+    }
+   ],
+   "props": [],
+   "steps": [
+    {
+     "say": "Then, oink, oink! Pig came skipping up the hill."
+    },
+    {
+     "enter": "pig",
+     "x": 1400,
+     "side": "right",
+     "speed": 600
+    },
+    {
+     "arrive": "pig"
+    },
+    {
+     "line": "pig",
+     "text": "Oink! Sheep, why is your hat walking by itself?",
+     "bubble": "A walking hat?",
+     "act": "jump"
+    },
+    {
+     "line": "sheep",
+     "text": "Baa! It is not walking. I am under it!",
+     "bubble": "I am under it!",
+     "act": "shake"
+    },
+    {
+     "line": "pig",
+     "text": "Ha ha ha! A hat with little legs!",
+     "bubble": "Ha ha ha!",
+     "act": "spin"
+    },
+    {
+     "line": "sheep",
+     "text": "Please help me, Pig. I cannot see the way.",
+     "bubble": "Please help",
+     "act": "wave"
+    },
+    {
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "bg": "day",
+   "actors": [
+    {
+     "name": "sheep",
+     "x": 700
+    },
+    {
+     "name": "pig",
+     "x": 1250
+    }
+   ],
+   "props": [],
+   "steps": [
+    {
+     "line": "pig",
+     "text": "I will push the hat up. One, two, three, push!",
+     "bubble": "Push it up!",
+     "act": "jump"
+    },
+    {
+     "say": "Pig pushed the hat up. It went up, up, up."
+    },
+    {
+     "pause": 0.5
+    },
+    {
+     "say": "Then it slid back down again. Plop!"
+    },
+    {
+     "sfx": "pop"
+    },
+    {
+     "line": "sheep",
+     "text": "Baa! Now I see nothing again.",
+     "bubble": "Nothing again!",
+     "act": "shake"
+    },
+    {
+     "line": "pig",
+     "text": "That is funny! Up, down, up, down!",
+     "bubble": "Up, down!",
+     "act": "spin"
+    },
+    {
+     "line": "sheep",
+     "text": "Up and down. Those are opposites, Pig.",
+     "bubble": "Opposites!",
+     "act": "wave"
+    },
+    {
+     "line": "pig",
+     "text": "Then let us find more opposites. Come on!",
+     "bubble": "Find opposites",
+     "act": "jump"
+    },
+    {
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "bg": "pond",
+   "actors": [
+    {
+     "name": "sheep",
+     "x": 300
+    },
+    {
+     "name": "pig",
+     "x": 650
+    }
+   ],
+   "props": [],
+   "steps": [
+    {
+     "say": "Sheep and Pig walked to the little bridge. Step, step, step."
+    },
+    {
+     "line": "sheep",
+     "text": "Baa. I can feel the bridge under my hooves.",
+     "bubble": "Feel the bridge",
+     "act": "wave"
+    },
+    {
+     "enter": "frog",
+     "x": 1300,
+     "side": "right",
+     "speed": 600
+    },
+    {
+     "arrive": "frog"
+    },
+    {
+     "line": "frog",
+     "text": "Ribbit! A big hat is coming over my bridge.",
+     "bubble": "Ribbit! Big hat",
+     "act": "jump"
+    },
+    {
+     "line": "pig",
+     "text": "Frog is small. Sheep's hat is big!",
+     "bubble": "Small and big",
+     "act": "wave"
+    },
+    {
+     "line": "frog",
+     "text": "Ribbit. I can help. I can jump up high!",
+     "bubble": "I can help!",
+     "act": "jump"
+    },
+    {
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "bg": "pond",
+   "actors": [
+    {
+     "name": "sheep",
+     "x": 300
+    },
+    {
+     "name": "pig",
+     "x": 650
+    },
+    {
+     "name": "frog",
+     "x": 1250
+    }
+   ],
+   "props": [
+    {
+     "id": "b1",
+     "icon": "ball",
+     "color": "#2F8CFF",
+     "x": 1300,
+     "y": 830,
+     "size": 120
+    }
+   ],
+   "steps": [
+    {
+     "say": "Frog jumped up high, and tugged the hat. Boing!"
+    },
+    {
+     "sfx": "boing"
+    },
+    {
+     "line": "frog",
+     "text": "Ribbit! The hat is too big. It will not stay up.",
+     "bubble": "Will not stay",
+     "act": "shake"
+    },
+    {
+     "say": "Then the hat flew off with a whoosh, and landed on Pig's head!"
+    },
+    {
+     "sfx": "whoosh"
+    },
+    {
+     "line": "pig",
+     "text": "Oink! Now I cannot see! It is dark!",
+     "bubble": "Now I'm stuck!",
+     "act": "shake"
+    },
+    {
+     "line": "sheep",
+     "text": "Ha ha! Now I can see. Hello, Pig!",
+     "bubble": "I can see!",
+     "act": "spin"
+    },
+    {
+     "line": "frog",
+     "text": "Ribbit ribbit! Big hat, small pig. Funny!",
+     "bubble": "Funny!",
+     "act": "jump"
+    },
+    {
+     "act": "all",
+     "kind": "jump"
+    },
+    {
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "bg": "beach",
+   "actors": [
+    {
+     "name": "sheep",
+     "x": 500
+    },
+    {
+     "name": "pig",
+     "x": 900
+    },
+    {
+     "name": "frog",
+     "x": 1300
+    }
+   ],
+   "props": [],
+   "steps": [
+    {
+     "say": "Then Sheep had a new idea. Let us ask the sea! They walked to the sandy beach."
+    },
+    {
+     "line": "sheep",
+     "text": "Baa. Maybe a wet hat will get smaller.",
+     "bubble": "Wet hat, small?",
+     "act": "wave"
+    },
+    {
+     "say": "Sheep dipped the hat in the water. Splash, splash, splash!"
+    },
+    {
+     "sfx": "splash"
+    },
+    {
+     "line": "pig",
+     "text": "Oink! Now it is heavy and drippy.",
+     "bubble": "Heavy and drippy",
+     "act": "shake"
+    },
+    {
+     "line": "frog",
+     "text": "Ribbit. Heavy, not light. More opposites!",
+     "bubble": "Heavy, not light",
+     "act": "jump"
+    },
+    {
+     "say": "Drip, drip, drip. The wet hat slid down again, over Sheep's nose."
+    },
+    {
+     "line": "sheep",
+     "text": "Baa! Wet and dark. That was not a good idea.",
+     "bubble": "Not a good idea",
+     "act": "shake"
+    },
+    {
+     "line": "pig",
+     "text": "That is okay, Sheep. We can try again.",
+     "bubble": "Try again",
+     "act": "wave"
+    },
+    {
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "bg": "farm",
+   "actors": [
+    {
+     "name": "sheep",
+     "x": 900
+    },
+    {
+     "name": "pig",
+     "x": 1250
+    },
+    {
+     "name": "frog",
+     "x": 1550
+    }
+   ],
+   "props": [],
+   "steps": [
+    {
+     "say": "They all giggled together, and went to the barn to find a better idea."
+    },
+    {
+     "line": "sheep",
+     "text": "Baa. My hat is big. I want to wear it, still.",
+     "bubble": "Still love it",
+     "act": "wave"
+    },
+    {
+     "line": "pig",
+     "text": "Let us make it small. Small hat, small head!",
+     "bubble": "Make it small",
+     "act": "wave"
+    },
+    {
+     "line": "frog",
+     "text": "Ribbit. I will ask the farmer for string.",
+     "bubble": "Ask for string",
+     "act": "jump"
+    },
+    {
+     "say": "Frog hopped off. Hop, hop, hop. And came back with a long yellow string."
+    },
+    {
+     "prop": "string",
+     "icon": "star",
+     "color": "#FFC92E",
+     "x": 1000,
+     "y": 830,
+     "size": 130
+    },
+    {
+     "sfx": "pop"
+    },
+    {
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "bg": "farm",
+   "actors": [
+    {
+     "name": "sheep",
+     "x": 700
+    },
+    {
+     "name": "pig",
+     "x": 1100
+    },
+    {
+     "name": "frog",
+     "x": 1450
+    }
+   ],
+   "props": [],
+   "steps": [
+    {
+     "line": "pig",
+     "text": "I will tie the string under your chin. Hold still.",
+     "bubble": "Hold still",
+     "act": "wave"
+    },
+    {
+     "say": "Pig tied a bow. Tie, tie, tie. One bow, two bows."
+    },
+    {
+     "line": "sheep",
+     "text": "Baa! Not so tight. It tickles my chin!",
+     "bubble": "It tickles!",
+     "act": "spin"
+    },
+    {
+     "line": "frog",
+     "text": "Ribbit! Now count three, and look up!",
+     "bubble": "Count to three!",
+     "act": "jump"
+    },
+    {
+     "line": "sheep",
+     "text": "One. Two. Three. Baa! The hat stays up!",
+     "bubble": "It stays up!",
+     "act": "spin"
+    },
+    {
+     "sfx": "sparkle"
+    },
+    {
+     "act": "all",
+     "kind": "jump"
+    },
+    {
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "bg": "garden",
+   "actors": [
+    {
+     "name": "sheep",
+     "x": 600
+    },
+    {
+     "name": "pig",
+     "x": 1000
+    },
+    {
+     "name": "frog",
+     "x": 1400
+    }
+   ],
+   "props": [
+    {
+     "id": "f1",
+     "icon": "flower",
+     "color": "#FF6FB5",
+     "x": 1650,
+     "y": 830,
+     "size": 130
+    }
+   ],
+   "steps": [
+    {
+     "say": "Now Sheep could see the whole garden. It was full of colors."
+    },
+    {
+     "line": "sheep",
+     "text": "I see pink flowers. I see green leaves. Baa!",
+     "bubble": "Pink and green",
+     "act": "wave"
+    },
+    {
+     "line": "pig",
+     "text": "Hot sun and cold wind. Those are opposites too.",
+     "bubble": "Hot and cold",
+     "act": "wave"
+    },
+    {
+     "say": "Just then, a gust of wind came. Whoosh!"
+    },
+    {
+     "sfx": "whoosh"
+    },
+    {
+     "line": "sheep",
+     "text": "My hat! Oh, my hat!",
+     "bubble": "My hat!",
+     "act": "shake"
+    },
+    {
+     "say": "The hat wobbled, but the string held it tight. Hooray for the bow!"
+    },
+    {
+     "line": "frog",
+     "text": "Ribbit! Your hat did not fly away!",
+     "bubble": "Hat stays!",
+     "act": "jump"
+    },
+    {
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "bg": "playground",
+   "actors": [
+    {
+     "name": "sheep",
+     "x": 700
+    },
+    {
+     "name": "pig",
+     "x": 1000
+    },
+    {
+     "name": "frog",
+     "x": 1300
+    }
+   ],
+   "props": [],
+   "steps": [
+    {
+     "say": "Next the friends played on the playground, up the slide and down the slide."
+    },
+    {
+     "line": "pig",
+     "text": "Up the slide. Down the slide! Wheee!",
+     "bubble": "Up, down. Wheee!",
+     "act": "spin"
+    },
+    {
+     "line": "frog",
+     "text": "Fast and slow. Which one is more fun?",
+     "bubble": "Fast or slow?",
+     "act": "wave"
+    },
+    {
+     "line": "sheep",
+     "text": "Baa! Fast is fun, and slow is calm.",
+     "bubble": "Fun and calm",
+     "act": "wave"
+    },
+    {
+     "say": "Sheep went down the slide. Whoosh! The hat stayed on, and everyone cheered."
+    },
+    {
+     "sfx": "whoosh"
+    },
+    {
+     "act": "all",
+     "kind": "jump"
+    },
+    {
+     "sfx": "ding"
+    },
+    {
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "bg": "day",
+   "actors": [
+    {
+     "name": "sheep",
+     "x": 800
+    },
+    {
+     "name": "pig",
+     "x": 1150
+    },
+    {
+     "name": "frog",
+     "x": 1500
+    }
+   ],
+   "props": [
+    {
+     "id": "sun",
+     "icon": "sun",
+     "color": "#FFC92E",
+     "x": 1600,
+     "y": 250,
+     "size": 200
+    }
+   ],
+   "steps": [
+    {
+     "say": "The sun went low, and the three friends sat on the hill together."
+    },
+    {
+     "line": "sheep",
+     "text": "Thank you for helping me. My hat is just right now.",
+     "bubble": "Thank you!",
+     "act": "wave"
+    },
+    {
+     "line": "pig",
+     "text": "We found lots of opposites today. Big and small.",
+     "bubble": "Big and small",
+     "act": "wave"
+    },
+    {
+     "line": "frog",
+     "text": "Up and down. Fast and slow. Hot and cold. Ribbit!",
+     "bubble": "Up, down, fast, slow",
+     "act": "jump"
+    },
+    {
+     "say": "When you need help, you can ask a friend. And a laugh together makes everything better."
+    },
+    {
+     "act": "all",
+     "kind": "spin"
+    },
+    {
+     "sfx": "sparkle"
+    },
+    {
+     "say": "The end!"
+    },
+    {
+     "pause": 0.8
+    }
+   ]
+  }
+ ]
+}
