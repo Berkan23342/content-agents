@@ -1,0 +1,97 @@
+{
+  "episode": 38,
+  "mini": {
+    "name": "The Misting Hours",
+    "part": 1
+  },
+  "title": "The Pump Dies",
+  "kind": "found",
+  "narrator": "heart",
+  "summary": "A greenhouse gardener must keep the misters running all night. At midnight the pump dies, and a voice rises from the cellar.",
+  "ambience": "night",
+  "event": "repair",
+  "idea": "outbreak-2026w51-3",
+  "beats": [
+    {
+      "scene": "office",
+      "text": "Recording. I'm the night gardener at the Port Ellis glasshouse. Keep the misters running, or the spores rise.",
+      "hl": [
+        "misters"
+      ],
+      "light": "flicker"
+    },
+    {
+      "scene": "forest",
+      "text": "Wet air keeps the spores down. Dry air lets them lift, and the dead outside wake.",
+      "hl": [
+        "Dry air"
+      ],
+      "zombies": 6,
+      "fog": true
+    },
+    {
+      "scene": "kitchen",
+      "text": "Midnight. The pump coughs, and the misters sigh and stop, one by one.",
+      "hl": [
+        "stop"
+      ],
+      "power": false,
+      "sfx": [
+        "buzz"
+      ]
+    },
+    {
+      "scene": "office",
+      "text": "The glass is already clearing. I count ten minutes before the air turns dry.",
+      "hl": [
+        "ten minutes"
+      ],
+      "light": "flicker",
+      "alarm": true
+    },
+    {
+      "scene": "supplies",
+      "text": "One wrench, a garden hose, a leaking tank. I can build a hand pump, if I reach the cellar.",
+      "hl": [
+        "hand pump"
+      ],
+      "items": [
+        "rope",
+        "keys",
+        "flashlight",
+        "water"
+      ]
+    },
+    {
+      "scene": "stairwell",
+      "text": "The cellar stairs. Something down there is moving, slow, in the dark.",
+      "hl": [
+        "moving"
+      ],
+      "zombies": true,
+      "sfx": [
+        "steps"
+      ]
+    },
+    {
+      "scene": "lobby",
+      "text": "A girl's voice came up the stairs. Please, she said, don't fix the pump.",
+      "hl": [
+        "don't fix the pump"
+      ],
+      "speaker": "girl",
+      "light": "flicker",
+      "hold": 0.8
+    },
+    {
+      "scene": "stairwell",
+      "text": "Why would a child in my cellar want the spores to rise?",
+      "hl": [
+        "Why"
+      ],
+      "zombies": true,
+      "cam": "pull",
+      "hold": 1.0
+    }
+  ]
+}

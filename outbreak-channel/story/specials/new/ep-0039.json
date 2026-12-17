@@ -1,0 +1,98 @@
+{
+  "episode": 39,
+  "mini": {
+    "name": "The Misting Hours",
+    "part": 2
+  },
+  "title": "The Girl Who Knew",
+  "kind": "found",
+  "narrator": "heart",
+  "summary": "In the cellar Lin shows the gardener a notebook that turns her one rule upside down.",
+  "ambience": "night",
+  "event": "discovery",
+  "beats": [
+    {
+      "scene": "stairwell",
+      "text": "Recording. I'm the glasshouse gardener, my rule is mist, and a girl in my cellar wants it off.",
+      "hl": [
+        "wants it off"
+      ],
+      "zombies": false
+    },
+    {
+      "scene": "supplies",
+      "text": "Her name is Lin, nine years old. She has hidden here since the first night, with a notebook.",
+      "hl": [
+        "notebook"
+      ],
+      "items": [
+        "map",
+        "flashlight",
+        "can:2",
+        "water"
+      ]
+    },
+    {
+      "scene": "phone",
+      "text": "The pages are drawings: the dead, and the plants they walk past. Always the same grey fern.",
+      "hl": [
+        "grey fern"
+      ],
+      "screen": "message",
+      "lines": [
+        "Lin's notebook",
+        "Page 12: they step around the fern"
+      ]
+    },
+    {
+      "scene": "forest",
+      "text": "Lin says the mist is the problem. Wet air carries our scent. The dry air hides us.",
+      "hl": [
+        "scent"
+      ],
+      "zombies": 4,
+      "fog": true,
+      "speaker": "girl"
+    },
+    {
+      "scene": "office",
+      "text": "Every night I called it protection. I was feeding them.",
+      "hl": [
+        "feeding them"
+      ],
+      "light": "off"
+    },
+    {
+      "scene": "lobby",
+      "text": "Outside the glass, rows of the dead press close. Noses up, waiting for the mist.",
+      "hl": [
+        "Noses up"
+      ],
+      "zombies": 4,
+      "light": "flicker"
+    },
+    {
+      "scene": "kitchen",
+      "text": "Then the pump roared back to life by itself. Somebody upstairs had fixed it.",
+      "hl": [
+        "by itself"
+      ],
+      "power": true,
+      "alarm": true,
+      "sfx": [
+        "thud",
+        "buzz@0.8"
+      ]
+    },
+    {
+      "scene": "hallway",
+      "text": "Mist hissed through every vent. The dead began to run toward the glass. Who turned it on?",
+      "hl": [
+        "Who"
+      ],
+      "light": "flicker",
+      "zombie": true,
+      "hold": 1.0
+    }
+  ]
+}

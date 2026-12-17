@@ -1,0 +1,110 @@
+{
+  "episode": 37,
+  "mini": {
+    "name": "The Pillar Lantern",
+    "part": 3
+  },
+  "title": "Lamp on the Water",
+  "kind": "story",
+  "narrator": "tess",
+  "summary": "The lantern is lit and the dead are on the ladder. Tess needs one clever trick to save the pillar.",
+  "ambience": "wind",
+  "event": "plan",
+  "beats": [
+    {
+      "scene": "stairwell",
+      "text": "I'm the inspector in the pillar, the lantern is lit, and the dead are on the ladder.",
+      "hl": [
+        "dead"
+      ],
+      "zombies": true,
+      "alarm": true
+    },
+    {
+      "scene": "stairwell",
+      "text": "The first one through was alive. My old boss Marek. Cut the ladder, Tess!",
+      "hl": [
+        "alive"
+      ],
+      "speaker": "man",
+      "sfx": [
+        "bang"
+      ]
+    },
+    {
+      "scene": "supplies",
+      "text": "We had bolt cutters, a rowboat, and a lantern too bright to hide.",
+      "hl": [
+        "lantern"
+      ],
+      "items": [
+        "rope",
+        "flashlight",
+        "candle"
+      ]
+    },
+    {
+      "scene": "room",
+      "text": "Pip had the idea. Put the light in the boat.",
+      "hl": [
+        "Put the light in the boat"
+      ],
+      "light": "candle",
+      "speaker": "boy"
+    },
+    {
+      "scene": "lake",
+      "text": "We pushed the boat out. It drifted across the river, glowing.",
+      "hl": [
+        "glowing"
+      ],
+      "canoe": true,
+      "sfx": [
+        "whoosh@0.8"
+      ]
+    },
+    {
+      "scene": "street",
+      "text": "The dead on the shore turned away, following the light.",
+      "hl": [
+        "following the light"
+      ],
+      "zombies": 10,
+      "fog": true
+    },
+    {
+      "scene": "stairwell",
+      "text": "Marek cut the rungs. The ladder fell. Then silence.",
+      "hl": [
+        "silence"
+      ],
+      "zombies": false,
+      "sfx": [
+        "thud",
+        "click@1.2"
+      ],
+      "hold": 0.8
+    },
+    {
+      "scene": "skybridge",
+      "text": "At first light we climbed out. The deck was empty.",
+      "hl": [
+        "first light"
+      ],
+      "tone": "dawn",
+      "zombies": 0,
+      "light": "on"
+    },
+    {
+      "scene": "rooftop",
+      "text": "I hung a new lantern. Never after dusk. Always after dawn. The end.",
+      "hl": [
+        "Always after dawn"
+      ],
+      "tone": "dawn",
+      "fire": false,
+      "cam": "pull",
+      "hold": 1.2
+    }
+  ]
+}

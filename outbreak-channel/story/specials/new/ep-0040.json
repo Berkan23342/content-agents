@@ -1,0 +1,98 @@
+{
+  "episode": 40,
+  "mini": {
+    "name": "The Misting Hours",
+    "part": 3
+  },
+  "title": "Keep It Dry",
+  "kind": "found",
+  "narrator": "heart",
+  "summary": "With the mist pouring and the dead at the doors, the gardener and Lin use the grey ferns to save the glasshouse.",
+  "ambience": "night",
+  "event": "horde",
+  "beats": [
+    {
+      "scene": "lobby",
+      "text": "Recording. I'm the gardener, and my mist was calling every dead thing in Port Ellis to the glass.",
+      "hl": [
+        "every dead thing"
+      ],
+      "zombies": 4,
+      "light": "flicker",
+      "alarm": true
+    },
+    {
+      "scene": "hallway",
+      "text": "The night guard stood at the pump, white-faced. Rules are rules, he said. I never listened to the girl.",
+      "hl": [
+        "Rules are rules"
+      ],
+      "speaker": "man",
+      "light": "flicker"
+    },
+    {
+      "scene": "forest",
+      "text": "Lin and I dragged grey ferns to the doors. Thirty pots, a wheelbarrow, one very small girl.",
+      "hl": [
+        "grey ferns"
+      ],
+      "zombies": 3,
+      "fog": true,
+      "sfx": [
+        "steps@0.5"
+      ]
+    },
+    {
+      "scene": "kitchen",
+      "text": "I shut the main valve. The roar died. The hiss faded to a drip.",
+      "hl": [
+        "shut"
+      ],
+      "power": false,
+      "sfx": [
+        "click",
+        "drip@1.0"
+      ]
+    },
+    {
+      "scene": "lobby",
+      "text": "The dead hit the glass doors. Then they stopped, and stepped around the ferns.",
+      "hl": [
+        "stepped around"
+      ],
+      "zombies": 4,
+      "light": "on",
+      "sfx": [
+        "thud"
+      ]
+    },
+    {
+      "scene": "street",
+      "text": "Slowly they drifted past us, noses searching for a scent that was not there.",
+      "hl": [
+        "scent"
+      ],
+      "zombies": 12,
+      "fog": false
+    },
+    {
+      "scene": "forest",
+      "text": "By dawn the glass was dry and clear. The street was empty.",
+      "hl": [
+        "dry"
+      ],
+      "tone": "dawn",
+      "zombies": 0
+    },
+    {
+      "scene": "office",
+      "text": "I taped a new rule to the door, in Lin's handwriting. Keep it dry. Keep the ferns. The end.",
+      "hl": [
+        "Keep it dry"
+      ],
+      "light": "on",
+      "cam": "pull",
+      "hold": 1.2
+    }
+  ]
+}

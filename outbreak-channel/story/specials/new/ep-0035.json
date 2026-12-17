@@ -1,0 +1,108 @@
+{
+  "episode": 35,
+  "mini": {
+    "name": "The Pillar Lantern",
+    "part": 1
+  },
+  "title": "A Boat Below",
+  "kind": "story",
+  "narrator": "tess",
+  "summary": "An inspector who lives inside a hollow bridge pillar has one rule: no lantern after dusk. Then a boat drifts in with a crying boy.",
+  "ambience": "wind",
+  "event": "shelter",
+  "inspired_by": "https://youtu.be/PaGTIxUOijQ (premise only: a clever safe haven built into concrete)",
+  "idea": "outbreak-2026w51-2",
+  "beats": [
+    {
+      "scene": "stairwell",
+      "text": "I'm a bridge inspector living in a concrete pillar. One rule: no lantern after dusk.",
+      "hl": [
+        "no lantern"
+      ],
+      "zombies": false
+    },
+    {
+      "scene": "skybridge",
+      "text": "Light brings the dead down the ladder.",
+      "hl": [
+        "ladder"
+      ],
+      "light": "off",
+      "zombies": 3
+    },
+    {
+      "scene": "lake",
+      "text": "Tonight I heard an oar. A little boat drifted under the bridge.",
+      "hl": [
+        "oar"
+      ],
+      "sfx": [
+        "drip"
+      ]
+    },
+    {
+      "scene": "window",
+      "text": "A boy was crying inside it. Nobody was rowing.",
+      "hl": [
+        "crying"
+      ],
+      "speaker": "boy",
+      "zombies": 0
+    },
+    {
+      "scene": "street",
+      "text": "On the bank, the dead lifted their heads. Listening.",
+      "hl": [
+        "listening"
+      ],
+      "zombies": 8,
+      "fog": true
+    },
+    {
+      "scene": "supplies",
+      "text": "I had a rope, a flashlight and a rule. One could get him killed.",
+      "hl": [
+        "rule"
+      ],
+      "items": [
+        "rope",
+        "flashlight",
+        "candle"
+      ]
+    },
+    {
+      "scene": "stairwell",
+      "text": "I lowered the rope. The boy would not take it. He just stared.",
+      "hl": [
+        "stared"
+      ],
+      "zombies": false,
+      "sfx": [
+        "creak"
+      ]
+    },
+    {
+      "scene": "lake",
+      "text": "The boat bumped the pillar. A man under a coat said my name. Tess?",
+      "hl": [
+        "my name"
+      ],
+      "speaker": "man",
+      "canoe": true,
+      "sfx": [
+        "thud"
+      ],
+      "hold": 0.8
+    },
+    {
+      "scene": "lake",
+      "text": "Nobody knows my name down here. So who was in that boat?",
+      "hl": [
+        "who"
+      ],
+      "canoe": true,
+      "cam": "pull",
+      "hold": 1.0
+    }
+  ]
+}

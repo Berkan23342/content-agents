@@ -1,0 +1,107 @@
+{
+  "episode": 36,
+  "mini": {
+    "name": "The Pillar Lantern",
+    "part": 2
+  },
+  "title": "Who Has a Key",
+  "kind": "story",
+  "narrator": "tess",
+  "summary": "Tess pulls a man and a boy into her pillar, and a lantern lights where no light should be.",
+  "ambience": "wind",
+  "event": "stranger",
+  "beats": [
+    {
+      "scene": "stairwell",
+      "text": "I'm the inspector in the pillar, and a man from my past climbed my rope.",
+      "hl": [
+        "climbed my rope"
+      ],
+      "zombies": false
+    },
+    {
+      "scene": "room",
+      "text": "Dara. My old crew partner. I thought the river took him weeks ago.",
+      "hl": [
+        "Dara"
+      ],
+      "light": "candle",
+      "speaker": "man"
+    },
+    {
+      "scene": "room",
+      "text": "The boy, Pip, wasn't his. Dara found him asleep in the boat, hugging a lantern.",
+      "hl": [
+        "lantern"
+      ],
+      "light": "candle",
+      "dog": "none"
+    },
+    {
+      "scene": "supplies",
+      "text": "We shared my last cans. Then Pip looked at the lantern.",
+      "hl": [
+        "last cans"
+      ],
+      "items": [
+        "can:2",
+        "water",
+        "candle"
+      ]
+    },
+    {
+      "scene": "room",
+      "text": "It's dark, Pip said. He clicked it on.",
+      "hl": [
+        "clicked"
+      ],
+      "light": "lamp",
+      "speaker": "boy",
+      "sfx": [
+        "click"
+      ],
+      "hold": 0.8
+    },
+    {
+      "scene": "tower",
+      "text": "Gold light leaked out through the vents. I killed it in two seconds. Too late.",
+      "hl": [
+        "Too late"
+      ],
+      "zombies": 3,
+      "alarm": true
+    },
+    {
+      "scene": "skybridge",
+      "text": "Above us, forty heads turned toward the glow.",
+      "hl": [
+        "forty heads"
+      ],
+      "zombies": 5,
+      "light": "off",
+      "sfx": [
+        "steps@0.5"
+      ]
+    },
+    {
+      "scene": "hallway",
+      "text": "The hatch clanged. Someone was already coming down.",
+      "hl": [
+        "coming down"
+      ],
+      "zombie": true,
+      "sfx": [
+        "bang"
+      ]
+    },
+    {
+      "scene": "stairwell",
+      "text": "Dara went pale. Only two people have a key. Who's on the ladder?",
+      "hl": [
+        "Who's on the ladder"
+      ],
+      "speaker": "man",
+      "hold": 1.0
+    }
+  ]
+}
