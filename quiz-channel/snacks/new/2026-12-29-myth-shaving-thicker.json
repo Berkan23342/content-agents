@@ -1,0 +1,13 @@
+{
+  "format": "myth",
+  "title": "Does Shaving Make Your Hair Grow Back Thicker?",
+  "summary": "A common belief says shaving makes hair grow back thicker and darker. Myth or fact? Studies that measured hair say no.",
+  "topic": "body",
+  "beats": [
+    {"text": "Does shaving make hair grow back thicker and darker? Myth or fact? Pause and guess!", "visual": {"kind": "hook", "emoji": "🪒", "text": "Shave it, and it grows back thicker?"}},
+    {"text": "Hair grows from under your skin. A razor only cuts the part that already sticks out.", "hl": ["under your skin"], "visual": {"kind": "emoji", "emoji": "🧑", "label": "Roots stay untouched", "motion": "float"}},
+    {"text": "Time's up. Myth or fact?", "reveal": "Myth! Researchers measured hair before and after shaving. Thickness and growth rate did not change.", "hl": ["Myth"], "visual": {"kind": "choice", "question": "Does shaving thicken hair?", "options": [{"emoji": "🙅", "label": "Myth"}, {"emoji": "✅", "label": "Fact"}], "answer": 0}},
+    {"text": "So why does it feel different? A fresh cut hair has a blunt tip, not a soft tapered one.", "visual": {"kind": "pair", "a": {"emoji": "🌱", "label": "Natural: soft tip"}, "b": {"emoji": "✂️", "label": "Shaved: blunt tip"}, "vs": true}},
+    {"text": "Bonus: new hair also has not been lightened by the sun yet, so it looks darker.", "visual": {"kind": "fact", "emoji": "☀️", "text": "Hair ends are lightened by sun and washing, so new hair looks darker."}}
+  ]
+}

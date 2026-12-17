@@ -1,0 +1,14 @@
+{
+  "format": "mystery",
+  "idea": "quiz-2026w51-4",
+  "title": "Would You Know Who Walked to the Snowy Cabin?",
+  "summary": "Fresh snow, one set of footprints leading to a cabin and none leading away. Ana says she is alone. Who left the prints?",
+  "topic": "travel",
+  "beats": [
+    {"text": "Fresh snow. One set of footprints leads to Ana's cabin, and none lead away. Ana says she is alone. Who walked up?", "visual": {"kind": "hook", "emoji": "🏔️", "text": "Footprints in, none out"}},
+    {"text": "Three people could have come: Leo, a friend who loves winter hikes, Mr. Cole, the neighbour, and Ana herself.", "hl": ["Leo"], "visual": {"kind": "suspects", "items": [{"emoji": "🥾", "label": "Leo, hiker"}, {"emoji": "🧓", "label": "Mr. Cole, neighbour"}, {"emoji": "🧑", "label": "Ana, owner"}]}},
+    {"text": "Look closely. The prints stop at the door. Two mugs steam on the table. A big pair of wet boots dries by the stove.", "hl": ["two mugs", "wet boots"], "visual": {"kind": "clues", "items": [{"emoji": "👣", "label": "Prints stop at the door"}, {"emoji": "☕", "label": "Two steaming mugs"}, {"emoji": "🥾", "label": "Wet boots by the stove"}]}},
+    {"text": "Time's up. Who made the footprints?", "reveal": "Leo! He walked in last night and never left. Nobody walked out, so no prints lead away.", "hl": ["Leo"], "visual": {"kind": "choice", "question": "Who made the footprints?", "options": [{"emoji": "🥾", "label": "Leo"}, {"emoji": "🧓", "label": "Mr. Cole"}, {"emoji": "🧑", "label": "Ana"}], "answer": 0}},
+    {"text": "The visitor is still inside, drinking tea. Ana simply forgot him.", "visual": {"kind": "suspects", "items": [{"emoji": "🥾", "label": "Leo, hiker"}, {"emoji": "🧓", "label": "Mr. Cole, neighbour"}, {"emoji": "🧑", "label": "Ana, owner"}], "pick": 0}}
+  ]
+}
