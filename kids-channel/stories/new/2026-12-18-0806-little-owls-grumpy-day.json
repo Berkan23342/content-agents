@@ -1,0 +1,727 @@
+{
+ "title": "Little Owl's Grumpy Day",
+ "lesson": "Name a big feeling, breathe, and ask a friend for help",
+ "kind": "feelings",
+ "theme": "feelings",
+ "summary": "Owl wakes up grumpy and shouts at Bunny. Frog teaches her to name the feeling and breathe slowly, and the friends feel sunny again.",
+ "cast": [
+  "owl",
+  "bunny",
+  "frog",
+  "cat"
+ ],
+ "calm": false,
+ "idea": "kids-2026w51-5",
+ "shots": [
+  {
+   "bg": "forest",
+   "actors": [
+    {
+     "name": "owl",
+     "x": 800
+    }
+   ],
+   "props": [
+    {
+     "id": "sun",
+     "icon": "sun",
+     "color": "#FFC92E",
+     "x": 1500,
+     "y": 250,
+     "size": 200
+    }
+   ],
+   "steps": [
+    {
+     "say": "One morning, Little Owl woke up on her branch. Something felt funny inside."
+    },
+    {
+     "line": "owl",
+     "text": "Hoo! I do not want to get up. I am grumpy!",
+     "bubble": "I am grumpy!",
+     "act": "shake"
+    },
+    {
+     "say": "Her tummy felt tight. Her face felt scrunchy. Her wings felt stompy."
+    },
+    {
+     "line": "owl",
+     "text": "Everything is too bright. Everything is too loud!",
+     "bubble": "Too loud!",
+     "act": "shake"
+    },
+    {
+     "say": "The sun was shining. The birds were singing. But Owl did not like it one bit."
+    },
+    {
+     "enter": "bunny",
+     "x": 1300,
+     "side": "right",
+     "speed": 600
+    },
+    {
+     "arrive": "bunny"
+    },
+    {
+     "line": "bunny",
+     "text": "Good morning, Owl! Do you want to hop with me?",
+     "bubble": "Hop with me?",
+     "act": "wave"
+    },
+    {
+     "line": "owl",
+     "text": "No! Go away, Bunny. I am grumpy!",
+     "bubble": "Go away!",
+     "act": "shake"
+    },
+    {
+     "say": "Bunny's ears drooped. Bunny did not know what to do."
+    },
+    {
+     "pause": 0.6
+    }
+   ]
+  },
+  {
+   "bg": "forest",
+   "actors": [
+    {
+     "name": "owl",
+     "x": 600
+    },
+    {
+     "name": "bunny",
+     "x": 1100
+    }
+   ],
+   "props": [],
+   "steps": [
+    {
+     "line": "bunny",
+     "text": "Oh dear. Grumpy is a big feeling. Where does it live?",
+     "bubble": "Where is it?"
+    },
+    {
+     "line": "owl",
+     "text": "Hoo. In my tummy. It is tight like a knot.",
+     "bubble": "In my tummy"
+    },
+    {
+     "say": "Bunny thought and thought. Then Bunny had an idea."
+    },
+    {
+     "line": "bunny",
+     "text": "Let us ask Frog. Frog knows about feelings!",
+     "bubble": "Ask Frog!",
+     "act": "jump"
+    },
+    {
+     "say": "So Owl and Bunny walked to the pond, one step, two steps, three steps."
+    },
+    {
+     "move": "owl",
+     "x": 900,
+     "speed": 300
+    },
+    {
+     "move": "bunny",
+     "x": 500,
+     "speed": 300
+    },
+    {
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "bg": "day",
+   "actors": [
+    {
+     "name": "owl",
+     "x": 600
+    },
+    {
+     "name": "bunny",
+     "x": 1000
+    }
+   ],
+   "props": [
+    {
+     "id": "h",
+     "icon": "star",
+     "color": "#FFC92E",
+     "x": 1500,
+     "y": 300,
+     "size": 150
+    }
+   ],
+   "steps": [
+    {
+     "say": "On the way, Owl tried a first idea. She stomped on the grass, stomp, stomp, stomp!"
+    },
+    {
+     "sfx": "boing"
+    },
+    {
+     "line": "owl",
+     "text": "Stomp the grumpy away! Go, go, go!",
+     "bubble": "Stomp stomp!",
+     "act": "shake"
+    },
+    {
+     "say": "But the grumpy did not go. It only made Owl feel more tired."
+    },
+    {
+     "line": "bunny",
+     "text": "Oh dear. Stomping did not work. What shall we try next?",
+     "bubble": "Try next?"
+    },
+    {
+     "line": "owl",
+     "text": "Maybe I need to hide. I will cover my head with my wings.",
+     "bubble": "I will hide",
+     "act": "shake"
+    },
+    {
+     "say": "Owl hid under her wings for a long time. It was dark and quiet."
+    },
+    {
+     "line": "owl",
+     "text": "Hiding did not work either. The grumpy came with me.",
+     "bubble": "Still grumpy",
+     "act": "shake"
+    },
+    {
+     "line": "bunny",
+     "text": "Two ideas did not work. Do not give up, Owl. We will find a third.",
+     "bubble": "Third idea!",
+     "act": "jump"
+    },
+    {
+     "pause": 0.6
+    }
+   ]
+  },
+  {
+   "bg": "garden",
+   "actors": [
+    {
+     "name": "owl",
+     "x": 600
+    },
+    {
+     "name": "bunny",
+     "x": 1450
+    }
+   ],
+   "props": [
+    {
+     "id": "m",
+     "icon": "cookie",
+     "color": "#C98B4E",
+     "x": 1000,
+     "y": 830,
+     "size": 140
+    }
+   ],
+   "steps": [
+    {
+     "say": "Just then, soft paws came along the path. It was Cat, with a warm cookie."
+    },
+    {
+     "enter": "cat",
+     "x": 1050,
+     "side": "right",
+     "speed": 500
+    },
+    {
+     "arrive": "cat"
+    },
+    {
+     "line": "cat",
+     "text": "Meow. Is somebody having a hard morning?",
+     "bubble": "Hard morning?",
+     "act": "wave"
+    },
+    {
+     "line": "owl",
+     "text": "Yes. I was grumpy and I shouted. I feel a bit sorry.",
+     "bubble": "Feeling sorry",
+     "act": "shake"
+    },
+    {
+     "line": "cat",
+     "text": "Meow. Everyone gets grumpy sometimes, even cats.",
+     "bubble": "Everyone does"
+    },
+    {
+     "line": "cat",
+     "text": "Frog at the pond knows a good trick. Go and ask him.",
+     "bubble": "Ask Frog",
+     "act": "jump"
+    },
+    {
+     "say": "So Owl and Bunny set off, one, two, three, along the leafy path. Cat waved goodbye."
+    },
+    {
+     "pause": 0.6
+    }
+   ]
+  },
+  {
+   "bg": "pond",
+   "actors": [
+    {
+     "name": "frog",
+     "x": 1400
+    },
+    {
+     "name": "owl",
+     "x": 500
+    },
+    {
+     "name": "bunny",
+     "x": 150
+    }
+   ],
+   "props": [],
+   "steps": [
+    {
+     "say": "At the pond, Frog sat on a lily pad, going ribbit."
+    },
+    {
+     "move": "bunny",
+     "x": 220,
+     "speed": 300
+    },
+    {
+     "line": "frog",
+     "text": "Ribbit! Good morning, friends. Why the long faces?",
+     "bubble": "Why so sad?",
+     "act": "wave"
+    },
+    {
+     "line": "owl",
+     "text": "I woke up grumpy. I stomped. I shouted at Bunny.",
+     "bubble": "I was grumpy",
+     "act": "shake"
+    },
+    {
+     "line": "frog",
+     "text": "Grumpy is okay. Feelings come, and feelings go.",
+     "bubble": "Feelings go",
+     "act": "wave"
+    },
+    {
+     "line": "frog",
+     "text": "First, we give it a name. Say it with me: I feel grumpy.",
+     "bubble": "Name it!"
+    },
+    {
+     "line": "owl",
+     "text": "I feel grumpy.",
+     "bubble": "I feel grumpy"
+    },
+    {
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "bg": "pond",
+   "actors": [
+    {
+     "name": "frog",
+     "x": 1400
+    },
+    {
+     "name": "owl",
+     "x": 500
+    },
+    {
+     "name": "bunny",
+     "x": 150
+    }
+   ],
+   "props": [],
+   "steps": [
+    {
+     "say": "Owl said it out loud. Her wings felt a little bit softer."
+    },
+    {
+     "line": "frog",
+     "text": "Now let us splash it away. Watch the water.",
+     "bubble": "Splash it!",
+     "act": "jump"
+    },
+    {
+     "sfx": "splash"
+    },
+    {
+     "say": "Frog gave the water a little tap. Splish, splash, splish!"
+    },
+    {
+     "line": "owl",
+     "text": "It still feels tight. The grumpy is still here.",
+     "bubble": "Still here",
+     "act": "shake"
+    },
+    {
+     "line": "frog",
+     "text": "That is okay. One thing helps, but two things help more.",
+     "bubble": "Try more!"
+    },
+    {
+     "pause": 0.6
+    }
+   ]
+  },
+  {
+   "bg": "pond",
+   "actors": [
+    {
+     "name": "frog",
+     "x": 1400
+    },
+    {
+     "name": "owl",
+     "x": 800
+    },
+    {
+     "name": "bunny",
+     "x": 300
+    }
+   ],
+   "props": [
+    {
+     "id": "p1",
+     "icon": "leaf",
+     "color": "#3CC75A",
+     "x": 1100,
+     "y": 300,
+     "size": 150
+    },
+    {
+     "id": "p2",
+     "icon": "leaf",
+     "color": "#3CC75A",
+     "x": 1265,
+     "y": 300,
+     "size": 150
+    },
+    {
+     "id": "p3",
+     "icon": "leaf",
+     "color": "#3CC75A",
+     "x": 1430,
+     "y": 300,
+     "size": 150
+    },
+    {
+     "id": "p4",
+     "icon": "leaf",
+     "color": "#3CC75A",
+     "x": 1595,
+     "y": 300,
+     "size": 150
+    }
+   ],
+   "steps": [
+    {
+     "line": "frog",
+     "text": "Here is a trick. Breathe in slowly, like smelling a flower.",
+     "bubble": "Smell a flower"
+    },
+    {
+     "say": "Frog showed four green leaves floating by. One breath for each leaf."
+    },
+    {
+     "line": "frog",
+     "text": "Breathe in, and out, for each leaf. Count with me!",
+     "bubble": "Count with me!"
+    },
+    {
+     "say": "One leaf. In, and out."
+    },
+    {
+     "hide": "p1"
+    },
+    {
+     "sfx": "pop"
+    },
+    {
+     "say": "Two leaves. In, and out."
+    },
+    {
+     "hide": "p2"
+    },
+    {
+     "sfx": "pop"
+    },
+    {
+     "say": "Three leaves. In, and out."
+    },
+    {
+     "hide": "p3"
+    },
+    {
+     "sfx": "pop"
+    },
+    {
+     "say": "Four leaves. In, and out."
+    },
+    {
+     "hide": "p4"
+    },
+    {
+     "sfx": "pop"
+    },
+    {
+     "line": "owl",
+     "text": "Hoo. My tummy is a little less tight.",
+     "bubble": "Less tight!",
+     "act": "spin"
+    },
+    {
+     "line": "bunny",
+     "text": "Four deep breaths! Can you do four with Owl?",
+     "bubble": "Four breaths!",
+     "act": "jump"
+    },
+    {
+     "pause": 0.8
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "actors": [
+    {
+     "name": "owl",
+     "x": 700
+    },
+    {
+     "name": "bunny",
+     "x": 1200
+    }
+   ],
+   "props": [
+    {
+     "id": "b1",
+     "icon": "ball",
+     "color": "#FF8A1F",
+     "x": 1500,
+     "y": 830,
+     "size": 140
+    }
+   ],
+   "steps": [
+    {
+     "say": "The friends walked to the park. The grumpy feeling was getting smaller."
+    },
+    {
+     "line": "owl",
+     "text": "I am sorry I shouted, Bunny. That was not kind.",
+     "bubble": "I am sorry",
+     "act": "shake"
+    },
+    {
+     "line": "bunny",
+     "text": "Thank you, Owl. I forgive you. Hugs?",
+     "bubble": "Hugs?",
+     "act": "wave"
+    },
+    {
+     "move": "owl",
+     "x": 1000,
+     "speed": 250
+    },
+    {
+     "arrive": "owl"
+    },
+    {
+     "act": "all",
+     "kind": "jump"
+    },
+    {
+     "say": "They shared a big, warm hug. Squeeze, squeeze, squeeze!"
+    },
+    {
+     "line": "owl",
+     "text": "Hoo! Now I feel better. Not grumpy any more.",
+     "bubble": "Feeling better",
+     "act": "spin"
+    },
+    {
+     "line": "bunny",
+     "text": "Look, a ball! Let us play a game.",
+     "bubble": "A ball!",
+     "act": "jump"
+    },
+    {
+     "prop_move": "b1",
+     "x": 1000,
+     "y": 830,
+     "dur": 1.0
+    },
+    {
+     "pause": 0.6
+    }
+   ]
+  },
+  {
+   "bg": "garden",
+   "actors": [
+    {
+     "name": "owl",
+     "x": 600
+    },
+    {
+     "name": "bunny",
+     "x": 1000
+    },
+    {
+     "name": "frog",
+     "x": 1400
+    }
+   ],
+   "props": [
+    {
+     "id": "c1",
+     "icon": "carrot",
+     "color": "#FF8A1F",
+     "x": 1100,
+     "y": 300,
+     "size": 150
+    },
+    {
+     "id": "c2",
+     "icon": "carrot",
+     "color": "#FF8A1F",
+     "x": 1265,
+     "y": 300,
+     "size": 150
+    },
+    {
+     "id": "c3",
+     "icon": "carrot",
+     "color": "#FF8A1F",
+     "x": 1430,
+     "y": 300,
+     "size": 150
+    }
+   ],
+   "steps": [
+    {
+     "say": "In the garden, Bunny found three big carrots. Can you count them?"
+    },
+    {
+     "line": "bunny",
+     "text": "One, two, three! Three carrots for three friends.",
+     "bubble": "One, two, three!",
+     "act": "jump"
+    },
+    {
+     "sfx": "ding"
+    },
+    {
+     "line": "frog",
+     "text": "Ribbit! Sharing makes feelings sunny.",
+     "bubble": "Sharing is fun",
+     "act": "spin"
+    },
+    {
+     "line": "owl",
+     "text": "Hoo! When I feel grumpy, I will name it, and breathe.",
+     "bubble": "Name it, breathe",
+     "act": "wave"
+    },
+    {
+     "say": "Owl munched her carrot. Crunch, crunch, crunch. It was a sweet carrot."
+    },
+    {
+     "line": "owl",
+     "text": "What if the grumpy comes back tomorrow?",
+     "bubble": "Comes back?"
+    },
+    {
+     "line": "frog",
+     "text": "Then you know what to do. Name it, breathe, and ask a friend.",
+     "bubble": "Ask a friend"
+    },
+    {
+     "pause": 0.6
+    }
+   ]
+  },
+  {
+   "bg": "day",
+   "actors": [
+    {
+     "name": "owl",
+     "x": 600
+    },
+    {
+     "name": "bunny",
+     "x": 1000
+    },
+    {
+     "name": "frog",
+     "x": 1400
+    }
+   ],
+   "props": [
+    {
+     "id": "r",
+     "icon": "rainbow",
+     "color": "#FF6FB5",
+     "x": 960,
+     "y": 300,
+     "size": 320
+    }
+   ],
+   "steps": [
+    {
+     "say": "A rainbow arched across the sky. Red, orange, yellow, green, blue and purple."
+    },
+    {
+     "line": "bunny",
+     "text": "Look! Six colors. Can you name them with me?",
+     "bubble": "Name the colors",
+     "act": "jump"
+    },
+    {
+     "line": "owl",
+     "text": "Hoo! After the grumpy, the day is bright and happy.",
+     "bubble": "Bright and happy",
+     "act": "spin"
+    },
+    {
+     "act": "all",
+     "kind": "spin"
+    },
+    {
+     "sfx": "sparkle"
+    },
+    {
+     "say": "And all day long, the three friends played together and smiled."
+    },
+    {
+     "line": "frog",
+     "text": "Big feelings are okay. We can handle them together.",
+     "bubble": "We can together",
+     "act": "wave"
+    },
+    {
+     "say": "Little Owl was not grumpy any more. She felt calm, warm and happy."
+    },
+    {
+     "say": "The end!"
+    },
+    {
+     "pause": 1.0
+    }
+   ]
+  }
+ ]
+}

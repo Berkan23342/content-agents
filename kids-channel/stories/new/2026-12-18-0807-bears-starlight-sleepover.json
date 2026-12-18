@@ -1,0 +1,759 @@
+{
+ "title": "Bear's Starlight Sleepover",
+ "lesson": "Slow breathing and warm friends help us fall asleep",
+ "kind": "bedtime",
+ "theme": "bedtime",
+ "summary": "Bear and Sheep count the winter stars on a hill, stay warm together and drift to sleep.",
+ "cast": [
+  "bear",
+  "sheep",
+  "owl",
+  "duck"
+ ],
+ "calm": true,
+ "idea": "kids-2026w51-6",
+ "shots": [
+  {
+   "bg": "dusk",
+   "actors": [
+    {
+     "name": "bear",
+     "x": 700
+    },
+    {
+     "name": "sheep",
+     "x": 1200
+    }
+   ],
+   "props": [
+    {
+     "id": "g",
+     "icon": "gift",
+     "color": "#9B5CFF",
+     "x": 1500,
+     "y": 830,
+     "size": 150
+    }
+   ],
+   "steps": [
+    {
+     "say": "At the end of a cosy day, Bear and Sheep were having a sleepover.",
+     "slow": true
+    },
+    {
+     "line": "bear",
+     "text": "Grr-oh, I am so excited! A sleepover with stars!",
+     "bubble": "Sleepover!",
+     "act": "spin"
+    },
+    {
+     "line": "sheep",
+     "text": "Baa. Tonight we will count the winter stars.",
+     "bubble": "Count stars",
+     "act": "jump"
+    },
+    {
+     "say": "The sky turned pink, then orange, then a soft, deep blue.",
+     "slow": true
+    },
+    {
+     "line": "bear",
+     "text": "Let us gather our things. First, a warm blanket.",
+     "bubble": "A blanket"
+    },
+    {
+     "line": "sheep",
+     "text": "Baa. And a soft pillow. And a quiet song.",
+     "bubble": "A pillow"
+    },
+    {
+     "pause": 0.8
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "actors": [
+    {
+     "name": "bear",
+     "x": 600
+    },
+    {
+     "name": "sheep",
+     "x": 1050
+    }
+   ],
+   "props": [
+    {
+     "id": "s1",
+     "icon": "star",
+     "color": "#FFC92E",
+     "x": 300,
+     "y": 300,
+     "size": 120
+    }
+   ],
+   "steps": [
+    {
+     "say": "They walked slowly to the hill in the park. Step, step, step.",
+     "slow": true
+    },
+    {
+     "move": "bear",
+     "x": 700,
+     "speed": 150
+    },
+    {
+     "line": "sheep",
+     "text": "Baa. Look up! I can see one little star.",
+     "bubble": "One star!",
+     "act": "wave"
+    },
+    {
+     "sfx": "sparkle"
+    },
+    {
+     "line": "bear",
+     "text": "One star. Twinkle, twinkle. Can you count it with us?",
+     "bubble": "One!"
+    },
+    {
+     "say": "They sat down together and looked at the sky. It was very quiet.",
+     "slow": true
+    },
+    {
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "actors": [
+    {
+     "name": "bear",
+     "x": 600
+    },
+    {
+     "name": "sheep",
+     "x": 1050
+    }
+   ],
+   "props": [
+    {
+     "id": "s1",
+     "icon": "star",
+     "color": "#FFC92E",
+     "x": 500,
+     "y": 250,
+     "size": 120
+    },
+    {
+     "id": "s2",
+     "icon": "star",
+     "color": "#FFC92E",
+     "x": 800,
+     "y": 200,
+     "size": 120
+    },
+    {
+     "id": "s3",
+     "icon": "star",
+     "color": "#FFC92E",
+     "x": 1100,
+     "y": 260,
+     "size": 120
+    }
+   ],
+   "steps": [
+    {
+     "say": "Soon, more stars came out. One, two, three little stars.",
+     "slow": true
+    },
+    {
+     "line": "sheep",
+     "text": "One, two, three. Three stars are shining for us.",
+     "bubble": "One, two, three",
+     "act": "jump"
+    },
+    {
+     "line": "bear",
+     "text": "Grr-oh. But I am starting to feel a little cold.",
+     "bubble": "Feeling cold",
+     "act": "shake"
+    },
+    {
+     "say": "A cool wind blew softly across the hill. Bear shivered.",
+     "slow": true
+    },
+    {
+     "line": "sheep",
+     "text": "Baa. Do not worry. We can find a cozier spot.",
+     "bubble": "A cozy spot"
+    },
+    {
+     "line": "bear",
+     "text": "Maybe Owl knows where the best stars are.",
+     "bubble": "Ask Owl",
+     "act": "wave"
+    },
+    {
+     "pause": 0.8
+    }
+   ]
+  },
+  {
+   "bg": "pond",
+   "actors": [
+    {
+     "name": "bear",
+     "x": 500
+    },
+    {
+     "name": "sheep",
+     "x": 200
+    }
+   ],
+   "props": [
+    {
+     "id": "m",
+     "icon": "moon",
+     "color": "#FFF3B0",
+     "x": 1400,
+     "y": 250,
+     "size": 200
+    }
+   ],
+   "steps": [
+    {
+     "say": "They walked down to the pond. The water was calm and silver.",
+     "slow": true
+    },
+    {
+     "enter": "owl",
+     "x": 1000,
+     "side": "right",
+     "speed": 300,
+     "fly": true
+    },
+    {
+     "pause": 1.0
+    },
+    {
+     "line": "owl",
+     "text": "Hoo, hoo. Good evening, friends. Looking for stars?",
+     "bubble": "Looking for stars?",
+     "act": "wave"
+    },
+    {
+     "line": "bear",
+     "text": "Yes. And a cozy place to count them.",
+     "bubble": "A cozy place"
+    },
+    {
+     "line": "owl",
+     "text": "Hoo. Look in the pond. The stars are swimming there too.",
+     "bubble": "Stars in water"
+    },
+    {
+     "say": "Bear looked down. The moon was in the water, round and white.",
+     "slow": true
+    },
+    {
+     "line": "sheep",
+     "text": "Baa. A moon above, and a moon below. Two moons!",
+     "bubble": "Two moons!",
+     "act": "spin"
+    },
+    {
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "bg": "night",
+   "actors": [
+    {
+     "name": "bear",
+     "x": 600
+    },
+    {
+     "name": "sheep",
+     "x": 1050
+    }
+   ],
+   "props": [
+    {
+     "id": "cl",
+     "icon": "jellyfish",
+     "color": "#B8C4D8",
+     "x": 1400,
+     "y": 250,
+     "size": 260
+    }
+   ],
+   "steps": [
+    {
+     "say": "But then, a soft grey cloud floated over the hill, and the stars hid.",
+     "slow": true
+    },
+    {
+     "line": "bear",
+     "text": "Oh no. Where did our stars go?",
+     "bubble": "Where are they?",
+     "act": "shake"
+    },
+    {
+     "line": "sheep",
+     "text": "Baa. Maybe they are shy. Maybe they are sleepy too.",
+     "bubble": "Shy stars?"
+    },
+    {
+     "say": "Bear and Sheep waited. Waiting is hard, but they were patient.",
+     "slow": true
+    },
+    {
+     "line": "bear",
+     "text": "Let us hum a little song while we wait.",
+     "bubble": "Hum a song"
+    },
+    {
+     "line": "sheep",
+     "text": "Baa, baa, baa. Hmm, hmm, hmm.",
+     "bubble": "Hmm hmm hmm",
+     "act": "wave"
+    },
+    {
+     "say": "They hummed softly, low and slow. The cloud drifted away, slowly, slowly.",
+     "slow": true
+    },
+    {
+     "hide": "cl"
+    },
+    {
+     "sfx": "sparkle"
+    },
+    {
+     "line": "bear",
+     "text": "They are back! The stars came back for us!",
+     "bubble": "Stars are back!",
+     "act": "spin"
+    },
+    {
+     "line": "sheep",
+     "text": "Baa. Good things come to those who wait.",
+     "bubble": "Wait and see"
+    },
+    {
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "bg": "pond",
+   "actors": [
+    {
+     "name": "bear",
+     "x": 500
+    },
+    {
+     "name": "sheep",
+     "x": 800
+    },
+    {
+     "name": "duck",
+     "x": 1300
+    }
+   ],
+   "props": [
+    {
+     "id": "sf",
+     "icon": "fish",
+     "color": "#2F8CFF",
+     "x": 1500,
+     "y": 830,
+     "size": 120
+    }
+   ],
+   "steps": [
+    {
+     "say": "A sleepy duck was floating on the water. Quack, quack, very softly.",
+     "slow": true
+    },
+    {
+     "line": "duck",
+     "text": "Quack. Hello, friends. I cannot sleep. Can I count with you?",
+     "bubble": "Can I join?",
+     "act": "wave"
+    },
+    {
+     "line": "bear",
+     "text": "Of course, Duck. The more, the cozier.",
+     "bubble": "Join us!",
+     "act": "jump"
+    },
+    {
+     "line": "duck",
+     "text": "Quack. I like the quiet. I like the soft water.",
+     "bubble": "Quiet water"
+    },
+    {
+     "say": "Duck told them about the quiet, silver pond, and the sleepy fish below.",
+     "slow": true
+    },
+    {
+     "line": "sheep",
+     "text": "Baa. Then come with us, Duck. We will count together.",
+     "bubble": "Count together"
+    },
+    {
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "bg": "night",
+   "actors": [
+    {
+     "name": "bear",
+     "x": 600
+    },
+    {
+     "name": "sheep",
+     "x": 1000
+    },
+    {
+     "name": "owl",
+     "x": 1400,
+     "fly": true,
+     "y": 300
+    }
+   ],
+   "props": [
+    {
+     "id": "t0",
+     "icon": "star",
+     "color": "#FFC92E",
+     "x": 400,
+     "y": 250,
+     "size": 110
+    },
+    {
+     "id": "t1",
+     "icon": "star",
+     "color": "#FFC92E",
+     "x": 565,
+     "y": 250,
+     "size": 110
+    },
+    {
+     "id": "t2",
+     "icon": "star",
+     "color": "#FFC92E",
+     "x": 730,
+     "y": 250,
+     "size": 110
+    },
+    {
+     "id": "t3",
+     "icon": "star",
+     "color": "#FFC92E",
+     "x": 895,
+     "y": 250,
+     "size": 110
+    },
+    {
+     "id": "t4",
+     "icon": "star",
+     "color": "#FFC92E",
+     "x": 1060,
+     "y": 250,
+     "size": 110
+    }
+   ],
+   "steps": [
+    {
+     "say": "Then the night came, with its fireflies and its moon.",
+     "slow": true
+    },
+    {
+     "line": "owl",
+     "text": "Hoo. Let us count the big stars together, very slowly.",
+     "bubble": "Count slowly"
+    },
+    {
+     "say": "One star, and breathe in.",
+     "slow": true
+    },
+    {
+     "hide": "t0"
+    },
+    {
+     "sfx": "ding"
+    },
+    {
+     "say": "Two stars, and breathe out.",
+     "slow": true
+    },
+    {
+     "hide": "t1"
+    },
+    {
+     "sfx": "ding"
+    },
+    {
+     "say": "Three stars, and breathe in.",
+     "slow": true
+    },
+    {
+     "hide": "t2"
+    },
+    {
+     "sfx": "ding"
+    },
+    {
+     "say": "Four stars, and breathe out.",
+     "slow": true
+    },
+    {
+     "hide": "t3"
+    },
+    {
+     "sfx": "ding"
+    },
+    {
+     "say": "Five stars, and sleepy eyes.",
+     "slow": true
+    },
+    {
+     "hide": "t4"
+    },
+    {
+     "sfx": "ding"
+    },
+    {
+     "line": "bear",
+     "text": "Grr-oh... five stars. My eyes feel heavy.",
+     "bubble": "Heavy eyes"
+    },
+    {
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "bg": "night",
+   "actors": [
+    {
+     "name": "bear",
+     "x": 600
+    },
+    {
+     "name": "sheep",
+     "x": 1000
+    },
+    {
+     "name": "owl",
+     "x": 1400,
+     "fly": true,
+     "y": 300
+    }
+   ],
+   "props": [
+    {
+     "id": "f",
+     "icon": "star",
+     "color": "#FFFFFF",
+     "x": 1500,
+     "y": 300,
+     "size": 100
+    }
+   ],
+   "steps": [
+    {
+     "line": "sheep",
+     "text": "Baa. Bear, you are shivering. Come, stay close.",
+     "bubble": "Stay close"
+    },
+    {
+     "move": "bear",
+     "x": 750,
+     "speed": 150
+    },
+    {
+     "say": "Sheep shared her soft, fluffy wool. Bear felt warm and snug.",
+     "slow": true
+    },
+    {
+     "line": "bear",
+     "text": "Thank you, Sheep. Now I am not cold at all.",
+     "bubble": "Nice and warm",
+     "act": "spin"
+    },
+    {
+     "line": "owl",
+     "text": "Hoo. Warm friends make the coziest nights.",
+     "bubble": "Warm friends"
+    },
+    {
+     "say": "Far away, a cricket sang a tiny song. Cree, cree, cree.",
+     "slow": true
+    },
+    {
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "bg": "night",
+   "actors": [
+    {
+     "name": "bear",
+     "x": 600
+    },
+    {
+     "name": "sheep",
+     "x": 1000
+    }
+   ],
+   "props": [],
+   "steps": [
+    {
+     "line": "sheep",
+     "text": "Baa. Bear, can you hear the quiet sounds of night?",
+     "bubble": "Quiet sounds"
+    },
+    {
+     "line": "bear",
+     "text": "I hear the cricket. And the wind. And your breathing.",
+     "bubble": "Soft sounds"
+    },
+    {
+     "say": "The night was big and soft and calm. There was nothing to be afraid of.",
+     "slow": true
+    },
+    {
+     "line": "sheep",
+     "text": "Baa. A big night is a good night for sleeping.",
+     "bubble": "Time to sleep"
+    },
+    {
+     "act": "all",
+     "kind": "sleep"
+    },
+    {
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "bg": "bedroom",
+   "actors": [
+    {
+     "name": "bear",
+     "x": 900
+    },
+    {
+     "name": "sheep",
+     "x": 1350
+    }
+   ],
+   "props": [
+    {
+     "id": "mn",
+     "icon": "moon",
+     "color": "#FFF3B0",
+     "x": 450,
+     "y": 260,
+     "size": 160
+    }
+   ],
+   "steps": [
+    {
+     "say": "Soon, Owl led the sleepy friends home, to a warm and cozy room.",
+     "slow": true
+    },
+    {
+     "line": "bear",
+     "text": "Grr-oh. A bed with a pillow and a blanket. Lovely!",
+     "bubble": "A cozy bed",
+     "act": "wave"
+    },
+    {
+     "line": "sheep",
+     "text": "Baa. Let us snuggle in, close and warm.",
+     "bubble": "Snuggle in"
+    },
+    {
+     "say": "They climbed into bed, one by one. First Bear. Then Sheep.",
+     "slow": true
+    },
+    {
+     "line": "bear",
+     "text": "Goodnight stars. Goodnight moon. Goodnight, Sheep.",
+     "bubble": "Goodnight",
+     "act": "wave"
+    },
+    {
+     "line": "sheep",
+     "text": "Goodnight, Bear. Thank you for the lovely sleepover.",
+     "bubble": "Goodnight"
+    },
+    {
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "bg": "bedroom",
+   "actors": [
+    {
+     "name": "bear",
+     "x": 1000
+    },
+    {
+     "name": "sheep",
+     "x": 1400
+    }
+   ],
+   "props": [
+    {
+     "id": "mn",
+     "icon": "moon",
+     "color": "#FFF3B0",
+     "x": 450,
+     "y": 260,
+     "size": 160
+    }
+   ],
+   "steps": [
+    {
+     "say": "The stars twinkled through the window, one, two, three, four, five.",
+     "slow": true
+    },
+    {
+     "act": "all",
+     "kind": "sleep"
+    },
+    {
+     "say": "Bear's eyes closed. Sheep's eyes closed. Their breathing was slow and soft.",
+     "slow": true
+    },
+    {
+     "say": "In, and out. In, and out.",
+     "slow": true
+    },
+    {
+     "say": "And the stars kept watch all night long.",
+     "slow": true
+    },
+    {
+     "say": "The end!",
+     "slow": true
+    },
+    {
+     "pause": 2.0
+    }
+   ]
+  }
+ ]
+}
