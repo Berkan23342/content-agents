@@ -1,0 +1,838 @@
+{
+ "title": "Cat's Snowy Footprints",
+ "lesson": "Being curious and brave, and looking for a friend who is lost",
+ "kind": "adventure",
+ "theme": "nature",
+ "idea": "kids-2026w51-1",
+ "summary": "Cat and Chick follow mystery footprints from the snowy meadow over a frozen pond and through a pine forest, counting prints and trees, until they find Bear, who got lost bringing a cake.",
+ "cast": [
+  "cat",
+  "chick",
+  "bear"
+ ],
+ "calm": false,
+ "shots": [
+  {
+   "bg": "day",
+   "actors": [
+    {
+     "name": "cat",
+     "x": 500
+    }
+   ],
+   "props": [
+    {
+     "id": "print1",
+     "icon": "star",
+     "color": "#7A8CA8",
+     "x": 820,
+     "y": 850,
+     "size": 110
+    },
+    {
+     "id": "print2",
+     "icon": "star",
+     "color": "#7A8CA8",
+     "x": 980,
+     "y": 850,
+     "size": 110
+    },
+    {
+     "id": "print3",
+     "icon": "star",
+     "color": "#7A8CA8",
+     "x": 1140,
+     "y": 850,
+     "size": 110
+    }
+   ],
+   "steps": [
+    {
+     "say": "Once upon a time, a snowy morning woke up Cat in the white meadow."
+    },
+    {
+     "line": "cat",
+     "text": "Brr! Look at the snow! Wait, what is that?",
+     "bubble": "What is that?",
+     "act": "jump"
+    },
+    {
+     "move": "cat",
+     "x": 760,
+     "speed": 500
+    },
+    {
+     "arrive": "cat"
+    },
+    {
+     "line": "cat",
+     "text": "Little prints in the snow! Can you count them with me?",
+     "bubble": "Count with me!"
+    },
+    {
+     "say": "One. Two. Three. Three little footprints, in a line."
+    },
+    {
+     "sfx": "tick"
+    },
+    {
+     "line": "cat",
+     "text": "Someone walked here. I want to find out who!",
+     "bubble": "Who walked here?",
+     "act": "wave"
+    },
+    {
+     "say": "Cat was curious. She decided to follow the footprints."
+    },
+    {
+     "enter": "chick",
+     "x": 1500,
+     "side": "right",
+     "speed": 650
+    },
+    {
+     "arrive": "chick"
+    },
+    {
+     "line": "chick",
+     "text": "Cheep! Cat, what are you looking at?",
+     "bubble": "What is it?",
+     "act": "wave"
+    },
+    {
+     "line": "cat",
+     "text": "Mystery footprints! Come with me, Chick.",
+     "bubble": "Come with me!",
+     "act": "jump"
+    },
+    {
+     "line": "chick",
+     "text": "Cheep, cheep! I love a mystery!",
+     "bubble": "I love mysteries!",
+     "act": "spin"
+    },
+    {
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "bg": "day",
+   "actors": [
+    {
+     "name": "cat",
+     "x": 500
+    },
+    {
+     "name": "chick",
+     "x": 900
+    }
+   ],
+   "props": [
+    {
+     "id": "p4",
+     "icon": "star",
+     "color": "#7A8CA8",
+     "x": 1100,
+     "y": 850,
+     "size": 170
+    },
+    {
+     "id": "p5",
+     "icon": "star",
+     "color": "#7A8CA8",
+     "x": 1350,
+     "y": 850,
+     "size": 170
+    },
+    {
+     "id": "p6",
+     "icon": "star",
+     "color": "#7A8CA8",
+     "x": 1600,
+     "y": 850,
+     "size": 170
+    }
+   ],
+   "steps": [
+    {
+     "say": "The two friends tiptoed along the path of prints."
+    },
+    {
+     "move": "cat",
+     "x": 900,
+     "speed": 350
+    },
+    {
+     "move": "chick",
+     "x": 1200,
+     "speed": 350
+    },
+    {
+     "line": "cat",
+     "text": "Oh my! These prints are getting bigger.",
+     "bubble": "Getting bigger!",
+     "act": "shake"
+    },
+    {
+     "say": "Cat counted the new ones. Four, five, six. Can you count them too?"
+    },
+    {
+     "sfx": "tick"
+    },
+    {
+     "line": "chick",
+     "text": "The first prints were small. These are big!",
+     "bubble": "Small, then big!",
+     "act": "jump"
+    },
+    {
+     "line": "cat",
+     "text": "Small and big. So the walker is big, but who?",
+     "bubble": "Who is big?"
+    },
+    {
+     "line": "chick",
+     "text": "Cheep! Maybe a giant, with a tiny hat?",
+     "bubble": "A giant?",
+     "act": "spin"
+    },
+    {
+     "say": "Cat laughed. Then she saw the prints go toward the pond."
+    },
+    {
+     "line": "cat",
+     "text": "Look, the prints go to the frozen pond. Follow me!",
+     "bubble": "To the pond!",
+     "act": "wave"
+    },
+    {
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "bg": "pond",
+   "actors": [
+    {
+     "name": "cat",
+     "x": 500
+    },
+    {
+     "name": "chick",
+     "x": 820
+    }
+   ],
+   "props": [
+    {
+     "id": "ice1",
+     "icon": "star",
+     "color": "#7A8CA8",
+     "x": 1150,
+     "y": 880,
+     "size": 130
+    },
+    {
+     "id": "ice2",
+     "icon": "star",
+     "color": "#7A8CA8",
+     "x": 1350,
+     "y": 880,
+     "size": 130
+    },
+    {
+     "id": "ice3",
+     "icon": "star",
+     "color": "#7A8CA8",
+     "x": 1550,
+     "y": 880,
+     "size": 130
+    },
+    {
+     "id": "ice4",
+     "icon": "star",
+     "color": "#7A8CA8",
+     "x": 1750,
+     "y": 880,
+     "size": 130
+    }
+   ],
+   "steps": [
+    {
+     "say": "Soon, they came to the pond. The water was frozen, white, and shiny."
+    },
+    {
+     "sfx": "sparkle"
+    },
+    {
+     "line": "chick",
+     "text": "Cheep! The prints go across the ice!",
+     "bubble": "Across the ice!",
+     "act": "jump"
+    },
+    {
+     "line": "cat",
+     "text": "Ice is slippery. Let us look before we step.",
+     "bubble": "Look first!",
+     "act": "shake"
+    },
+    {
+     "say": "They looked and looked. The ice was thick and strong."
+    },
+    {
+     "line": "cat",
+     "text": "The ice is hard, not soft. Hard and slippery.",
+     "bubble": "Hard, not soft!"
+    },
+    {
+     "line": "chick",
+     "text": "Then we can go, slowly, slow, slow, slow.",
+     "bubble": "Slow, slow, slow!",
+     "act": "wave"
+    },
+    {
+     "say": "Little by little, they counted the prints across. One, two, three, four."
+    },
+    {
+     "sfx": "tick"
+    },
+    {
+     "line": "cat",
+     "text": "Four big prints. Now the prints turn to the trees.",
+     "bubble": "To the trees!",
+     "act": "wave"
+    },
+    {
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "bg": "pond",
+   "actors": [
+    {
+     "name": "cat",
+     "x": 450
+    },
+    {
+     "name": "chick",
+     "x": 800
+    }
+   ],
+   "props": [],
+   "steps": [
+    {
+     "say": "Chick tried a little slide on the ice. Wheee!"
+    },
+    {
+     "sfx": "whoosh"
+    },
+    {
+     "move": "chick",
+     "x": 600,
+     "speed": 900
+    },
+    {
+     "line": "chick",
+     "text": "Wheee! Cheep, cheep! This is fun!",
+     "bubble": "This is fun!",
+     "act": "spin"
+    },
+    {
+     "line": "cat",
+     "text": "Careful, Chick! Slow and steady, like a snail.",
+     "bubble": "Slow and steady!",
+     "act": "wave"
+    },
+    {
+     "say": "Chick giggled and walked back, slow and steady."
+    },
+    {
+     "move": "chick",
+     "x": 800,
+     "speed": 200
+    },
+    {
+     "arrive": "chick"
+    },
+    {
+     "line": "chick",
+     "text": "Fast is fun. Slow is safe. I picked slow!",
+     "bubble": "Slow is safe!",
+     "act": "jump"
+    },
+    {
+     "line": "cat",
+     "text": "Fast and slow. Those are opposites!",
+     "bubble": "Opposites!",
+     "act": "spin"
+    },
+    {
+     "say": "Together they left the pond, and the footprints led them into the forest."
+    },
+    {
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "bg": "forest",
+   "actors": [
+    {
+     "name": "cat",
+     "x": 500
+    },
+    {
+     "name": "chick",
+     "x": 800
+    }
+   ],
+   "props": [
+    {
+     "id": "t1",
+     "icon": "tree",
+     "color": "#2E8B57",
+     "x": 1000,
+     "y": 700,
+     "size": 330
+    },
+    {
+     "id": "t2",
+     "icon": "tree",
+     "color": "#2E8B57",
+     "x": 1300,
+     "y": 700,
+     "size": 330
+    },
+    {
+     "id": "t3",
+     "icon": "tree",
+     "color": "#2E8B57",
+     "x": 1600,
+     "y": 700,
+     "size": 330
+    }
+   ],
+   "steps": [
+    {
+     "say": "In the pine forest, the snow sat on the green branches like frosting."
+    },
+    {
+     "line": "chick",
+     "text": "Cheep! So many green trees. Can you count them?",
+     "bubble": "Count the trees!",
+     "act": "jump"
+    },
+    {
+     "say": "One tree, two trees, three trees. Three tall green trees."
+    },
+    {
+     "sfx": "tick"
+    },
+    {
+     "line": "cat",
+     "text": "The prints go behind the first tree. Shh, tiptoe.",
+     "bubble": "Shh, tiptoe!",
+     "act": "shake"
+    },
+    {
+     "move": "cat",
+     "x": 900,
+     "speed": 250
+    },
+    {
+     "move": "chick",
+     "x": 1180,
+     "speed": 250
+    },
+    {
+     "line": "chick",
+     "text": "Cheep? I hear something. A snuffly sound.",
+     "bubble": "Snuffle, snuffle!",
+     "act": "shake"
+    },
+    {
+     "line": "cat",
+     "text": "Snuffle, snuffle. It sounds sleepy and sad.",
+     "bubble": "Sad sounds...",
+     "act": "shake"
+    },
+    {
+     "say": "The friends held hands, took a deep breath, and peeked around the tree."
+    },
+    {
+     "pause": 0.6
+    }
+   ]
+  },
+  {
+   "bg": "forest",
+   "actors": [
+    {
+     "name": "cat",
+     "x": 500
+    },
+    {
+     "name": "chick",
+     "x": 820
+    },
+    {
+     "name": "bear",
+     "x": 1400
+    }
+   ],
+   "props": [
+    {
+     "id": "cakeb",
+     "icon": "cake",
+     "color": "#FF6FB5",
+     "x": 1180,
+     "y": 830,
+     "size": 150
+    }
+   ],
+   "steps": [
+    {
+     "say": "There sat Bear, big and brown, with a cake beside him."
+    },
+    {
+     "line": "bear",
+     "text": "Oh, hello. I am lost, and my cake is cold.",
+     "bubble": "I am lost.",
+     "act": "shake"
+    },
+    {
+     "line": "cat",
+     "text": "Bear! Those big prints were yours!",
+     "bubble": "Your prints!",
+     "act": "jump"
+    },
+    {
+     "line": "bear",
+     "text": "I made the cake for you, Cat. But the snow fooled me.",
+     "bubble": "A cake for you!"
+    },
+    {
+     "line": "chick",
+     "text": "Cheep! We followed your prints all the way here.",
+     "bubble": "We found you!",
+     "act": "spin"
+    },
+    {
+     "say": "Bear smiled a big, warm smile. He was not lost anymore."
+    },
+    {
+     "line": "bear",
+     "text": "Thank you for looking for me. That was brave.",
+     "bubble": "Thank you!",
+     "act": "wave"
+    },
+    {
+     "line": "cat",
+     "text": "Friends follow friends. Now, let us find a warm place.",
+     "bubble": "Let us go!",
+     "act": "wave"
+    },
+    {
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "actors": [
+    {
+     "name": "cat",
+     "x": 500
+    },
+    {
+     "name": "chick",
+     "x": 800
+    },
+    {
+     "name": "bear",
+     "x": 1100
+    }
+   ],
+   "props": [],
+   "steps": [
+    {
+     "say": "The three friends walked out of the forest, and into the snowy park."
+    },
+    {
+     "move": "bear",
+     "x": 1100,
+     "speed": 200
+    },
+    {
+     "line": "bear",
+     "text": "I made the cake in many colors. Can you guess them?",
+     "bubble": "Guess my colors!"
+    },
+    {
+     "line": "chick",
+     "text": "Cheep! I see pink on the top.",
+     "bubble": "Pink on top!",
+     "act": "jump"
+    },
+    {
+     "line": "cat",
+     "text": "And white snow-sugar on the sides.",
+     "bubble": "White sugar!",
+     "act": "wave"
+    },
+    {
+     "line": "bear",
+     "text": "And three little blue stars. Count them with me.",
+     "bubble": "Count the stars!"
+    },
+    {
+     "say": "One, two, three. Three little blue stars."
+    },
+    {
+     "sfx": "tick"
+    },
+    {
+     "line": "chick",
+     "text": "My tummy goes cheep. I am so hungry!",
+     "bubble": "Tummy cheeps!",
+     "act": "shake"
+    },
+    {
+     "line": "cat",
+     "text": "Let us find somewhere warm, with a table.",
+     "bubble": "A warm place!",
+     "act": "wave"
+    },
+    {
+     "say": "They followed the path, past the swings, and onto the playground."
+    },
+    {
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "bg": "playground",
+   "actors": [
+    {
+     "name": "cat",
+     "x": 700
+    },
+    {
+     "name": "chick",
+     "x": 1000
+    },
+    {
+     "name": "bear",
+     "x": 1300
+    }
+   ],
+   "props": [
+    {
+     "id": "cake",
+     "icon": "cake",
+     "color": "#FF6FB5",
+     "x": 1000,
+     "y": 830,
+     "size": 150
+    }
+   ],
+   "steps": [
+    {
+     "say": "On the playground, the slide was covered in snow, and the swings were quiet."
+    },
+    {
+     "line": "cat",
+     "text": "We can have our cake right here.",
+     "bubble": "Cake here!",
+     "act": "jump"
+    },
+    {
+     "line": "bear",
+     "text": "Oh no. I only have one cake, and we are three.",
+     "bubble": "One cake, three!",
+     "act": "shake"
+    },
+    {
+     "line": "chick",
+     "text": "Cheep. How do we make three pieces?",
+     "bubble": "How to share?"
+    },
+    {
+     "say": "Cat thought and thought. Then she had a clever idea."
+    },
+    {
+     "line": "cat",
+     "text": "We can cut it into three equal pieces.",
+     "bubble": "Three pieces!",
+     "act": "jump"
+    },
+    {
+     "prop_move": "cake",
+     "x": 1000,
+     "y": 780,
+     "dur": 0.8
+    },
+    {
+     "sfx": "pop"
+    },
+    {
+     "say": "Bear cut slowly. One piece, two pieces, three pieces. All the same size."
+    },
+    {
+     "sfx": "tick"
+    },
+    {
+     "line": "bear",
+     "text": "Same size. That is fair and kind.",
+     "bubble": "Fair and kind!",
+     "act": "wave"
+    },
+    {
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "bg": "garden",
+   "actors": [
+    {
+     "name": "cat",
+     "x": 600
+    },
+    {
+     "name": "chick",
+     "x": 950
+    },
+    {
+     "name": "bear",
+     "x": 1300
+    }
+   ],
+   "props": [
+    {
+     "id": "cake2",
+     "icon": "cake",
+     "color": "#FF6FB5",
+     "x": 950,
+     "y": 830,
+     "size": 130
+    }
+   ],
+   "steps": [
+    {
+     "say": "They carried the cake to the garden, where it was quiet and calm."
+    },
+    {
+     "line": "chick",
+     "text": "Cheep! Cake time. One, two, three, nibble!",
+     "bubble": "Nibble, nibble!",
+     "act": "spin"
+    },
+    {
+     "say": "They ate the cake in tiny bites. It was warm, soft, and sweet."
+    },
+    {
+     "sfx": "sparkle"
+    },
+    {
+     "line": "bear",
+     "text": "Mmm. Soft and sweet. The best cake ever.",
+     "bubble": "Best cake ever!",
+     "act": "spin"
+    },
+    {
+     "line": "cat",
+     "text": "Because we shared it, and we found you.",
+     "bubble": "We found you!",
+     "act": "jump"
+    },
+    {
+     "line": "chick",
+     "text": "Cheep! Next time, we make footprints together.",
+     "bubble": "Together prints!",
+     "act": "wave"
+    },
+    {
+     "line": "bear",
+     "text": "Yes! Three friends, three sets of prints.",
+     "bubble": "Three sets!",
+     "act": "jump"
+    },
+    {
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "bg": "dusk",
+   "actors": [
+    {
+     "name": "cat",
+     "x": 600
+    },
+    {
+     "name": "chick",
+     "x": 950
+    },
+    {
+     "name": "bear",
+     "x": 1300
+    }
+   ],
+   "props": [
+    {
+     "id": "sunp",
+     "icon": "sun",
+     "color": "#FFC92E",
+     "x": 960,
+     "y": 260,
+     "size": 180
+    }
+   ],
+   "steps": [
+    {
+     "say": "The sun was going down, pink and orange. It was time to go home."
+    },
+    {
+     "line": "cat",
+     "text": "Today we followed a mystery, and we found a friend.",
+     "bubble": "We found a friend!",
+     "act": "wave"
+    },
+    {
+     "line": "bear",
+     "text": "I was lost, but friends came to find me.",
+     "bubble": "Friends found me!",
+     "act": "spin"
+    },
+    {
+     "say": "They walked home together. Behind them, three sets of footprints danced in the snow."
+    },
+    {
+     "act": "all",
+     "kind": "jump"
+    },
+    {
+     "sfx": "ding"
+    },
+    {
+     "line": "chick",
+     "text": "Cheep! Big prints, small prints, friend prints!",
+     "bubble": "Friend prints!",
+     "act": "spin"
+    },
+    {
+     "say": "And they all went home, happy, warm, and full of cake."
+    },
+    {
+     "say": "The end!"
+    },
+    {
+     "pause": 0.8
+    }
+   ]
+  }
+ ]
+}
