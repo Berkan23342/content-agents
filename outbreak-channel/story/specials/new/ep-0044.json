@@ -1,0 +1,92 @@
+{
+  "episode": 44,
+  "mini": {
+    "name": "The Midnight Plow",
+    "part": 1
+  },
+  "title": "Keep It Rumbling",
+  "kind": "found",
+  "narrator": "isabella",
+  "summary": "A snowplow driver keeps her engine loud all night to lead the dead away from a school gym. Then a second engine answers.",
+  "ambience": "wind",
+  "event": "journey",
+  "beats": [
+    {
+      "scene": "truck",
+      "text": "Recording. I'm the snowplow driver, and my engine is keeping sixty children alive tonight.",
+      "hl": [
+        "engine"
+      ],
+      "wipers": true
+    },
+    {
+      "scene": "school",
+      "text": "The dead hunt by sound. While I rumble, they follow me, not the school gym.",
+      "hl": [
+        "sound"
+      ],
+      "light": "flicker"
+    },
+    {
+      "scene": "street",
+      "text": "Every lap draws a hundred of them into the snow.",
+      "hl": [
+        "hundred"
+      ],
+      "zombies": 6,
+      "fog": true
+    },
+    {
+      "scene": "gas_station",
+      "text": "Third lap. The fuel needle sat on a quarter, and the pumps were empty.",
+      "hl": [
+        "quarter"
+      ],
+      "light": "flicker",
+      "zombies": 2
+    },
+    {
+      "scene": "truck",
+      "text": "Snow thickened. One more lap, I whispered. Just one more.",
+      "hl": [
+        "One more lap"
+      ],
+      "wipers": true
+    },
+    {
+      "scene": "radio",
+      "text": "At two a.m. the radio crackled. For the first time in a week, somebody else was talking.",
+      "hl": [
+        "somebody else"
+      ],
+      "mode": "static",
+      "sfx": [
+        "static"
+      ]
+    },
+    {
+      "scene": "truck",
+      "text": "Then I heard it, far off in the white: a siren, answering my engine.",
+      "hl": [
+        "siren"
+      ],
+      "wipers": true,
+      "sfx": [
+        "siren@1.0"
+      ],
+      "hold": 0.8
+    },
+    {
+      "scene": "street",
+      "text": "Nobody else drives this valley. Who is out there, and are they calling the dead to my school?",
+      "hl": [
+        "Who is out there"
+      ],
+      "zombies": 3,
+      "fog": true,
+      "cam": "pull",
+      "hold": 1.0
+    }
+  ],
+  "idea": "outbreak-2026w51-5"
+}

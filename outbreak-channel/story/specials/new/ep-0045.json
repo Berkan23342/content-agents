@@ -1,0 +1,92 @@
+{
+  "episode": 45,
+  "mini": {
+    "name": "The Midnight Plow",
+    "part": 2
+  },
+  "title": "Two Engines",
+  "kind": "found",
+  "narrator": "isabella",
+  "summary": "In a whiteout the plow driver finds the owner of the second engine, and the school radio goes dark with a child's voice on it.",
+  "ambience": "wind",
+  "event": "weather",
+  "beats": [
+    {
+      "scene": "truck",
+      "text": "Recording. I'm the snowplow driver, and another engine was howling in the snow.",
+      "hl": [
+        "another engine"
+      ],
+      "wipers": true
+    },
+    {
+      "scene": "truck",
+      "text": "The storm hit like a wall. I couldn't see my own blade.",
+      "hl": [
+        "wall"
+      ],
+      "fog": true,
+      "wipers": true,
+      "alarm": true
+    },
+    {
+      "scene": "street",
+      "text": "I followed the siren to a quarry road. A grader sat there, lights off, a man at the wheel.",
+      "hl": [
+        "grader"
+      ],
+      "zombies": 3,
+      "fog": true
+    },
+    {
+      "scene": "gas_station",
+      "text": "Name's Joss. I've dragged them off the east road three nights. I thought I was alone.",
+      "hl": [
+        "alone"
+      ],
+      "speaker": "man",
+      "light": "flicker"
+    },
+    {
+      "scene": "gas_station",
+      "text": "Same job, opposite sides, and we never knew. His tank was dry. Mine was nearly there.",
+      "hl": [
+        "opposite sides"
+      ],
+      "light": "flicker",
+      "zombies": 2
+    },
+    {
+      "scene": "supplies",
+      "text": "One can of fuel. Enough for one engine until dawn.",
+      "hl": [
+        "one engine"
+      ],
+      "items": [
+        "can:1",
+        "flashlight",
+        "radio",
+        "rope"
+      ]
+    },
+    {
+      "scene": "radio",
+      "text": "Then my radio spoke. A boy: the lights went out, and something is scratching the door.",
+      "hl": [
+        "scratching"
+      ],
+      "speaker": "boy",
+      "mode": "voice"
+    },
+    {
+      "scene": "truck",
+      "text": "If I left, the dead would turn back toward the school. If I stayed, the door might not hold. Which way?",
+      "hl": [
+        "Which way"
+      ],
+      "wipers": true,
+      "cam": "pull",
+      "hold": 1.0
+    }
+  ]
+}

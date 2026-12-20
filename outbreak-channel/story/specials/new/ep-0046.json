@@ -1,0 +1,91 @@
+{
+  "episode": 46,
+  "mini": {
+    "name": "The Midnight Plow",
+    "part": 3
+  },
+  "title": "First Light",
+  "kind": "found",
+  "narrator": "isabella",
+  "summary": "With one can of fuel and a stranger's siren, the plow driver has one night-long trick to draw the dead from the school.",
+  "ambience": "wind",
+  "event": "shelter",
+  "beats": [
+    {
+      "scene": "truck",
+      "text": "Recording. I'm the snowplow driver, and one can of fuel stood between sixty children and the dead.",
+      "hl": [
+        "one can"
+      ],
+      "wipers": true
+    },
+    {
+      "scene": "gas_station",
+      "text": "Joss poured it into my tank. Two trucks, his siren, my engine, and a plan.",
+      "hl": [
+        "a plan"
+      ],
+      "speaker": "man",
+      "light": "flicker"
+    },
+    {
+      "scene": "street",
+      "text": "We ran siren and engine together, a roar so loud the dead left the school and followed us.",
+      "hl": [
+        "roar"
+      ],
+      "zombies": 8,
+      "fog": true,
+      "sfx": [
+        "siren"
+      ]
+    },
+    {
+      "scene": "forest",
+      "text": "We led them up the quarry road, ten kilometres of snow and groaning.",
+      "hl": [
+        "quarry road"
+      ],
+      "zombies": 7,
+      "fog": true
+    },
+    {
+      "scene": "truck",
+      "text": "At the top we jammed both blades across the road. The dead piled against them.",
+      "hl": [
+        "blades"
+      ],
+      "wipers": true,
+      "sfx": [
+        "thud"
+      ]
+    },
+    {
+      "scene": "truck",
+      "text": "The last fuel burned out. Silence. The dead did not turn. The blades held.",
+      "hl": [
+        "blades held"
+      ],
+      "hold": 1.0
+    },
+    {
+      "scene": "school",
+      "text": "We walked down at dawn. The gym doors opened, and sixty children ran out into the first light.",
+      "hl": [
+        "first light"
+      ],
+      "light": "on",
+      "tone": "dawn"
+    },
+    {
+      "scene": "school",
+      "text": "A boy pushed a sled into my hands. The valley was quiet.",
+      "hl": [
+        "quiet"
+      ],
+      "light": "on",
+      "tone": "dawn",
+      "cam": "still"
+    }
+  ]
+}

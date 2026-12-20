@@ -1,0 +1,102 @@
+{
+  "episode": 41,
+  "mini": {
+    "name": "The Basement Button",
+    "part": 1
+  },
+  "title": "Never Press B",
+  "kind": "story",
+  "narrator": "nicole",
+  "summary": "A hospital lift technician has one rule: never press B. Tonight the lift goes down by itself, and someone knows her name.",
+  "ambience": "night",
+  "event": "trap",
+  "beats": [
+    {
+      "scene": "elevator",
+      "text": "I'm the lift technician at Port Ellis General. One rule: nobody presses B.",
+      "hl": [
+        "B"
+      ],
+      "doors": "closed",
+      "floor": 5
+    },
+    {
+      "scene": "hospital",
+      "text": "B is the sealed basement. The dead sleep there, and the lift's hum wakes them.",
+      "hl": [
+        "wakes"
+      ],
+      "light": "flicker"
+    },
+    {
+      "scene": "stairwell",
+      "text": "Upstairs, forty survivors sleep. I keep the lift locked.",
+      "hl": [
+        "locked"
+      ],
+      "zombies": true
+    },
+    {
+      "scene": "lobby",
+      "text": "Midnight. The lift hummed in a hospital with no power.",
+      "hl": [
+        "no power"
+      ],
+      "light": "off",
+      "sfx": [
+        "click"
+      ]
+    },
+    {
+      "scene": "lobby",
+      "text": "The display ticked down. Nobody pressed anything. The B light came on by itself.",
+      "hl": [
+        "by itself"
+      ],
+      "light": "off"
+    },
+    {
+      "scene": "elevator",
+      "text": "The doors opened on the basement. Cold air, a long dark corridor.",
+      "hl": [
+        "basement"
+      ],
+      "doors": "open",
+      "floor": 0,
+      "power": false,
+      "hold": 0.8
+    },
+    {
+      "scene": "hospital",
+      "text": "Far down the corridor a torch beam swung. Someone down there was alive.",
+      "hl": [
+        "alive"
+      ],
+      "light": "off",
+      "flashlight": true
+    },
+    {
+      "scene": "hospital",
+      "text": "Nicole! Don't let the doors close!",
+      "hl": [
+        "Nicole"
+      ],
+      "speaker": "woman",
+      "light": "off",
+      "alarm": true
+    },
+    {
+      "scene": "elevator",
+      "text": "I never told anyone my name. How did she know it?",
+      "hl": [
+        "know it"
+      ],
+      "doors": "open",
+      "floor": 0,
+      "power": false,
+      "cam": "pull",
+      "hold": 1.0
+    }
+  ],
+  "idea": "outbreak-2026w51-4"
+}

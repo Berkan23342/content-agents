@@ -1,0 +1,99 @@
+{
+  "episode": 42,
+  "mini": {
+    "name": "The Basement Button",
+    "part": 2
+  },
+  "title": "The Woman on B",
+  "kind": "story",
+  "narrator": "nicole",
+  "summary": "The lift technician steps into the forbidden basement and learns what her old boss hid down there.",
+  "ambience": "night",
+  "event": "stranger",
+  "beats": [
+    {
+      "scene": "elevator",
+      "text": "I'm the lift technician, and the one button I forbade had just let me out.",
+      "hl": [
+        "forbade"
+      ],
+      "doors": "open",
+      "floor": 0,
+      "power": false
+    },
+    {
+      "scene": "hospital",
+      "text": "I jammed the doors with a bucket. A nurse stood in my torch beam.",
+      "hl": [
+        "torch beam"
+      ],
+      "light": "off",
+      "flashlight": true
+    },
+    {
+      "scene": "hospital",
+      "text": "I'm Marta. Six patients live behind that door. I called your lift because the dead are above us.",
+      "hl": [
+        "above us"
+      ],
+      "speaker": "woman",
+      "light": "flicker"
+    },
+    {
+      "scene": "stairwell",
+      "text": "The morgue story was a lie. My old boss told it to hide B, the safest floor.",
+      "hl": [
+        "lie"
+      ],
+      "zombies": true
+    },
+    {
+      "scene": "supplies",
+      "text": "Six cots, a water tank, three tins of soup. Marta had kept them alive.",
+      "hl": [
+        "Six cots"
+      ],
+      "items": [
+        "can:3",
+        "water",
+        "flashlight",
+        "medkit"
+      ]
+    },
+    {
+      "scene": "hospital",
+      "text": "Then the lift hummed. The bucket skidded, and the doors began to close.",
+      "hl": [
+        "close"
+      ],
+      "light": "flicker",
+      "sfx": [
+        "click"
+      ],
+      "alarm": true
+    },
+    {
+      "scene": "elevator",
+      "text": "The car was already rising. The display read five. My forty people.",
+      "hl": [
+        "five"
+      ],
+      "doors": "closed",
+      "floor": 5,
+      "power": false
+    },
+    {
+      "scene": "stairwell",
+      "text": "Something heavy landed on the car roof. Who sent my lift up, and what was riding it?",
+      "hl": [
+        "riding it"
+      ],
+      "zombies": true,
+      "sfx": [
+        "thud"
+      ],
+      "cam": "pull",
+      "hold": 1.0
+    }
+  ]
+}

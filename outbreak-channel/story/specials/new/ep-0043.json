@@ -1,0 +1,98 @@
+{
+  "episode": 43,
+  "mini": {
+    "name": "The Basement Button",
+    "part": 3
+  },
+  "title": "Press B",
+  "kind": "story",
+  "narrator": "nicole",
+  "summary": "The dead ride the lift toward forty sleeping survivors. The technician has one trick left.",
+  "ambience": "night",
+  "event": "rescue",
+  "beats": [
+    {
+      "scene": "hospital",
+      "text": "I'm the lift technician, and my lift was carrying the dead to forty sleeping people.",
+      "hl": [
+        "carrying the dead"
+      ],
+      "light": "off",
+      "alarm": true
+    },
+    {
+      "scene": "stairwell",
+      "text": "Marta and I took the stairs, five flights in the dark.",
+      "hl": [
+        "five flights"
+      ],
+      "zombies": true,
+      "sfx": [
+        "steps"
+      ]
+    },
+    {
+      "scene": "hallway",
+      "text": "The car opened on five. A dozen of the dead stepped out, following the hum.",
+      "hl": [
+        "dozen"
+      ],
+      "light": "flicker",
+      "zombie": true,
+      "sfx": [
+        "groan"
+      ]
+    },
+    {
+      "scene": "hospital",
+      "text": "The dead follow the hum. So I made it louder, and wedged the call button down.",
+      "hl": [
+        "louder"
+      ],
+      "light": "flicker",
+      "zombies": 3
+    },
+    {
+      "scene": "elevator",
+      "text": "They shuffled in, all eleven. I pulled the red lever, and the car stopped between floors.",
+      "hl": [
+        "red lever"
+      ],
+      "doors": "open",
+      "floor": 4,
+      "sfx": [
+        "click"
+      ]
+    },
+    {
+      "scene": "elevator",
+      "text": "The hum died. Eleven of the dead hung there, sealed in a box of steel.",
+      "hl": [
+        "sealed"
+      ],
+      "doors": "closed",
+      "floor": 4,
+      "power": false,
+      "hold": 0.8
+    },
+    {
+      "scene": "lobby",
+      "text": "Forty survivors cried. Marta's six came up behind me, thin and blinking, alive.",
+      "hl": [
+        "alive"
+      ],
+      "light": "on"
+    },
+    {
+      "scene": "elevator",
+      "text": "I wrote on the lift door: Never press B. Then I crossed it out. Press B, if you need a friend.",
+      "hl": [
+        "press B"
+      ],
+      "doors": "open",
+      "floor": 0,
+      "power": true,
+      "cam": "still"
+    }
+  ]
+}
