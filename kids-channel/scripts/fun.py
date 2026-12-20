@@ -731,7 +731,8 @@ def fmt_story(b, rng, ep_no, size):
     return meta, thumb
 
 
-# Each kind of daily story (scripts/storycheck.py ROTATION) has its own narrator, opening and music.
+# Each kind of daily story (scripts/storycheck.py ROTATION) has its own opening and music; the narrator is always
+# NARRATOR (below).
 # narrators: Kokoro's best women's voices, in order of preference; a voice a character of the story uses is skipped
 KIND_STYLE = {
     "adventure": dict(narrators=["af_heart", "af_nicole", "bf_emma"], label="Adventure Time!", color="#FF8A1F", rays="#FFE14D",
@@ -749,10 +750,14 @@ KIND_STYLE = {
 }
 
 
+# Since 2026-12-20 one narrator tells every story, of every kind (the owner: "sürekli ... değiştirmemek lazım, canlı
+# iyi ilgi çekici tek bir ses yeterli"): af_heart, Kokoro's warmest, liveliest woman's voice, which no character uses.
+# (KIND_STYLE "narrators" is kept for reference only.)
+NARRATOR = "af_heart"
+
+
 def narrator_for(kind, specs):
-    cast = {CAST[c][0] for s in specs for c in s.get("cast", []) if c in CAST}
-    options = KIND_STYLE[kind]["narrators"]
-    return next((v for v in options if not set(p.partition(":")[0] for p in v.split("+")) & cast), options[-1])
+    return NARRATOR
 
 
 def fmt_daily(b, rng, ep_no, specs, kind=None, weekly=False):

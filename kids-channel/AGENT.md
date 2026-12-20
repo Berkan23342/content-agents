@@ -11,7 +11,7 @@ into `kids-channel/stories/new/`.
   clearly different from the ones before: a new plot, new places, new characters together and a new learning thread.
 - If no story is waiting, there is no video that day. Built-in stories are never repeated.
 - **Six kinds of story take turns, one a day:** `adventure`, `kindness`, `learning`, `funny`, `feelings`, `bedtime`.
-  Each kind has its own narrator voice, opening card and music (the code picks them), so the days look and sound
+  Each kind has its own opening card and music (one narrator, af_heart, tells every story since 2026-12-20) (the code picks them), so the days look and sound
   different. You write the story the day's kind asks for:
 
   | Kind | What it is |
