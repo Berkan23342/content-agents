@@ -1,816 +1,830 @@
 {
- "title": "Chick's Star Cookies",
- "lesson": "Giving and thank you: sharing makes everyone feel warm",
- "kind": "kindness",
- "theme": "kindness",
- "idea": "kids-2026w51-2",
- "summary": "Chick bakes four star cookies and gives one each to Dog, Frog and Sheep, counting them down. Then her friends each share a piece back.",
- "cast": [
-  "chick",
-  "dog",
-  "frog",
-  "sheep"
- ],
- "calm": false,
- "shots": [
-  {
-   "bg": "farm",
-   "actors": [
+  "title": "Chick's Star Cookies",
+  "lesson": "Giving and thank you: sharing makes everyone feel warm",
+  "kind": "kindness",
+  "theme": "kindness",
+  "idea": "kids-2026w51-2",
+  "summary": "Chick bakes four star cookies and gives one each to Dog, Frog and Sheep, counting them down. Then her friends each share a piece back.",
+  "cast": [
+    "chick",
+    "dog",
+    "frog",
+    "sheep"
+  ],
+  "calm": false,
+  "shots": [
     {
-     "name": "chick",
-     "x": 1000
+      "bg": "farm",
+      "actors": [
+        {
+          "name": "chick",
+          "x": 1000
+        }
+      ],
+      "props": [
+        {
+          "id": "c1",
+          "icon": "cookie",
+          "color": "#E8B04A",
+          "x": 760,
+          "y": 300,
+          "size": 130
+        },
+        {
+          "id": "c2",
+          "icon": "cookie",
+          "color": "#E8B04A",
+          "x": 925,
+          "y": 300,
+          "size": 130
+        },
+        {
+          "id": "c3",
+          "icon": "cookie",
+          "color": "#E8B04A",
+          "x": 1090,
+          "y": 300,
+          "size": 130
+        },
+        {
+          "id": "c4",
+          "icon": "cookie",
+          "color": "#E8B04A",
+          "x": 1255,
+          "y": 300,
+          "size": 130
+        }
+      ],
+      "steps": [
+        {
+          "say": "Chick baked a tray of star cookies on the farm."
+        },
+        {
+          "line": "chick",
+          "text": "Cheep! My cookies are done! Can you count them with me?",
+          "bubble": "Count with me!",
+          "act": "jump"
+        },
+        {
+          "say": "One, two, three, four. Four warm star cookies.",
+          "gap": 0.6
+        },
+        {
+          "sfx": "tick"
+        },
+        {
+          "line": "chick",
+          "text": "One for each neighbor! Dog, Frog and Sheep. That is three.",
+          "bubble": "One for each!",
+          "act": "spin"
+        },
+        {
+          "line": "chick",
+          "text": "And one more. Hmm, who is the fourth?",
+          "bubble": "Who is fourth?",
+          "act": "shake"
+        },
+        {
+          "say": "Chick thought and thought. Then she smiled. The fourth was for Chick!"
+        },
+        {
+          "pause": 0.3
+        }
+      ]
+    },
+    {
+      "bg": "farm",
+      "actors": [
+        {
+          "name": "chick",
+          "x": 1000
+        }
+      ],
+      "props": [
+        {
+          "id": "c1",
+          "icon": "cookie",
+          "color": "#E8B04A",
+          "x": 760,
+          "y": 300,
+          "size": 130
+        },
+        {
+          "id": "c2",
+          "icon": "cookie",
+          "color": "#E8B04A",
+          "x": 925,
+          "y": 300,
+          "size": 130
+        },
+        {
+          "id": "c3",
+          "icon": "cookie",
+          "color": "#E8B04A",
+          "x": 1090,
+          "y": 300,
+          "size": 130
+        },
+        {
+          "id": "c4",
+          "icon": "cookie",
+          "color": "#E8B04A",
+          "x": 1255,
+          "y": 300,
+          "size": 130
+        }
+      ],
+      "steps": [
+        {
+          "line": "chick",
+          "text": "Yes! Me! Now let us go and share.",
+          "bubble": "Let us share!",
+          "act": "wave"
+        },
+        {
+          "sfx": "sparkle"
+        },
+        {
+          "say": "She packed the cookies in a little basket and hopped away."
+        },
+        {
+          "prop_move": "c1",
+          "x": 1000,
+          "y": 600,
+          "dur": 0.8
+        },
+        {
+          "pause": 0.4
+        }
+      ]
+    },
+    {
+      "bg": "forest",
+      "actors": [
+        {
+          "name": "chick",
+          "x": 500
+        }
+      ],
+      "props": [],
+      "steps": [
+        {
+          "say": "First, Chick walked through the forest to Dog's house."
+        },
+        {
+          "enter": "dog",
+          "x": 1200,
+          "side": "right",
+          "speed": 500
+        },
+        {
+          "arrive": "dog"
+        },
+        {
+          "line": "dog",
+          "text": "Woof, woof! Hello, Chick! What is in your basket?",
+          "bubble": "What is that?",
+          "act": "wave"
+        },
+        {
+          "line": "chick",
+          "text": "Star cookies! This one is for you, Dog.",
+          "bubble": "A cookie for you!",
+          "act": "jump"
+        },
+        {
+          "prop": "cookie1",
+          "icon": "cookie",
+          "color": "#E8B04A",
+          "x": 860,
+          "y": 560,
+          "size": 150,
+          "float": true
+        },
+        {
+          "prop_move": "cookie1",
+          "x": 1200,
+          "y": 420,
+          "dur": 1.0
+        },
+        {
+          "line": "dog",
+          "text": "Thank you, Chick! You are so kind. Woof!",
+          "bubble": "Thank you!",
+          "act": "spin"
+        },
+        {
+          "say": "Dog wagged his tail. Chick felt warm inside, like a cookie."
+        },
+        {
+          "line": "chick",
+          "text": "Three left. One, two, three. Let us find Frog.",
+          "bubble": "Three left!",
+          "act": "wave"
+        },
+        {
+          "line": "dog",
+          "text": "I will come with you. Woof!",
+          "bubble": "I will come!",
+          "act": "jump"
+        },
+        {
+          "pause": 0.4
+        }
+      ]
+    },
+    {
+      "bg": "pond",
+      "actors": [
+        {
+          "name": "chick",
+          "x": 400
+        },
+        {
+          "name": "dog",
+          "x": 720
+        }
+      ],
+      "props": [],
+      "steps": [
+        {
+          "say": "Next they walked to the pond, where Frog lived."
+        },
+        {
+          "enter": "frog",
+          "x": 1400,
+          "side": "right",
+          "speed": 600
+        },
+        {
+          "arrive": "frog"
+        },
+        {
+          "line": "frog",
+          "text": "Ribbit. Hello, friends. I am a little cold today.",
+          "bubble": "I am cold.",
+          "act": "shake"
+        },
+        {
+          "line": "chick",
+          "text": "Then you need a warm cookie, Frog. Here you go!",
+          "bubble": "A warm cookie!",
+          "act": "wave"
+        },
+        {
+          "prop": "cookie2",
+          "icon": "cookie",
+          "color": "#E8B04A",
+          "x": 760,
+          "y": 560,
+          "size": 150,
+          "float": true
+        },
+        {
+          "prop_move": "cookie2",
+          "x": 1400,
+          "y": 400,
+          "dur": 1.2
+        },
+        {
+          "line": "frog",
+          "text": "Ribbit! Thank you! Warm and yummy!",
+          "bubble": "Thank you!",
+          "act": "jump"
+        },
+        {
+          "sfx": "splash"
+        },
+        {
+          "say": "Frog hopped for joy. Splash, splash, splash! Three splashes."
+        },
+        {
+          "line": "dog",
+          "text": "Two cookies left. Who is next?",
+          "bubble": "Who is next?",
+          "act": "wave"
+        },
+        {
+          "line": "chick",
+          "text": "Sheep! She lives in the garden.",
+          "bubble": "Off to Sheep!",
+          "act": "spin"
+        },
+        {
+          "pause": 0.4
+        }
+      ]
+    },
+    {
+      "bg": "day",
+      "actors": [
+        {
+          "name": "chick",
+          "x": 400
+        },
+        {
+          "name": "dog",
+          "x": 750
+        },
+        {
+          "name": "frog",
+          "x": 1100
+        }
+      ],
+      "props": [
+        {
+          "id": "s1",
+          "icon": "star",
+          "color": "#7A8CA8",
+          "x": 1300,
+          "y": 850,
+          "size": 130
+        },
+        {
+          "id": "s2",
+          "icon": "star",
+          "color": "#7A8CA8",
+          "x": 1460,
+          "y": 850,
+          "size": 130
+        },
+        {
+          "id": "s3",
+          "icon": "star",
+          "color": "#7A8CA8",
+          "x": 1620,
+          "y": 850,
+          "size": 130
+        }
+      ],
+      "steps": [
+        {
+          "say": "On the way to the garden, they came to a wide, wet stream."
+        },
+        {
+          "sfx": "splash"
+        },
+        {
+          "line": "chick",
+          "text": "Oh no! Cheep! How can we cross the stream?",
+          "bubble": "How do we cross?",
+          "act": "shake"
+        },
+        {
+          "line": "dog",
+          "text": "I see stepping stones. Can you count them with me?",
+          "bubble": "Count the stones!",
+          "act": "wave"
+        },
+        {
+          "say": "One, two, three. Three round stones, all in a row.",
+          "gap": 0.6
+        },
+        {
+          "sfx": "tick"
+        },
+        {
+          "line": "chick",
+          "text": "I will try! Hop, hop, hop... oh, the stones are too far.",
+          "bubble": "Too far for me!",
+          "act": "jump"
+        },
+        {
+          "say": "Chick was small, and the stones were far apart. She could not reach."
+        },
+        {
+          "line": "dog",
+          "text": "Let me carry the basket, Chick. Woof! I will try first.",
+          "bubble": "I will try!",
+          "act": "wave"
+        },
+        {
+          "move": "dog",
+          "x": 1150,
+          "speed": 400
+        },
+        {
+          "arrive": "dog"
+        },
+        {
+          "line": "dog",
+          "text": "Oh no! My paws are too big for the stones. Woof!",
+          "bubble": "Paws too big!",
+          "act": "shake"
+        },
+        {
+          "say": "Dog was big, and the stones were small. Now what?"
+        },
+        {
+          "line": "frog",
+          "text": "Ribbit! I am a very good hopper. Hop on my back, Chick!",
+          "bubble": "Hop on me!",
+          "act": "jump"
+        },
+        {
+          "say": "Frog went first. Hop, one. Hop, two. Hop, three! Over the stream."
+        },
+        {
+          "sfx": "boing"
+        },
+        {
+          "move": "frog",
+          "x": 1650,
+          "speed": 700
+        },
+        {
+          "arrive": "frog"
+        },
+        {
+          "line": "frog",
+          "text": "Now it is your turn. Little steps, one at a time.",
+          "bubble": "Little steps!",
+          "act": "wave"
+        },
+        {
+          "say": "Chick took little steps. One, two, three. Dog followed, slowly and carefully."
+        },
+        {
+          "act": "all",
+          "kind": "jump"
+        },
+        {
+          "line": "chick",
+          "text": "We did it! A big stream, and a little step each time.",
+          "bubble": "We did it!",
+          "act": "spin"
+        },
+        {
+          "pause": 0.4
+        }
+      ]
+    },
+    {
+      "bg": "garden",
+      "actors": [
+        {
+          "name": "chick",
+          "x": 400
+        },
+        {
+          "name": "dog",
+          "x": 750
+        },
+        {
+          "name": "frog",
+          "x": 1100
+        }
+      ],
+      "props": [],
+      "steps": [
+        {
+          "say": "Chick, Dog and Frog hopped, trotted and bounced to the garden."
+        },
+        {
+          "sfx": "whoosh"
+        },
+        {
+          "enter": "sheep",
+          "x": 1500,
+          "side": "right",
+          "speed": 500
+        },
+        {
+          "arrive": "sheep"
+        },
+        {
+          "line": "sheep",
+          "text": "Baa, baa. Oh, hello! You look so happy today.",
+          "bubble": "You look happy!",
+          "act": "wave"
+        },
+        {
+          "line": "chick",
+          "text": "I baked star cookies. This one is for you, Sheep.",
+          "bubble": "Star cookie for you!",
+          "act": "jump"
+        },
+        {
+          "prop": "cookie3",
+          "icon": "cookie",
+          "color": "#E8B04A",
+          "x": 450,
+          "y": 560,
+          "size": 150,
+          "float": true
+        },
+        {
+          "prop_move": "cookie3",
+          "x": 1500,
+          "y": 420,
+          "dur": 1.4
+        },
+        {
+          "line": "sheep",
+          "text": "Baa! A star cookie! Thank you, Chick!",
+          "bubble": "Thank you!",
+          "act": "spin"
+        },
+        {
+          "say": "Now every neighbor had a cookie. How many cookies did Chick have left? One!"
+        },
+        {
+          "sfx": "tick"
+        },
+        {
+          "line": "chick",
+          "text": "One cookie. And that one is mine. Hooray!",
+          "bubble": "One for me!",
+          "act": "jump"
+        },
+        {
+          "pause": 0.4
+        },
+        {
+          "ask": "How many friends got a cookie?",
+          "answer": "Three! Dog, Frog and Sheep!",
+          "card": "How many friends?",
+          "reveal": "3 FRIENDS!"
+        }
+      ]
+    },
+    {
+      "bg": "garden",
+      "actors": [
+        {
+          "name": "chick",
+          "x": 400
+        },
+        {
+          "name": "dog",
+          "x": 750
+        },
+        {
+          "name": "frog",
+          "x": 1100
+        },
+        {
+          "name": "sheep",
+          "x": 1450
+        }
+      ],
+      "props": [
+        {
+          "id": "mine",
+          "icon": "cookie",
+          "color": "#E8B04A",
+          "x": 400,
+          "y": 470,
+          "size": 150
+        }
+      ],
+      "steps": [
+        {
+          "say": "Chick held up her very own cookie. But then something wonderful happened."
+        },
+        {
+          "line": "dog",
+          "text": "Wait. Chick gave away three cookies. She only has one.",
+          "bubble": "She has one!",
+          "act": "shake"
+        },
+        {
+          "line": "frog",
+          "text": "Chick shared with us. Let us share with her!",
+          "bubble": "Share with her!",
+          "act": "jump"
+        },
+        {
+          "line": "sheep",
+          "text": "Baa! Yes! We can all share.",
+          "bubble": "We all share!",
+          "act": "spin"
+        },
+        {
+          "say": "Dog broke his cookie in two. Crunch! Two pieces."
+        },
+        {
+          "sfx": "pop"
+        },
+        {
+          "prop": "d1",
+          "icon": "cookie",
+          "color": "#E8B04A",
+          "x": 750,
+          "y": 600,
+          "size": 110
+        },
+        {
+          "prop": "d2",
+          "icon": "cookie",
+          "color": "#E8B04A",
+          "x": 900,
+          "y": 600,
+          "size": 110
+        },
+        {
+          "line": "dog",
+          "text": "This half is for you, Chick. Woof!",
+          "bubble": "A half for you!",
+          "act": "wave"
+        },
+        {
+          "prop_move": "d1",
+          "x": 450,
+          "y": 520,
+          "dur": 1.0
+        },
+        {
+          "pause": 0.4
+        }
+      ]
+    },
+    {
+      "bg": "garden",
+      "actors": [
+        {
+          "name": "chick",
+          "x": 400
+        },
+        {
+          "name": "dog",
+          "x": 750
+        },
+        {
+          "name": "frog",
+          "x": 1100
+        },
+        {
+          "name": "sheep",
+          "x": 1450
+        }
+      ],
+      "props": [],
+      "steps": [
+        {
+          "say": "Frog broke his cookie, and Sheep broke hers too."
+        },
+        {
+          "sfx": "pop"
+        },
+        {
+          "line": "frog",
+          "text": "Ribbit! A piece for you, Chick!",
+          "bubble": "A piece for you!",
+          "act": "jump"
+        },
+        {
+          "line": "sheep",
+          "text": "Baa! And a piece from me!",
+          "bubble": "From me too!",
+          "act": "wave"
+        },
+        {
+          "say": "Now Chick had her cookie and three pieces more. Can you count them? One, two, three, four!"
+        },
+        {
+          "sfx": "tick"
+        },
+        {
+          "line": "chick",
+          "text": "Oh my. I gave three, and I got three back!",
+          "bubble": "Three came back!",
+          "act": "spin"
+        },
+        {
+          "line": "chick",
+          "text": "Thank you, my friends. Being kind feels so good.",
+          "bubble": "Kind feels good!",
+          "act": "jump"
+        },
+        {
+          "say": "When we give, kind friends give back. The more we share, the bigger the smile."
+        },
+        {
+          "act": "all",
+          "kind": "jump"
+        },
+        {
+          "sfx": "sparkle"
+        },
+        {
+          "pause": 0.5
+        }
+      ]
+    },
+    {
+      "bg": "garden",
+      "actors": [
+        {
+          "name": "chick",
+          "x": 400
+        },
+        {
+          "name": "dog",
+          "x": 750
+        },
+        {
+          "name": "frog",
+          "x": 1100
+        },
+        {
+          "name": "sheep",
+          "x": 1450
+        }
+      ],
+      "props": [
+        {
+          "id": "star",
+          "icon": "star",
+          "color": "#FFC92E",
+          "x": 960,
+          "y": 260,
+          "size": 170
+        }
+      ],
+      "steps": [
+        {
+          "say": "The four friends sat down together in the garden and nibbled their star cookies."
+        },
+        {
+          "line": "dog",
+          "text": "Yum! These are the best cookies in the whole world.",
+          "bubble": "Best cookies!",
+          "act": "wave"
+        },
+        {
+          "line": "frog",
+          "text": "Ribbit. Tomorrow, I will bring something for everyone.",
+          "bubble": "I will share too!",
+          "act": "jump"
+        },
+        {
+          "line": "sheep",
+          "text": "And I will bring warm wool scarves. Baa!",
+          "bubble": "Scarves for all!",
+          "act": "spin"
+        },
+        {
+          "line": "chick",
+          "text": "Cheep! Giving is the best. Thank you, thank you, thank you!",
+          "bubble": "Thank you!",
+          "act": "jump"
+        },
+        {
+          "pause": 0.3
+        },
+        {
+          "ask": "What do we say when a friend shares?",
+          "answer": "Thank you!",
+          "card": "What do we say?",
+          "reveal": "THANK YOU!",
+          "answer_by": "chick"
+        }
+      ]
+    },
+    {
+      "bg": "garden",
+      "actors": [
+        {
+          "name": "chick",
+          "x": 400
+        },
+        {
+          "name": "dog",
+          "x": 750
+        },
+        {
+          "name": "frog",
+          "x": 1100
+        },
+        {
+          "name": "sheep",
+          "x": 1450
+        }
+      ],
+      "props": [],
+      "steps": [
+        {
+          "say": "Three thank-yous. One for each friend. Then everyone hugged."
+        },
+        {
+          "sfx": "ding"
+        },
+        {
+          "act": "all",
+          "kind": "spin"
+        },
+        {
+          "say": "The sun went low and gold. It was a warm day, even though it was cold."
+        },
+        {
+          "say": "The end!"
+        },
+        {
+          "pause": 0.8
+        }
+      ]
     }
-   ],
-   "props": [
-    {
-     "id": "c1",
-     "icon": "cookie",
-     "color": "#E8B04A",
-     "x": 760,
-     "y": 300,
-     "size": 130
-    },
-    {
-     "id": "c2",
-     "icon": "cookie",
-     "color": "#E8B04A",
-     "x": 925,
-     "y": 300,
-     "size": 130
-    },
-    {
-     "id": "c3",
-     "icon": "cookie",
-     "color": "#E8B04A",
-     "x": 1090,
-     "y": 300,
-     "size": 130
-    },
-    {
-     "id": "c4",
-     "icon": "cookie",
-     "color": "#E8B04A",
-     "x": 1255,
-     "y": 300,
-     "size": 130
-    }
-   ],
-   "steps": [
-    {
-     "say": "Once upon a time, Chick baked a tray of star cookies on the farm."
-    },
-    {
-     "line": "chick",
-     "text": "Cheep! My cookies are done! Can you count them with me?",
-     "bubble": "Count with me!",
-     "act": "jump"
-    },
-    {
-     "say": "One, two, three, four. Four warm star cookies.",
-     "gap": 0.6
-    },
-    {
-     "sfx": "tick"
-    },
-    {
-     "line": "chick",
-     "text": "One for each neighbor! Dog, Frog and Sheep. That is three.",
-     "bubble": "One for each!",
-     "act": "spin"
-    },
-    {
-     "line": "chick",
-     "text": "And one more. Hmm, who is the fourth?",
-     "bubble": "Who is fourth?",
-     "act": "shake"
-    },
-    {
-     "say": "Chick thought and thought. Then she smiled. The fourth was for Chick!"
-    },
-    {
-     "pause": 0.3
-    }
-   ]
-  },
-  {
-   "bg": "farm",
-   "actors": [
-    {
-     "name": "chick",
-     "x": 1000
-    }
-   ],
-   "props": [
-    {
-     "id": "c1",
-     "icon": "cookie",
-     "color": "#E8B04A",
-     "x": 760,
-     "y": 300,
-     "size": 130
-    },
-    {
-     "id": "c2",
-     "icon": "cookie",
-     "color": "#E8B04A",
-     "x": 925,
-     "y": 300,
-     "size": 130
-    },
-    {
-     "id": "c3",
-     "icon": "cookie",
-     "color": "#E8B04A",
-     "x": 1090,
-     "y": 300,
-     "size": 130
-    },
-    {
-     "id": "c4",
-     "icon": "cookie",
-     "color": "#E8B04A",
-     "x": 1255,
-     "y": 300,
-     "size": 130
-    }
-   ],
-   "steps": [
-    {
-     "line": "chick",
-     "text": "Yes! Me! Now let us go and share.",
-     "bubble": "Let us share!",
-     "act": "wave"
-    },
-    {
-     "sfx": "sparkle"
-    },
-    {
-     "say": "She packed the cookies in a little basket and hopped away."
-    },
-    {
-     "prop_move": "c1",
-     "x": 1000,
-     "y": 600,
-     "dur": 0.8
-    },
-    {
-     "pause": 0.4
-    }
-   ]
-  },
-  {
-   "bg": "forest",
-   "actors": [
-    {
-     "name": "chick",
-     "x": 500
-    }
-   ],
-   "props": [],
-   "steps": [
-    {
-     "say": "First, Chick walked through the forest to Dog's house."
-    },
-    {
-     "enter": "dog",
-     "x": 1200,
-     "side": "right",
-     "speed": 500
-    },
-    {
-     "arrive": "dog"
-    },
-    {
-     "line": "dog",
-     "text": "Woof, woof! Hello, Chick! What is in your basket?",
-     "bubble": "What is that?",
-     "act": "wave"
-    },
-    {
-     "line": "chick",
-     "text": "Star cookies! This one is for you, Dog.",
-     "bubble": "A cookie for you!",
-     "act": "jump"
-    },
-    {
-     "prop": "cookie1",
-     "icon": "cookie",
-     "color": "#E8B04A",
-     "x": 860,
-     "y": 560,
-     "size": 150,
-     "float": true
-    },
-    {
-     "prop_move": "cookie1",
-     "x": 1200,
-     "y": 420,
-     "dur": 1.0
-    },
-    {
-     "line": "dog",
-     "text": "Thank you, Chick! You are so kind. Woof!",
-     "bubble": "Thank you!",
-     "act": "spin"
-    },
-    {
-     "say": "Dog wagged his tail. Chick felt warm inside, like a cookie."
-    },
-    {
-     "line": "chick",
-     "text": "Three left. One, two, three. Let us find Frog.",
-     "bubble": "Three left!",
-     "act": "wave"
-    },
-    {
-     "line": "dog",
-     "text": "I will come with you. Woof!",
-     "bubble": "I will come!",
-     "act": "jump"
-    },
-    {
-     "pause": 0.4
-    }
-   ]
-  },
-  {
-   "bg": "pond",
-   "actors": [
-    {
-     "name": "chick",
-     "x": 400
-    },
-    {
-     "name": "dog",
-     "x": 720
-    }
-   ],
-   "props": [],
-   "steps": [
-    {
-     "say": "Next they walked to the pond, where Frog lived."
-    },
-    {
-     "enter": "frog",
-     "x": 1400,
-     "side": "right",
-     "speed": 600
-    },
-    {
-     "arrive": "frog"
-    },
-    {
-     "line": "frog",
-     "text": "Ribbit. Hello, friends. I am a little cold today.",
-     "bubble": "I am cold.",
-     "act": "shake"
-    },
-    {
-     "line": "chick",
-     "text": "Then you need a warm cookie, Frog. Here you go!",
-     "bubble": "A warm cookie!",
-     "act": "wave"
-    },
-    {
-     "prop": "cookie2",
-     "icon": "cookie",
-     "color": "#E8B04A",
-     "x": 760,
-     "y": 560,
-     "size": 150,
-     "float": true
-    },
-    {
-     "prop_move": "cookie2",
-     "x": 1400,
-     "y": 400,
-     "dur": 1.2
-    },
-    {
-     "line": "frog",
-     "text": "Ribbit! Thank you! Warm and yummy!",
-     "bubble": "Thank you!",
-     "act": "jump"
-    },
-    {
-     "sfx": "splash"
-    },
-    {
-     "say": "Frog hopped for joy. Splash, splash, splash! Three splashes."
-    },
-    {
-     "line": "dog",
-     "text": "Two cookies left. Who is next?",
-     "bubble": "Who is next?",
-     "act": "wave"
-    },
-    {
-     "line": "chick",
-     "text": "Sheep! She lives in the garden.",
-     "bubble": "Off to Sheep!",
-     "act": "spin"
-    },
-    {
-     "pause": 0.4
-    }
-   ]
-  },
-  {
-   "bg": "day",
-   "actors": [
-    {
-     "name": "chick",
-     "x": 400
-    },
-    {
-     "name": "dog",
-     "x": 750
-    },
-    {
-     "name": "frog",
-     "x": 1100
-    }
-   ],
-   "props": [
-    {
-     "id": "s1",
-     "icon": "star",
-     "color": "#7A8CA8",
-     "x": 1300,
-     "y": 850,
-     "size": 130
-    },
-    {
-     "id": "s2",
-     "icon": "star",
-     "color": "#7A8CA8",
-     "x": 1460,
-     "y": 850,
-     "size": 130
-    },
-    {
-     "id": "s3",
-     "icon": "star",
-     "color": "#7A8CA8",
-     "x": 1620,
-     "y": 850,
-     "size": 130
-    }
-   ],
-   "steps": [
-    {
-     "say": "On the way to the garden, they came to a wide, wet stream."
-    },
-    {
-     "sfx": "splash"
-    },
-    {
-     "line": "chick",
-     "text": "Oh no! Cheep! How can we cross the stream?",
-     "bubble": "How do we cross?",
-     "act": "shake"
-    },
-    {
-     "line": "dog",
-     "text": "I see stepping stones. Can you count them with me?",
-     "bubble": "Count the stones!",
-     "act": "wave"
-    },
-    {
-     "say": "One, two, three. Three round stones, all in a row.",
-     "gap": 0.6
-    },
-    {
-     "sfx": "tick"
-    },
-    {
-     "line": "chick",
-     "text": "I will try! Hop, hop, hop... oh, the stones are too far.",
-     "bubble": "Too far for me!",
-     "act": "jump"
-    },
-    {
-     "say": "Chick was small, and the stones were far apart. She could not reach."
-    },
-    {
-     "line": "dog",
-     "text": "Let me carry the basket, Chick. Woof! I will try first.",
-     "bubble": "I will try!",
-     "act": "wave"
-    },
-    {
-     "move": "dog",
-     "x": 1150,
-     "speed": 400
-    },
-    {
-     "arrive": "dog"
-    },
-    {
-     "line": "dog",
-     "text": "Oh no! My paws are too big for the stones. Woof!",
-     "bubble": "Paws too big!",
-     "act": "shake"
-    },
-    {
-     "say": "Dog was big, and the stones were small. Now what?"
-    },
-    {
-     "line": "frog",
-     "text": "Ribbit! I am a very good hopper. Hop on my back, Chick!",
-     "bubble": "Hop on me!",
-     "act": "jump"
-    },
-    {
-     "say": "Frog went first. Hop, one. Hop, two. Hop, three! Over the stream."
-    },
-    {
-     "sfx": "boing"
-    },
-    {
-     "move": "frog",
-     "x": 1650,
-     "speed": 700
-    },
-    {
-     "arrive": "frog"
-    },
-    {
-     "line": "frog",
-     "text": "Now it is your turn. Little steps, one at a time.",
-     "bubble": "Little steps!",
-     "act": "wave"
-    },
-    {
-     "say": "Chick took little steps. One, two, three. Dog followed, slowly and carefully."
-    },
-    {
-     "act": "all",
-     "kind": "jump"
-    },
-    {
-     "line": "chick",
-     "text": "We did it! A big stream, and a little step each time.",
-     "bubble": "We did it!",
-     "act": "spin"
-    },
-    {
-     "pause": 0.4
-    }
-   ]
-  },
-  {
-   "bg": "garden",
-   "actors": [
-    {
-     "name": "chick",
-     "x": 400
-    },
-    {
-     "name": "dog",
-     "x": 750
-    },
-    {
-     "name": "frog",
-     "x": 1100
-    }
-   ],
-   "props": [],
-   "steps": [
-    {
-     "say": "Chick, Dog and Frog hopped, trotted and bounced to the garden."
-    },
-    {
-     "sfx": "whoosh"
-    },
-    {
-     "enter": "sheep",
-     "x": 1500,
-     "side": "right",
-     "speed": 500
-    },
-    {
-     "arrive": "sheep"
-    },
-    {
-     "line": "sheep",
-     "text": "Baa, baa. Oh, hello! You look so happy today.",
-     "bubble": "You look happy!",
-     "act": "wave"
-    },
-    {
-     "line": "chick",
-     "text": "I baked star cookies. This one is for you, Sheep.",
-     "bubble": "Star cookie for you!",
-     "act": "jump"
-    },
-    {
-     "prop": "cookie3",
-     "icon": "cookie",
-     "color": "#E8B04A",
-     "x": 450,
-     "y": 560,
-     "size": 150,
-     "float": true
-    },
-    {
-     "prop_move": "cookie3",
-     "x": 1500,
-     "y": 420,
-     "dur": 1.4
-    },
-    {
-     "line": "sheep",
-     "text": "Baa! A star cookie! Thank you, Chick!",
-     "bubble": "Thank you!",
-     "act": "spin"
-    },
-    {
-     "say": "Now every neighbor had a cookie. How many cookies did Chick have left? One!"
-    },
-    {
-     "sfx": "tick"
-    },
-    {
-     "line": "chick",
-     "text": "One cookie. And that one is mine. Hooray!",
-     "bubble": "One for me!",
-     "act": "jump"
-    },
-    {
-     "pause": 0.4
-    }
-   ]
-  },
-  {
-   "bg": "garden",
-   "actors": [
-    {
-     "name": "chick",
-     "x": 400
-    },
-    {
-     "name": "dog",
-     "x": 750
-    },
-    {
-     "name": "frog",
-     "x": 1100
-    },
-    {
-     "name": "sheep",
-     "x": 1450
-    }
-   ],
-   "props": [
-    {
-     "id": "mine",
-     "icon": "cookie",
-     "color": "#E8B04A",
-     "x": 400,
-     "y": 470,
-     "size": 150
-    }
-   ],
-   "steps": [
-    {
-     "say": "Chick held up her very own cookie. But then something wonderful happened."
-    },
-    {
-     "line": "dog",
-     "text": "Wait. Chick gave away three cookies. She only has one.",
-     "bubble": "She has one!",
-     "act": "shake"
-    },
-    {
-     "line": "frog",
-     "text": "Chick shared with us. Let us share with her!",
-     "bubble": "Share with her!",
-     "act": "jump"
-    },
-    {
-     "line": "sheep",
-     "text": "Baa! Yes! We can all share.",
-     "bubble": "We all share!",
-     "act": "spin"
-    },
-    {
-     "say": "Dog broke his cookie in two. Crunch! Two pieces."
-    },
-    {
-     "sfx": "pop"
-    },
-    {
-     "prop": "d1",
-     "icon": "cookie",
-     "color": "#E8B04A",
-     "x": 750,
-     "y": 600,
-     "size": 110
-    },
-    {
-     "prop": "d2",
-     "icon": "cookie",
-     "color": "#E8B04A",
-     "x": 900,
-     "y": 600,
-     "size": 110
-    },
-    {
-     "line": "dog",
-     "text": "This half is for you, Chick. Woof!",
-     "bubble": "A half for you!",
-     "act": "wave"
-    },
-    {
-     "prop_move": "d1",
-     "x": 450,
-     "y": 520,
-     "dur": 1.0
-    },
-    {
-     "pause": 0.4
-    }
-   ]
-  },
-  {
-   "bg": "garden",
-   "actors": [
-    {
-     "name": "chick",
-     "x": 400
-    },
-    {
-     "name": "dog",
-     "x": 750
-    },
-    {
-     "name": "frog",
-     "x": 1100
-    },
-    {
-     "name": "sheep",
-     "x": 1450
-    }
-   ],
-   "props": [],
-   "steps": [
-    {
-     "say": "Frog broke his cookie, and Sheep broke hers too."
-    },
-    {
-     "sfx": "pop"
-    },
-    {
-     "line": "frog",
-     "text": "Ribbit! A piece for you, Chick!",
-     "bubble": "A piece for you!",
-     "act": "jump"
-    },
-    {
-     "line": "sheep",
-     "text": "Baa! And a piece from me!",
-     "bubble": "From me too!",
-     "act": "wave"
-    },
-    {
-     "say": "Now Chick had her cookie and three pieces more. Can you count them? One, two, three, four!"
-    },
-    {
-     "sfx": "tick"
-    },
-    {
-     "line": "chick",
-     "text": "Oh my. I gave three, and I got three back!",
-     "bubble": "Three came back!",
-     "act": "spin"
-    },
-    {
-     "line": "chick",
-     "text": "Thank you, my friends. Being kind feels so good.",
-     "bubble": "Kind feels good!",
-     "act": "jump"
-    },
-    {
-     "say": "When we give, kind friends give back. The more we share, the bigger the smile."
-    },
-    {
-     "act": "all",
-     "kind": "jump"
-    },
-    {
-     "sfx": "sparkle"
-    },
-    {
-     "pause": 0.5
-    }
-   ]
-  },
-  {
-   "bg": "garden",
-   "actors": [
-    {
-     "name": "chick",
-     "x": 400
-    },
-    {
-     "name": "dog",
-     "x": 750
-    },
-    {
-     "name": "frog",
-     "x": 1100
-    },
-    {
-     "name": "sheep",
-     "x": 1450
-    }
-   ],
-   "props": [
-    {
-     "id": "star",
-     "icon": "star",
-     "color": "#FFC92E",
-     "x": 960,
-     "y": 260,
-     "size": 170
-    }
-   ],
-   "steps": [
-    {
-     "say": "The four friends sat down together in the garden and nibbled their star cookies."
-    },
-    {
-     "line": "dog",
-     "text": "Yum! These are the best cookies in the whole world.",
-     "bubble": "Best cookies!",
-     "act": "wave"
-    },
-    {
-     "line": "frog",
-     "text": "Ribbit. Tomorrow, I will bring something for everyone.",
-     "bubble": "I will share too!",
-     "act": "jump"
-    },
-    {
-     "line": "sheep",
-     "text": "And I will bring warm wool scarves. Baa!",
-     "bubble": "Scarves for all!",
-     "act": "spin"
-    },
-    {
-     "line": "chick",
-     "text": "Cheep! Giving is the best. Thank you, thank you, thank you!",
-     "bubble": "Thank you!",
-     "act": "jump"
-    },
-    {
-     "pause": 0.3
-    }
-   ]
-  },
-  {
-   "bg": "garden",
-   "actors": [
-    {
-     "name": "chick",
-     "x": 400
-    },
-    {
-     "name": "dog",
-     "x": 750
-    },
-    {
-     "name": "frog",
-     "x": 1100
-    },
-    {
-     "name": "sheep",
-     "x": 1450
-    }
-   ],
-   "props": [],
-   "steps": [
-    {
-     "say": "Three thank-yous. One for each friend. Then everyone hugged."
-    },
-    {
-     "sfx": "ding"
-    },
-    {
-     "act": "all",
-     "kind": "spin"
-    },
-    {
-     "say": "The sun went low and gold. It was a warm day, even though it was cold."
-    },
-    {
-     "say": "The end!"
-    },
-    {
-     "pause": 0.8
-    }
-   ]
-  }
- ]
+  ],
+  "hook": "Chick baked star cookies for her friends! Who will get one? Let's go and see!"
 }

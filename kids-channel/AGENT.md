@@ -96,14 +96,20 @@ own fits there too.
   - Character lines are at most 12 words.
   - A `bubble` is at most 4 words; it is the gist of the line.
 - Gentle conflict, kind resolution, a happy ending. Nothing scary, no injuries, no meanness without a sorry.
-- 2–4 characters, 10–14 shots. Start each story with a narrated scene-setter and end with "The end!".
-- **Title and thumbnail.** Most of our views come from the suggested videos next to other kids videos, where the
-  thumbnail and title decide the click. The thumbnail shows the title in big letters, the first two characters of
-  `cast` (the first one big), the story's kind as a badge, the place where the middle of the story happens and the
-  first prop of the story; its layout changes every day (four layouts), so use a clear, colourful prop early. So: a title of 2–5 words (at most 26 characters) that
-  names the hero and the fun ("Pig's Shape Hunt", "Bunny's Big Jump"), and put the hero first in `cast`.
-- **The first seconds.** The video opens with one short line and the title, then the story starts at once. Make the
-  first shot lively: the hero doing something or a surprise, not a long description.
+- 2–4 characters, 10–14 shots. End with "The end!".
+- **The first seconds (since 2026-12-21).** 93% of our viewers come from the suggested videos, and most of them
+  left in the first 15 seconds while the old videos showed a still title card and "Once upon a time...". So:
+  - Every story has a `"hook"`: the first thing the narrator says, over the first shot, with the title popping in on
+    top. One or two short sentences, at most 20 words, ending with `?` or `!`, that set up the hero's goal and pull
+    the child in, e.g. "Sheep wants the shiny gold star! Can you help her find five opposites?"
+  - Shot 1 never opens with "Once upon a time". Its first steps are the hero doing or saying something, or a
+    surprise; something moves or happens in the first 5 seconds.
+- **Ask the child (since 2026-12-21).** Our old guessing videos (Guess the Shadow, Surprise Eggs) held viewers about
+  four times longer than plain stories. Every story has **at least 2 (best 3-4) `ask` steps**, spread over the
+  story: a narrator or a character asks the child a question that fits the story's learning thread, a 3-2-1 count
+  shows while the child answers, then a ding and the answer. Good questions: "What is the opposite of big?", "How
+  many apples are in the basket?", "What colour is the kite?", "How does Bunny feel now?" The answer must be on
+  screen or clear from the story, so a small child can say it.
 - Repeat a phrase or a pattern; little children love it. Use the characters' animal sounds.
 
 ## Script format
@@ -117,12 +123,12 @@ own fits there too.
   "summary": "Duck feels lonely at the pond until a new frog hops by.",
   "cast": ["duck", "frog"],
   "calm": false,
+  "hook": "Duck is all alone at the pond! Who will come and play?",
   "shots": [
     {"bg": "pond",
      "actors": [{"name": "duck", "x": 700}],
      "props": [{"id": "ball", "icon": "ball", "color": "#2F8CFF", "x": 780, "y": 830, "size": 140}],
      "steps": [
-       {"say": "Once upon a time, a little duck lived by the pond."},
        {"line": "duck", "text": "Quack. I wish I had a friend.", "bubble": "I wish...", "act": "shake"},
        {"enter": "frog", "x": 1300, "side": "right", "speed": 700},
        {"say": "Then, boing, boing! Someone new hopped by."},
@@ -131,6 +137,7 @@ own fits there too.
        {"act": "all", "kind": "jump"},
        {"prop_move": "ball", "x": 1140, "y": 830, "dur": 0.9},
        {"sfx": "boing"},
+       {"ask": "What colour is the ball?", "answer": "Blue! A big blue ball!", "card": "What colour?", "reveal": "BLUE!", "answer_by": "frog"},
        {"pause": 0.6}
      ]}
   ]
@@ -155,6 +162,7 @@ The first key of each step is its type.
 | `hide` | Make a prop disappear: `{"hide": "<id>"}`. |
 | `sfx` | `whoop`, `pop`, `tick`, `ding`, `sparkle`, `whoosh`, `boing`, `thunder`, `splash`. |
 | `pause` | Wait this many seconds. |
+| `ask` | A question to the child: `{"ask": "<question>", "answer": "<answer said aloud>", "card": "<question on screen, at most 22 characters>", "reveal": "<answer on screen, at most 22 characters>"}`. Optional: `by` (a character on stage asks it; default the narrator), `answer_by` (a character on stage says the answer, jumping), `wait` (1.5-4 s for the 3-2-1 count, default 2.6). |
 
 Props that are on screen from the start of a shot go in the shot's `props` list, each with an `id`.
 

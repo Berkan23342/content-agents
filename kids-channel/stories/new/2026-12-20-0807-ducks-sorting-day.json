@@ -1,777 +1,779 @@
 {
- "title": "Duck's Sorting Day",
- "lesson": "Tidy up by sorting: same colors together, big and small",
- "kind": "learning",
- "theme": "tidying",
- "summary": "Duck's messy room is tidied by sorting toys by color and size, with a search for a lost red bear at the playground along the way.",
- "cast": [
-  "duck",
-  "cat",
-  "cow"
- ],
- "calm": false,
- "shots": [
-  {
-   "bg": "bedroom",
-   "actors": [
+  "title": "Duck's Sorting Day",
+  "lesson": "Tidy up by sorting: same colors together, big and small",
+  "kind": "learning",
+  "theme": "tidying",
+  "summary": "Duck's messy room is tidied by sorting toys by color and size, with a search for a lost red bear at the playground along the way.",
+  "cast": [
+    "duck",
+    "cat",
+    "cow"
+  ],
+  "calm": false,
+  "shots": [
     {
-     "name": "duck",
-     "x": 500
+      "bg": "bedroom",
+      "actors": [
+        {
+          "name": "duck",
+          "x": 500
+        }
+      ],
+      "props": [
+        {
+          "id": "r1",
+          "icon": "ball",
+          "color": "#FF3B3B",
+          "x": 700,
+          "y": 830,
+          "size": 150
+        },
+        {
+          "id": "b1",
+          "icon": "ball",
+          "color": "#2F8CFF",
+          "x": 900,
+          "y": 830,
+          "size": 150
+        },
+        {
+          "id": "y1",
+          "icon": "ball",
+          "color": "#FFC92E",
+          "x": 1100,
+          "y": 830,
+          "size": 150
+        },
+        {
+          "id": "r2",
+          "icon": "apple",
+          "color": "#FF3B3B",
+          "x": 1300,
+          "y": 830,
+          "size": 130
+        },
+        {
+          "id": "b2",
+          "icon": "drop",
+          "color": "#2F8CFF",
+          "x": 1500,
+          "y": 830,
+          "size": 110
+        }
+      ],
+      "steps": [
+        {
+          "say": "Duck's bedroom was a great big mess."
+        },
+        {
+          "line": "duck",
+          "text": "Quack! Toys, toys, toys everywhere! I cannot find my bear.",
+          "bubble": "Where is my bear?",
+          "act": "shake"
+        },
+        {
+          "enter": "cat",
+          "x": 1000,
+          "side": "right",
+          "speed": 600
+        },
+        {
+          "arrive": "cat"
+        },
+        {
+          "line": "cat",
+          "text": "Meow! Duck, what a mess! I will help you tidy.",
+          "bubble": "I will help!",
+          "act": "wave"
+        },
+        {
+          "line": "duck",
+          "text": "Thank you, Cat. Let us put everything in one box!",
+          "bubble": "One big box!",
+          "act": "jump"
+        },
+        {
+          "say": "They threw every toy into one big box. Bump, bump, bump."
+        },
+        {
+          "sfx": "boing"
+        },
+        {
+          "pause": 0.3
+        }
+      ]
+    },
+    {
+      "bg": "bedroom",
+      "actors": [
+        {
+          "name": "duck",
+          "x": 500
+        },
+        {
+          "name": "cat",
+          "x": 1000
+        }
+      ],
+      "props": [
+        {
+          "id": "box",
+          "icon": "gift",
+          "color": "#9B5CFF",
+          "x": 1500,
+          "y": 780,
+          "size": 260
+        }
+      ],
+      "steps": [
+        {
+          "line": "duck",
+          "text": "Now, where is my red ball? I want to play.",
+          "bubble": "Where is red ball?",
+          "act": "wave"
+        },
+        {
+          "say": "Duck looked in the box. Toys went flying. Boing, boing! No red ball."
+        },
+        {
+          "sfx": "whoosh"
+        },
+        {
+          "line": "cat",
+          "text": "Meow. One big box is too mixed up. I have an idea.",
+          "bubble": "I have an idea!",
+          "act": "jump"
+        },
+        {
+          "line": "cat",
+          "text": "Let us sort the toys by color. Red here, blue there, yellow here.",
+          "bubble": "Sort by color!",
+          "act": "spin"
+        },
+        {
+          "say": "Sorting means putting the same things together. Red with red. Blue with blue."
+        },
+        {
+          "line": "duck",
+          "text": "Quack! Red toys first. Can you see the red ones?",
+          "bubble": "Find red ones!",
+          "act": "wave"
+        },
+        {
+          "say": "A red ball. A red apple. Two red toys! Can you count them?",
+          "gap": 0.5
+        },
+        {
+          "sfx": "tick"
+        },
+        {
+          "pause": 0.4
+        }
+      ]
+    },
+    {
+      "bg": "playground",
+      "actors": [
+        {
+          "name": "duck",
+          "x": 500
+        },
+        {
+          "name": "cat",
+          "x": 900
+        }
+      ],
+      "props": [
+        {
+          "id": "rb",
+          "icon": "ball",
+          "color": "#FF3B3B",
+          "x": 1100,
+          "y": 830,
+          "size": 150
+        }
+      ],
+      "steps": [
+        {
+          "say": "But where was the third red toy? The red bear! They ran to the playground."
+        },
+        {
+          "sfx": "whoosh"
+        },
+        {
+          "line": "duck",
+          "text": "Maybe my bear is here. Let us look up high and down low.",
+          "bubble": "Up high, down low!",
+          "act": "wave"
+        },
+        {
+          "enter": "cow",
+          "x": 1400,
+          "side": "right",
+          "speed": 500
+        },
+        {
+          "arrive": "cow"
+        },
+        {
+          "line": "cow",
+          "text": "Moo! Hello, friends! What are you looking for?",
+          "bubble": "What are you after?",
+          "act": "wave"
+        },
+        {
+          "line": "duck",
+          "text": "A red bear, Cow. It is red and small.",
+          "bubble": "Red and small!",
+          "act": "jump"
+        },
+        {
+          "line": "cow",
+          "text": "Moo. I see something big and blue on the slide. Is that it?",
+          "bubble": "Big and blue?",
+          "act": "shake"
+        },
+        {
+          "line": "duck",
+          "text": "No. My bear is small, not big.",
+          "bubble": "Small, not big.",
+          "act": "shake"
+        },
+        {
+          "say": "Big and small are opposites. Can you show me something big? Now something small."
+        },
+        {
+          "sfx": "tick"
+        },
+        {
+          "line": "cat",
+          "text": "Look! Something small and red, at the bottom of the slide!",
+          "bubble": "Small and red!",
+          "act": "jump"
+        },
+        {
+          "pause": 0.4
+        }
+      ]
+    },
+    {
+      "bg": "playground",
+      "actors": [
+        {
+          "name": "duck",
+          "x": 500
+        },
+        {
+          "name": "cat",
+          "x": 900
+        },
+        {
+          "name": "cow",
+          "x": 1400
+        }
+      ],
+      "props": [
+        {
+          "id": "sw",
+          "icon": "ball",
+          "color": "#2F8CFF",
+          "x": 1600,
+          "y": 600,
+          "size": 130
+        }
+      ],
+      "steps": [
+        {
+          "say": "First, they looked by the swings. Swing, swing, back and forth."
+        },
+        {
+          "line": "duck",
+          "text": "Is my bear on the swing? Let us look. Quack!",
+          "bubble": "Look on the swing!",
+          "act": "wave"
+        },
+        {
+          "move": "duck",
+          "x": 1250,
+          "speed": 500
+        },
+        {
+          "arrive": "duck"
+        },
+        {
+          "line": "duck",
+          "text": "No bear here. Only a blue ball. Oh dear.",
+          "bubble": "No bear here.",
+          "act": "shake"
+        },
+        {
+          "say": "Duck tried again by the slide. Under it, behind it, nothing. Not yet."
+        },
+        {
+          "line": "cow",
+          "text": "Moo. Let us look slowly and quietly, with our eyes.",
+          "bubble": "Look slowly.",
+          "act": "wave"
+        },
+        {
+          "line": "cat",
+          "text": "Meow. I will listen too. Maybe the bear will squeak.",
+          "bubble": "Listen too.",
+          "act": "jump"
+        },
+        {
+          "say": "Everyone was quiet. One, two, three, four breaths. Then Cat saw something."
+        },
+        {
+          "sfx": "tick"
+        },
+        {
+          "pause": 0.4
+        }
+      ]
+    },
+    {
+      "bg": "playground",
+      "actors": [
+        {
+          "name": "duck",
+          "x": 500
+        },
+        {
+          "name": "cat",
+          "x": 900
+        },
+        {
+          "name": "cow",
+          "x": 1400
+        }
+      ],
+      "props": [
+        {
+          "id": "bear",
+          "icon": "heart",
+          "color": "#FF3B3B",
+          "x": 1000,
+          "y": 500,
+          "size": 110
+        }
+      ],
+      "steps": [
+        {
+          "say": "Down, down, down the slide came the little red thing. It was Duck's bear!"
+        },
+        {
+          "prop_move": "bear",
+          "x": 1000,
+          "y": 830,
+          "dur": 1.2
+        },
+        {
+          "sfx": "boing"
+        },
+        {
+          "line": "duck",
+          "text": "My red bear! Quack, quack! You were up, and now you are down.",
+          "bubble": "Up, now down!",
+          "act": "spin"
+        },
+        {
+          "ask": "How many red toys now?",
+          "answer": "Three! One, two, three!",
+          "card": "How many red?",
+          "reveal": "3 RED TOYS!"
+        },
+        {
+          "line": "cow",
+          "text": "Moo! Up and down are opposites too!",
+          "bubble": "Up and down!",
+          "act": "jump"
+        },
+        {
+          "sfx": "tick"
+        },
+        {
+          "say": "Cow and Cat carried the toys. Together, tidy-up is quick and fun."
+        },
+        {
+          "act": "all",
+          "kind": "jump"
+        },
+        {
+          "pause": 0.4
+        }
+      ]
+    },
+    {
+      "bg": "garden",
+      "actors": [
+        {
+          "name": "duck",
+          "x": 400
+        },
+        {
+          "name": "cat",
+          "x": 750
+        },
+        {
+          "name": "cow",
+          "x": 1050
+        }
+      ],
+      "props": [
+        {
+          "id": "kb",
+          "icon": "gift",
+          "color": "#FF8A1F",
+          "x": 1400,
+          "y": 780,
+          "size": 240
+        },
+        {
+          "id": "kc",
+          "icon": "gift",
+          "color": "#2F8CFF",
+          "x": 1700,
+          "y": 780,
+          "size": 240
+        },
+        {
+          "id": "f1",
+          "icon": "flower",
+          "color": "#FF3B3B",
+          "x": 700,
+          "y": 830,
+          "size": 130
+        },
+        {
+          "id": "f2",
+          "icon": "flower",
+          "color": "#2F8CFF",
+          "x": 860,
+          "y": 830,
+          "size": 130
+        }
+      ],
+      "steps": [
+        {
+          "say": "Next, they took the toys to the garden, to sort the blue ones."
+        },
+        {
+          "line": "duck",
+          "text": "Blue toys! Blue flowers! Blue water drops! Let us sort them.",
+          "bubble": "Sort the blue!",
+          "act": "wave"
+        },
+        {
+          "line": "cat",
+          "text": "Meow. I see a blue flower and a blue drop. That is two.",
+          "bubble": "Two blue ones!",
+          "act": "jump"
+        },
+        {
+          "prop_move": "f2",
+          "x": 1700,
+          "y": 780,
+          "dur": 1.0
+        },
+        {
+          "prop_move": "f1",
+          "x": 1400,
+          "y": 780,
+          "dur": 1.0
+        },
+        {
+          "line": "cow",
+          "text": "Moo! Red things go in the orange basket. Blue things go in the blue one.",
+          "bubble": "Red here, blue there!",
+          "act": "spin"
+        },
+        {
+          "say": "Red went with red. Blue went with blue. The garden looked tidy and bright."
+        },
+        {
+          "sfx": "sparkle"
+        },
+        {
+          "pause": 0.4
+        }
+      ]
+    },
+    {
+      "bg": "garden",
+      "actors": [
+        {
+          "name": "duck",
+          "x": 400
+        },
+        {
+          "name": "cat",
+          "x": 750
+        },
+        {
+          "name": "cow",
+          "x": 1050
+        }
+      ],
+      "props": [
+        {
+          "id": "y1",
+          "icon": "ball",
+          "color": "#FFC92E",
+          "x": 700,
+          "y": 830,
+          "size": 140
+        },
+        {
+          "id": "y2",
+          "icon": "banana",
+          "color": "#FFC92E",
+          "x": 860,
+          "y": 830,
+          "size": 130
+        },
+        {
+          "id": "y3",
+          "icon": "star",
+          "color": "#FFC92E",
+          "x": 1020,
+          "y": 830,
+          "size": 130
+        }
+      ],
+      "steps": [
+        {
+          "say": "Last came the yellow toys. A yellow ball, a yellow banana, a yellow star."
+        },
+        {
+          "line": "duck",
+          "text": "Quack! Yellow is the color of the sun. How many are there?",
+          "bubble": "How many yellow?",
+          "act": "wave"
+        },
+        {
+          "say": "One, two, three. Three yellow toys. Duck put them in a row."
+        },
+        {
+          "sfx": "tick"
+        },
+        {
+          "line": "cow",
+          "text": "Moo! Red, blue, and yellow. Three colors, all sorted!",
+          "bubble": "Three colors!",
+          "act": "jump"
+        },
+        {
+          "line": "cat",
+          "text": "Now it is easy to find what we need.",
+          "bubble": "Easy to find!",
+          "act": "spin"
+        },
+        {
+          "line": "duck",
+          "text": "Sorting is so clever! One mess, three tidy groups.",
+          "bubble": "Sorting is clever!",
+          "act": "jump"
+        },
+        {
+          "act": "all",
+          "kind": "spin"
+        },
+        {
+          "pause": 0.4
+        }
+      ]
+    },
+    {
+      "bg": "beach",
+      "actors": [
+        {
+          "name": "duck",
+          "x": 400
+        },
+        {
+          "name": "cat",
+          "x": 750
+        },
+        {
+          "name": "cow",
+          "x": 1100
+        }
+      ],
+      "props": [
+        {
+          "id": "bk",
+          "icon": "gift",
+          "color": "#3CC75A",
+          "x": 1500,
+          "y": 780,
+          "size": 200
+        }
+      ],
+      "steps": [
+        {
+          "say": "Then the friends took a walk to the beach to wash the sandy toys."
+        },
+        {
+          "line": "cow",
+          "text": "Moo! Look, a big shell and a small shell! Which is bigger?",
+          "bubble": "Which is bigger?",
+          "act": "wave"
+        },
+        {
+          "ask": "Which shell is bigger?",
+          "answer": "The big shell! The other one is small.",
+          "card": "Which is bigger?",
+          "reveal": "THE BIG ONE!",
+          "answer_by": "duck"
+        },
+        {
+          "say": "Big and small, up and down, red and blue. Duck knew so many things!"
+        },
+        {
+          "line": "cat",
+          "text": "Meow. Sorting makes things easy. Even shells!",
+          "bubble": "Sort the shells!",
+          "act": "spin"
+        },
+        {
+          "sfx": "splash"
+        },
+        {
+          "pause": 0.4
+        }
+      ]
+    },
+    {
+      "bg": "bedroom",
+      "actors": [
+        {
+          "name": "duck",
+          "x": 500
+        },
+        {
+          "name": "cat",
+          "x": 900
+        },
+        {
+          "name": "cow",
+          "x": 1300
+        }
+      ],
+      "props": [
+        {
+          "id": "sb1",
+          "icon": "ball",
+          "color": "#FF3B3B",
+          "x": 260,
+          "y": 420,
+          "size": 100
+        },
+        {
+          "id": "sb2",
+          "icon": "ball",
+          "color": "#2F8CFF",
+          "x": 360,
+          "y": 420,
+          "size": 100
+        },
+        {
+          "id": "sb3",
+          "icon": "ball",
+          "color": "#FFC92E",
+          "x": 460,
+          "y": 420,
+          "size": 100
+        }
+      ],
+      "steps": [
+        {
+          "say": "Back in Duck's bedroom, every toy had a home. Red, blue and yellow."
+        },
+        {
+          "line": "duck",
+          "text": "Quack! My room is tidy. I found everything!",
+          "bubble": "I found everything!",
+          "act": "spin"
+        },
+        {
+          "line": "cat",
+          "text": "Now you can find your red ball in one second.",
+          "bubble": "Find it fast!",
+          "act": "wave"
+        },
+        {
+          "line": "cow",
+          "text": "Moo! Tidy rooms make us all feel happy.",
+          "bubble": "Tidy feels happy!",
+          "act": "jump"
+        },
+        {
+          "pause": 0.3
+        }
+      ]
+    },
+    {
+      "bg": "bedroom",
+      "actors": [
+        {
+          "name": "duck",
+          "x": 500
+        },
+        {
+          "name": "cat",
+          "x": 900
+        },
+        {
+          "name": "cow",
+          "x": 1300
+        }
+      ],
+      "props": [
+        {
+          "id": "sb1",
+          "icon": "ball",
+          "color": "#FF3B3B",
+          "x": 260,
+          "y": 420,
+          "size": 100
+        },
+        {
+          "id": "sb2",
+          "icon": "ball",
+          "color": "#2F8CFF",
+          "x": 360,
+          "y": 420,
+          "size": 100
+        },
+        {
+          "id": "sb3",
+          "icon": "ball",
+          "color": "#FFC92E",
+          "x": 460,
+          "y": 420,
+          "size": 100
+        }
+      ],
+      "steps": [
+        {
+          "say": "Duck hugged her red bear. Then she hugged Cat and Cow, too."
+        },
+        {
+          "act": "all",
+          "kind": "jump"
+        },
+        {
+          "sfx": "ding"
+        },
+        {
+          "say": "Sorting by color and size, one friend at a time. The end!"
+        },
+        {
+          "pause": 0.8
+        }
+      ]
     }
-   ],
-   "props": [
-    {
-     "id": "r1",
-     "icon": "ball",
-     "color": "#FF3B3B",
-     "x": 700,
-     "y": 830,
-     "size": 150
-    },
-    {
-     "id": "b1",
-     "icon": "ball",
-     "color": "#2F8CFF",
-     "x": 900,
-     "y": 830,
-     "size": 150
-    },
-    {
-     "id": "y1",
-     "icon": "ball",
-     "color": "#FFC92E",
-     "x": 1100,
-     "y": 830,
-     "size": 150
-    },
-    {
-     "id": "r2",
-     "icon": "apple",
-     "color": "#FF3B3B",
-     "x": 1300,
-     "y": 830,
-     "size": 130
-    },
-    {
-     "id": "b2",
-     "icon": "drop",
-     "color": "#2F8CFF",
-     "x": 1500,
-     "y": 830,
-     "size": 110
-    }
-   ],
-   "steps": [
-    {
-     "say": "Once upon a time, Duck's bedroom was a great big mess."
-    },
-    {
-     "line": "duck",
-     "text": "Quack! Toys, toys, toys everywhere! I cannot find my bear.",
-     "bubble": "Where is my bear?",
-     "act": "shake"
-    },
-    {
-     "enter": "cat",
-     "x": 1000,
-     "side": "right",
-     "speed": 600
-    },
-    {
-     "arrive": "cat"
-    },
-    {
-     "line": "cat",
-     "text": "Meow! Duck, what a mess! I will help you tidy.",
-     "bubble": "I will help!",
-     "act": "wave"
-    },
-    {
-     "line": "duck",
-     "text": "Thank you, Cat. Let us put everything in one box!",
-     "bubble": "One big box!",
-     "act": "jump"
-    },
-    {
-     "say": "They threw every toy into one big box. Bump, bump, bump."
-    },
-    {
-     "sfx": "boing"
-    },
-    {
-     "pause": 0.3
-    }
-   ]
-  },
-  {
-   "bg": "bedroom",
-   "actors": [
-    {
-     "name": "duck",
-     "x": 500
-    },
-    {
-     "name": "cat",
-     "x": 1000
-    }
-   ],
-   "props": [
-    {
-     "id": "box",
-     "icon": "gift",
-     "color": "#9B5CFF",
-     "x": 1500,
-     "y": 780,
-     "size": 260
-    }
-   ],
-   "steps": [
-    {
-     "line": "duck",
-     "text": "Now, where is my red ball? I want to play.",
-     "bubble": "Where is red ball?",
-     "act": "wave"
-    },
-    {
-     "say": "Duck looked in the box. Toys went flying. Boing, boing! No red ball."
-    },
-    {
-     "sfx": "whoosh"
-    },
-    {
-     "line": "cat",
-     "text": "Meow. One big box is too mixed up. I have an idea.",
-     "bubble": "I have an idea!",
-     "act": "jump"
-    },
-    {
-     "line": "cat",
-     "text": "Let us sort the toys by color. Red here, blue there, yellow here.",
-     "bubble": "Sort by color!",
-     "act": "spin"
-    },
-    {
-     "say": "Sorting means putting the same things together. Red with red. Blue with blue."
-    },
-    {
-     "line": "duck",
-     "text": "Quack! Red toys first. Can you see the red ones?",
-     "bubble": "Find red ones!",
-     "act": "wave"
-    },
-    {
-     "say": "A red ball. A red apple. Two red toys! Can you count them?",
-     "gap": 0.5
-    },
-    {
-     "sfx": "tick"
-    },
-    {
-     "pause": 0.4
-    }
-   ]
-  },
-  {
-   "bg": "playground",
-   "actors": [
-    {
-     "name": "duck",
-     "x": 500
-    },
-    {
-     "name": "cat",
-     "x": 900
-    }
-   ],
-   "props": [
-    {
-     "id": "rb",
-     "icon": "ball",
-     "color": "#FF3B3B",
-     "x": 1100,
-     "y": 830,
-     "size": 150
-    }
-   ],
-   "steps": [
-    {
-     "say": "But where was the third red toy? The red bear! They ran to the playground."
-    },
-    {
-     "sfx": "whoosh"
-    },
-    {
-     "line": "duck",
-     "text": "Maybe my bear is here. Let us look up high and down low.",
-     "bubble": "Up high, down low!",
-     "act": "wave"
-    },
-    {
-     "enter": "cow",
-     "x": 1400,
-     "side": "right",
-     "speed": 500
-    },
-    {
-     "arrive": "cow"
-    },
-    {
-     "line": "cow",
-     "text": "Moo! Hello, friends! What are you looking for?",
-     "bubble": "What are you after?",
-     "act": "wave"
-    },
-    {
-     "line": "duck",
-     "text": "A red bear, Cow. It is red and small.",
-     "bubble": "Red and small!",
-     "act": "jump"
-    },
-    {
-     "line": "cow",
-     "text": "Moo. I see something big and blue on the slide. Is that it?",
-     "bubble": "Big and blue?",
-     "act": "shake"
-    },
-    {
-     "line": "duck",
-     "text": "No. My bear is small, not big.",
-     "bubble": "Small, not big.",
-     "act": "shake"
-    },
-    {
-     "say": "Big and small are opposites. Can you show me something big? Now something small."
-    },
-    {
-     "sfx": "tick"
-    },
-    {
-     "line": "cat",
-     "text": "Look! Something small and red, at the bottom of the slide!",
-     "bubble": "Small and red!",
-     "act": "jump"
-    },
-    {
-     "pause": 0.4
-    }
-   ]
-  },
-  {
-   "bg": "playground",
-   "actors": [
-    {
-     "name": "duck",
-     "x": 500
-    },
-    {
-     "name": "cat",
-     "x": 900
-    },
-    {
-     "name": "cow",
-     "x": 1400
-    }
-   ],
-   "props": [
-    {
-     "id": "sw",
-     "icon": "ball",
-     "color": "#2F8CFF",
-     "x": 1600,
-     "y": 600,
-     "size": 130
-    }
-   ],
-   "steps": [
-    {
-     "say": "First, they looked by the swings. Swing, swing, back and forth."
-    },
-    {
-     "line": "duck",
-     "text": "Is my bear on the swing? Let us look. Quack!",
-     "bubble": "Look on the swing!",
-     "act": "wave"
-    },
-    {
-     "move": "duck",
-     "x": 1250,
-     "speed": 500
-    },
-    {
-     "arrive": "duck"
-    },
-    {
-     "line": "duck",
-     "text": "No bear here. Only a blue ball. Oh dear.",
-     "bubble": "No bear here.",
-     "act": "shake"
-    },
-    {
-     "say": "Duck tried again by the slide. Under it, behind it, nothing. Not yet."
-    },
-    {
-     "line": "cow",
-     "text": "Moo. Let us look slowly and quietly, with our eyes.",
-     "bubble": "Look slowly.",
-     "act": "wave"
-    },
-    {
-     "line": "cat",
-     "text": "Meow. I will listen too. Maybe the bear will squeak.",
-     "bubble": "Listen too.",
-     "act": "jump"
-    },
-    {
-     "say": "Everyone was quiet. One, two, three, four breaths. Then Cat saw something."
-    },
-    {
-     "sfx": "tick"
-    },
-    {
-     "pause": 0.4
-    }
-   ]
-  },
-  {
-   "bg": "playground",
-   "actors": [
-    {
-     "name": "duck",
-     "x": 500
-    },
-    {
-     "name": "cat",
-     "x": 900
-    },
-    {
-     "name": "cow",
-     "x": 1400
-    }
-   ],
-   "props": [
-    {
-     "id": "bear",
-     "icon": "heart",
-     "color": "#FF3B3B",
-     "x": 1000,
-     "y": 500,
-     "size": 110
-    }
-   ],
-   "steps": [
-    {
-     "say": "Down, down, down the slide came the little red thing. It was Duck's bear!"
-    },
-    {
-     "prop_move": "bear",
-     "x": 1000,
-     "y": 830,
-     "dur": 1.2
-    },
-    {
-     "sfx": "boing"
-    },
-    {
-     "line": "duck",
-     "text": "My red bear! Quack, quack! You were up, and now you are down.",
-     "bubble": "Up, now down!",
-     "act": "spin"
-    },
-    {
-     "line": "cow",
-     "text": "Moo! Up and down are opposites too!",
-     "bubble": "Up and down!",
-     "act": "jump"
-    },
-    {
-     "line": "cat",
-     "text": "Now we have three red toys. One, two, three!",
-     "bubble": "Three red toys!",
-     "act": "wave"
-    },
-    {
-     "sfx": "tick"
-    },
-    {
-     "say": "Cow and Cat carried the toys. Together, tidy-up is quick and fun."
-    },
-    {
-     "act": "all",
-     "kind": "jump"
-    },
-    {
-     "pause": 0.4
-    }
-   ]
-  },
-  {
-   "bg": "garden",
-   "actors": [
-    {
-     "name": "duck",
-     "x": 400
-    },
-    {
-     "name": "cat",
-     "x": 750
-    },
-    {
-     "name": "cow",
-     "x": 1050
-    }
-   ],
-   "props": [
-    {
-     "id": "kb",
-     "icon": "gift",
-     "color": "#FF8A1F",
-     "x": 1400,
-     "y": 780,
-     "size": 240
-    },
-    {
-     "id": "kc",
-     "icon": "gift",
-     "color": "#2F8CFF",
-     "x": 1700,
-     "y": 780,
-     "size": 240
-    },
-    {
-     "id": "f1",
-     "icon": "flower",
-     "color": "#FF3B3B",
-     "x": 700,
-     "y": 830,
-     "size": 130
-    },
-    {
-     "id": "f2",
-     "icon": "flower",
-     "color": "#2F8CFF",
-     "x": 860,
-     "y": 830,
-     "size": 130
-    }
-   ],
-   "steps": [
-    {
-     "say": "Next, they took the toys to the garden, to sort the blue ones."
-    },
-    {
-     "line": "duck",
-     "text": "Blue toys! Blue flowers! Blue water drops! Let us sort them.",
-     "bubble": "Sort the blue!",
-     "act": "wave"
-    },
-    {
-     "line": "cat",
-     "text": "Meow. I see a blue flower and a blue drop. That is two.",
-     "bubble": "Two blue ones!",
-     "act": "jump"
-    },
-    {
-     "prop_move": "f2",
-     "x": 1700,
-     "y": 780,
-     "dur": 1.0
-    },
-    {
-     "prop_move": "f1",
-     "x": 1400,
-     "y": 780,
-     "dur": 1.0
-    },
-    {
-     "line": "cow",
-     "text": "Moo! Red things go in the orange basket. Blue things go in the blue one.",
-     "bubble": "Red here, blue there!",
-     "act": "spin"
-    },
-    {
-     "say": "Red went with red. Blue went with blue. The garden looked tidy and bright."
-    },
-    {
-     "sfx": "sparkle"
-    },
-    {
-     "pause": 0.4
-    }
-   ]
-  },
-  {
-   "bg": "garden",
-   "actors": [
-    {
-     "name": "duck",
-     "x": 400
-    },
-    {
-     "name": "cat",
-     "x": 750
-    },
-    {
-     "name": "cow",
-     "x": 1050
-    }
-   ],
-   "props": [
-    {
-     "id": "y1",
-     "icon": "ball",
-     "color": "#FFC92E",
-     "x": 700,
-     "y": 830,
-     "size": 140
-    },
-    {
-     "id": "y2",
-     "icon": "banana",
-     "color": "#FFC92E",
-     "x": 860,
-     "y": 830,
-     "size": 130
-    },
-    {
-     "id": "y3",
-     "icon": "star",
-     "color": "#FFC92E",
-     "x": 1020,
-     "y": 830,
-     "size": 130
-    }
-   ],
-   "steps": [
-    {
-     "say": "Last came the yellow toys. A yellow ball, a yellow banana, a yellow star."
-    },
-    {
-     "line": "duck",
-     "text": "Quack! Yellow is the color of the sun. How many are there?",
-     "bubble": "How many yellow?",
-     "act": "wave"
-    },
-    {
-     "say": "One, two, three. Three yellow toys. Duck put them in a row."
-    },
-    {
-     "sfx": "tick"
-    },
-    {
-     "line": "cow",
-     "text": "Moo! Red, blue, and yellow. Three colors, all sorted!",
-     "bubble": "Three colors!",
-     "act": "jump"
-    },
-    {
-     "line": "cat",
-     "text": "Now it is easy to find what we need.",
-     "bubble": "Easy to find!",
-     "act": "spin"
-    },
-    {
-     "line": "duck",
-     "text": "Sorting is so clever! One mess, three tidy groups.",
-     "bubble": "Sorting is clever!",
-     "act": "jump"
-    },
-    {
-     "act": "all",
-     "kind": "spin"
-    },
-    {
-     "pause": 0.4
-    }
-   ]
-  },
-  {
-   "bg": "beach",
-   "actors": [
-    {
-     "name": "duck",
-     "x": 400
-    },
-    {
-     "name": "cat",
-     "x": 750
-    },
-    {
-     "name": "cow",
-     "x": 1100
-    }
-   ],
-   "props": [
-    {
-     "id": "bk",
-     "icon": "gift",
-     "color": "#3CC75A",
-     "x": 1500,
-     "y": 780,
-     "size": 200
-    }
-   ],
-   "steps": [
-    {
-     "say": "Then the friends took a walk to the beach to wash the sandy toys."
-    },
-    {
-     "line": "cow",
-     "text": "Moo! Look, a big shell and a small shell! Which is bigger?",
-     "bubble": "Which is bigger?",
-     "act": "wave"
-    },
-    {
-     "line": "duck",
-     "text": "The big shell. And the small shell is the little one.",
-     "bubble": "Big and small!",
-     "act": "jump"
-    },
-    {
-     "say": "Big and small, up and down, red and blue. Duck knew so many things!"
-    },
-    {
-     "line": "cat",
-     "text": "Meow. Sorting makes things easy. Even shells!",
-     "bubble": "Sort the shells!",
-     "act": "spin"
-    },
-    {
-     "sfx": "splash"
-    },
-    {
-     "pause": 0.4
-    }
-   ]
-  },
-  {
-   "bg": "bedroom",
-   "actors": [
-    {
-     "name": "duck",
-     "x": 500
-    },
-    {
-     "name": "cat",
-     "x": 900
-    },
-    {
-     "name": "cow",
-     "x": 1300
-    }
-   ],
-   "props": [
-    {
-     "id": "sb1",
-     "icon": "ball",
-     "color": "#FF3B3B",
-     "x": 260,
-     "y": 420,
-     "size": 100
-    },
-    {
-     "id": "sb2",
-     "icon": "ball",
-     "color": "#2F8CFF",
-     "x": 360,
-     "y": 420,
-     "size": 100
-    },
-    {
-     "id": "sb3",
-     "icon": "ball",
-     "color": "#FFC92E",
-     "x": 460,
-     "y": 420,
-     "size": 100
-    }
-   ],
-   "steps": [
-    {
-     "say": "Back in Duck's bedroom, every toy had a home. Red, blue and yellow."
-    },
-    {
-     "line": "duck",
-     "text": "Quack! My room is tidy. I found everything!",
-     "bubble": "I found everything!",
-     "act": "spin"
-    },
-    {
-     "line": "cat",
-     "text": "Now you can find your red ball in one second.",
-     "bubble": "Find it fast!",
-     "act": "wave"
-    },
-    {
-     "line": "cow",
-     "text": "Moo! Tidy rooms make us all feel happy.",
-     "bubble": "Tidy feels happy!",
-     "act": "jump"
-    },
-    {
-     "pause": 0.3
-    }
-   ]
-  },
-  {
-   "bg": "bedroom",
-   "actors": [
-    {
-     "name": "duck",
-     "x": 500
-    },
-    {
-     "name": "cat",
-     "x": 900
-    },
-    {
-     "name": "cow",
-     "x": 1300
-    }
-   ],
-   "props": [
-    {
-     "id": "sb1",
-     "icon": "ball",
-     "color": "#FF3B3B",
-     "x": 260,
-     "y": 420,
-     "size": 100
-    },
-    {
-     "id": "sb2",
-     "icon": "ball",
-     "color": "#2F8CFF",
-     "x": 360,
-     "y": 420,
-     "size": 100
-    },
-    {
-     "id": "sb3",
-     "icon": "ball",
-     "color": "#FFC92E",
-     "x": 460,
-     "y": 420,
-     "size": 100
-    }
-   ],
-   "steps": [
-    {
-     "say": "Duck hugged her red bear. Then she hugged Cat and Cow, too."
-    },
-    {
-     "act": "all",
-     "kind": "jump"
-    },
-    {
-     "sfx": "ding"
-    },
-    {
-     "say": "Sorting by color and size, one friend at a time. The end!"
-    },
-    {
-     "pause": 0.8
-    }
-   ]
-  }
- ]
+  ],
+  "hook": "Duck's room is a big mess, and her red bear is lost! Can you help find it?"
 }

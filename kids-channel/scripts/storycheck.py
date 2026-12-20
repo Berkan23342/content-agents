@@ -85,8 +85,39 @@ def check_story(spec):
                 props.add(st["prop"])
             if kind in ("prop_move", "hide") and st[kind] not in props:
                 raise StoryError(f"{w}: unknown prop id {st[kind]!r}")
-            if kind not in ("say", "line", "enter", "move", "leave", "arrive", "act", "prop", "prop_move", "hide", "sfx", "pause"):
+            if kind == "ask":
+                for key in ("answer", "card", "reveal"):
+                    if not st.get(key):
+                        raise StoryError(f"{w}: an ask step needs '{key}'")
+                for key in ("card", "reveal"):
+                    if len(st[key]) > 22:
+                        raise StoryError(f"{w}: '{key}' is written big on screen: at most 22 characters")
+                for key in ("by", "answer_by"):
+                    if st.get(key) and st[key] not in on_stage:
+                        raise StoryError(f"{w}: {st[key]!r} is not on stage in this shot")
+                if not 1.5 <= st.get("wait", ASK_WAIT) <= 4:
+                    raise StoryError(f"{w}: wait is 1.5-4 seconds")
+            if kind not in ("say", "line", "enter", "move", "leave", "arrive", "act", "prop", "prop_move", "hide", "sfx", "pause", "ask"):
                 raise StoryError(f"{w}: unknown step type")
+
+
+ASK_WAIT = 2.6  # seconds the child gets to answer an "ask" step (a 3-2-1 count on screen)
+MIN_ASKS = 2
+
+
+def check_hook(spec):
+    """Since 2026-12-21: most viewers (93% from suggested videos) left in the first 15 seconds of a story that opened
+    on a title card and "Once upon a time". New stories open with a hook and ask the child at least two questions."""
+    hook = spec.get("hook", "")
+    if not hook or len(hook.split()) > 20 or hook.rstrip()[-1:] not in "?!":
+        raise StoryError("'hook' is the first thing the narrator says: one or two short sentences (at most 20 words) "
+                         "that set up the story's goal and end with ? or !")
+    first = spec["shots"][0]["steps"][0]
+    if (first.get("say") or "").lower().startswith("once upon a time"):
+        raise StoryError("shot 1 must not open with 'Once upon a time': start with a character doing or saying something")
+    asks = sum(1 for sh in spec["shots"] for st in sh["steps"] if next(iter(st)) == "ask")
+    if asks < MIN_ASKS:
+        raise StoryError(f"ask the child at least {MIN_ASKS} questions with 'ask' steps (found {asks})")
 
 
 
@@ -97,7 +128,9 @@ def story_text(spec):
     parts = [spec["title"], spec["summary"]]
     for shot in spec["shots"]:
         for st in shot["steps"]:
-            parts.append(st.get("say") or st.get("text") or "")
+            parts.append(st.get("say") or st.get("text") or st.get("ask") or "")
+            if st.get("answer"):
+                parts.append(st["answer"])
     return " ".join(parts)
 
 
@@ -172,6 +205,8 @@ def estimate_seconds(spec):
 
 def raw_seconds(spec):
     t = 0.0
+    if spec.get("hook"):
+        t += len(spec["hook"].split()) / 2.4 + 0.7
     for shot in spec["shots"]:
         t += 1.1
         for st in shot["steps"]:
@@ -179,6 +214,9 @@ def raw_seconds(spec):
             if kind in ("say", "line"):
                 words = len((st.get("say") or st.get("text") or "").split())
                 t += words / 2.4 + st.get("gap", 0.4) + 0.3
+            elif kind == "ask":
+                words = len(st["ask"].split()) + len(st["answer"].split())
+                t += words / 2.4 + st.get("wait", ASK_WAIT) + 1.6
             elif kind == "pause":
                 t += st["pause"]
             elif kind in ("enter", "move", "leave") and st.get("wait"):
@@ -227,6 +265,7 @@ def main():
         check_against(sys.argv[1], spec)
         if os.sep + "new" + os.sep in os.path.abspath(sys.argv[1]):  # stories still waiting; published ones stand
             check_variety(sys.argv[1], spec)
+            check_hook(spec)
     except StoryError as e:
         raise SystemExit(f"story error: {e}")
     t = estimate_seconds(spec)

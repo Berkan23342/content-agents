@@ -14,6 +14,9 @@ type Actor = {hero: Hero; size: number; keys: Key[]; acts: Act[]; fly?: boolean;
 type Prop = {hero: Hero; size: number; keys: Key[]; at: number; until?: number; float?: boolean};
 type Bubble = {actor: number; text: string; color: string; at: number; until: number};
 type Timed = {text: string; color: string; at: number};
+// big words at the top of a story shot: the title under the opening hook, a question to the child (with a 3-2-1
+// count while they answer) and its answer
+type Card = {text: string; at: number; until: number; kind: 'title' | 'ask' | 'answer'; count?: number; countLen?: number};
 
 export type FunScene =
 	| {type: 'title'; from: number; duration: number; bg: Bg; top: string; title: string[]; heroes: Hero[]; topColor?: string; rays?: string}
@@ -27,6 +30,7 @@ export type FunScene =
 			bubbles: Bubble[];
 			title?: {text: string; at: number; until: number} | null;
 			cam?: CamKey[];
+			cards?: Card[];
 	  }
 	| {type: 'egg'; from: number; duration: number; bg: Bg; egg: Hero; ticks: number[]; openAt: number; hero: Hero; name: Timed; bubble?: Timed | null}
 	| {type: 'shadow'; from: number; duration: number; bg: Bg; hero: Hero; counts: number[]; revealAt: number; name: Timed; bubble?: Timed | null}
@@ -939,6 +943,44 @@ export const StoryScene: React.FC<{scene: Extract<FunScene, {type: 'story'}>}> =
 				</div>
 			) : null}
 			{iris < 1250 ? <AbsoluteFill style={{background: `radial-gradient(circle at 50% 50%, transparent ${iris}px, #21173d ${iris + 1}px)`}} /> : null}
+		</AbsoluteFill>
+	);
+};
+
+/** The cards of a story shot, drawn outside the camera's lean so they stay whole on screen. */
+export const StoryCards: React.FC<{scene: Extract<FunScene, {type: 'story'}>}> = ({scene}) => {
+	const frame = useCurrentFrame();
+	return <>{(scene.cards ?? []).map((c, i) => (frame >= c.at && frame < c.until ? <StoryCard key={`c${i}`} card={c} /> : null))}</>;
+};
+
+const StoryCard: React.FC<{card: Card}> = ({card}) => {
+	const frame = useCurrentFrame();
+	const {fps} = useVideoConfig();
+	const out = clamp((card.until - frame) / 8);
+	const color = card.kind === 'title' ? RAINBOW : card.kind === 'ask' ? '#FFE14D' : '#5BE36B';
+	const size = card.text.length > 16 ? 96 : 118;
+	let count: React.ReactNode = null;
+	if (card.kind === 'ask' && card.count !== undefined && card.countLen && frame >= card.count) {
+		const step = Math.min(2, Math.floor(((frame - card.count) / card.countLen) * 3));
+		const at = card.count + (step * card.countLen) / 3;
+		const s = spring({frame: frame - at, fps, config: {damping: 8, stiffness: 200}});
+		count = (
+			<div style={{position: 'absolute', right: 90, top: 230, width: 230, height: 230, borderRadius: '50%', background: '#FF6FB5',
+				border: '10px solid white', boxShadow: '0 10px 0 rgba(0,0,0,0.18)', display: 'flex', alignItems: 'center',
+				justifyContent: 'center', transform: `scale(${s})`}}>
+				<span style={{...textStyle('white', 160), lineHeight: 1}}>{3 - step}</span>
+			</div>
+		);
+	}
+	return (
+		<AbsoluteFill style={{opacity: out}}>
+			<div style={{position: 'absolute', top: 46, width: '100%', display: 'flex', justifyContent: 'center'}}>
+				<div style={{background: card.kind === 'title' ? 'transparent' : 'rgba(255,255,255,0.88)', borderRadius: 70,
+					padding: card.kind === 'title' ? 0 : '8px 56px 18px', transform: `scale(${spring({frame: frame - card.at, fps, config: {damping: 12, stiffness: 160}})})`}}>
+					<PopWord text={card.text} color={color} size={size} startFrame={card.at} />
+				</div>
+			</div>
+			{count}
 		</AbsoluteFill>
 	);
 };

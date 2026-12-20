@@ -1,7 +1,7 @@
 import React from 'react';
 import {AbsoluteFill, Audio, Sequence, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
 import {FloatingBalloon, Look, PopWord, RAINBOW, Season, blinkAt, textStyle} from './common';
-import {Bg, DanceScene, EggScene, FunScene, Rays, Scenery, ShadowScene, StoryScene, TitleCard, storyCam} from './Fun';
+import {Bg, DanceScene, EggScene, FunScene, Rays, Scenery, ShadowScene, StoryCards, StoryScene, TitleCard, storyCam} from './Fun';
 import {Hero, HeroView, Pop} from './hero';
 import {mix} from './shapes';
 
@@ -242,6 +242,13 @@ export const Episode: React.FC<EpisodeProps> = ({scenes, audio, season = 'spring
 			))}
 			{audio ? <Audio src={staticFile(audio)} /> : null}
 		</AbsoluteFill>
+		{scenes.map((s, i) =>
+			s.type === 'story' && s.cards && s.cards.length ? (
+				<Sequence key={`cards${i}`} from={s.from} durationInFrames={s.duration}>
+					<StoryCards scene={s} />
+				</Sequence>
+			) : null,
+		)}
 		</Look.Provider>
 	);
 };

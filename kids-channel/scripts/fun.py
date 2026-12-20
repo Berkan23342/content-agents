@@ -20,7 +20,7 @@ import random
 import numpy as np
 import soundfile as sf
 
-from storycheck import CHARACTERS, PROP_ICONS, StoryError, check_against, check_story, estimate_seconds, kind_for
+from storycheck import ASK_WAIT, CHARACTERS, PROP_ICONS, StoryError, check_against, check_story, estimate_seconds, kind_for
 from episode import (ANIMALS, BUILD, DANCE_BPM, FIRST_EPISODE, FPS, GENTLE_SONGS, MIN_SECONDS, NUMBER_WORDS, PALETTE, SR,
                      Builder, an, fmt, look_for, write_audio, write_json)
 
@@ -87,6 +87,7 @@ class Shot:
         self.cur = 0.5
         self.actors, self.names, self.props, self.bubbles = [], {}, [], []
         self.cam = []  # {"at", "until", "x"}: the camera leans towards whoever is speaking
+        self.cards = []  # big words at the top: {"text", "at", "until", "kind": "title"|"ask"|"answer", "count"?}
 
     @staticmethod
     def fr(sec):
@@ -178,10 +179,37 @@ class Shot:
     def pause(self, sec):
         self.cur += sec
 
+    def card(self, text, start, end, kind="title"):
+        self.cards.append({"text": text, "at": self.fr(start), "until": self.fr(end), "kind": kind})
+
+    def ask(self, question, answer, card, reveal, by=None, answer_by=None, wait=ASK_WAIT):
+        """A question to the child: asked (by the narrator or a character), a 3-2-1 count on screen while the child
+        answers, then a ding and the answer. Interactive guessing held viewers four times longer than plain telling."""
+        t0 = self.cur
+        self.sfx("pop")
+        if by:
+            self.line(by, question, gap=0.2)
+        else:
+            self.say(question, gap=0.2, speed=0.9)
+        count_at = self.cur
+        for k in range(3):
+            self.sfx("tick", at=count_at + k * wait / 3)
+        self.cur += wait
+        self.cards.append({"text": card, "at": self.fr(t0), "until": self.fr(self.cur), "kind": "ask",
+                           "count": self.fr(count_at), "countLen": self.fr(wait)})
+        a0 = self.cur
+        self.sfx("ding")
+        self.sfx("sparkle", at=a0 + 0.1)
+        if answer_by:
+            self.line(answer_by, answer, act="jump", gap=0.5)
+        else:
+            self.say(answer, gap=0.5)
+        self.cards.append({"text": reveal, "at": self.fr(a0), "until": self.fr(self.cur), "kind": "answer"})
+
     def done(self, tail=0.6):
         end = self.start + self.cur + tail
         self.b.scene(self.start, end, type="story", bg=self.bg, actors=self.actors, props=self.props, bubbles=self.bubbles, title=None,
-                     cam=self.cam)
+                     cam=self.cam, cards=self.cards)
         self.b.t = end
 
 
@@ -539,8 +567,10 @@ def prop_hero(p):
 
 def story_script(spec):
     """Turns a checked story script into a story function like the built-in ones."""
-    def play(b, rng):
-        for shot in spec["shots"]:
+    def play(b, rng, opener=None):
+        """opener: what the narrator says over the first shot (the hook), with the title on screen; the story's
+        action starts under it, so the first seconds move instead of showing a still title card."""
+        for n, shot in enumerate(spec["shots"]):
             s = Shot(b, shot["bg"])
             arrive = {}
             props = {}
@@ -548,6 +578,14 @@ def story_script(spec):
                 s.add(a["name"], a.get("x", 960), y=a.get("y", GROUND), size=a.get("size", SIZE), fly=a.get("fly", False), asleep=a.get("asleep", False))
             for p in shot.get("props", []):
                 props[p["id"]] = s.prop(prop_hero(p), p["x"], p["y"], size=p.get("size", 160), at=0, float_=p.get("float", False))
+            if n == 0 and opener:
+                s.cur = 0.3
+                s.sfx("whoop", at=0.1)
+                for k, a in enumerate(shot.get("actors", [])):  # the cast greets the viewer while the hook is said
+                    s.act(a["name"], "jump" if k % 2 == 0 else "wave", at=0.4 + k * 0.25)
+                t0 = s.cur
+                s.say(opener, gap=0.3, speed=0.95)
+                s.card(spec["title"], t0, s.cur + 0.4)
             for st in shot["steps"]:
                 kind = next(iter(st))
                 gap = st.get("gap", 0.4)
@@ -579,6 +617,9 @@ def story_script(spec):
                     s.sfx(st["sfx"])
                 elif kind == "pause":
                     s.pause(st["pause"])
+                elif kind == "ask":
+                    s.ask(st["ask"], st["answer"], st["card"], st["reveal"], by=st.get("by"), answer_by=st.get("answer_by"),
+                          wait=st.get("wait", ASK_WAIT))
             s.done(shot.get("tail", 0.6))
         return {"title": spec["title"], "cast": spec.get("cast") or [a["name"] for a in spec["shots"][0].get("actors", [])][:3],
                 "lesson": spec["lesson"], "summary": spec["summary"]}
@@ -773,29 +814,29 @@ def fmt_daily(b, rng, ep_no, specs, kind=None, weekly=False):
     if weekly:  # Sunday's video: the whole week's stories, one after another
         style = dict(style, label="This Week's Stories", hello="Hello friends!")
     badge = {"badge": style["label"], "badgeColor": style["color"], "rays": style["rays"]}  # for the thumbnail
-    # a short opening: viewers (and the suggested-videos panel) judge the first seconds, so one line and the title
+    # The opening (since 2026-12-21): no title card. Viewers, 93% from suggested videos, judged the first seconds and
+    # most left during the still card and "Once upon a time"; now the story's first shot plays from the first frame
+    # while the narrator says its hook, with the title popping in on top.
     if weekly:
-        intro(b, outdoor(first_bg), [f"{len(specs)} Stories", "in One!"], heroes,
-              [f"Hello friends! Here are all {NUMBER_WORDS[len(specs)].lower()} stories from this week, one after another!"],
-              top=style["label"], topColor=style["color"], rays=style["rays"], start=0.5)
+        opener = (f"Hello friends! Here are {NUMBER_WORDS[len(specs)].lower()} stories, one after another! "
+                  f"First: {titles[0]}!")
+    elif len(specs) == 1:
+        opener = specs[0].get("hook") or f"{style['hello']} Today's story is {titles[0]}!"
     else:
-        intro(b, outdoor(first_bg), [titles[0]] if len(specs) == 1 else ["Story Time!"], heroes,
-              [f"{style['hello']} Today's story is {titles[0]}!" if len(specs) == 1
-               else f"{style['hello']} We have {len(specs)} new stories today!"],
-              top=style["label"], topColor=style["color"], rays=style["rays"], start=0.5)
-    b.music = [(0, b.t, rng.choice(style["songs"]), "lullaby" if calm and len(specs) == 1 else "gentle")]
+        opener = f"{style['hello']} We have {len(specs)} new stories today! First: {titles[0]}!"
+    b.music = [(0, 0, rng.choice(style["songs"]), "lullaby" if calm and len(specs) == 1 else "gentle")]
     infos = []
     b.stories = []  # (title, start, end) of each story, so the day's Short can name the story it comes from
     for i, spec in enumerate(specs):
         start = b.t
         b.chapters.append((start, spec["title"]))
-        if len(specs) > 1:
+        if len(specs) > 1 and i:
             b.sfx.append((start + 0.2, "sparkle"))
             d = b.say(start + 0.6, f"Story number {NUMBER_WORDS[i + 1].lower()}: {spec['title']}!")
             b.scene(start, start + d + 1.6, type="title", bg=outdoor(spec["shots"][0]["bg"]), top=f"Story {i + 1}",
                     title=[spec["title"]], heroes=[body(icon(c)) for c in spec.get("cast", [])[:3]])
             b.t = start + d + 1.6
-        infos.append(story_script(spec)(b, rng))
+        infos.append(story_script(spec)(b, rng, opener=opener if i == 0 else None))
         b.stories.append({"title": spec["title"], "from": b.f(start), "until": b.f(b.t)})
         if i:
             b.music.append((start, b.t, "twinkle" if spec.get("calm") else rng.choice(GENTLE_SONGS),
@@ -1295,11 +1336,7 @@ def check_only(path):
         raise SystemExit(f"story error: {e}")
     b = Builder()
     rng = random.Random(1)
-    d = b.say(0.6, f"{spec['title']}!")
-    b.scene(0, d + 1.6, type="title", bg="dusk" if spec.get("calm") else "park", top="Story", title=[spec["title"]],
-            heroes=[body(icon(c)) for c in spec.get("cast", [])[:3]])
-    b.t = d + 1.6
-    story_script(spec)(b, rng)
+    story_script(spec)(b, rng, opener=spec.get("hook") or f"Today's story is {spec['title']}!")
     b.music = [(0, b.t, "twinkle" if spec.get("calm") else "mary", "lullaby" if spec.get("calm") else "gentle")]
     b.music_gain = 0.24
     work = os.path.join(BUILD, "check-story")
