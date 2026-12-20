@@ -21,8 +21,8 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 UPLOADER = os.path.join(os.path.dirname(ROOT), "kids-channel", "scripts", "upload_youtube.py")
 TZ = ZoneInfo("Europe/Istanbul")
 ALL = json.load(open(os.path.join(ROOT, "story", "series.json")))
-# Since 2026-12-17 the channel posts two parts of three-part stories a day (story/specials: e1 at 20:00, e2 at 03:00
-# the next night, so the parts go out in order); the serials
+# Since 2026-12-21 one part of a three-part story a day (story/specials, e1 at 03:00). Two a day (12-17..12-20) made
+# every part drop from about 800 views to 10-38, as two a day did in late November; the serials
 # are "retired" (kept in series.json and on disk, never continued). A story can fill more slots with "extra_slots":
 # {"e2": [1, "03:00"]} (its publishing time in that slot).
 LIVE = [s for s in ALL if not s.get("retired")]

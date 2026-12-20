@@ -271,7 +271,7 @@ const EndCard: React.FC<{day: number; endAt: number; label?: string | null; fram
 		<AbsoluteFill style={{background: `rgba(0,0,0,${0.75 * clamp(f / 12)})`}}>
 			<div style={{position: 'absolute', top: 760, width: '100%', textAlign: 'center', fontFamily: FRAMES[frame].title, fontSize: 76, color: FRAMES[frame].paper}}>{text.slice(0, shown)}</div>
 			<div style={{position: 'absolute', top: 900, width: '100%', textAlign: 'center', fontFamily: anton, fontSize: 84, color: C.red, opacity: clamp((f - 34) / 8)}}>
-				{more ? `PART ${mini.part + 1} COMES NEXT` : label || finale ? 'FOLLOW FOR THE NEXT STORY' : `FOLLOW FOR DAY ${day + 1}`}
+				{more ? `PART ${mini.part + 1} TOMORROW` : label || finale ? 'FOLLOW FOR THE NEXT STORY' : `FOLLOW FOR DAY ${day + 1}`}
 			</div>
 		</AbsoluteFill>
 	);

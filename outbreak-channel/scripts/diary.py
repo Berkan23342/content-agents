@@ -254,9 +254,9 @@ def build(spec, series):
     if mini:
         start = part_one_url(mini["name"]) if mini["part"] > 1 else None
         if mini["part"] == 1:
-            where = [f"Part 1 of {MINI_PARTS} of a new story. Part 2 comes out in a few hours."]
+            where = [f"Part 1 of {MINI_PARTS} of a new story. Part 2 comes out tomorrow."]
         elif mini["part"] < MINI_PARTS:
-            where = [f"Part {mini['part']} of {MINI_PARTS}. The last part comes out next."
+            where = [f"Part {mini['part']} of {MINI_PARTS}. The last part comes out tomorrow."
                      + (f" Start from Part 1: {start}" if start else "")]
         else:
             where = [f"The last part of {mini['name']}." + (f" Watch it from Part 1: {start}" if start else "")]
