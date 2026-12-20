@@ -801,7 +801,7 @@ def narrator_for(kind, specs):
     return NARRATOR
 
 
-def fmt_daily(b, rng, ep_no, specs, kind=None, weekly=False):
+def fmt_daily(b, rng, ep_no, specs, kind=None, weekly=False, collection=None):
     """The daily video since 2026-11-08: new stories from the story writer, told from start to end. Usually one long
     story; while short stories from before the change are waiting, two or three of them. (The rotation of eggs, dance and
     shadow templates was dropped: YouTube treats look-alike videos as inauthentic.)"""
@@ -812,13 +812,14 @@ def fmt_daily(b, rng, ep_no, specs, kind=None, weekly=False):
     heroes = [body(icon(c)) for c in dict.fromkeys(c for s in specs for c in s.get("cast", [])[:2])][:3]
     style = KIND_STYLE.get(kind or specs[0].get("kind") or "adventure", KIND_STYLE["adventure"])
     if weekly:  # Sunday's video: the whole week's stories, one after another
-        style = dict(style, label="This Week's Stories", hello="Hello friends!")
+        style = dict(style, label=collection or "This Week's Stories", hello="Hello friends!")
     badge = {"badge": style["label"], "badgeColor": style["color"], "rays": style["rays"]}  # for the thumbnail
     # The opening (since 2026-12-21): no title card. Viewers, 93% from suggested videos, judged the first seconds and
     # most left during the still card and "Once upon a time"; now the story's first shot plays from the first frame
     # while the narrator says its hook, with the title popping in on top.
     if weekly:
-        opener = (f"Hello friends! Here are {NUMBER_WORDS[len(specs)].lower()} stories, one after another! "
+        what = collection.lower() if collection else "stories"
+        opener = (f"Hello friends! Here are {NUMBER_WORDS[len(specs)].lower()} {what}, one after another! "
                   f"First: {titles[0]}!")
     elif len(specs) == 1:
         opener = specs[0].get("hook") or f"{style['hello']} Today's story is {titles[0]}!"
@@ -862,7 +863,13 @@ def fmt_daily(b, rng, ep_no, specs, kind=None, weekly=False):
              "layout": ep_no % 4, **badge}
     if props_seen:
         thumb["prop"] = prop_hero(props_seen[0])
-    if weekly:
+    if collection:
+        meta["title"] = f"{len(specs)} {collection} for Kids: {titles[0]}, {titles[1]} & More | Bubbly Kids TV"
+        meta["intro"] = (f"{len(specs)} {collection.lower()} from Bubbly Kids TV, one after another: about "
+                         f"{round(b.t / 60)} minutes of animated stories for toddlers and preschoolers. 🎈")
+        thumb = dict(thumb, title=[f"{len(specs)} {collection}"],
+                     heroes=[body(icon(i["cast"][0])) for i in infos[:2] if i.get("cast")])
+    elif weekly:
         meta["title"] = f"{len(specs)} Stories for Kids: {titles[0]}, {titles[1]} & More | Bubbly Kids TV"
         meta["intro"] = (f"All {len(specs)} stories from this week on Bubbly Kids TV, one after another: about "
                          f"{round(b.t / 60)} minutes of animated stories for toddlers and preschoolers. 🎈")
@@ -1169,6 +1176,7 @@ def main():
     p.add_argument("--daily", action="store_true", help="the daily video: one new story, into build/<date>-story")
     p.add_argument("--short", action="store_true", help="the vertical Short cut from the day's story, into build/<date>-story-short")
     p.add_argument("--weekly", action="store_true", help="Sunday's video: the past week's stories, into build/<date>-weekly")
+    p.add_argument("--themed", action="store_true", help="Wednesday's video: earlier stories of one kind, into build/<date>-themed")
     a = p.parse_args()
     if a.check_story:
         return check_only(a.check_story)
@@ -1178,6 +1186,8 @@ def main():
         return story_short(a.date)
     if a.weekly:
         return weekly(a.date)
+    if a.themed:
+        return themed(a.date)
     day = dt.date.fromisoformat(a.date)
     ep_no = (day - FIRST_EPISODE).days + 1
     kind = a.format or FORMATS[(ep_no - 1) % len(FORMATS)]
@@ -1273,6 +1283,93 @@ def weekly(date):
              "stories": b.stories}
     write_json(work, props, {"title": meta["title"][:100], "description": description(b, meta, ep_no), "tags": meta["tags"]})
     print(f"weekly {date}: {len(specs)} stories, {b.t / 60:.1f} min, {len(b.scenes)} scenes")
+
+
+# Wednesday's video (since 2026-12-23): a themed collection of earlier stories of one kind, 20-25 minutes. Our
+# 22-minute compilation was watched for 12 minutes on average (55%), our single stories for under half a minute.
+# Every week a different kind; within a kind the stories used least in earlier collections go first, and the last
+# week's stories are left out (they are in Sunday's video). logs/themed.txt keeps what went into each one.
+THEMED_START = dt.date(2026, 12, 23)
+THEMED_KINDS = ["bedtime", "funny", "adventure", "kindness", "learning", "feelings"]
+THEMED_LABEL = {"bedtime": "Bedtime Stories", "funny": "Funny Stories", "adventure": "Adventure Stories",
+                "kindness": "Kindness Stories", "learning": "Learning Stories", "feelings": "Feelings Stories"}
+THEMED_MINUTES = (20, 25)
+THEMED_LOG = os.path.join(os.path.dirname(STORY_DIR), "logs", "themed.txt")
+
+
+def themed_pick(kind, day, counts):
+    """Earlier stories of a kind (not from the last 7 days), least used in collections first, up to 20-25 minutes."""
+    pool = []
+    for path in sorted(glob.glob(os.path.join(STORY_DIR, "used", "*", "*.json"))):
+        used_on = os.path.basename(os.path.dirname(path))
+        if used_on >= (day - dt.timedelta(days=7)).isoformat():
+            continue
+        try:
+            spec = load_script(path)
+        except (StoryError, ValueError, KeyError):
+            continue
+        if spec.get("kind") == kind:
+            pool.append((counts.get(os.path.basename(path), 0), used_on, path, spec))
+    pool.sort(key=lambda x: (x[0], x[1]))
+    picked, total = [], 0.0
+    for _, _, path, spec in pool:
+        if total >= THEMED_MINUTES[0] * 60 or len(picked) >= WEEKLY_MAX:
+            break
+        secs = estimate_seconds(spec)
+        if total + secs > THEMED_MINUTES[1] * 60 and picked:
+            continue
+        picked.append((path, spec))
+        total += secs
+    return picked, total
+
+
+def themed(date):
+    day = dt.date.fromisoformat(date)
+    counts, recent = {}, []
+    if os.path.exists(THEMED_LOG):
+        for line in open(THEMED_LOG):
+            parts = line.split()
+            if not parts or parts[0] >= date:  # a rebuild of the same day picks the same stories
+                continue
+            recent.append(parts[1])
+            for name in parts[2:]:
+                counts[name] = counts.get(name, 0) + 1
+    recent = recent[-2:]  # the kinds of the last two collections are not used again yet
+    week = max(0, (day - THEMED_START).days // 7)
+    best = None
+    for k in range(len(THEMED_KINDS)):  # this week's kind; if it cannot fill 20 minutes yet, the next one
+        kind = THEMED_KINDS[(week + k) % len(THEMED_KINDS)]
+        if kind in recent:
+            continue
+        picked, total = themed_pick(kind, day, counts)
+        if len(picked) >= WEEKLY_MIN and (best is None or total > best[2]):
+            best = (kind, picked, total)
+        if best and best[2] >= THEMED_MINUTES[0] * 60:
+            break
+    if not best:
+        print(f"not enough earlier stories of any kind for a themed video on {date}")
+        return
+    kind, picked, _ = best
+    picked.sort(key=lambda x: os.path.basename(os.path.dirname(x[0])))  # oldest first, as they first went out
+    specs = [s for _, s in picked]
+    label = THEMED_LABEL[kind]
+    ep_no = (day - FIRST_EPISODE).days + 1
+    name = f"{date}-themed"
+    work = os.path.join(BUILD, name)
+    os.makedirs(work, exist_ok=True)
+    b = Builder()
+    b.narrator = narrator_for(kind, specs)
+    meta, thumb = fmt_daily(b, random.Random(f"themed-{date}"), ep_no, specs, kind, weekly=True, collection=label)
+    wav_rel = write_audio(b, work, name)
+    season, look = look_for(day, "themed")
+    props = {"durationInFrames": b.f(b.t), "audio": wav_rel, "scenes": b.scenes, "thumb": thumb, "season": season, "look": look,
+             "stories": b.stories}
+    write_json(work, props, {"title": meta["title"][:100], "description": description(b, meta, ep_no), "tags": meta["tags"]})
+    lines = [l for l in open(THEMED_LOG)] if os.path.exists(THEMED_LOG) else []
+    lines = [l for l in lines if not l.startswith(date + " ")]
+    lines.append(f"{date} {kind} {' '.join(os.path.basename(p) for p, _ in picked)}\n")
+    open(THEMED_LOG, "w").writelines(lines)
+    print(f"themed {date}: {label}, {len(specs)} stories, {b.t / 60:.1f} min")
 
 
 SHORT_SECONDS = (30, 58)

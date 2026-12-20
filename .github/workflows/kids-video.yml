@@ -18,7 +18,7 @@ on:
     inputs:
       kind:
         type: choice
-        options: [auto, story, story-short, weekly, learn, fun, short1, short2]
+        options: [auto, story, story-short, weekly, themed, learn, fun, short1, short2]
         default: auto
       upload:
         description: Upload to YouTube (off = render only, the video is kept as an artifact)
@@ -144,7 +144,7 @@ jobs:
           rm -f secrets/*.json
           git config user.name "content-bot"
           git config user.email "content-bot@users.noreply.github.com"
-          git add logs/uploaded.txt stories
+          git add logs/uploaded.txt logs/themed.txt stories
           git diff --cached --quiet && exit 0
           git commit -q -m "kids: ${{ steps.due.outputs.todo }} video $(TZ=Europe/Istanbul date +%F)"
           git status --short | grep -v '^??' | head -20  # anything changed that is not saved (stashed while pulling)

@@ -5,7 +5,8 @@
 
 Since 2026-11-08 a day is one new story (scripts/fun.py --daily) and a vertical Short cut from it (--short): fewer
 videos, each one different, because YouTube does not monetise template-made look-alikes. On Sundays the week's stories
-also go out together in one long video at 10:00 (--weekly), for watch time. YouTube publishes them at
+also go out together in one long video at 10:00 (--weekly), for watch time, and on Wednesdays (since 2026-12-23)
+a themed collection of earlier stories of one kind, 20-25 minutes, at 10:00 (--themed). YouTube publishes them at
 17:00 and 20:00 Istanbul time; if that time has already passed, the video goes out right away. The old daily formats
 (learn, fun, short1, short2) can still be made by hand.
 """
@@ -19,7 +20,7 @@ from zoneinfo import ZoneInfo
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TZ = ZoneInfo("Europe/Istanbul")
-PUBLISH_HOUR = {"story": 17, "story-short": 20, "weekly": 10, "learn": 10, "short1": 13, "fun": 18, "short2": 21}
+PUBLISH_HOUR = {"story": 17, "story-short": 20, "weekly": 10, "themed": 10, "learn": 10, "short1": 13, "fun": 18, "short2": 21}
 # The daily story Short was stopped on 2026-11-16: made-for-kids Shorts got almost no views in the Shorts feed
 # (0-4 each in a week), so it only used an upload. It can still be made by hand ("story-short").
 DAILY = ("story",)
@@ -44,6 +45,9 @@ def due(date):
         todo = [k for k in todo if k != "story"]
     if dt.date.fromisoformat(date).weekday() == 6 and not uploaded(video_id("weekly", date)):
         todo.append("weekly")
+    # on Wednesdays (since 2026-12-23) a themed collection of earlier stories of one kind (scripts/fun.py --themed)
+    if dt.date.fromisoformat(date).weekday() == 2 and date >= "2026-12-23" and not uploaded(video_id("themed", date)):
+        todo.append("themed")
     return todo
 
 
@@ -64,8 +68,8 @@ def make(kind, date, upload):
     short = kind.startswith("short") or kind == "story-short"
     if kind == "story":
         run(py, "scripts/fun.py", "--date", date, "--daily")
-    elif kind == "weekly":
-        run(py, "scripts/fun.py", "--date", date, "--weekly")
+    elif kind in ("weekly", "themed"):
+        run(py, "scripts/fun.py", "--date", date, f"--{kind}")
         if not os.path.exists(os.path.join(ROOT, "build", vid, "props.json")):
             print(f"{vid}: not enough stories this week, no video")
             return
@@ -101,7 +105,7 @@ def make(kind, date, upload):
 
 def main():
     p = argparse.ArgumentParser()
-    p.add_argument("kind", choices=["story", "story-short", "weekly", "learn", "fun", "short1", "short2", "auto", "due"])
+    p.add_argument("kind", choices=["story", "story-short", "weekly", "themed", "learn", "fun", "short1", "short2", "auto", "due"])
     p.add_argument("--date", default="")
     p.add_argument("--no-upload", action="store_true")
     a = p.parse_args()
