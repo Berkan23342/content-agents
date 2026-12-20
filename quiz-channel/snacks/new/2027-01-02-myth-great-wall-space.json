@@ -1,0 +1,14 @@
+{
+  "format": "myth",
+  "title": "Can You Really See the Great Wall From Space?",
+  "summary": "A famous belief says the Great Wall of China is visible from space with the naked eye. Myth or fact? Astronauts' own reports say otherwise.",
+  "topic": "space",
+  "beats": [
+    {"text": "Can you see the Great Wall of China from space with your own eyes? Myth or fact? Pause and guess!", "visual": {"kind": "hook", "emoji": "🧱", "text": "Great Wall: seen from space?"}},
+    {"text": "The wall is thousands of kilometres long. But it is very narrow, about as wide as a road.", "hl": ["very narrow"], "visual": {"kind": "scale", "items": [{"emoji": "🧱", "label": "Wall width", "size": 1}, {"emoji": "🛣️", "label": "Its length", "size": 40}]}},
+    {"text": "And its stone and earth blend into the hills around it. Now, what do you think?", "visual": {"kind": "emoji", "emoji": "⛰️", "label": "Same colour as the land", "motion": "float"}},
+    {"text": "Time's up. Myth or fact?", "reveal": "Myth! Astronauts have said they could not pick out the wall with the naked eye from orbit. Cities and airports are easier.", "hl": ["Myth"], "visual": {"kind": "choice", "question": "Visible from space by eye?", "options": [{"emoji": "🙅", "label": "Myth"}, {"emoji": "✅", "label": "Fact"}], "answer": 0}},
+    {"text": "The idea is older than spaceflight. People repeated it long before anyone could check.", "visual": {"kind": "pair", "a": {"emoji": "💭", "label": "Belief"}, "b": {"emoji": "👩‍🚀", "label": "Astronaut reports"}, "vs": true}},
+    {"text": "Bonus: from orbit, wide roads and bright city lights are much easier to spot.", "visual": {"kind": "fact", "emoji": "🌃", "text": "At night, city lights are among the easiest things astronauts see from orbit."}}
+  ]
+}
