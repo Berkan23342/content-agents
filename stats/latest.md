@@ -18,7 +18,7 @@ Subscribers **49** (+7 in 8 days) · views **13,472** (+3,955) · 83 videos
 | pine-hollow | 10 | 53 | 119 | 3.8 | 1 |
 | floor-41 | 11 | 48 | 83 | 3.1 | 0 |
 | dead-air | 4 | 33 | 36 | 2.8 | 0 |
-| dead-air day 1 | 1 | 18 | 18 | 5.6 | 0 |
+| dead-air day 1 | 1 | 18 | 19 | 5.3 | 0 |
 | harbor-view | 13 | 17 | 80 | 5.9 | 3 |
 | other | 1 | 5 | 7 | 0.0 | 0 |
 | harbor-view day 1 | 1 | - | 1,260 | 1.8 | 1 |
@@ -32,10 +32,10 @@ Videos of the last 14 days, newest first:
 | Date | Title | What | Views at 2 days | Views now | Likes | Comments |
 |---|---|---|---|---|---|---|
 | 2026-12-21 | The Pillar Lantern · Part 3/3: Lamp on the Water / Zombie Survival Sto | special (story): Lamp on the Water | - | 14 | 0 | 0 |
-| 2026-12-20 | The Pillar Lantern · Part 1/3: A Boat Below / Zombie Survival Story #s | special (story): A Boat Below | - | 38 | 2 | 0 |
+| 2026-12-20 | The Pillar Lantern · Part 1/3: A Boat Below / Zombie Survival Story #s | special (story): A Boat Below | - | 40 | 2 | 0 |
 | 2026-12-20 | The Pillar Lantern · Part 2/3: Who Has a Key / Zombie Survival Story # | special (story): Who Has a Key | - | 12 | 1 | 0 |
 | 2026-12-19 | Last Bus Home · Part 2/3: Twelve Under the Seats / Zombie Survival Sto | special (found): Twelve Under the Seats | 36 | 36 | 0 | 0 |
-| 2026-12-19 | Last Bus Home · Part 3/3: The Last Ferry / Zombie Survival Story #shor | special (found): The Last Ferry | - | 18 | 0 | 0 |
+| 2026-12-19 | Last Bus Home · Part 3/3: The Last Ferry / Zombie Survival Story #shor | special (found): The Last Ferry | - | 19 | 0 | 0 |
 | 2026-12-18 | The Mirror Hall · Part 3/3: Frozen by Their Faces / Zombie Survival St | special (story): Frozen by Their Faces | 10 | 10 | 0 | 1 |
 | 2026-12-18 | Last Bus Home · Part 1/3: Count the Heads / Zombie Survival Story #sho | special (found): Count the Heads | 15 | 15 | 0 | 0 |
 | 2026-12-17 | The Mirror Hall · Part 1/3: Keep the Mirrors Lit / Zombie Survival Sto | special (story): Keep the Mirrors Lit | 755 | 754 | 3 | 1 |
@@ -90,8 +90,8 @@ Subscribers **35** (+9 in 8 days) · views **11,727** (+4,238) · 81 videos
 | Group | Videos | Avg views at 2 days | Avg views now | Likes per 100 views | Comments |
 |---|---|---|---|---|---|
 | story: learning | 5 | 392 | 439 | 0.2 | 0 |
+| story: funny | 4 | 371 | 423 | 0.1 | 0 |
 | story: bedtime | 3 | 370 | 276 | 0.2 | 0 |
-| story: funny | 4 | 367 | 419 | 0.1 | 0 |
 | weekly compilations | 4 | 199 | 277 | 0.3 | 0 |
 | story: kindness | 5 | 188 | 184 | 0.3 | 0 |
 | story: feelings | 3 | 134 | 194 | 0.2 | 0 |
@@ -108,10 +108,10 @@ Videos of the last 14 days, newest first:
 
 | Date | Title | What | Views at 2 days | Views now | Likes | Comments |
 |---|---|---|---|---|---|---|
-| 2026-12-20 | 7 Stories for Kids: Cow's Shy Hello, Chick's Cosy Bed & More / Bubbly  | the week's stories in one video | - | 429 | 1 | 0 |
+| 2026-12-20 | 7 Stories for Kids: Cow's Shy Hello, Chick's Cosy Bed & More / Bubbly  | the week's stories in one video | - | 430 | 1 | 0 |
 | 2026-12-20 | Bear's Starlight Sleepover / Animated Story for Kids / Bubbly Kids TV | bedtime story (1 story) | - | 61 | 1 | 0 |
-| 2026-12-19 | Little Owl's Grumpy Day / Animated Story for Kids / Bubbly Kids TV | feelings story (1 story) | - | 134 | 1 | 0 |
-| 2026-12-18 | Sheep's Wobbly Snow Hat / Animated Story for Kids / Bubbly Kids TV | funny story (1 story) | 670 | 670 | 1 | 0 |
+| 2026-12-19 | Little Owl's Grumpy Day / Animated Story for Kids / Bubbly Kids TV | feelings story (1 story) | - | 136 | 1 | 0 |
+| 2026-12-18 | Sheep's Wobbly Snow Hat / Animated Story for Kids / Bubbly Kids TV | funny story (1 story) | 685 | 685 | 1 | 0 |
 | 2026-12-17 | Duckling Stops and Looks / Animated Story for Kids / Bubbly Kids TV | learning story (1 story) | 482 | 532 | 1 | 0 |
 | 2026-12-16 | Pig's Gift for Mama / Animated Story for Kids / Bubbly Kids TV | kindness story (1 story) | 526 | 565 | 2 | 0 |
 | 2026-12-15 | Dog's Echo Adventure / Animated Story for Kids / Bubbly Kids TV | adventure story (1 story) | 86 | 89 | 0 | 0 |
