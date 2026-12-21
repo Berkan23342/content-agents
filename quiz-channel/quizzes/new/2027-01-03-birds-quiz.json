@@ -1,0 +1,8 @@
+{"type": "trivia", "title": "Birds Quiz",
+ "questions": [
+  {"q": "Which of these birds cannot fly?", "options": ["Penguin", "Pigeon", "Swallow", "Crow"], "answer": 0},
+  {"q": "What do birds use to build most nests?", "options": ["Sand", "Twigs and grass", "Metal", "Ice"], "answer": 1},
+  {"q": "Which bird is famous for hooting at night?", "options": ["Sparrow", "Duck", "Owl", "Parrot"], "answer": 2},
+  {"q": "What is the name for birds travelling south for winter?", "options": ["Hibernation", "Migration", "Moulting", "Roosting"], "answer": 1},
+  {"q": "Which is the only bird that can fly backwards?", "options": ["Eagle", "Hummingbird", "Swan", "Heron"], "answer": 1}
+ ]}
