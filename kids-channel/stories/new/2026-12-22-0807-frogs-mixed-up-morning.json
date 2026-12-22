@@ -1,0 +1,915 @@
+{
+  "title": "Frog's Mixed-Up Morning",
+  "lesson": "Dress slowly: hat on head, mittens on hands, boots on feet",
+  "kind": "funny",
+  "theme": "play",
+  "summary": "Frog hurries to a picnic and puts his boots on his hands, his mittens on his feet and his hat on his toes, until Owl teaches him the head, hands, feet rhyme.",
+  "cast": [
+    "frog",
+    "pig",
+    "cat",
+    "owl"
+  ],
+  "calm": false,
+  "hook": "Frog is late for the picnic! Can you spot what he put on the wrong way?",
+  "shots": [
+    {
+      "bg": "pond",
+      "actors": [
+        {
+          "name": "frog",
+          "x": 600
+        }
+      ],
+      "props": [
+        {
+          "id": "hat",
+          "icon": "crown",
+          "color": "#FFC92E",
+          "x": 600,
+          "y": 840,
+          "size": 130
+        },
+        {
+          "id": "b1",
+          "icon": "drop",
+          "color": "#2F8CFF",
+          "x": 500,
+          "y": 300,
+          "size": 110
+        },
+        {
+          "id": "b2",
+          "icon": "drop",
+          "color": "#2F8CFF",
+          "x": 700,
+          "y": 300,
+          "size": 110
+        }
+      ],
+      "steps": [
+        {
+          "line": "frog",
+          "text": "Ribbit! I am late for Pig's picnic! Quick, quick, quick!",
+          "bubble": "Late, late, late!",
+          "act": "jump"
+        },
+        {
+          "say": "Frog pulled on his clothes very fast. Zip, zap, zoom!"
+        },
+        {
+          "sfx": "whoosh"
+        },
+        {
+          "say": "Oh my! His yellow hat is on his feet!"
+        },
+        {
+          "ask": "Where does a hat go? Is it on your feet, or your head?",
+          "answer": "On your head! A hat goes on your head!",
+          "card": "Where does a hat go?",
+          "reveal": "ON THE HEAD!"
+        },
+        {
+          "line": "frog",
+          "text": "Ribbit? My feet feel funny. Never mind. Off I hop!",
+          "bubble": "Off I hop!",
+          "act": "wave"
+        },
+        {
+          "say": "Frog hopped off along the pond. Flip, flop, flip, flop."
+        },
+        {
+          "act": "all",
+          "kind": "jump"
+        },
+        {
+          "pause": 0.4
+        }
+      ]
+    },
+    {
+      "bg": "pond",
+      "actors": [
+        {
+          "name": "frog",
+          "x": 600
+        }
+      ],
+      "props": [
+        {
+          "id": "hat",
+          "icon": "crown",
+          "color": "#FFC92E",
+          "x": 600,
+          "y": 840,
+          "size": 130
+        },
+        {
+          "id": "b1",
+          "icon": "drop",
+          "color": "#2F8CFF",
+          "x": 500,
+          "y": 300,
+          "size": 110
+        },
+        {
+          "id": "b2",
+          "icon": "drop",
+          "color": "#2F8CFF",
+          "x": 700,
+          "y": 300,
+          "size": 110
+        }
+      ],
+      "steps": [
+        {
+          "say": "Soon Frog met his friend Pig."
+        },
+        {
+          "enter": "pig",
+          "x": 1250,
+          "side": "right",
+          "speed": 600
+        },
+        {
+          "arrive": "pig"
+        },
+        {
+          "line": "pig",
+          "text": "Oink! Frog, why are your boots up in the air?",
+          "bubble": "Boots in the air?",
+          "act": "shake"
+        },
+        {
+          "say": "Two blue boots floated high above his head. Frog had put them on his ears!"
+        },
+        {
+          "line": "frog",
+          "text": "Oh no! Boots are for feet, not for ears!",
+          "bubble": "Boots on ears!",
+          "act": "shake"
+        },
+        {
+          "ask": "How many boots does Frog have? Count with me!",
+          "answer": "One, two! Two boots!",
+          "card": "How many boots?",
+          "reveal": "TWO!",
+          "by": "pig",
+          "answer_by": "frog"
+        },
+        {
+          "prop_move": "b1",
+          "x": 560,
+          "y": 330,
+          "dur": 0.8
+        },
+        {
+          "line": "pig",
+          "text": "Hee hee! Do not worry. Let us fix it as we walk.",
+          "bubble": "Let us fix it!",
+          "act": "wave"
+        },
+        {
+          "say": "But Frog tried to fix it all by himself, and that went wrong too."
+        },
+        {
+          "pause": 0.4
+        }
+      ]
+    },
+    {
+      "bg": "garden",
+      "actors": [
+        {
+          "name": "frog",
+          "x": 650
+        },
+        {
+          "name": "pig",
+          "x": 1150
+        }
+      ],
+      "props": [
+        {
+          "id": "m1",
+          "icon": "heart",
+          "color": "#FF3B3B",
+          "x": 820,
+          "y": 300,
+          "size": 110
+        },
+        {
+          "id": "m2",
+          "icon": "heart",
+          "color": "#FF3B3B",
+          "x": 1000,
+          "y": 300,
+          "size": 110
+        }
+      ],
+      "steps": [
+        {
+          "say": "In the garden, Frog hopped faster. Pig trotted along."
+        },
+        {
+          "line": "frog",
+          "text": "I will put the boots on my hands. Hands go in boots!",
+          "bubble": "Boots on hands!",
+          "act": "spin"
+        },
+        {
+          "say": "Stomp, plop! Now his hands were stuck in two big boots."
+        },
+        {
+          "sfx": "boing"
+        },
+        {
+          "enter": "cat",
+          "x": 1650,
+          "side": "right",
+          "speed": 600
+        },
+        {
+          "arrive": "cat"
+        },
+        {
+          "line": "cat",
+          "text": "Meow! Frog, you are walking on your hands! Ha ha ha!",
+          "bubble": "Ha ha ha!",
+          "act": "jump"
+        },
+        {
+          "ask": "What is on Frog's hands?",
+          "answer": "Boots! Big blue boots!",
+          "card": "What is on his hands?",
+          "reveal": "BOOTS!",
+          "by": "cat",
+          "answer_by": "pig"
+        },
+        {
+          "say": "Frog tried to wave. The boots went flip, flap, flop."
+        },
+        {
+          "pause": 0.4
+        }
+      ]
+    },
+    {
+      "bg": "garden",
+      "actors": [
+        {
+          "name": "frog",
+          "x": 650
+        },
+        {
+          "name": "pig",
+          "x": 1150
+        },
+        {
+          "name": "cat",
+          "x": 1650
+        }
+      ],
+      "props": [
+        {
+          "id": "m1",
+          "icon": "heart",
+          "color": "#FF3B3B",
+          "x": 820,
+          "y": 300,
+          "size": 110
+        },
+        {
+          "id": "m2",
+          "icon": "heart",
+          "color": "#FF3B3B",
+          "x": 1000,
+          "y": 300,
+          "size": 110
+        }
+      ],
+      "steps": [
+        {
+          "line": "frog",
+          "text": "Now the red mittens go on my feet. Feet need mittens!",
+          "bubble": "Mittens on feet!",
+          "act": "jump"
+        },
+        {
+          "say": "Wiggle, wiggle, squish. The mittens were on his feet, and the boots were on his hands."
+        },
+        {
+          "sfx": "pop"
+        },
+        {
+          "line": "cat",
+          "text": "Meow, meow! Frog, mittens are for hands, not for feet!",
+          "bubble": "Not for feet!",
+          "act": "shake"
+        },
+        {
+          "ask": "How many mittens are there? Count them with me!",
+          "answer": "One, two! Two red mittens!",
+          "card": "How many mittens?",
+          "reveal": "TWO!",
+          "by": "cat",
+          "answer_by": "pig"
+        },
+        {
+          "line": "frog",
+          "text": "Ribbit... I am all mixed up. I feel a bit sad.",
+          "bubble": "I feel sad.",
+          "act": "shake"
+        },
+        {
+          "say": "Pig and Cat stopped giggling. They did not want Frog to feel sad."
+        },
+        {
+          "pause": 0.5
+        }
+      ]
+    },
+    {
+      "bg": "playground",
+      "actors": [
+        {
+          "name": "frog",
+          "x": 800
+        },
+        {
+          "name": "pig",
+          "x": 1250
+        }
+      ],
+      "props": [],
+      "steps": [
+        {
+          "say": "Next, they came to the playground."
+        },
+        {
+          "line": "pig",
+          "text": "Oink. Frog, we are sorry we laughed at you. We want to help.",
+          "bubble": "We are sorry!",
+          "act": "wave"
+        },
+        {
+          "line": "frog",
+          "text": "Thank you, Pig. I was in such a hurry. Hurrying makes mix-ups.",
+          "bubble": "Hurry makes mix-ups.",
+          "act": "wave"
+        },
+        {
+          "enter": "cat",
+          "x": 350,
+          "side": "left",
+          "speed": 600
+        },
+        {
+          "arrive": "cat"
+        },
+        {
+          "line": "cat",
+          "text": "Meow. Let us be slow. Slow is a good way to dress.",
+          "bubble": "Go slow.",
+          "act": "wave"
+        },
+        {
+          "say": "Then Frog saw the big red slide. He had a funny idea."
+        },
+        {
+          "line": "frog",
+          "text": "Whee! I will slide down in my mixed-up clothes!",
+          "bubble": "Whee! Slide time!",
+          "act": "spin"
+        },
+        {
+          "sfx": "whoosh"
+        },
+        {
+          "say": "Down the slide went Frog. Wheee! Boots over his head, mittens in the air."
+        },
+        {
+          "pause": 0.4
+        }
+      ]
+    },
+    {
+      "bg": "playground",
+      "actors": [
+        {
+          "name": "frog",
+          "x": 900
+        },
+        {
+          "name": "pig",
+          "x": 1300
+        },
+        {
+          "name": "cat",
+          "x": 500
+        }
+      ],
+      "props": [
+        {
+          "id": "sl",
+          "icon": "star",
+          "color": "#FFC92E",
+          "x": 900,
+          "y": 300,
+          "size": 140
+        }
+      ],
+      "steps": [
+        {
+          "sfx": "splash"
+        },
+        {
+          "say": "Frog landed on his bottom with a big bump. Bump!"
+        },
+        {
+          "line": "frog",
+          "text": "Ribbit! That was so much fun!",
+          "bubble": "So much fun!",
+          "act": "jump"
+        },
+        {
+          "line": "pig",
+          "text": "Oink! Now I am laughing with you, Frog, not at you!",
+          "bubble": "Laughing with you!",
+          "act": "spin"
+        },
+        {
+          "say": "They all laughed together. Ha ha ha, hee hee hee!"
+        },
+        {
+          "act": "all",
+          "kind": "spin"
+        },
+        {
+          "ask": "How does Frog feel now? Is he sad, or is he happy?",
+          "answer": "Happy! Frog is happy!",
+          "card": "How does Frog feel?",
+          "reveal": "HAPPY!",
+          "by": "cat",
+          "answer_by": "frog"
+        },
+        {
+          "line": "cat",
+          "text": "Meow. But we still need to fix your clothes. Who can help?",
+          "bubble": "Who can help?",
+          "act": "wave"
+        },
+        {
+          "say": "Just then, a soft flapping came from above."
+        },
+        {
+          "pause": 0.4
+        }
+      ]
+    },
+    {
+      "bg": "park",
+      "actors": [
+        {
+          "name": "frog",
+          "x": 600
+        },
+        {
+          "name": "pig",
+          "x": 1000
+        }
+      ],
+      "props": [
+        {
+          "id": "hat",
+          "icon": "crown",
+          "color": "#FFC92E",
+          "x": 600,
+          "y": 840,
+          "size": 130
+        }
+      ],
+      "steps": [
+        {
+          "say": "In the park, a wise owl swooped down. Whoo, whoo!"
+        },
+        {
+          "enter": "owl",
+          "x": 1400,
+          "side": "right",
+          "speed": 700,
+          "fly": true,
+          "y": 520
+        },
+        {
+          "arrive": "owl"
+        },
+        {
+          "line": "owl",
+          "text": "Whoo! Frog, I know a rhyme. Head, hands, feet. Say it with me!",
+          "bubble": "Head, hands, feet!",
+          "act": "wave"
+        },
+        {
+          "line": "owl",
+          "text": "The hat goes on the head. The mittens go on the hands.",
+          "bubble": "Hat on head.",
+          "act": "wave"
+        },
+        {
+          "line": "owl",
+          "text": "And the boots? The boots go on the feet. Nice and neat!",
+          "bubble": "Boots on feet!",
+          "act": "jump"
+        },
+        {
+          "say": "Frog and Pig said the rhyme three times. Head, hands, feet!"
+        },
+        {
+          "ask": "Where do the mittens go? On the head, or on the hands?",
+          "answer": "On the hands! Mittens go on hands!",
+          "card": "Where do mittens go?",
+          "reveal": "ON THE HANDS!",
+          "by": "owl",
+          "answer_by": "pig"
+        },
+        {
+          "pause": 0.4
+        }
+      ]
+    },
+    {
+      "bg": "park",
+      "actors": [
+        {
+          "name": "frog",
+          "x": 600
+        },
+        {
+          "name": "pig",
+          "x": 1000
+        },
+        {
+          "name": "owl",
+          "x": 1450
+        }
+      ],
+      "props": [
+        {
+          "id": "hat",
+          "icon": "crown",
+          "color": "#FFC92E",
+          "x": 600,
+          "y": 840,
+          "size": 130
+        },
+        {
+          "id": "m1",
+          "icon": "heart",
+          "color": "#FF3B3B",
+          "x": 820,
+          "y": 300,
+          "size": 110
+        },
+        {
+          "id": "m2",
+          "icon": "heart",
+          "color": "#FF3B3B",
+          "x": 950,
+          "y": 300,
+          "size": 110
+        },
+        {
+          "id": "b1",
+          "icon": "drop",
+          "color": "#2F8CFF",
+          "x": 1150,
+          "y": 300,
+          "size": 110
+        },
+        {
+          "id": "b2",
+          "icon": "drop",
+          "color": "#2F8CFF",
+          "x": 1280,
+          "y": 300,
+          "size": 110
+        }
+      ],
+      "steps": [
+        {
+          "say": "Now it was time to get dressed, nice and slow."
+        },
+        {
+          "prop_move": "hat",
+          "x": 600,
+          "y": 420,
+          "dur": 1.2
+        },
+        {
+          "sfx": "pop"
+        },
+        {
+          "line": "frog",
+          "text": "The hat goes on my head. Ta-da!",
+          "bubble": "Hat on head!",
+          "act": "jump"
+        },
+        {
+          "prop_move": "m1",
+          "x": 520,
+          "y": 620,
+          "dur": 1.0
+        },
+        {
+          "prop_move": "m2",
+          "x": 680,
+          "y": 620,
+          "dur": 1.0
+        },
+        {
+          "sfx": "sparkle"
+        },
+        {
+          "line": "frog",
+          "text": "The mittens go on my hands. One, two!",
+          "bubble": "Mittens on hands!",
+          "act": "wave"
+        },
+        {
+          "prop_move": "b1",
+          "x": 540,
+          "y": 850,
+          "dur": 1.0
+        },
+        {
+          "prop_move": "b2",
+          "x": 680,
+          "y": 850,
+          "dur": 1.0
+        },
+        {
+          "sfx": "sparkle"
+        },
+        {
+          "line": "frog",
+          "text": "And the boots go on my feet. One, two!",
+          "bubble": "Boots on feet!",
+          "act": "spin"
+        },
+        {
+          "say": "Frog was dressed the right way, from his head to his feet."
+        },
+        {
+          "pause": 0.4
+        }
+      ]
+    },
+    {
+      "bg": "park",
+      "actors": [
+        {
+          "name": "frog",
+          "x": 600
+        },
+        {
+          "name": "pig",
+          "x": 1000
+        },
+        {
+          "name": "owl",
+          "x": 1450
+        }
+      ],
+      "props": [
+        {
+          "id": "hat",
+          "icon": "crown",
+          "color": "#FFC92E",
+          "x": 600,
+          "y": 420,
+          "size": 130
+        }
+      ],
+      "steps": [
+        {
+          "line": "owl",
+          "text": "Whoo! That is just right. Now you look like a proper frog.",
+          "bubble": "Just right!",
+          "act": "wave"
+        },
+        {
+          "ask": "What colour is Frog's hat?",
+          "answer": "Yellow! A yellow hat!",
+          "card": "What colour hat?",
+          "reveal": "YELLOW!",
+          "by": "owl",
+          "answer_by": "frog"
+        },
+        {
+          "line": "frog",
+          "text": "Thank you, Owl. Slow and steady is better than fast and funny.",
+          "bubble": "Slow is good!",
+          "act": "wave"
+        },
+        {
+          "line": "pig",
+          "text": "Oink! Come on, everyone. The picnic is waiting!",
+          "bubble": "Picnic time!",
+          "act": "jump"
+        },
+        {
+          "say": "Off they went, hop, trot, and flap, to the picnic."
+        },
+        {
+          "act": "all",
+          "kind": "jump"
+        },
+        {
+          "pause": 0.4
+        }
+      ]
+    },
+    {
+      "bg": "pond",
+      "actors": [
+        {
+          "name": "frog",
+          "x": 600
+        },
+        {
+          "name": "pig",
+          "x": 1000
+        },
+        {
+          "name": "owl",
+          "x": 1450
+        }
+      ],
+      "props": [
+        {
+          "id": "a1",
+          "icon": "apple",
+          "color": "#FF3B3B",
+          "x": 700,
+          "y": 300,
+          "size": 120
+        },
+        {
+          "id": "a2",
+          "icon": "apple",
+          "color": "#FF3B3B",
+          "x": 865,
+          "y": 300,
+          "size": 120
+        },
+        {
+          "id": "a3",
+          "icon": "apple",
+          "color": "#FF3B3B",
+          "x": 1030,
+          "y": 300,
+          "size": 120
+        },
+        {
+          "id": "a4",
+          "icon": "apple",
+          "color": "#FF3B3B",
+          "x": 1195,
+          "y": 300,
+          "size": 120
+        }
+      ],
+      "steps": [
+        {
+          "say": "At the pond, a picnic blanket was waiting with some shiny red apples."
+        },
+        {
+          "line": "frog",
+          "text": "Ribbit! Look at all those apples!",
+          "bubble": "Look at the apples!",
+          "act": "jump"
+        },
+        {
+          "ask": "How many apples are there? Count with me!",
+          "answer": "One, two, three, four! Four apples!",
+          "card": "How many apples?",
+          "reveal": "FOUR!",
+          "by": "frog",
+          "answer_by": "owl"
+        },
+        {
+          "say": "Four friends, four apples. One for Frog, one for Pig, one for Owl, and one for Cat."
+        },
+        {
+          "sfx": "ding"
+        },
+        {
+          "pause": 0.4
+        }
+      ]
+    },
+    {
+      "bg": "pond",
+      "actors": [
+        {
+          "name": "frog",
+          "x": 600
+        },
+        {
+          "name": "pig",
+          "x": 1000
+        },
+        {
+          "name": "owl",
+          "x": 1450
+        }
+      ],
+      "props": [],
+      "steps": [
+        {
+          "enter": "cat",
+          "x": 250,
+          "side": "left",
+          "speed": 600
+        },
+        {
+          "arrive": "cat"
+        },
+        {
+          "line": "cat",
+          "text": "Meow! I came to the picnic too. Is there an apple for me?",
+          "bubble": "One for me?",
+          "act": "wave"
+        },
+        {
+          "line": "pig",
+          "text": "Oink! Yes, Cat. There is one for everyone.",
+          "bubble": "One for everyone!",
+          "act": "spin"
+        },
+        {
+          "say": "They sat in a happy circle and crunched the apples. Crunch, crunch, crunch!"
+        },
+        {
+          "sfx": "tick"
+        },
+        {
+          "line": "frog",
+          "text": "Next time, I will dress slowly. Head, hands, feet!",
+          "bubble": "Head, hands, feet!",
+          "act": "jump"
+        },
+        {
+          "pause": 0.4
+        }
+      ]
+    },
+    {
+      "bg": "pond",
+      "actors": [
+        {
+          "name": "frog",
+          "x": 600
+        },
+        {
+          "name": "pig",
+          "x": 1000
+        },
+        {
+          "name": "owl",
+          "x": 1450
+        },
+        {
+          "name": "cat",
+          "x": 250
+        }
+      ],
+      "props": [],
+      "steps": [
+        {
+          "say": "The sun went down a little, and the pond turned gold."
+        },
+        {
+          "line": "owl",
+          "text": "Whoo! That was the funniest picnic ever.",
+          "bubble": "Funniest picnic!",
+          "act": "wave"
+        },
+        {
+          "act": "all",
+          "kind": "spin"
+        },
+        {
+          "say": "And Frog laughed the loudest of all. Ribbit, ribbit, ribbit!"
+        },
+        {
+          "sfx": "sparkle"
+        },
+        {
+          "say": "The end!"
+        }
+      ]
+    }
+  ]
+}
