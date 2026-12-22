@@ -1,0 +1,14 @@
+{
+  "format": "why",
+  "title": "Why Does Coffee Make You Feel Awake?",
+  "summary": "Coffee does not give you energy. It blocks a tiredness signal in your brain. Can you guess which one?",
+  "topic": "food",
+  "beats": [
+    {"text": "Why does coffee wake you up? Does it add energy, block tiredness, or warm you up?", "visual": {"kind": "hook", "emoji": "☕", "text": "Why does coffee wake you up?"}},
+    {"text": "All day, your brain makes a chemical called adenosine. The more it builds up, the sleepier you feel.", "hl": ["adenosine"], "visual": {"kind": "emoji", "emoji": "🧠", "label": "Tiredness builds up", "motion": "float"}},
+    {"text": "Adenosine fits into special spots on your brain cells, like a key in a lock. Caffeine looks similar.", "visual": {"kind": "pair", "a": {"emoji": "🔑", "label": "Adenosine"}, "b": {"emoji": "☕", "label": "Caffeine"}, "vs": false}},
+    {"text": "Time's up. What does coffee do?", "reveal": "It blocks tiredness! Caffeine sits in the locks, so adenosine cannot say sleep.", "hl": ["blocks tiredness"], "visual": {"kind": "choice", "question": "What does caffeine really do?", "options": [{"emoji": "🔋", "label": "Adds energy"}, {"emoji": "🚫", "label": "Blocks tiredness"}, {"emoji": "🔥", "label": "Warms you up"}], "answer": 1}},
+    {"text": "The tiredness is not gone. It waits, and arrives when the caffeine fades.", "visual": {"kind": "steps", "items": [{"emoji": "☕", "label": "Drink coffee"}, {"emoji": "🚫", "label": "Signal blocked"}, {"emoji": "⏳", "label": "Hours pass"}, {"emoji": "😴", "label": "Tiredness returns"}]}},
+    {"text": "Caffeine stays in your body for hours, so a late cup can spoil your sleep.", "visual": {"kind": "fact", "emoji": "🌙", "text": "Caffeine takes about five hours to drop by half in most adults."}}
+  ]
+}
