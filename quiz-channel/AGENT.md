@@ -130,7 +130,9 @@ income, and marking it wrong breaks the rules.
   - Beat 1 (`hook`) asks the snack's question out loud, with a `?`, and the video already shows the `choice` beat's
     answers from the first frame, under "PAUSE & GUESS". Name the options in the sentence when they are short
     ("Is it the juice, a gas, or heat?"). Never "Hello", "Welcome back" or "In this video".
-  - Then one or more beats build towards the answer without giving it away (a clue, a picture, a detail).
+  - Then one or more beats build towards the answer without giving it away (a clue, a picture, a detail). Since
+    2026-12-24 the answers stay on screen in a row under these beats until the countdown (the video does this by
+    itself), so every sentence here should make the viewer look at them again: rule one out, or make one more likely.
   - The `choice` beat repeats the question; the 3-second countdown runs and the answer is revealed.
   - At most 3 short beats after it explain why and add the bonus fact. The video ends soon after the answer.
 - **Spoken English.** Short sentences that sound good out loud. Speak to one viewer ("you"). One idea per beat.

@@ -324,7 +324,38 @@ const EndCard: React.FC<{endAt: number; theme: Theme; format: SnackProps['format
 	);
 };
 
-const BeatView: React.FC<{b: SnackBeat; theme: Theme}> = ({b, theme}) => {
+/** The answers, kept on the screen between the opening and the answer beat (since 2026-12-24): viewers left at seconds
+ * 7-10, just when the options disappeared and the explaining began. `from` and `until` are frames of the whole video. */
+const Answers: React.FC<{options: {emoji: string; label?: string}[]; from: number; until: number; theme: Theme}> = ({options, from, until, theme}) => {
+	const now = useCurrentFrame();
+	const {fps} = useVideoConfig();
+	const l = useLook();
+	const f = now - from;
+	const out = clamp((now - until - 20) / 8); // the big cards of the answer beat are in by then
+	if (f < 0 || out >= 1) return null;
+	const n = options.length;
+	const w = n === 2 ? 440 : n === 3 ? 306 : 228;
+	const lit = Math.floor(f / 24) % n; // a light walks over the answers: which one is it?
+	const long = Math.max(...options.map((o) => (o.label ?? '').length));
+	const size = n === 2 ? 46 : long > 14 ? 33 : n === 4 && long > 9 ? 32 : 38;
+	return (
+		<div style={{position: 'absolute', left: 0, right: 0, top: 1040, display: 'flex', justifyContent: 'center', gap: 20, opacity: 1 - out, transform: `translateY(${out * 40}px)`}}>
+			{options.map((o, i) => {
+				const s = spring({frame: f - i * 2, fps, config: {damping: 13, stiffness: 190}});
+				const on = i === lit;
+				return (
+					<div key={i} style={{position: 'relative', width: w, height: 152, ...surface(l, i, 30, slab('#ffffff', 10)), ...(on ? {boxShadow: `0 0 0 6px ${theme.accent}, 0 0 34px ${theme.accent}, 0 16px 26px rgba(0,0,0,0.4)`} : {}), display: 'flex', flexDirection: n === 2 ? 'row' : 'column', alignItems: 'center', justifyContent: 'center', gap: n === 2 ? 18 : 2, translate: `0 ${(1 - s) * 60}px`, opacity: clamp(s * 1.6), scale: String(on ? 1.03 : 1)}}>
+						<div style={{position: 'absolute', left: -10, top: -14, width: 48, height: 48, borderRadius: 24, color: INK, fontFamily: display, fontSize: 32, display: 'flex', alignItems: 'center', justifyContent: 'center', ...slab(theme.accent, 4)}}>{'ABCD'[i]}</div>
+						<Obj e={o.emoji} size={n === 2 ? 92 : 68} />
+						<div style={{position: 'relative', fontFamily: body, fontWeight: 900, fontSize: size, color: INK, lineHeight: 1, textAlign: 'center', padding: n === 2 ? 0 : '0 10px'}}>{o.label}</div>
+					</div>
+				);
+			})}
+		</div>
+	);
+};
+
+const BeatView: React.FC<{b: SnackBeat; theme: Theme; small?: boolean}> = ({b, theme, small}) => {
 	const f = useCurrentFrame();
 	const l = useLook();
 	const out = clamp((f - (b.duration - 6)) / 6);
@@ -332,7 +363,9 @@ const BeatView: React.FC<{b: SnackBeat; theme: Theme}> = ({b, theme}) => {
 	const t = l.move === 'slide' ? `translateX(${-out * 160}px)` : l.move === 'zoom' ? `scale(${1 + out * 0.15})` : `translateY(${-out * 40}px)`;
 	return (
 		<AbsoluteFill style={{opacity: 1 - out, transform: `${t} scale(${push})`, transformOrigin: '50% 40%'}}>
-			<VisualView v={b.visual} duration={b.duration} theme={theme} />
+			<AbsoluteFill style={small ? {transform: 'scale(0.78)', transformOrigin: '50% 250px'} : undefined}>
+				<VisualView v={b.visual} duration={b.duration} theme={theme} />
+			</AbsoluteFill>
 		</AbsoluteFill>
 	);
 };
@@ -341,6 +374,9 @@ export const RichSnack: React.FC<SnackProps> = ({beats, chunks, audio, format, t
 	const f = useCurrentFrame();
 	// a script without a first beat on frame 0 still opens on its first picture, never on an empty stage
 	const shown = beats.map((b, i) => (i === 0 && b.from > 0 ? {...b, duration: b.duration + b.from, from: 0} : b));
+	const hook = shown[0]?.visual;
+	const guess = shown.findIndex((b) => b.visual.kind === 'choice');
+	const options = hook?.kind === 'hook' && hook.options?.length && guess > 1 ? hook.options : null;
 	const current = shown.findIndex((b) => f >= b.from && f < b.from + b.duration);
 	return (
 		<LookCtx.Provider value={look}>
@@ -348,9 +384,10 @@ export const RichSnack: React.FC<SnackProps> = ({beats, chunks, audio, format, t
 				<Stage theme={theme} shift={Math.max(0, current)} bg={look.bg} seed={look.seed} />
 				{shown.map((b, i) => (
 					<Sequence key={i} from={b.from} durationInFrames={b.duration}>
-						<BeatView b={b} theme={theme} />
+						<BeatView b={b} theme={theme} small={!!options && i > 0 && i < guess} />
 					</Sequence>
 				))}
+				{options ? <Answers options={options} from={shown[1].from - 5} until={shown[guess].from} theme={theme} /> : null}
 				<Brand format={format} theme={theme} />
 				<EndCard endAt={endAt} theme={theme} format={format} look={look} />
 				<Captions chunks={chunks} accent={theme.accent} endAt={endAt} />
