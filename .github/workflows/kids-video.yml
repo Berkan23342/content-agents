@@ -39,7 +39,7 @@ permissions:
 jobs:
   video:
     runs-on: ubuntu-latest
-    timeout-minutes: 150
+    timeout-minutes: 240 # the rich look (RICH_FROM in scripts/fun.py) takes about 2.5 times longer to render
     defaults:
       run:
         working-directory: kids-channel

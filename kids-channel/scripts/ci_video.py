@@ -6,7 +6,8 @@
 Since 2026-11-08 a day is one new story (scripts/fun.py --daily) and a vertical Short cut from it (--short): fewer
 videos, each one different, because YouTube does not monetise template-made look-alikes. On Sundays the week's stories
 also go out together in one long video at 10:00 (--weekly), for watch time, and on Wednesdays (since 2026-12-23)
-a themed collection of earlier stories of one kind, 20-25 minutes, at 10:00 (--themed). YouTube publishes them at
+a themed collection of earlier stories of one kind, 20-25 minutes, at 10:00 (--themed). Both long videos are made
+the afternoon before (due_now). YouTube publishes them at
 17:00 and 20:00 Istanbul time; if that time has already passed, the video goes out right away. The old daily formats
 (learn, fun, short1, short2) can still be made by hand.
 """
@@ -48,6 +49,18 @@ def due(date):
     # on Wednesdays (since 2026-12-23) a themed collection of earlier stories of one kind (scripts/fun.py --themed)
     if dt.date.fromisoformat(date).weekday() == 2 and date >= "2026-12-23" and not uploaded(video_id("themed", date)):
         todo.append("themed")
+    return todo
+
+
+def due_now():
+    """(kind, date) of everything to make now. From noon on, tomorrow's long video (Sunday's or Wednesday's, at 10:00)
+    is made the day before: neither uses tomorrow's story, and a 30-minute video can take two hours to render.
+    Today's story must be out of the way first, because Sunday's video also tells Saturday's story."""
+    now = dt.datetime.now(TZ)
+    today, tomorrow = now.date().isoformat(), (now.date() + dt.timedelta(days=1)).isoformat()
+    todo = [(kind, today) for kind in due(today)]
+    if now.hour >= 12 and not todo:
+        todo = [(kind, tomorrow) for kind in due(tomorrow) if kind in ("weekly", "themed")]
     return todo
 
 
@@ -110,13 +123,14 @@ def main():
     p.add_argument("--no-upload", action="store_true")
     a = p.parse_args()
     date = a.date or dt.datetime.now(TZ).date().isoformat()
+    todo = [(k, date) for k in due(date)] if a.date else due_now()
     if a.kind == "due":
-        print(" ".join(due(date)))
+        print(" ".join(kind for kind, _ in todo))
         return
     failed = []
-    for kind in due(date) if a.kind == "auto" else [a.kind]:
+    for kind, on in todo if a.kind == "auto" else [(a.kind, date)]:
         try:  # a missing daily story must not stop the Sunday compilation (it did on 2026-11-29)
-            make(kind, date, not a.no_upload)
+            make(kind, on, not a.no_upload)
         except SystemExit as e:
             print(f"{kind}: {e}", flush=True)
             failed.append(kind)
