@@ -1,7 +1,7 @@
 import React from 'react';
 import {AbsoluteFill, Audio, Sequence, spring, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
 import {ASK, DEFAULT_LOOK, LookCtx, LookProps, SnackBeat, SnackProps, TAGS, Visual, anton, body, card, display, useLook} from '../Snack';
-import {Confetti, GREEN, INK, Obj, Podium, Pop, RED, Rays, RichBrain, Ring, Theme, blinkAt, clamp, down, glass, lettering, mix, slab, up} from './kit';
+import {Confetti, GREEN, INK, Obj, Podium, Pop, RED, Rays, RichBrain, Ring, Theme, blinkAt, clamp, down, fit, glass, lettering, mix, slab, up} from './kit';
 import {Stage} from './stage';
 
 // Brain Snacks in the rich look: the same visuals and timing as ../Snack.tsx, on a lit stage.
@@ -32,7 +32,7 @@ const VisualView: React.FC<{v: Visual; duration: number; theme: Theme}> = ({v, d
 				const cols = n === 3 ? 3 : 2;
 				const w = cols === 3 ? 298 : 452;
 				const left = clamp(1 - f / Math.max(1, duration - 4));
-				const qSize = v.text.length > 40 ? 92 : v.text.length > 26 ? 110 : 128;
+				const qSize = fit(v.text, l.head, v.text.length > 40 ? 92 : v.text.length > 26 ? 110 : 128, 960, n > 3 ? 250 : 290);
 				return (
 					<>
 						<Rays x={540} y={470} r={980} color={theme.accent} opacity={0.34} />
@@ -60,7 +60,7 @@ const VisualView: React.FC<{v: Visual; duration: number; theme: Theme}> = ({v, d
 				);
 			}
 			// the question big on top, the thing itself on the podium: complete on frame 0
-			const size = v.text.length > 40 ? 100 : v.text.length > 26 ? 118 : 138;
+			const size = fit(v.text, l.head, v.text.length > 40 ? 100 : v.text.length > 26 ? 118 : 138, 950, 350);
 			const hop = Math.abs(Math.sin(f / 9));
 			return (
 				<>

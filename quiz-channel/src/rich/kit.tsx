@@ -199,3 +199,25 @@ export const blinkAt = (frame: number) => {
 };
 
 export {AbsoluteFill};
+
+// Average letter width of the headline fonts, in em (a little generous: too small is better than off the screen).
+const WIDE: Record<string, number> = {bungee: 0.76, archivo: 0.68, marker: 0.66, elite: 0.62, righteous: 0.62, fredoka: 0.58, lilita: 0.55, oswald: 0.53, bangers: 0.52, anton: 0.48, bebas: 0.43};
+/** The biggest size (up to `max`) at which `text` fits a box, wrapped at spaces. */
+export const fit = (text: string, font: string, max: number, width: number, height: number) => {
+	const em = WIDE[font] ?? 0.62;
+	for (let size = max; size > 40; size -= 4) {
+		const room = Math.floor(width / (size * em));
+		let lines = 1;
+		let used = 0;
+		let ok = true;
+		for (const w of text.split(/\s+/)) {
+			if (w.length > room) ok = false;
+			if (used && used + 1 + w.length > room) {
+				lines++;
+				used = w.length;
+			} else used += (used ? 1 : 0) + w.length;
+		}
+		if (ok && lines * size * 1.08 <= height) return size;
+	}
+	return 40;
+};
