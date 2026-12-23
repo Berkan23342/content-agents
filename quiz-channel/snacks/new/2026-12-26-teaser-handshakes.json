@@ -5,7 +5,7 @@
   "topic": "home",
   "beats": [
     {
-      "text": "Six friends meet at a party. Everyone shakes hands with everyone else, once. How many handshakes?",
+      "text": "Six friends at a party. Everyone shakes hands with everyone else, once. How many handshakes?",
       "visual": {
         "kind": "hook",
         "emoji": "🤝",

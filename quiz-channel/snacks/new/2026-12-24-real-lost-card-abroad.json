@@ -54,7 +54,7 @@
       ]
     },
     {
-      "text": "If you find it later, you can usually unlock it again.",
+      "text": "Found it later? You can usually unlock it.",
       "visual": {
         "kind": "steps",
         "items": [
@@ -74,7 +74,7 @@
       }
     },
     {
-      "text": "And never share your PIN, not even with the bank.",
+      "text": "And never share your PIN, even with the bank.",
       "visual": {
         "kind": "fact",
         "emoji": "🤫",

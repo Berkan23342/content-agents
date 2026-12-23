@@ -58,7 +58,7 @@ KINDS = {"hook", "emoji", "pair", "steps", "number", "choice", "fact", "scale", 
 MOTIONS = {"bounce", "spin", "zoom", "shake", "float"}
 # 2026-12-23: 25-30 seconds instead of 35-45 (the owner: "quiz videolarını da 25-30 saniyeye kısaltalım"); used scripts
 # before that day are longer and are not checked again
-WORDS = (45, 60)  # with the guess timer and the outro: about 25-30 seconds
+WORDS = (45, 55)  # with the guess timer and the outro: about 25-30 seconds (58 words came out at 30.1 s on GitHub)
 BEATS = (5, 6)
 BEAT_WORDS = 20
 REVEAL_WORDS = 16
@@ -66,8 +66,8 @@ AFTER = 2  # beats after the choice
 
 
 def seconds(total):
-    """About how long the video will be, from its words (measured on 13 videos of December 2026)."""
-    return total * 0.335 + 8
+    """About how long the video will be, from its words (short sentences have more pauses; measured on GitHub)."""
+    return total * 0.335 + 10.5
 
 
 TITLE_START = 2  # a title must not start with the same two words as any of the last 3 snacks

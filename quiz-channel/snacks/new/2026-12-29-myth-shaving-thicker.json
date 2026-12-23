@@ -50,7 +50,7 @@
       ]
     },
     {
-      "text": "It only feels thicker, because a cut hair has a blunt tip.",
+      "text": "It only feels thicker, because the cut tip is blunt.",
       "visual": {
         "kind": "pair",
         "a": {
@@ -64,11 +64,11 @@
         "vs": true
       },
       "hl": [
-        "blunt tip"
+        "blunt"
       ]
     },
     {
-      "text": "And new hair looks darker, because the sun has not faded it yet.",
+      "text": "New hair also looks darker, before the sun fades it.",
       "visual": {
         "kind": "fact",
         "emoji": "☀️",

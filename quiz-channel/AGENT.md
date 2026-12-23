@@ -137,7 +137,7 @@ income, and marking it wrong breaks the rules.
     full question stands on screen. Then the 3-second countdown runs and the answer is revealed. Never say "Time's up"
     here: the countdown comes after these words.
   - At most 2 short beats after it explain why and add the bonus fact. The video ends soon after the answer.
-- **Short: 25-30 seconds** (since 2026-12-24, the owner's decision; it was 35-45). 45-60 words in all, so every word
+- **Short: 25-30 seconds** (since 2026-12-24, the owner's decision; it was 35-45). 45-55 words in all, so every word
   must work: one short sentence per beat, two at most. Say what the picture cannot show and leave out what it shows.
   A good split: hook 12-16 words, clues 8-15, choice 2-5, reveal 10-14, the two last beats 8-12 each.
 - **Spoken English.** Short sentences that sound good out loud. Speak to one viewer ("you"). One idea per beat.
@@ -163,7 +163,7 @@ income, and marking it wrong breaks the rules.
 }
 ```
 
-- 5-6 beats, 45-60 words in all (25-30 seconds). At most 20 words in a beat and 16 in `reveal`. Exactly one `choice` beat, with at least one beat between the hook and it, and at most 2 after it.
+- 5-6 beats, 45-55 words in all (25-30 seconds). At most 20 words in a beat and 16 in `reveal`. Exactly one `choice` beat, with at least one beat between the hook and it, and at most 2 after it.
 - `hl`: up to three key words of the beat, shown in colour in the captions. They must appear in the beat's text.
 - The first beat is a `hook` and its text asks the question. The host says a short outro by itself (it invites a
   comment); do not write one.

@@ -13,7 +13,7 @@
       }
     },
     {
-      "text": "Tiny microphones listen to the noise around you. Then what?",
+      "text": "Tiny microphones listen to the noise outside.",
       "visual": {
         "kind": "emoji",
         "emoji": "🎤",
@@ -45,7 +45,7 @@
         ],
         "answer": 1
       },
-      "reveal": "A second sound! They play the exact opposite wave, and the two cancel out.",
+      "reveal": "A second sound! They play the exact opposite wave, and both cancel out.",
       "hl": [
         "opposite"
       ]

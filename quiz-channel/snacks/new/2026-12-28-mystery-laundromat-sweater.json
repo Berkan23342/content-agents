@@ -5,7 +5,7 @@
   "topic": "city",
   "beats": [
     {
-      "text": "Laundromat mystery: Sam's small grey sweater is gone from the dryer. Was it Nina, Omar or Tess?",
+      "text": "Sam's small grey sweater is gone from the dryer. Was it Nina, Omar or Tess?",
       "visual": {
         "kind": "hook",
         "emoji": "🧺",
@@ -78,7 +78,7 @@
       ]
     },
     {
-      "text": "Same colour, very different size. Check the label next time, Omar!",
+      "text": "Same colour, wrong size. Check the label next time, Omar!",
       "visual": {
         "kind": "suspects",
         "items": [

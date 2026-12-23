@@ -13,7 +13,7 @@
       }
     },
     {
-      "text": "Eight billion people, all pushing off together.",
+      "text": "Eight billion people, all together.",
       "visual": {
         "kind": "number",
         "value": 8,
@@ -25,7 +25,7 @@
       ]
     },
     {
-      "text": "Lock in your answer!",
+      "text": "Final answer?",
       "visual": {
         "kind": "choice",
         "question": "What would Earth do?",
@@ -45,13 +45,13 @@
         ],
         "answer": 1
       },
-      "reveal": "It would barely notice. The planet is far heavier than all of us together.",
+      "reveal": "It would barely notice. The planet is far heavier than all of us.",
       "hl": [
         "barely"
       ]
     },
     {
-      "text": "We push it down a tiny bit, then land, and it moves back.",
+      "text": "We push it a tiny bit, then land, and it moves back.",
       "visual": {
         "kind": "steps",
         "items": [
