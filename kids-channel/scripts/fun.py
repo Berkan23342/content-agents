@@ -64,9 +64,9 @@ def icon(name, color=None):
     return {"kind": "icon", "value": name, "color": color or CAST.get(name, (0, 0, 0, "#FF8A1F"))[3]}
 
 
-# The rich drawing style (src/rich) is ready but stays off until the new openings have been measured (2026-12-28).
-# To switch it on, put the first date here, for example "2026-12-30". KIDS_GFX=2 turns it on for a test build.
-RICH_FROM = None
+# The rich drawing style (src/rich), on since 2026-12-24: the user decided on 2026-12-23 not to wait for the
+# measurement of the openings. Leave this date alone; None switches the look off. KIDS_GFX=1 or 2 forces one for a test.
+RICH_FROM = "2026-12-24"
 
 
 def gfx_for(day):
