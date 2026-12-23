@@ -188,6 +188,8 @@ def build(spec, seed):
         beats.append({"from": b.f(start), "duration": b.f(end) - b.f(start), "visual": v})
         cur = end
     end_at = cur
+    for c in chunks:  # captions move down for the end card: the last one must be gone by then
+        c["until"] = min(c["until"], b.f(end_at))
     b.sfx.append((end_at + 0.1, "cheer"))
     d = say(end_at + 0.2, outro)
     chunks += chunks_for(outro, [], end_at + 0.22, end_at + 0.2 + d, b.f)
