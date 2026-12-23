@@ -4,6 +4,7 @@ import {loadFont as loadAnton} from '@remotion/google-fonts/Anton';
 import {loadFont as loadElite} from '@remotion/google-fonts/SpecialElite';
 import {C, clamp} from './art';
 import {BeatView, Diary, DiaryProps} from './Diary';
+import {Gfx} from './rich/kit';
 
 // The full-story video of a finished story (scripts/film.py): 16:9, the vertical part in the middle, the day on the
 // left, the season's days on the right; a narrated opening and an ending that points to the next story.
@@ -58,7 +59,7 @@ const Poster: React.FC<{p: FilmProps; height: number; right: number}> = ({p, hei
 		<div style={{position: 'absolute', right, top: 0, width: 1080 * s, height, overflow: 'hidden', boxShadow: '0 0 80px rgba(0,0,0,0.9)'}}>
 			<div style={{position: 'absolute', width: 1080, height: 1920, transform: `scale(${s})`, transformOrigin: '0 0'}}>
 				<Freeze frame={40}>
-					<BeatView b={{...beat, cutIn: false, cutOut: false, hits: [], shot: 0}} />
+					<Gfx.Provider value={first?.gfx ?? 1}><BeatView b={{...beat, cutIn: false, cutOut: false, hits: [], shot: 0}} /></Gfx.Provider>
 				</Freeze>
 				{p.grade ? <AbsoluteFill style={{background: p.grade, mixBlendMode: 'soft-light', opacity: 0.5}} /> : null}
 				<AbsoluteFill style={{background: 'radial-gradient(ellipse at 50% 45%, rgba(0,0,0,0) 45%, rgba(0,0,0,0.7) 100%)'}} />

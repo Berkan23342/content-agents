@@ -207,7 +207,7 @@ export const Forest: React.FC<SceneProps> = ({p, f, s = 0}) => {
 };
 
 /** The ranger cabin: log walls, a stone fireplace, a window on the woods. light: fire, lantern or off. guest: ava. */
-export const Cabin: React.FC<SceneProps> = ({p, f}) => {
+export const Cabin: React.FC<SceneProps> = ({p, f, s = 0}) => {
 	const light = str(p.light, 'fire');
 	const flame = 0.85 + 0.15 * Math.sin(f / 2.3) * Math.sin(f / 3.7);
 	return (

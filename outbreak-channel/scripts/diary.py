@@ -12,6 +12,7 @@ Writes build/<id>/{props,meta}.json and public/audio/<id>.wav.
 Run with ../kids-channel/.venv/bin/python scripts/diary.py --series harbor-view --id 2026-11-02-e1 [--file ...] [--keep]
 """
 import argparse
+import datetime as dt
 import glob
 import hashlib
 import json
@@ -35,6 +36,17 @@ from episode import SR, Builder, mix  # noqa: E402
 import dread  # noqa: E402,F401  (registers the horror sounds)
 from diarycheck import MINI_PARTS, DiaryError, check_against, check_episode, sfx_name  # noqa: E402
 from captions import chunks_for  # noqa: E402
+
+# The rich look (src/rich): real light, texture and depth instead of flat drawings. On for everything made from this
+# day on; None switches it off. OUTBREAK_GFX=1 or 2 forces one look for a test.
+RICH_FROM = "2026-12-24"
+
+
+def gfx_for(day):
+    if os.environ.get("OUTBREAK_GFX"):
+        return int(os.environ["OUTBREAK_GFX"])
+    return 2 if RICH_FROM and day.isoformat() >= RICH_FROM else 1
+
 
 BUILD = os.path.join(ROOT, "build")
 PUBLIC = os.path.join(ROOT, "public")
@@ -173,7 +185,7 @@ def voice_lines(spec, series):
                       for i, beat in enumerate(spec["beats"])]
 
 
-def build(spec, series):
+def build(spec, series, day=None):
     b = Builder()
     narrator, lines = voice_lines(spec, series)
     speak_all(lines)
@@ -248,7 +260,7 @@ def build(spec, series):
              "mini": {"part": mini["part"], "of": MINI_PARTS} if mini else None,
              "grade": series.get("grade"), "title": spec["title"], "frame": frame, "tagline": series.get("tagline"),
              "finale": finale, "beats": beats, "chunks": chunks, "endAt": b.f(sting_at + 0.6),
-             "vote": spec.get("vote"), "voted": voted_badge(spec)}
+             "vote": spec.get("vote"), "voted": voted_badge(spec), "gfx": gfx_for(day or dt.date.today())}
     title = mini_title(mini, spec["title"]) if mini else video_title(series, n, spec["title"])
     first = day_one_url(series) if n > 1 and not series.get("label") else None
     if mini:
@@ -366,7 +378,8 @@ def main():
         raise SystemExit(f"episode error in {path}: {e}")
     work = os.path.join(BUILD, a.id)
     os.makedirs(work, exist_ok=True)
-    b, props, meta = build(spec, series)
+    dated = re.match(r"\d{4}-\d{2}-\d{2}", a.id)
+    b, props, meta = build(spec, series, dt.date.fromisoformat(dated[0]) if dated else None)
     props["audio"] = write_audio(b, work, a.id)
     with open(os.path.join(work, "props.json"), "w") as fh:
         json.dump(props, fh)

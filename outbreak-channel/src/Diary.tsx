@@ -1,4 +1,4 @@
-import React from 'react';
+import React, {useContext} from 'react';
 import {AbsoluteFill, Audio, Sequence, spring, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
 import {loadFont as loadAnton} from '@remotion/google-fonts/Anton';
 import {loadFont as loadElite} from '@remotion/google-fonts/SpecialElite';
@@ -10,6 +10,8 @@ import {loadFont as loadRockSalt} from '@remotion/google-fonts/RockSalt';
 import {loadFont as loadArchivo} from '@remotion/google-fonts/ArchivoBlack';
 import {C, Defs, H, W, clamp, hash} from './art';
 import {Params, SCENES, SHOTS} from './scenes';
+import {RICH} from './rich';
+import {Gfx, Mirrored, RichFog, RichRain, Torch, TorchAt} from './rich/kit';
 
 const anton = loadAnton('normal', {weights: ['400'], subsets: ['latin']}).fontFamily;
 const elite = loadElite('normal', {weights: ['400'], subsets: ['latin']}).fontFamily;
@@ -70,6 +72,7 @@ export type DiaryProps = {
 	mini?: {part: number; of: number} | null; // one part of a three-part story (since 2026-12-11)
 	vote?: {question: string; options: string[]; decides: number} | null; // this part asks the viewers to choose
 	voted?: {pick: string; votes: Record<string, number>} | null; // this part follows what the viewers chose
+	gfx?: number; // 2 = the rich look (src/rich), set by scripts/diary.py gfx_for; 1 or missing = flat
 	film?: boolean; // inside the full-story video: no header, no end card, no sound of its own
 	beats: Beat[];
 	chunks: Chunk[];
@@ -111,7 +114,7 @@ const Grain: React.FC<{f: number}> = ({f}) => (
 	</svg>
 );
 
-const Vignette: React.FC = () => <AbsoluteFill style={{background: 'radial-gradient(ellipse at 50% 45%, rgba(0,0,0,0) 45%, rgba(0,0,0,0.75) 100%)'}} />;
+const Vignette: React.FC<{k?: number}> = ({k = 0.75}) => <AbsoluteFill style={{background: `radial-gradient(ellipse at 50% 45%, rgba(0,0,0,0) 45%, rgba(0,0,0,${k}) 100%)`}} />;
 
 const TONES: Record<string, React.CSSProperties | null> = {
 	night: null,
@@ -119,11 +122,14 @@ const TONES: Record<string, React.CSSProperties | null> = {
 	dusk: {background: 'linear-gradient(#ff8a4c, #8a2a4a)', mixBlendMode: 'overlay', opacity: 0.35},
 };
 
+const OUTDOORS = new Set(['building', 'window', 'street', 'rooftop', 'tower', 'forest', 'lake', 'gas_station', 'skybridge']); // the truck draws its own rain
+
 // ---------------------------------------------------------------- one beat: a scene, a camera move and its overlays
 export const BeatView: React.FC<{b: Beat}> = ({b}) => {
 	const f = useCurrentFrame();
 	const t = f / Math.max(1, b.duration);
-	const Scene = SCENES[b.scene];
+	const rich = useContext(Gfx) === 2;
+	const Scene = (rich ? RICH[b.scene] : undefined) ?? SCENES[b.scene];
 	let move = 1.03;
 	let pan = 0;
 	if (b.cam === 'push') move = 1 + 0.09 * t;
@@ -157,18 +163,20 @@ export const BeatView: React.FC<{b: Beat}> = ({b}) => {
 	const lx = 540 + Math.sin(f / 23) * 260 + Math.sin(f / 9) * 30;
 	const ly = 980 + Math.cos(f / 31) * 380;
 	const tone = TONES[b.tone];
+	const localX = px + (lx - px - tx - sx) / s;
+	const torch = rich && b.flashlight ? {x: b.flip ? W - localX : localX, y: py + (ly - py - ty - sy) / s, s} : null;
 	return (
-		<AbsoluteFill style={{overflow: 'hidden', background: '#000'}}>
+		<AbsoluteFill style={{overflow: 'hidden', background: '#000', filter: rich ? 'brightness(1.26) contrast(1.1) saturate(1.16)' : undefined}}>
 			<AbsoluteFill style={{transform: `translate(${tx + sx}px, ${ty + sy}px) scale(${s})`, transformOrigin: `${px}px ${py}px`}}>
 				<svg width={0} height={0} style={{position: 'absolute'}}>
 					<Defs />
 				</svg>
-				<AbsoluteFill style={{transform: b.flip ? 'scaleX(-1)' : undefined}}>{Scene ? <Scene p={b.p} f={f} s={b.seed ?? 0} place={b.place ?? 0} /> : null}</AbsoluteFill>
-				{b.fog ? <Fog f={f} /> : null}
-				{b.rain ? <Rain f={f} /> : null}
+				<AbsoluteFill style={{transform: b.flip ? 'scaleX(-1)' : undefined}}>{Scene ? <TorchAt.Provider value={torch}><Mirrored.Provider value={!!b.flip}><Scene p={rich ? {...b.p, rain: b.rain} : b.p} f={f} s={b.seed ?? 0} place={b.place ?? 0} /></Mirrored.Provider></TorchAt.Provider> : null}</AbsoluteFill>
+				{b.fog ? rich ? <RichFog f={f} /> : <Fog f={f} /> : null}
+				{b.rain ? rich ? OUTDOORS.has(b.scene) ? <RichRain f={f} /> : null : <Rain f={f} /> : null}
 			</AbsoluteFill>
 			{tone ? <AbsoluteFill style={tone} /> : null}
-			{b.flashlight ? (
+			{b.flashlight && rich ? <Torch x={lx} y={ly} f={f} /> : b.flashlight ? (
 				<>
 					<AbsoluteFill style={{background: `radial-gradient(circle at ${lx}px ${ly}px, rgba(255,240,205,0.5) 0px, rgba(255,240,205,0.12) 220px, rgba(255,240,205,0) 330px)`, mixBlendMode: 'screen'}} />
 					<AbsoluteFill style={{background: `radial-gradient(circle at ${lx}px ${ly}px, rgba(0,0,0,0) 0px, rgba(0,0,0,0.15) 200px, rgba(0,0,0,0.93) 430px)`}} />
@@ -345,9 +353,10 @@ const Broadcast: React.FC<{title: string}> = ({title}) => {
 };
 
 // ---------------------------------------------------------------- composition
-export const Diary: React.FC<DiaryProps> = ({beats, chunks, audio, day, series, label, grade, title, endAt, frame = 'diary', tagline, finale, vote, voted, film, mini}) => {
+export const Diary: React.FC<DiaryProps> = ({beats, chunks, audio, day, series, label, grade, title, endAt, frame = 'diary', tagline, finale, vote, voted, film, mini, gfx = 1}) => {
 	const f = useCurrentFrame();
 	return (
+		<Gfx.Provider value={gfx}>
 		<AbsoluteFill style={{background: '#000'}}>
 			{beats.map((b, i) => (
 				<Sequence key={i} from={b.from} durationInFrames={b.duration}>
@@ -355,7 +364,8 @@ export const Diary: React.FC<DiaryProps> = ({beats, chunks, audio, day, series, 
 				</Sequence>
 			))}
 			{grade ? <AbsoluteFill style={{background: grade, mixBlendMode: 'soft-light', opacity: 0.5}} /> : null}
-			<Vignette />
+			<Vignette k={gfx === 2 ? 0.45 : 0.75} />
+			{gfx === 2 && !film ? <AbsoluteFill style={{background: 'linear-gradient(rgba(2,3,10,0.72) 0px, rgba(2,3,10,0.55) 230px, rgba(2,3,10,0) 460px)'}} /> : null}
 			<Grain f={f} />
 			{frame === 'camcorder' ? <Camcorder day={day} label={label} /> : frame === 'journal' ? <Journal /> : frame === 'broadcast' ? <Broadcast title={title} /> : null}
 			{film ? null : <Header day={day} series={series} label={label} tagline={tagline} frame={frame} voted={voted} />}
@@ -363,5 +373,6 @@ export const Diary: React.FC<DiaryProps> = ({beats, chunks, audio, day, series, 
 			{film ? null : <EndCard day={day} endAt={endAt} label={label} frame={frame} finale={finale} vote={vote} mini={mini} />}
 			{audio ? <Audio src={staticFile(audio)} /> : null}
 		</AbsoluteFill>
+		</Gfx.Provider>
 	);
 };
