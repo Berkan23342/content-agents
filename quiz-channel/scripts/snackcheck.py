@@ -20,7 +20,7 @@ from novelty import overlap  # noqa: E402
 # The formats take turns, one a day, so the same one comes back every 8 days and on a different weekday each time.
 ROTATION = ["why", "how", "mystery", "myth", "real", "whatif", "teaser", "origin"]
 FIRST_DAY = dt.date(2026, 11, 9)  # a "why" day
-# Since 2026-11-20 the channel does not post a Brain Snack every day: the days take turns between a five-question quiz
+# Since 2026-11-20 the channel does not post a Brain Snack every day: the days take turns between a quiz (five questions; three since 2026-12-24)
 # and a Brain Snack (the owner: "birden farklı formatı ayrı günlerde yayınla, sabit bir format yerine"; the old
 # "How many can you get?" quizzes were our best videos). trivia = a question pack from quizzes/new (the writer writes
 # them), flags = made by scripts/quiz.py itself. The Brain Snack formats keep their own turn on the Brain Snack days.
@@ -56,8 +56,20 @@ TOPIC_LIMIT = 2
 RECENT_USED = 6
 KINDS = {"hook", "emoji", "pair", "steps", "number", "choice", "fact", "scale", "clues", "suspects"}
 MOTIONS = {"bounce", "spin", "zoom", "shake", "float"}
-WORDS = (70, 100)  # with the guess timer and the outro: about 35-45 seconds (our best quizzes were 35-42 s)
-BEATS = (5, 9)
+# 2026-12-23: 25-30 seconds instead of 35-45 (the owner: "quiz videolarını da 25-30 saniyeye kısaltalım"); used scripts
+# before that day are longer and are not checked again
+WORDS = (45, 60)  # with the guess timer and the outro: about 25-30 seconds
+BEATS = (5, 6)
+BEAT_WORDS = 20
+REVEAL_WORDS = 16
+AFTER = 2  # beats after the choice
+
+
+def seconds(total):
+    """About how long the video will be, from its words (measured on 13 videos of December 2026)."""
+    return total * 0.335 + 8
+
+
 TITLE_START = 2  # a title must not start with the same two words as any of the last 3 snacks
 TOO_SIMILAR = 0.2
 
@@ -110,8 +122,8 @@ def check_snack(spec):
         if not b.get("text"):
             raise SnackError(f"{where}: needs 'text' (what the host says)")
         n = len(words(b["text"]))
-        if n > 26:
-            raise SnackError(f"{where}: {n} words, keep a beat to 26")
+        if n > BEAT_WORDS:
+            raise SnackError(f"{where}: {n} words, keep a beat to {BEAT_WORDS}")
         total += n
         v = b.get("visual") or {}
         kind = v.get("kind")
@@ -140,8 +152,9 @@ def check_snack(spec):
             _items(where, v.get("options"))
             if not isinstance(v.get("answer"), int) or not 0 <= v["answer"] < len(v["options"]):
                 raise SnackError(f"{where}: 'answer' is the index of the right option")
-            if not b.get("reveal") or len(words(b["reveal"])) > 24:
-                raise SnackError(f"{where}: a choice beat needs 'reveal', what the host says with the answer (at most 24 words)")
+            if not b.get("reveal") or len(words(b["reveal"])) > REVEAL_WORDS:
+                raise SnackError(f"{where}: a choice beat needs 'reveal', what the host says with the answer (at most "
+                                 f"{REVEAL_WORDS} words)")
             total += len(words(b["reveal"]))
         elif kind == "fact":
             _item(where, {"emoji": v.get("emoji")})
@@ -169,8 +182,11 @@ def check_snack(spec):
     at = kinds.index("choice")
     if at < 2:
         raise SnackError("put at least one beat between the hook and the 'choice', so the answer is earned")
-    if len(kinds) - 1 - at > 3:
-        raise SnackError("at most 3 beats after the 'choice': the video ends soon after the answer")
+    if re.match(r"time'?s up", beats[at]["text"], re.I):
+        raise SnackError("the countdown runs after the choice beat's text, so do not say \"Time's up\" there: dare the viewer "
+                         "to decide in a few words (\"Final answer?\", \"Who ate it?\")")
+    if len(kinds) - 1 - at > AFTER:
+        raise SnackError(f"at most {AFTER} beats after the 'choice': the video ends soon after the answer")
     if len(set(kinds)) < 4:
         raise SnackError(f"use at least 4 kinds of visual, this one has {len(set(kinds))}")
     for i in range(1, len(kinds)):
@@ -194,7 +210,7 @@ def check_snack(spec):
         if not any(b["visual"]["kind"] == "suspects" and b["visual"].get("pick") is not None for b in beats):
             raise SnackError("a mystery ends with a 'suspects' beat whose 'pick' is the culprit")
     if not WORDS[0] <= total <= WORDS[1]:
-        raise SnackError(f"{total} words in all, aim for {WORDS[0]}-{WORDS[1]} (about 35-45 seconds)")
+        raise SnackError(f"{total} words in all, aim for {WORDS[0]}-{WORDS[1]} (about 25-30 seconds)")
     return total
 
 
@@ -321,7 +337,7 @@ def main():
             check_against(path, spec)
         except (SnackError, json.JSONDecodeError) as e:
             raise SystemExit(f"snack error in {path}: {e}")
-        print(f"ok: {path} ({total} words, about {total * 0.34 + 9:.0f} s)")
+        print(f"ok: {path} ({total} words, about {seconds(total):.0f} s)")
 
 
 if __name__ == "__main__":

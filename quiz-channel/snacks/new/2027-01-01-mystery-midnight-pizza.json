@@ -4,10 +4,107 @@
   "summary": "A pepperoni pizza vanished from a flat share's fridge on New Year's night. Three flatmates, three clues, one fair answer.",
   "topic": "food",
   "beats": [
-    {"text": "New Year's morning in a flat share. The leftover pepperoni pizza is gone. Was it Jo, Kit or Raf?", "visual": {"kind": "hook", "emoji": "🍕", "text": "Who ate the pizza?"}},
-    {"text": "Three flatmates, one fridge.", "visual": {"kind": "suspects", "items": [{"emoji": "🥗", "label": "Jo, strict vegetarian"}, {"emoji": "🌙", "label": "Kit, out on night shift"}, {"emoji": "🎮", "label": "Raf, gaming all night"}]}},
-    {"text": "The pizza was delivered at midnight. The empty box was already in the bin at 7 a.m. Kit only got home at 8.", "hl": ["midnight", "8"], "visual": {"kind": "clues", "items": [{"emoji": "🕛", "label": "Pizza came at 12"}, {"emoji": "🗑️", "label": "Box in bin by 7 a.m."}, {"emoji": "🚪", "label": "Kit home at 8 a.m."}]}},
-    {"text": "Time's up. Who ate the pizza?", "reveal": "Raf! Jo never eats pepperoni, and Kit wasn't home until the box was already gone.", "hl": ["Raf"], "visual": {"kind": "choice", "question": "Who ate the pepperoni pizza?", "options": [{"emoji": "🥗", "label": "Jo"}, {"emoji": "🌙", "label": "Kit"}, {"emoji": "🎮", "label": "Raf"}], "answer": 2}},
-    {"text": "Raf was the only one awake, at home, and happy to eat meat. Next time, he buys the pizza.", "visual": {"kind": "suspects", "items": [{"emoji": "🥗", "label": "Jo"}, {"emoji": "🌙", "label": "Kit"}, {"emoji": "🎮", "label": "Raf"}], "pick": 2}}
+    {
+      "text": "The leftover pepperoni pizza is gone. Was it Jo, Kit or Raf?",
+      "visual": {
+        "kind": "hook",
+        "emoji": "🍕",
+        "text": "Who ate the pizza?"
+      },
+      "hl": [
+        "gone"
+      ]
+    },
+    {
+      "text": "Three flatmates, one fridge.",
+      "visual": {
+        "kind": "suspects",
+        "items": [
+          {
+            "emoji": "🥗",
+            "label": "Jo, strict vegetarian"
+          },
+          {
+            "emoji": "🌙",
+            "label": "Kit, out on night shift"
+          },
+          {
+            "emoji": "🎮",
+            "label": "Raf, gaming all night"
+          }
+        ]
+      }
+    },
+    {
+      "text": "The pizza came at midnight. The box was in the bin by seven. Kit got home at eight.",
+      "visual": {
+        "kind": "clues",
+        "items": [
+          {
+            "emoji": "🕛",
+            "label": "Pizza came at 12"
+          },
+          {
+            "emoji": "🗑️",
+            "label": "Box in bin by 7 a.m."
+          },
+          {
+            "emoji": "🚪",
+            "label": "Kit home at 8 a.m."
+          }
+        ]
+      },
+      "hl": [
+        "seven",
+        "eight"
+      ]
+    },
+    {
+      "text": "Who ate it?",
+      "visual": {
+        "kind": "choice",
+        "question": "Who ate the pepperoni pizza?",
+        "options": [
+          {
+            "emoji": "🥗",
+            "label": "Jo"
+          },
+          {
+            "emoji": "🌙",
+            "label": "Kit"
+          },
+          {
+            "emoji": "🎮",
+            "label": "Raf"
+          }
+        ],
+        "answer": 2
+      },
+      "reveal": "Raf! Jo never eats meat, and Kit was still at work.",
+      "hl": [
+        "Raf"
+      ]
+    },
+    {
+      "text": "Raf was home, awake, and hungry. Next time, he pays!",
+      "visual": {
+        "kind": "suspects",
+        "items": [
+          {
+            "emoji": "🥗",
+            "label": "Jo"
+          },
+          {
+            "emoji": "🌙",
+            "label": "Kit"
+          },
+          {
+            "emoji": "🎮",
+            "label": "Raf"
+          }
+        ],
+        "pick": 2
+      }
+    }
   ]
 }

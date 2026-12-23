@@ -1,8 +1,36 @@
-{"type": "trivia", "title": "Colors Quiz",
- "questions": [
-  {"q": "Which two colors mix to make green?", "options": ["Red and blue", "Blue and yellow", "Red and yellow", "Black and white"], "answer": 1},
-  {"q": "Which color is in the middle of a rainbow?", "options": ["Green", "Red", "Blue", "Orange"], "answer": 0},
-  {"q": "What color do you get by mixing red and white paint?", "options": ["Orange", "Purple", "Brown", "Pink"], "answer": 3},
-  {"q": "Which of these is a primary color of light on a screen?", "options": ["Yellow", "Orange", "Purple", "Green"], "answer": 3},
-  {"q": "A color wheel's opposite of red is which color?", "options": ["Cyan", "Yellow", "Magenta", "Orange"], "answer": 0}
- ]}
+{
+  "type": "trivia",
+  "title": "Colors Quiz",
+  "questions": [
+    {
+      "q": "Which two colors mix to make green?",
+      "options": [
+        "Red and blue",
+        "Blue and yellow",
+        "Red and yellow",
+        "Black and white"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Which color is in the middle of a rainbow?",
+      "options": [
+        "Green",
+        "Red",
+        "Blue",
+        "Orange"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Which of these is a primary color of light?",
+      "options": [
+        "Yellow",
+        "Orange",
+        "Purple",
+        "Green"
+      ],
+      "answer": 3
+    }
+  ]
+}

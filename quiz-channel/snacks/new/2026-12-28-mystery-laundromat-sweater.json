@@ -4,10 +4,99 @@
   "summary": "A small grey sweater vanished from a laundromat dryer. Three customers, clear clues, one fair answer.",
   "topic": "city",
   "beats": [
-    {"text": "A laundromat, 7 p.m. Sam's small grey sweater is gone from the dryer. Was it Nina, Omar or Tess?", "visual": {"kind": "hook", "emoji": "🧺", "text": "Who took the sweater?"}},
-    {"text": "Three customers waited nearby.", "visual": {"kind": "suspects", "items": [{"emoji": "🧍‍♀️", "label": "Nina, tiny, in a coat"}, {"emoji": "🧍‍♂️", "label": "Omar, very tall"}, {"emoji": "🧍‍♀️", "label": "Tess, in a scarf"}]}},
-    {"text": "Clue one: the dryer still holds a huge grey sweater. Clue two: one person is tugging a tiny sweater over his shoulders.", "hl": ["huge grey sweater"], "visual": {"kind": "clues", "items": [{"emoji": "🧶", "label": "Huge grey sweater left"}, {"emoji": "🤏", "label": "Tiny sweater, stretched"}, {"emoji": "🧥", "label": "Nina and Tess in coats"}]}},
-    {"text": "Time's up. Who took the wrong sweater?", "reveal": "Omar! The huge sweater is his. He grabbed the small grey one by mistake, and it can't fit him.", "hl": ["Omar"], "visual": {"kind": "choice", "question": "Who took Sam's sweater by mistake?", "options": [{"emoji": "🧍‍♀️", "label": "Nina"}, {"emoji": "🧍‍♂️", "label": "Omar"}, {"emoji": "🧍‍♀️", "label": "Tess"}], "answer": 1}},
-    {"text": "Omar saw a grey sweater and grabbed it without looking. Sam gets the sweater back, and Omar his own.", "visual": {"kind": "suspects", "items": [{"emoji": "🧍‍♀️", "label": "Nina"}, {"emoji": "🧍‍♂️", "label": "Omar"}, {"emoji": "🧍‍♀️", "label": "Tess"}], "pick": 1}}
+    {
+      "text": "Laundromat mystery: Sam's small grey sweater is gone from the dryer. Was it Nina, Omar or Tess?",
+      "visual": {
+        "kind": "hook",
+        "emoji": "🧺",
+        "text": "Who took the sweater?"
+      }
+    },
+    {
+      "text": "Three customers were waiting.",
+      "visual": {
+        "kind": "suspects",
+        "items": [
+          {
+            "emoji": "👩",
+            "label": "Nina, very small"
+          },
+          {
+            "emoji": "🧔",
+            "label": "Omar, very tall"
+          },
+          {
+            "emoji": "👱‍♀️",
+            "label": "Tess, quite short"
+          }
+        ]
+      }
+    },
+    {
+      "text": "Only one sweater is left inside: grey, and huge.",
+      "visual": {
+        "kind": "clues",
+        "items": [
+          {
+            "emoji": "🧶",
+            "label": "Grey sweater left inside"
+          },
+          {
+            "emoji": "📏",
+            "label": "Its size: huge"
+          }
+        ]
+      },
+      "hl": [
+        "huge"
+      ]
+    },
+    {
+      "text": "So who took Sam's?",
+      "visual": {
+        "kind": "choice",
+        "question": "Who took Sam's sweater by mistake?",
+        "options": [
+          {
+            "emoji": "👩",
+            "label": "Nina"
+          },
+          {
+            "emoji": "🧔",
+            "label": "Omar"
+          },
+          {
+            "emoji": "👱‍♀️",
+            "label": "Tess"
+          }
+        ],
+        "answer": 1
+      },
+      "reveal": "Omar! The huge one is his. He grabbed the small one by mistake.",
+      "hl": [
+        "Omar"
+      ]
+    },
+    {
+      "text": "Same colour, very different size. Check the label next time, Omar!",
+      "visual": {
+        "kind": "suspects",
+        "items": [
+          {
+            "emoji": "👩",
+            "label": "Nina"
+          },
+          {
+            "emoji": "🧔",
+            "label": "Omar"
+          },
+          {
+            "emoji": "👱‍♀️",
+            "label": "Tess"
+          }
+        ],
+        "pick": 1
+      }
+    }
   ]
 }

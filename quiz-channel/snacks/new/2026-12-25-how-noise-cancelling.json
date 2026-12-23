@@ -4,10 +4,82 @@
   "summary": "Noise-cancelling headphones do not just block sound. They make new sound that cancels the old.",
   "topic": "technology",
   "beats": [
-    {"text": "How do noise-cancelling headphones silence a loud train? Thick padding, a second sound, or magnets?", "visual": {"kind": "hook", "emoji": "🎧", "text": "How do they go quiet?"}},
-    {"text": "Tiny microphones on the outside listen to the noise around you.", "hl": ["microphones"], "visual": {"kind": "emoji", "emoji": "🎤", "label": "Listening outside", "motion": "float"}},
-    {"text": "Time's up. How do they cancel it?", "reveal": "A second sound! The headphones play the exact opposite wave, and the two cancel out.", "hl": ["opposite"], "visual": {"kind": "choice", "question": "How is the noise cancelled?", "options": [{"emoji": "🧱", "label": "Thick padding"}, {"emoji": "🔊", "label": "Opposite sound"}, {"emoji": "🧲", "label": "Magnets"}], "answer": 1}},
-    {"text": "Here is the trick, step by step.", "visual": {"kind": "steps", "items": [{"emoji": "🚆", "label": "Noise arrives"}, {"emoji": "🔄", "label": "Flipped wave made"}, {"emoji": "🤫", "label": "Both cancel out"}]}},
-    {"text": "It works best on steady hums, like engines, because they are easy to predict.", "visual": {"kind": "fact", "emoji": "✈️", "text": "Steady droning sounds fade most. Sudden noises still get through."}}
+    {
+      "text": "How do noise-cancelling headphones silence a loud train?",
+      "visual": {
+        "kind": "hook",
+        "emoji": "🎧",
+        "text": "How do they go quiet?"
+      }
+    },
+    {
+      "text": "Tiny microphones listen to the noise around you. Then what?",
+      "visual": {
+        "kind": "emoji",
+        "emoji": "🎤",
+        "label": "Listening outside",
+        "motion": "float"
+      },
+      "hl": [
+        "microphones"
+      ]
+    },
+    {
+      "text": "Padding, a second sound, or magnets?",
+      "visual": {
+        "kind": "choice",
+        "question": "How is the noise cancelled?",
+        "options": [
+          {
+            "emoji": "🧱",
+            "label": "Thick padding"
+          },
+          {
+            "emoji": "🔊",
+            "label": "Opposite sound"
+          },
+          {
+            "emoji": "🧲",
+            "label": "Magnets"
+          }
+        ],
+        "answer": 1
+      },
+      "reveal": "A second sound! They play the exact opposite wave, and the two cancel out.",
+      "hl": [
+        "opposite"
+      ]
+    },
+    {
+      "text": "Noise comes in, its mirror image is added, and the rumble fades.",
+      "visual": {
+        "kind": "steps",
+        "items": [
+          {
+            "emoji": "🚆",
+            "label": "Noise arrives"
+          },
+          {
+            "emoji": "🔄",
+            "label": "Flipped wave made"
+          },
+          {
+            "emoji": "🤫",
+            "label": "Both cancel out"
+          }
+        ]
+      },
+      "hl": [
+        "mirror image"
+      ]
+    },
+    {
+      "text": "It works best on steady hums, like engines.",
+      "visual": {
+        "kind": "fact",
+        "emoji": "✈️",
+        "text": "Steady droning sounds fade most. Sudden noises still get through."
+      }
+    }
   ]
 }

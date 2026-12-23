@@ -1,4 +1,5 @@
-"""Plans and voices the daily Brain Snack Quiz Shorts: vertical, 30-50 seconds, five questions from easy to hard.
+"""Plans and voices the daily Brain Snack Quiz Shorts: vertical, 25-30 seconds, three questions from easy to hard
+(five until 2026-12-23).
 
 Formats rotate so that the two Shorts of a day are always different:
   flags      guess the flag (flag-icons SVGs; easy, medium, then one hard flag)
@@ -27,7 +28,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(os.path.dirname(ROOT), "kids-channel", "scripts"))
 
 from episode import DRUMS, SR, Builder, Midi, mix, render_midi  # noqa: E402
-from quizcheck import PackError, check_against, check_pack  # noqa: E402
+from quizcheck import QUESTIONS, PackError, check_against, check_pack  # noqa: E402
 
 BUILD = os.path.join(ROOT, "build")
 # The rich look (src/rich): lit stages, podiums and sharp emoji instead of flat cards, for Brain Snacks and trivia. On
@@ -290,13 +291,13 @@ def quiz_music(length_s, work, seed):
 
 # ---------------------------------------------------------------- the Short
 HOOKS = {
-    "flags": (["GUESS THE", "FLAG!"], "Guess the flag! Can you get all five?"),
-    "math": (["QUICK", "MATH!"], "Quick math! Can you solve all five?"),
+    "flags": (["GUESS THE", "FLAG!"], "Guess the flag! Can you get all three?"),
+    "math": (["QUICK", "MATH!"], "Quick math! Can you solve all three?"),
 }
 TITLES = {
-    "flags": ["Guess the Flag! 🌍 Can You Get 5/5?", "Flag Quiz 🌍 How Many Can You Name?"],  # "Can You Guess These Flags? 🌍 Easy to Hard" got 1 and 0 views (11-22, 12-10)
-    "math": ["Quick Math Quiz 🧮 Can You Solve All 5?", "Math Challenge 🧮 Easy to Hard", "Can You Solve These in 3 Seconds? 🧮"],
-    "trivia": ["{t} 🧠 Can You Get 5/5?", "{t} 🧠 How Many Can You Get?", "{t} 🧠 Test Your Brain!"],
+    "flags": ["Guess the Flag! 🌍 Can You Get 3/3?", "Flag Quiz 🌍 How Many Can You Name?"],  # "Can You Guess These Flags? 🌍 Easy to Hard" got 1 and 0 views (11-22, 12-10)
+    "math": ["Quick Math Quiz 🧮 Can You Solve All 3?", "Math Challenge 🧮 Easy to Hard", "Can You Solve These in 3 Seconds? 🧮"],
+    "trivia": ["{t} 🧠 Can You Get 3/3?", "{t} 🧠 How Many Can You Get?", "{t} 🧠 Test Your Brain!"],
     "truefalse": ["True or False? {t} ✅❌", "True or False: {t} 🧠", "{t}: True or False? ✅❌"],
 }
 TAGS = {
@@ -325,14 +326,16 @@ def build(day, slot, fmt):
     else:
         qs = pack_questions(pack)
         title = ["TRUE OR", "FALSE?"] if fmt == "truefalse" else two_lines(pack["title"])
-        hook_say = (f"True or false? {pack['title']}! Can you get all five?" if fmt == "truefalse"
-                    else f"{pack['title']}! Can you get all five?")
+        hook_say = (f"True or false? {pack['title']}! Can you get all three?" if fmt == "truefalse"
+                    else f"{pack['title']}! Can you get all three?")
 
+    if len(qs) > QUESTIONS:  # flags and math make five: keep the easiest, the middle one and the hardest
+        qs = [qs[0], qs[len(qs) // 2], qs[-1]]
     b = Builder()
     say = lambda at, text: b.say(at, text, voice=HOST, speed=HOST_SPEED)  # noqa: E731
     b.sfx.append((0.05, "whoosh"))
     end = 0.25 + say(0.25, hook_say) + 0.3
-    b.scene(0, end, type="hook", title=title, sub="CAN YOU GET 5/5?")
+    b.scene(0, end, type="hook", title=title, sub="CAN YOU GET 3/3?")
     b.t = end
     for i, q in enumerate(qs):
         start = b.t
@@ -351,7 +354,7 @@ def build(day, slot, fmt):
         b.t = start + cur
     start = b.t
     b.sfx.append((start + 0.1, "cheer"))
-    end = start + 0.2 + say(start + 0.2, "How many did you get? Comment your score!") + 1.4
+    end = start + 0.2 + say(start + 0.2, "How many did you get? Comment your score!") + 1.0
     b.scene(start, end, type="end")
     b.t = end
     b.music = [(0, b.t, lambda length, work: quiz_music(length, work, f"music-{day}-{slot}"))]

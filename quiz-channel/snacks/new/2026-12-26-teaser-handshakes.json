@@ -1,13 +1,103 @@
 {
   "format": "teaser",
   "title": "How Many Handshakes Would You Count at a Party?",
-  "summary": "Six flatmates meet at a party and everyone shakes hands with everyone else once. How many handshakes happen? A counting puzzle with one answer.",
+  "summary": "Six friends meet at a party and everyone shakes hands with everyone else once. How many handshakes happen? A counting puzzle with one answer.",
   "topic": "home",
   "beats": [
-    {"text": "Six flatmates meet at a party. Everyone shakes hands with everyone else, once. How many handshakes? Is it 12, 15, 30 or 36?", "visual": {"kind": "hook", "emoji": "🤝", "text": "How many handshakes?"}},
-    {"text": "Six people. Nobody shakes their own hand, and no pair shakes twice.", "hl": ["Six people"], "visual": {"kind": "pair", "a": {"emoji": "🧑", "label": "6 people"}, "b": {"emoji": "🤝", "label": "Once per pair"}, "vs": false}},
-    {"text": "Start with one person. How many hands do they shake?", "visual": {"kind": "clues", "items": [{"emoji": "🧍", "label": "You arrive"}, {"emoji": "🙋", "label": "5 others wait"}]}},
-    {"text": "Time's up. How many handshakes in total?", "reveal": "Fifteen! Six people times five hands is thirty, but every handshake was counted twice.", "hl": ["Fifteen"], "visual": {"kind": "choice", "question": "How many handshakes in total?", "options": [{"emoji": "1️⃣", "label": "12"}, {"emoji": "2️⃣", "label": "15"}, {"emoji": "3️⃣", "label": "30"}, {"emoji": "4️⃣", "label": "36"}], "answer": 1}},
-    {"text": "Each person shakes five hands. Count them all, then halve it.", "visual": {"kind": "steps", "items": [{"emoji": "🧑", "label": "Each shakes 5"}, {"emoji": "✖️", "label": "6 x 5 = 30"}, {"emoji": "➗", "label": "Halve it: 15"}]}}
+    {
+      "text": "Six friends meet at a party. Everyone shakes hands with everyone else, once. How many handshakes?",
+      "visual": {
+        "kind": "hook",
+        "emoji": "🤝",
+        "text": "How many handshakes?"
+      },
+      "hl": [
+        "once"
+      ]
+    },
+    {
+      "text": "Nobody shakes their own hand.",
+      "visual": {
+        "kind": "pair",
+        "a": {
+          "emoji": "🧑",
+          "label": "6 people"
+        },
+        "b": {
+          "emoji": "🤝",
+          "label": "Once per pair"
+        },
+        "vs": false
+      }
+    },
+    {
+      "text": "Start with one person. How many hands do they shake?",
+      "visual": {
+        "kind": "clues",
+        "items": [
+          {
+            "emoji": "🧍",
+            "label": "You arrive"
+          },
+          {
+            "emoji": "🙋",
+            "label": "5 others wait"
+          }
+        ]
+      }
+    },
+    {
+      "text": "Careful, don't count twice!",
+      "visual": {
+        "kind": "choice",
+        "question": "How many handshakes in total?",
+        "options": [
+          {
+            "emoji": "1️⃣",
+            "label": "12"
+          },
+          {
+            "emoji": "2️⃣",
+            "label": "15"
+          },
+          {
+            "emoji": "3️⃣",
+            "label": "30"
+          },
+          {
+            "emoji": "4️⃣",
+            "label": "36"
+          }
+        ],
+        "answer": 1
+      },
+      "reveal": "Fifteen! Six people times five hands is thirty, but every handshake was counted twice.",
+      "hl": [
+        "Fifteen"
+      ]
+    },
+    {
+      "text": "So halve it. Thirty was the trap!",
+      "visual": {
+        "kind": "steps",
+        "items": [
+          {
+            "emoji": "🧑",
+            "label": "Each shakes 5"
+          },
+          {
+            "emoji": "✖️",
+            "label": "6 x 5 = 30"
+          },
+          {
+            "emoji": "➗",
+            "label": "Halve it: 15"
+          }
+        ]
+      },
+      "hl": [
+        "trap"
+      ]
+    }
   ]
 }

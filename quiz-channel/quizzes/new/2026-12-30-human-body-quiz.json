@@ -1,8 +1,36 @@
-{"type": "trivia", "title": "Human Body Quiz",
- "questions": [
-  {"q": "Which organ pumps blood around your body?", "options": ["Lungs", "Liver", "Heart", "Stomach"], "answer": 2},
-  {"q": "How many senses are in the classic list of human senses?", "options": ["Three", "Four", "Six", "Five"], "answer": 3},
-  {"q": "What is the largest organ of the human body?", "options": ["Skin", "Liver", "Brain", "Small intestine"], "answer": 0},
-  {"q": "Which mineral makes your bones and teeth hard?", "options": ["Iron", "Calcium", "Sodium", "Zinc"], "answer": 1},
-  {"q": "What is the smallest bone in the human body, found in the ear?", "options": ["Anvil", "Hammer", "Stirrup", "Cochlea"], "answer": 2}
- ]}
+{
+  "type": "trivia",
+  "title": "Human Body Quiz",
+  "questions": [
+    {
+      "q": "Which organ pumps blood around your body?",
+      "options": [
+        "Lungs",
+        "Liver",
+        "Heart",
+        "Stomach"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "What is the largest organ of the human body?",
+      "options": [
+        "Skin",
+        "Liver",
+        "Brain",
+        "Small intestine"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What is the smallest bone in your body?",
+      "options": [
+        "Anvil",
+        "Stirrup",
+        "Hammer",
+        "Collarbone"
+      ],
+      "answer": 1
+    }
+  ]
+}

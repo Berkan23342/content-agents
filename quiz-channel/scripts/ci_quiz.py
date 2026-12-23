@@ -64,7 +64,7 @@ def make(date, upload):
     if kind == "snack":
         run(py, "scripts/snack.py", "--date", date, *([] if upload else ["--keep"]))
         composition = "Snack"
-    else:  # a five-question quiz: a trivia pack (falls back to flags when none is waiting) or a flags quiz
+    else:  # a quiz of three questions: a trivia pack (falls back to flags when none is waiting) or a flags quiz
         run(py, "scripts/quiz.py", "--date", date, "--slot", "1", "--format", kind, *([] if upload else ["--keep"]))
         composition = "Quiz"
     os.makedirs(os.path.join(ROOT, "out"), exist_ok=True)

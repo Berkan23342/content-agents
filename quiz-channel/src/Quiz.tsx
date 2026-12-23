@@ -8,7 +8,7 @@ export const display = loadDisplay('normal', {weights: ['400'], subsets: ['latin
 export const body = loadBody('normal', {weights: ['800', '900'], subsets: ['latin']}).fontFamily;
 
 // ---------------------------------------------------------------- props (written by scripts/quiz.py)
-// A vertical 1080x1920 Short: a hook, five questions, then "comment your score".
+// A vertical 1080x1920 Short: a hook, three questions (five until 2026-12-23), then "comment your score".
 // Everything important stays inside x 100-960, y 90-1520: YouTube draws its buttons and the title over the rest.
 export type Question = {
 	type: 'question';

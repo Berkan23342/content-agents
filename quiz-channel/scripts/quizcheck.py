@@ -14,7 +14,7 @@ sys.path.insert(0, os.path.join(os.path.dirname(ROOT), "shared"))
 from novelty import words  # noqa: E402
 
 PACK_TYPES = {"trivia", "truefalse"}
-QUESTIONS = 5
+QUESTIONS = 3  # easy, medium, hard: 25-30 seconds (five, about 43 seconds, until 2026-12-23)
 MAX_TITLE = 22  # the hook shows it in big letters
 MAX_QUESTION = 110
 MAX_OPTION = 24
@@ -56,7 +56,7 @@ def check_pack(spec):
                 raise PackError(f"{where}: 'note' (the short explanation) must be 1-{MAX_NOTE} characters")
     answers = [q["answer"] for q in qs]
     if len(set(answers)) == 1:
-        raise PackError("all five answers are the same; mix them up")
+        raise PackError("all the answers are the same; mix them up")
 
 
 STOP = {"a", "an", "the", "is", "are", "was", "of", "in", "on", "to", "and", "or", "what", "which", "who", "how", "many",

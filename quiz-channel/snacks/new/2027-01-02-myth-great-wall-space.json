@@ -4,11 +4,85 @@
   "summary": "A famous belief says the Great Wall of China is visible from space with the naked eye. Myth or fact? Astronauts' own reports say otherwise.",
   "topic": "space",
   "beats": [
-    {"text": "Can you see the Great Wall of China from space with your own eyes? Myth or fact? Pause and guess!", "visual": {"kind": "hook", "emoji": "🧱", "text": "Great Wall: seen from space?"}},
-    {"text": "It is very long, but narrow, about as wide as a road.", "hl": ["very narrow"], "visual": {"kind": "scale", "items": [{"emoji": "🧱", "label": "Wall width", "size": 1}, {"emoji": "🛣️", "label": "Its length", "size": 40}]}},
-    {"text": "Its stone and earth blend into the hills around it.", "visual": {"kind": "emoji", "emoji": "⛰️", "label": "Same colour as the land", "motion": "float"}},
-    {"text": "Time's up. Myth or fact?", "reveal": "Myth! Astronauts have said they could not pick out the wall with the naked eye from orbit. Cities and airports are easier.", "hl": ["Myth"], "visual": {"kind": "choice", "question": "Visible from space by eye?", "options": [{"emoji": "🙅", "label": "Myth"}, {"emoji": "✅", "label": "Fact"}], "answer": 0}},
-    {"text": "The idea is older than spaceflight. Nobody could check it.", "visual": {"kind": "pair", "a": {"emoji": "💭", "label": "Belief"}, "b": {"emoji": "👩‍🚀", "label": "Astronaut reports"}, "vs": true}},
-    {"text": "Bonus: from orbit, wide roads and bright city lights are much easier to spot.", "visual": {"kind": "fact", "emoji": "🌃", "text": "At night, city lights are among the easiest things astronauts see from orbit."}}
+    {
+      "text": "Can you see the Great Wall of China from space? Myth or fact?",
+      "visual": {
+        "kind": "hook",
+        "emoji": "🧱",
+        "text": "Great Wall: seen from space?"
+      },
+      "hl": [
+        "space"
+      ]
+    },
+    {
+      "text": "It is very long, but only about as wide as a road.",
+      "visual": {
+        "kind": "scale",
+        "items": [
+          {
+            "emoji": "🧱",
+            "label": "Wall width",
+            "size": 1
+          },
+          {
+            "emoji": "🛣️",
+            "label": "Its length",
+            "size": 40
+          }
+        ]
+      },
+      "hl": [
+        "wide"
+      ]
+    },
+    {
+      "text": "Decide now!",
+      "visual": {
+        "kind": "choice",
+        "question": "Visible from space by eye?",
+        "options": [
+          {
+            "emoji": "🙅",
+            "label": "Myth"
+          },
+          {
+            "emoji": "✅",
+            "label": "Fact"
+          }
+        ],
+        "answer": 0
+      },
+      "reveal": "Myth! It is too narrow, and it blends into the hills.",
+      "hl": [
+        "Myth"
+      ]
+    },
+    {
+      "text": "Astronauts have said they could not find it by eye.",
+      "visual": {
+        "kind": "pair",
+        "a": {
+          "emoji": "💭",
+          "label": "Belief"
+        },
+        "b": {
+          "emoji": "👩‍🚀",
+          "label": "Astronaut reports"
+        },
+        "vs": true
+      }
+    },
+    {
+      "text": "City lights at night are far easier to spot.",
+      "visual": {
+        "kind": "fact",
+        "emoji": "🌃",
+        "text": "At night, city lights are among the easiest things astronauts see from orbit."
+      },
+      "hl": [
+        "City lights"
+      ]
+    }
   ]
 }

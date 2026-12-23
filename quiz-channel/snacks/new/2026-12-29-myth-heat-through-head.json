@@ -4,11 +4,73 @@
   "summary": "A winter classic says most of your body heat escapes through your head. Studies of how the body loses heat tell a different story.",
   "topic": "health",
   "beats": [
-    {"text": "You lose most of your body heat through your head. Myth or fact? Pause and guess!", "visual": {"kind": "hook", "emoji": "🧢", "text": "Most heat leaves your head?"}},
-    {"text": "Researchers measure how much heat each body part gives off in the cold.", "hl": ["measure"], "visual": {"kind": "emoji", "emoji": "🌡️", "label": "Measuring heat", "motion": "float"}},
-    {"text": "Time's up. Myth or fact?", "reveal": "Myth! Your head loses heat like any other bare skin, in line with its size.", "hl": ["Myth"], "visual": {"kind": "choice", "question": "Is most body heat lost through the head?", "options": [{"emoji": "🙅", "label": "Myth"}, {"emoji": "✅", "label": "Fact"}], "answer": 0}},
-    {"text": "Your head is only a small part of your skin. Bare skin anywhere loses heat about equally.", "hl": ["small part"], "visual": {"kind": "pair", "a": {"emoji": "🧢", "label": "Most heat lost"}, "b": {"emoji": "🧥", "label": "Heat lost evenly"}, "vs": true}},
-    {"text": "A hat helps because it covers skin, just like gloves or a scarf would.", "visual": {"kind": "steps", "items": [{"emoji": "🧤", "label": "Gloves"}, {"emoji": "🧣", "label": "Scarf"}, {"emoji": "🧢", "label": "Hat"}]}},
-    {"text": "The myth likely grew from tests where only the head was bare. It was the only place heat could escape.", "hl": ["only the head"], "visual": {"kind": "fact", "emoji": "❄️", "text": "Dress warmly everywhere: covering any bare skin keeps you warmer."}}
+    {
+      "text": "You lose most of your body heat through your head. Myth or fact?",
+      "visual": {
+        "kind": "hook",
+        "emoji": "🧢",
+        "text": "Most heat leaves your head?"
+      },
+      "hl": [
+        "head"
+      ]
+    },
+    {
+      "text": "Researchers tested people in the cold to find out.",
+      "visual": {
+        "kind": "emoji",
+        "emoji": "🌡️",
+        "label": "Measuring heat",
+        "motion": "float"
+      }
+    },
+    {
+      "text": "Lock it in!",
+      "visual": {
+        "kind": "choice",
+        "question": "Is most body heat lost through the head?",
+        "options": [
+          {
+            "emoji": "🙅",
+            "label": "Myth"
+          },
+          {
+            "emoji": "✅",
+            "label": "Fact"
+          }
+        ],
+        "answer": 0
+      },
+      "reveal": "Myth! Your head loses about as much heat as any other skin its size.",
+      "hl": [
+        "Myth"
+      ]
+    },
+    {
+      "text": "It feels that way because the rest of you is usually covered.",
+      "visual": {
+        "kind": "pair",
+        "a": {
+          "emoji": "🧢",
+          "label": "Mostly the head"
+        },
+        "b": {
+          "emoji": "🧤",
+          "label": "Any bare skin"
+        },
+        "vs": true
+      },
+      "hl": [
+        "covered"
+      ]
+    },
+    {
+      "text": "So a hat helps, but so do gloves.",
+      "visual": {
+        "kind": "fact",
+        "emoji": "❄️",
+        "text": "Covering any bare skin keeps you warmer, not just your head."
+      }
+    }
   ]
 }

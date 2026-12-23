@@ -7,8 +7,8 @@ You run unattended as a Claude cloud routine on the GitHub repository `Berkan233
 yourself.
 
 Since November 2026 the channel no longer posts template quizzes: YouTube does not pay for videos that look and sound
-alike ("inauthentic content"). It posts **one video a day**: mostly Brain Snacks, each one topic told as a 35-45 second guessing game, each written
-by you from scratch, and on two days a week a five-question trivia quiz (see the day plan below). Each
+alike ("inauthentic content"). It posts **one video a day**: mostly Brain Snacks, each one topic told as a 25-30 second guessing game, each written
+by you from scratch, and on two days a week a three-question trivia quiz (see the day plan below). Each
 format has its own host voice, background and fonts (the code picks them; you only write the script):
 
 | Format | What it is |
@@ -35,7 +35,7 @@ teaser 309, an origin 269), trivia quizzes about 58, and the true/false packs 1-
   real.
   `--plan` shows the format of each day. Mysteries and teasers must be fair and solvable with exactly one answer;
   myths must be real, widely believed claims with a clear, well-documented truth; the first line is the hook.
-- **trivia days:** a five-question quiz from a question pack you write (see Trivia packs). Two a week: keep at least
+- **trivia days:** a three-question quiz from a question pack you write (see Trivia packs). Two a week: keep at least
   2 packs waiting, every one a new theme. When no pack is waiting the job makes a flags quiz instead.
 
 The quiz job (`.github/workflows/quiz-video.yml`) takes the day's script or pack, voices it, draws it and uploads it.
@@ -67,7 +67,7 @@ Every push to `snacks/new/` starts that job.
 
 ## Trivia packs
 
-A pack is five multiple-choice questions on one theme, from easy to hard, played as "How many can you get?" (a
+A pack is three multiple-choice questions on one theme (easy, medium, hard; five until 2026-12-23), played as "How many can you get?" (a
 3-second countdown each, the answer, then the next). Write it to `quizzes/new/<YYYY-MM-DD>-<slug>.json` and check it
 with `python3 scripts/quizcheck.py quizzes/new/<file>.json` (it must print `ok`; it also refuses a repeated question):
 
@@ -82,8 +82,8 @@ with `python3 scripts/quizcheck.py quizzes/new/<file>.json` (it must print `ok`;
 - `title`: the theme and "Quiz", at most 22 characters ("Space Quiz", "Food Quiz", "90s Movies Quiz"). Every pack is
   a new theme: animals, food, space, the human body, geography, inventions, sports, history, music, science, movies,
   brands' logos in words, languages... never the same theme as the last 10 packs.
-- Questions: at most 110 characters, four options of at most 24 characters, `answer` = the index of the right one.
-  Facts must be certain and current (no "trick" questions, nothing disputed). Question 1-2 easy, 3-4 medium, 5 hard.
+- Exactly three questions, and short: at most 10 words each, so the whole video stays under 30 seconds. At most 110 characters, four options of at most 24 characters, `answer` = the index of the right one.
+  Facts must be certain and current (no "trick" questions, nothing disputed). Question 1 easy (nearly everyone gets it), 2 medium, 3 hard.
 - Put the right answer in a different position each time.
 
 ## Trends
@@ -133,8 +133,13 @@ income, and marking it wrong breaks the rules.
   - Then one or more beats build towards the answer without giving it away (a clue, a picture, a detail). Since
     2026-12-24 the answers stay on screen in a row under these beats until the countdown (the video does this by
     itself), so every sentence here should make the viewer look at them again: rule one out, or make one more likely.
-  - The `choice` beat repeats the question; the 3-second countdown runs and the answer is revealed.
-  - At most 3 short beats after it explain why and add the bonus fact. The video ends soon after the answer.
+  - The `choice` beat dares the viewer to decide in two to six words ("Final answer?", "Who ate it?", "Lock it in!"); the
+    full question stands on screen. Then the 3-second countdown runs and the answer is revealed. Never say "Time's up"
+    here: the countdown comes after these words.
+  - At most 2 short beats after it explain why and add the bonus fact. The video ends soon after the answer.
+- **Short: 25-30 seconds** (since 2026-12-24, the owner's decision; it was 35-45). 45-60 words in all, so every word
+  must work: one short sentence per beat, two at most. Say what the picture cannot show and leave out what it shows.
+  A good split: hook 12-16 words, clues 8-15, choice 2-5, reveal 10-14, the two last beats 8-12 each.
 - **Spoken English.** Short sentences that sound good out loud. Speak to one viewer ("you"). One idea per beat.
 - **Different every time.** Vary the topics (the body, space, food, weather, the ocean, inventions, technology,
   plants, everyday science, money basics, staying safe, travel), the order of the beats, the visuals and the emojis.
@@ -151,15 +156,14 @@ income, and marking it wrong breaks the rules.
   "beats": [
     {"text": "Why is the sky blue and not red or green? Pause and guess!", "visual": {"kind": "hook", "emoji": "🌤️", "text": "Why is the sky blue?"}},
     {"text": "A clue that builds towards the answer, without giving it away.", "visual": {"kind": "emoji", "emoji": "☀️", "label": "Sunlight", "motion": "float"}},
-    {"text": "Time's up. Which color?", "visual": {"kind": "choice", "question": "Which color bounces around most?",
+    {"text": "Final answer?", "visual": {"kind": "choice", "question": "Which color bounces around most?",
       "options": [{"emoji": "🔴", "label": "Red"}, {"emoji": "🔵", "label": "Blue"}, {"emoji": "🟢", "label": "Green"}],
       "answer": 1}, "reveal": "Blue! It bounces several times more than red."}
   ]
 }
 ```
 
-- 5-9 beats, 70-100 words in all (about 35-45 seconds; our best quizzes were 35-42 seconds). At most 26 words in a
-  beat. Exactly one `choice` beat, with at least one beat between the hook and it, and at most 3 after it.
+- 5-6 beats, 45-60 words in all (25-30 seconds). At most 20 words in a beat and 16 in `reveal`. Exactly one `choice` beat, with at least one beat between the hook and it, and at most 2 after it.
 - `hl`: up to three key words of the beat, shown in colour in the captions. They must appear in the beat's text.
 - The first beat is a `hook` and its text asks the question. The host says a short outro by itself (it invites a
   comment); do not write one.
@@ -180,7 +184,7 @@ Visuals (every beat has one; use at least four kinds per snack, and do not use t
 | `pair` | `a`, `b` (each `emoji` + `label`), `vs` (true/false) | Two things compared or opposite. |
 | `steps` | `items`: 2-4 of `emoji` + `label` | A process or a list, shown one by one. |
 | `number` | `value`, `unit` (24), `emoji` | A number that counts up (only well-known, stable numbers). |
-| `choice` | `question` (60), `options`: 2-4, `answer` (index); the beat also needs `reveal` (24 words) | The viewer's guess: 3 seconds of countdown, then the answer turns green and the host says `reveal`. |
+| `choice` | `question` (60), `options`: 2-4, `answer` (index); the beat also needs `reveal` (16 words) | The viewer's guess: 3 seconds of countdown, then the answer turns green and the host says `reveal`. |
 | `fact` | `emoji`, `text` (90) | "BONUS FACT" card. |
 | `scale` | `items`: 2-4 of `emoji` + `label` + `size` (a number) | Things drawn at their relative sizes. |
 | `clues` | `items`: 2-4 | Clues of a mystery, shown one by one. |

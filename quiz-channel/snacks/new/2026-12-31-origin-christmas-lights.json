@@ -5,10 +5,86 @@
   "summary": "Long before electric string lights, people lit their winter trees with something else. Can you guess what, and how it changed?",
   "topic": "history",
   "beats": [
-    {"text": "Before electric bulbs, people still lit up their winter trees. Was it candles, glowing coals or lanterns?", "visual": {"kind": "hook", "emoji": "🎄", "text": "What lit trees before bulbs?"}},
-    {"text": "Centuries ago in Europe, families brought evergreen trees indoors for winter. Homes were dark, and a little light felt special.", "hl": ["evergreen"], "visual": {"kind": "emoji", "emoji": "🌲", "label": "Winter tree", "motion": "float"}},
-    {"text": "Time's up. What did they use?", "reveal": "Small candles, fixed to the branches. Pretty, but they burned down quickly.", "hl": ["candles"], "visual": {"kind": "choice", "question": "What lit the first trees?", "options": [{"emoji": "🕯️", "label": "Candles"}, {"emoji": "🪨", "label": "Hot coals"}, {"emoji": "🏮", "label": "Lanterns"}], "answer": 0}},
-    {"text": "Then electricity arrived. In the 1880s, someone wired a tree with tiny bulbs, and later, ready-made strings made it easy.", "hl": ["1880s"], "visual": {"kind": "steps", "items": [{"emoji": "🕯️", "label": "Candles"}, {"emoji": "💡", "label": "First bulbs"}, {"emoji": "🧵", "label": "Ready strings"}, {"emoji": "✨", "label": "Today's lights"}]}},
-    {"text": "Bulbs were far safer than flames, so lit trees spread into ordinary homes.", "visual": {"kind": "fact", "emoji": "💡", "text": "The first electric tree lights came only a few years after the light bulb itself."}}
+    {
+      "text": "What lit up Christmas trees before electric bulbs? Candles, glowing coals or lanterns?",
+      "visual": {
+        "kind": "hook",
+        "emoji": "🎄",
+        "text": "What lit trees before bulbs?"
+      }
+    },
+    {
+      "text": "Centuries ago, families carried evergreen trees into dark winter homes.",
+      "visual": {
+        "kind": "emoji",
+        "emoji": "🌲",
+        "label": "Winter tree",
+        "motion": "float"
+      },
+      "hl": [
+        "dark"
+      ]
+    },
+    {
+      "text": "Take a guess!",
+      "visual": {
+        "kind": "choice",
+        "question": "What lit the first trees?",
+        "options": [
+          {
+            "emoji": "🕯️",
+            "label": "Candles"
+          },
+          {
+            "emoji": "🪨",
+            "label": "Hot coals"
+          },
+          {
+            "emoji": "🏮",
+            "label": "Lanterns"
+          }
+        ],
+        "answer": 0
+      },
+      "reveal": "Candles! Real flames on the branches. Pretty, but risky.",
+      "hl": [
+        "Candles"
+      ]
+    },
+    {
+      "text": "In the 1880s someone wired a tree with tiny bulbs. Later, ready-made strings made it easy.",
+      "visual": {
+        "kind": "steps",
+        "items": [
+          {
+            "emoji": "🕯️",
+            "label": "Candles"
+          },
+          {
+            "emoji": "💡",
+            "label": "First bulbs"
+          },
+          {
+            "emoji": "🧵",
+            "label": "Ready strings"
+          },
+          {
+            "emoji": "✨",
+            "label": "Today's lights"
+          }
+        ]
+      },
+      "hl": [
+        "1880s"
+      ]
+    },
+    {
+      "text": "Bulbs were much safer, so lit trees spread.",
+      "visual": {
+        "kind": "fact",
+        "emoji": "💡",
+        "text": "The first electric tree lights came only a few years after the light bulb itself."
+      }
+    }
   ]
 }

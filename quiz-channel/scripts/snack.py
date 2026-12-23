@@ -166,7 +166,7 @@ def build(spec, seed):
         lead = 0.05 if i == 0 else 0.15
         d = say(start + lead, beat["text"])
         chunks += chunks_for(beat["text"], beat.get("hl", []), start + lead + 0.02, start + lead + d, b.f)
-        end = start + lead + d + 0.35
+        end = start + lead + d + 0.25
         if v["kind"] in ("steps", "clues", "scale"):
             n = len(v["items"])
             for i in range(n):
@@ -191,7 +191,7 @@ def build(spec, seed):
     b.sfx.append((end_at + 0.1, "cheer"))
     d = say(end_at + 0.2, outro)
     chunks += chunks_for(outro, [], end_at + 0.22, end_at + 0.2 + d, b.f)
-    b.t = end_at + 0.2 + d + 0.8
+    b.t = end_at + 0.2 + d + 0.6
     beats[-1]["duration"] = b.f(b.t) - beats[-1]["from"]  # the last visual stays under the end card
     rng = random.Random(seed)
     b.music = [(0, b.t, lambda length, work: quiz_music(length, work, f"snack-{seed}"))]

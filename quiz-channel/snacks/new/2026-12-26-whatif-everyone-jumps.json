@@ -4,10 +4,82 @@
   "summary": "Imagine every person on Earth jumping at the same moment. The planet is so heavy that it would hardly notice.",
   "topic": "earth",
   "beats": [
-    {"text": "What if everyone on Earth jumped at the same moment? Would the planet shake, wobble, or barely notice?", "visual": {"kind": "hook", "emoji": "🦘", "text": "Everyone jumps at once?"}},
-    {"text": "Billions of people, all pushing off the ground together.", "visual": {"kind": "number", "value": 8, "unit": "billion people", "emoji": "🧍"}},
-    {"text": "Time's up. What would Earth do?", "reveal": "It would barely notice. The planet is far heavier than all of us together.", "hl": ["barely"], "visual": {"kind": "choice", "question": "What would Earth do?", "options": [{"emoji": "🌋", "label": "Shake hard"}, {"emoji": "🌍", "label": "Barely notice"}, {"emoji": "🌀", "label": "Wobble badly"}], "answer": 1}},
-    {"text": "Here is why it barely matters. Our weight is tiny next to the whole planet.", "visual": {"kind": "steps", "items": [{"emoji": "🦘", "label": "Everyone pushes down"}, {"emoji": "🌍", "label": "Earth moves a tiny bit"}, {"emoji": "⬇️", "label": "We land, it settles"}]}},
-    {"text": "Earth would shift by less than the width of an atom, far too small to measure.", "visual": {"kind": "fact", "emoji": "🔬", "text": "Earth is so massive that humanity jumping would be far too small to detect."}}
+    {
+      "text": "What if everyone on Earth jumped at once? Would it shake, wobble, or barely notice?",
+      "visual": {
+        "kind": "hook",
+        "emoji": "🦘",
+        "text": "Everyone jumps at once?"
+      }
+    },
+    {
+      "text": "Eight billion people, all pushing off together.",
+      "visual": {
+        "kind": "number",
+        "value": 8,
+        "unit": "billion people",
+        "emoji": "🧍"
+      },
+      "hl": [
+        "Eight billion"
+      ]
+    },
+    {
+      "text": "Lock in your answer!",
+      "visual": {
+        "kind": "choice",
+        "question": "What would Earth do?",
+        "options": [
+          {
+            "emoji": "🌋",
+            "label": "Shake hard"
+          },
+          {
+            "emoji": "🌍",
+            "label": "Barely notice"
+          },
+          {
+            "emoji": "🌀",
+            "label": "Wobble badly"
+          }
+        ],
+        "answer": 1
+      },
+      "reveal": "It would barely notice. The planet is far heavier than all of us together.",
+      "hl": [
+        "barely"
+      ]
+    },
+    {
+      "text": "We push it down a tiny bit, then land, and it moves back.",
+      "visual": {
+        "kind": "steps",
+        "items": [
+          {
+            "emoji": "🦘",
+            "label": "Everyone pushes down"
+          },
+          {
+            "emoji": "🌍",
+            "label": "Earth moves a tiny bit"
+          },
+          {
+            "emoji": "⬇️",
+            "label": "We land, it settles"
+          }
+        ]
+      }
+    },
+    {
+      "text": "That shift is smaller than an atom.",
+      "visual": {
+        "kind": "fact",
+        "emoji": "🔬",
+        "text": "Next to a whole planet, all of humanity weighs almost nothing."
+      },
+      "hl": [
+        "atom"
+      ]
+    }
   ]
 }
