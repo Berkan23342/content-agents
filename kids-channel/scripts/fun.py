@@ -64,6 +64,17 @@ def icon(name, color=None):
     return {"kind": "icon", "value": name, "color": color or CAST.get(name, (0, 0, 0, "#FF8A1F"))[3]}
 
 
+# The rich drawing style (src/rich) is ready but stays off until the new openings have been measured (2026-12-28).
+# To switch it on, put the first date here, for example "2026-12-30". KIDS_GFX=2 turns it on for a test build.
+RICH_FROM = None
+
+
+def gfx_for(day):
+    if os.environ.get("KIDS_GFX"):
+        return int(os.environ["KIDS_GFX"])
+    return 2 if RICH_FROM and day.isoformat() >= RICH_FROM else 1
+
+
 def body(hero):
     return {**hero, "body": True}
 
@@ -1206,7 +1217,7 @@ def main():
 
     wav_rel = write_audio(b, work, name)
     season, look = look_for(day, "fun")
-    props = {"durationInFrames": b.f(b.t), "audio": wav_rel, "scenes": b.scenes, "thumb": thumb, "season": season, "look": look}
+    props = {"durationInFrames": b.f(b.t), "audio": wav_rel, "scenes": b.scenes, "thumb": thumb, "season": season, "look": look, "gfx": gfx_for(day)}
     write_json(work, props, {"title": meta["title"][:100], "description": description(b, meta, ep_no), "tags": meta["tags"]})
     if kind == "story":  # archive the scripts this video used
         used = os.path.join(STORY_DIR, "used", a.date)
@@ -1238,7 +1249,7 @@ def daily(date):
     meta, thumb = fmt_daily(b, random.Random(f"daily-{date}"), ep_no, [s for _, s in picked], kind)
     wav_rel = write_audio(b, work, name)
     season, look = look_for(day, "story")
-    props = {"durationInFrames": b.f(b.t), "audio": wav_rel, "scenes": b.scenes, "thumb": thumb, "season": season, "look": look,
+    props = {"durationInFrames": b.f(b.t), "audio": wav_rel, "scenes": b.scenes, "thumb": thumb, "season": season, "look": look, "gfx": gfx_for(day),
              "stories": b.stories}
     write_json(work, props, {"title": meta["title"][:100], "description": description(b, meta, ep_no), "tags": meta["tags"]})
     used = os.path.join(STORY_DIR, "used", date)
@@ -1279,7 +1290,7 @@ def weekly(date):
     meta, thumb = fmt_daily(b, random.Random(f"weekly-{date}"), ep_no, specs, kind, weekly=True)
     wav_rel = write_audio(b, work, name)
     season, look = look_for(day, "weekly")
-    props = {"durationInFrames": b.f(b.t), "audio": wav_rel, "scenes": b.scenes, "thumb": thumb, "season": season, "look": look,
+    props = {"durationInFrames": b.f(b.t), "audio": wav_rel, "scenes": b.scenes, "thumb": thumb, "season": season, "look": look, "gfx": gfx_for(day),
              "stories": b.stories}
     write_json(work, props, {"title": meta["title"][:100], "description": description(b, meta, ep_no), "tags": meta["tags"]})
     print(f"weekly {date}: {len(specs)} stories, {b.t / 60:.1f} min, {len(b.scenes)} scenes")
@@ -1362,7 +1373,7 @@ def themed(date):
     meta, thumb = fmt_daily(b, random.Random(f"themed-{date}"), ep_no, specs, kind, weekly=True, collection=label)
     wav_rel = write_audio(b, work, name)
     season, look = look_for(day, "themed")
-    props = {"durationInFrames": b.f(b.t), "audio": wav_rel, "scenes": b.scenes, "thumb": thumb, "season": season, "look": look,
+    props = {"durationInFrames": b.f(b.t), "audio": wav_rel, "scenes": b.scenes, "thumb": thumb, "season": season, "look": look, "gfx": gfx_for(day),
              "stories": b.stories}
     write_json(work, props, {"title": meta["title"][:100], "description": description(b, meta, ep_no), "tags": meta["tags"]})
     lines = [l for l in open(THEMED_LOG)] if os.path.exists(THEMED_LOG) else []
@@ -1441,7 +1452,8 @@ def check_only(path):
     wav_rel = write_audio(b, work, "check-story")
     starts = [sc["from"] for sc in b.scenes]
     write_json(work, {"durationInFrames": b.f(b.t), "audio": wav_rel, "scenes": b.scenes,
-                      "thumb": {"title": [spec["title"]], "heroes": [], "bg": "park"}}, {})
+                      "thumb": {"title": [spec["title"]], "heroes": [], "bg": "park"},
+                      "season": look_for(dt.date.today())[0], "look": 3, "gfx": gfx_for(dt.date.today())}, {})
     print(f"ok: {spec['title']!r} {b.t:.1f}s, {len(b.scenes) - 1} shots, shot start frames {starts[1:]}")
     if not 60 <= b.t <= 200:
         print("warning: aim for 60-200 seconds")

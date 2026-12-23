@@ -3,6 +3,8 @@ import {AbsoluteFill, Audio, Sequence, interpolate, spring, staticFile, useCurre
 import {FloatingBalloon, Look, PopWord, RAINBOW, Season, blinkAt, textStyle} from './common';
 import {Bg, DanceScene, EggScene, FunScene, Rays, Scenery, ShadowScene, StoryCards, StoryScene, TitleCard, storyCam} from './Fun';
 import {Hero, HeroView, Pop} from './hero';
+import {Gfx} from './rich/kit';
+import {RichDefs, RichFront} from './rich/places';
 import {mix} from './shapes';
 
 // ---------------------------------------------------------------- props (written by scripts/episode.py and scripts/fun.py)
@@ -27,6 +29,7 @@ type Scene =
 	| FunScene;
 
 export type EpisodeProps = {
+	gfx?: 1 | 2; // the drawing style: 1 flat (default), 2 rich (src/rich); set by scripts/fun.py
 	durationInFrames: number;
 	audio: string;
 	scenes: Scene[];
@@ -212,7 +215,7 @@ const Outro: React.FC<{byeAt: number; top?: string}> = ({byeAt, top = 'Great job
 );
 
 // ---------------------------------------------------------------- compositions
-export const Episode: React.FC<EpisodeProps> = ({scenes, audio, season = 'spring', look = 0}) => {
+export const Episode: React.FC<EpisodeProps> = ({scenes, audio, season = 'spring', look = 0, gfx = 1}) => {
 	const frame = useCurrentFrame();
 	const current = scenes.find((s) => frame >= s.from && frame < s.from + s.duration);
 	const tint = current && current.type === 'focus' ? current.tint : null;
@@ -223,7 +226,9 @@ export const Episode: React.FC<EpisodeProps> = ({scenes, audio, season = 'spring
 	const tx = Math.min(0, Math.max(1920 - 1920 * z, 960 - cam.x * z));
 	const ty = Math.min(0, Math.max(1080 - 1080 * z, 540 - 560 * z));
 	return (
+		<Gfx.Provider value={gfx}>
 		<Look.Provider value={{season, seed: look}}>
+		{gfx === 2 ? <RichDefs /> : null}
 		<AbsoluteFill style={{transform: `translate(${tx}px, ${ty}px) scale(${z})`, transformOrigin: '0 0'}}>
 			<Scenery bg={bg} tint={tint} />
 			{scenes.map((s, i) => (
@@ -242,6 +247,7 @@ export const Episode: React.FC<EpisodeProps> = ({scenes, audio, season = 'spring
 			))}
 			{audio ? <Audio src={staticFile(audio)} /> : null}
 		</AbsoluteFill>
+		{gfx === 2 ? <RichFront bg={bg} /> : null}
 		{scenes.map((s, i) =>
 			s.type === 'story' && s.cards && s.cards.length ? (
 				<Sequence key={`cards${i}`} from={s.from} durationInFrames={s.duration}>
@@ -250,6 +256,7 @@ export const Episode: React.FC<EpisodeProps> = ({scenes, audio, season = 'spring
 			) : null,
 		)}
 		</Look.Provider>
+		</Gfx.Provider>
 	);
 };
 
@@ -258,7 +265,7 @@ export const Episode: React.FC<EpisodeProps> = ({scenes, audio, season = 'spring
 // Four layouts, a different one each day (fun.py "layout"), so the channel page does not look like one template:
 //   0 hero left, title right   1 hero right, title left   2 title on top, heroes and the story's prop below
 //   3 a big close-up of the hero, the title in a speech bubble
-const StoryThumbnail: React.FC<EpisodeProps> = ({thumb, season = 'spring', look = 0}) => {
+const StoryThumbnail: React.FC<EpisodeProps> = ({thumb, season = 'spring', look = 0, gfx = 1}) => {
 	const [main, second] = thumb.heroes;
 	const layout = (thumb.layout ?? 0) % 4;
 	const words = thumb.title.join(' ').split(' ');
@@ -298,7 +305,7 @@ const StoryThumbnail: React.FC<EpisodeProps> = ({thumb, season = 'spring', look 
 		<Look.Provider value={{season, seed: look}}>
 			<AbsoluteFill>
 				<Scenery bg={thumb.bg ?? 'day'} tint={null} />
-				<AbsoluteFill style={{background: 'radial-gradient(ellipse at 50% 60%, rgba(255,255,255,0) 35%, rgba(0,0,0,0.28) 100%)'}} />
+				<AbsoluteFill style={{background: gfx === 2 ? 'radial-gradient(ellipse at 50% 60%, rgba(255,255,255,0) 45%, rgba(20,40,100,0.2) 100%)' : 'radial-gradient(ellipse at 50% 60%, rgba(255,255,255,0) 35%, rgba(0,0,0,0.28) 100%)'}} />
 				{layout === 0 ? (
 					<>
 						<Rays x={560} y={700} r={760} color={thumb.rays ?? '#fff6b0'} opacity={0.55} frame={0} count={18} />
@@ -353,8 +360,8 @@ const StoryThumbnail: React.FC<EpisodeProps> = ({thumb, season = 'spring', look 
 };
 
 export const EpisodeThumbnail: React.FC<EpisodeProps> = (props) => {
-	const {thumb, season = 'spring', look = 0} = props;
-	if (thumb.badge) return <StoryThumbnail {...props} />;
+	const {thumb, season = 'spring', look = 0, gfx = 1} = props;
+	if (thumb.badge) return <Gfx.Provider value={gfx}>{gfx === 2 ? <RichDefs /> : null}<StoryThumbnail {...props} /></Gfx.Provider>;
 	const n = thumb.heroes.length;
 	return (
 		<Look.Provider value={{season, seed: look}}>

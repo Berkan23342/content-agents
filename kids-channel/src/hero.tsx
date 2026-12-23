@@ -2,6 +2,7 @@ import React from 'react';
 import {AbsoluteFill, interpolate, spring, useCurrentFrame, useVideoConfig} from 'remotion';
 import {textStyle} from './common';
 import {Buddy, Critter, Pose, hasBody} from './critter';
+import {Gfx} from './rich/kit';
 import {ALL_ICONS, Icon, ShapeFace} from './library';
 import {Balloon, mix} from './shapes';
 
@@ -16,6 +17,8 @@ export type Hero = {
 
 /** A full-body character standing with its feet on (x, feetY). */
 export const Character: React.FC<{hero: Hero; x: number; feetY: number; height: number; pose: Pose}> = ({hero, x, feetY, height, pose}) => {
+	const gfx = React.useContext(Gfx);
+	const rich = gfx === 2 && hero.kind === 'icon' && hasBody(hero.value); // drawn with its own shading
 	let node: React.ReactNode;
 	let width: number;
 	if (hero.kind === 'icon' && hasBody(hero.value)) {
@@ -40,7 +43,7 @@ export const Character: React.FC<{hero: Hero; x: number; feetY: number; height: 
 				top: feetY - height,
 				width,
 				height,
-				filter: hero.shadow ? 'brightness(0) opacity(0.82)' : 'drop-shadow(0 10px 0 rgba(0,0,0,0.10))',
+				filter: hero.shadow ? 'brightness(0) opacity(0.82)' : rich ? undefined : gfx === 2 ? 'url(#plump)' : 'drop-shadow(0 10px 0 rgba(0,0,0,0.10))',
 			}}
 		>
 			{node}
@@ -140,6 +143,7 @@ export const EggView: React.FC<{value: string; color: string; size: number; crac
 
 /** Draws any hero centred on (x, y) with the given visual size. */
 export const HeroView: React.FC<{hero: Hero; x: number; y: number; size: number; blink: number}> = ({hero, x, y, size, blink}) => {
+	const gfx = React.useContext(Gfx);
 	if (hero.body) return <Character hero={hero} x={x} feetY={y + size / 2} height={size} pose={{blink, arms: 'down'}} />;
 	const box = (child: React.ReactNode, w = size, h = size) => (
 		<div
@@ -152,7 +156,7 @@ export const HeroView: React.FC<{hero: Hero; x: number; y: number; size: number;
 				display: 'flex',
 				alignItems: 'center',
 				justifyContent: 'center',
-				filter: hero.shadow ? 'brightness(0) opacity(0.82)' : 'drop-shadow(0 10px 0 rgba(0,0,0,0.10))',
+				filter: hero.shadow ? 'brightness(0) opacity(0.82)' : gfx === 2 && hero.kind !== 'number' && hero.kind !== 'letter' ? 'url(#plump)' : 'drop-shadow(0 10px 0 rgba(0,0,0,0.10))',
 			}}
 		>
 			{child}

@@ -1,6 +1,8 @@
 import React from 'react';
 import {ALL_ICONS} from './library';
 import {mix} from './shapes';
+import {RichCritter, hasRich} from './rich/animals';
+import {Gfx} from './rich/kit';
 
 /** How a full-body character is posed on one frame. */
 export type Pose = {
@@ -81,6 +83,8 @@ const armAngles = (pose: Pose): [number, number] => {
 
 /** A full-body animal: the head art from the icon library on a little body with arms and feet. viewBox 200x300. */
 export const Critter: React.FC<{name: string; color: string; height: number; pose: Pose}> = ({name, color, height, pose}) => {
+	const gfx = React.useContext(Gfx);
+	if (gfx === 2 && hasRich(name)) return <RichCritter name={name} color={color} height={height} pose={pose} />;
 	const Head = ALL_ICONS[name];
 	let [body, belly, feet] = BODY[name];
 	if (!body) {

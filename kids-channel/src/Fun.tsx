@@ -1,6 +1,8 @@
 import React from 'react';
 import {AbsoluteFill, interpolate, spring, useCurrentFrame, useVideoConfig} from 'remotion';
 import {Background, Birds, Cloud, LEAVES, Land, LandColors, Look, PopWord, RAINBOW, Weather, blinkAt, textStyle} from './common';
+import {Gfx} from './rich/kit';
+import {RichPlace, hasPlace} from './rich/places';
 import {Pose} from './critter';
 import {Character, EggView, Hero, HeroView, Pop, SpeechBubble} from './hero';
 import {Icon} from './library';
@@ -295,6 +297,8 @@ const DiscoBall: React.FC<{frame: number}> = ({frame}) => (
 /** The whole-screen backdrop for a scene. */
 export const Scenery: React.FC<{bg: Bg; tint: string | null}> = ({bg, tint}) => {
 	const frame = useCurrentFrame();
+	const gfx = React.useContext(Gfx);
+	if (gfx === 2 && hasPlace(bg)) return <RichPlace bg={bg} />;
 	if (bg === 'night') {
 		return (
 			<AbsoluteFill style={{background: 'linear-gradient(#0a1238 0%, #1c2a66 60%, #34468a 100%)'}}>
@@ -871,6 +875,7 @@ export const TitleCard: React.FC<{scene: Extract<FunScene, {type: 'title'}>}> = 
 export const StoryScene: React.FC<{scene: Extract<FunScene, {type: 'story'}>}> = ({scene}) => {
 	const frame = useCurrentFrame();
 	const {fps} = useVideoConfig();
+	const gfx = React.useContext(Gfx);
 	const poses = scene.actors.map((a, i) => actorPose(a, frame, i));
 	const visible = (a: {from?: number; until?: number}) => (a.from === undefined || frame >= a.from) && (a.until === undefined || frame < a.until);
 	const iris = Math.min(clamp(frame / 12), clamp((scene.duration - frame) / 12)) * 1250;
@@ -904,7 +909,7 @@ export const StoryScene: React.FC<{scene: Extract<FunScene, {type: 'story'}>}> =
 									width: a.size * 0.48,
 									height: 30,
 									borderRadius: '50%',
-									background: 'rgba(0,0,0,0.14)',
+									background: gfx === 2 ? 'radial-gradient(closest-side, rgba(16,37,44,0.42), rgba(16,37,44,0.26) 55%, transparent)' : 'rgba(0,0,0,0.14)',
 									transform: `scale(${1 - lift * 0.5})`,
 								}}
 							/>
@@ -968,7 +973,7 @@ const StoryCard: React.FC<{card: Card}> = ({card}) => {
 			<div style={{position: 'absolute', right: 90, top: 230, width: 230, height: 230, borderRadius: '50%', background: '#FF6FB5',
 				border: '10px solid white', boxShadow: '0 10px 0 rgba(0,0,0,0.18)', display: 'flex', alignItems: 'center',
 				justifyContent: 'center', transform: `scale(${s})`}}>
-				<span style={{...textStyle('white', 160), lineHeight: 1}}>{3 - step}</span>
+				<span style={{...textStyle('white', 160), WebkitTextStroke: '0px', lineHeight: 1}}>{3 - step}</span>
 			</div>
 		);
 	}
