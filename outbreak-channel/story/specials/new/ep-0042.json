@@ -11,89 +11,17 @@
   "ambience": "night",
   "event": "stranger",
   "beats": [
-    {
-      "scene": "elevator",
-      "text": "I'm the lift technician, and the one button I forbade had just let me out.",
-      "hl": [
-        "forbade"
-      ],
-      "doors": "open",
-      "floor": 0,
-      "power": false
-    },
-    {
-      "scene": "hospital",
-      "text": "I jammed the doors with a bucket. A nurse stood in my torch beam.",
-      "hl": [
-        "torch beam"
-      ],
-      "light": "off",
-      "flashlight": true
-    },
-    {
-      "scene": "hospital",
-      "text": "I'm Marta. Six patients live behind that door. I called your lift because the dead are above us.",
-      "hl": [
-        "above us"
-      ],
-      "speaker": "woman",
-      "light": "flicker"
-    },
-    {
-      "scene": "stairwell",
-      "text": "The morgue story was a lie. My old boss told it to hide B, the safest floor.",
-      "hl": [
-        "lie"
-      ],
-      "zombies": true
-    },
-    {
-      "scene": "supplies",
-      "text": "Six cots, a water tank, three tins of soup. Marta had kept them alive.",
-      "hl": [
-        "Six cots"
-      ],
-      "items": [
-        "can:3",
-        "water",
-        "flashlight",
-        "medkit"
-      ]
-    },
-    {
-      "scene": "hospital",
-      "text": "Then the lift hummed. The bucket skidded, and the doors began to close.",
-      "hl": [
-        "close"
-      ],
-      "light": "flicker",
-      "sfx": [
-        "click"
-      ],
-      "alarm": true
-    },
-    {
-      "scene": "elevator",
-      "text": "The car was already rising. The display read five. My forty people.",
-      "hl": [
-        "five"
-      ],
-      "doors": "closed",
-      "floor": 5,
-      "power": false
-    },
-    {
-      "scene": "stairwell",
-      "text": "Something heavy landed on the car roof. Who sent my lift up, and what was riding it?",
-      "hl": [
-        "riding it"
-      ],
-      "zombies": true,
-      "sfx": [
-        "thud"
-      ],
-      "cam": "pull",
-      "hold": 1.0
-    }
+    {"scene": "lobby", "zombies": 4, "light": "flicker", "sfx": ["groan@0.3"], "text": "The dead were one floor above me.", "hl": ["above me"]},
+    {"scene": "elevator", "doors": "open", "floor": 0, "power": false, "sfx": ["creak"], "text": "My only way out was closing.", "hl": ["closing"]},
+    {"scene": "hospital", "light": "off", "flashlight": true, "text": "And a stranger knew my name.", "hl": ["stranger"]},
+    {"scene": "hospital", "speaker": "woman", "light": "flicker", "text": "I'm Marta. I called your lift.", "hl": ["I called"]},
+    {"scene": "elevator", "doors": "open", "floor": 0, "power": false, "text": "I'm the lift technician. B, the basement, was the one floor I'd forbidden.", "hl": ["forbidden"]},
+    {"scene": "elevator", "doors": "open", "floor": 0, "power": false, "sfx": ["bang@0.6"], "text": "I jammed the doors with a bucket.", "hl": ["jammed"]},
+    {"scene": "hospital", "speaker": "woman", "light": "flicker", "text": "Six patients live behind that door. The dead are all above us.", "hl": ["Six patients"]},
+    {"scene": "stairwell", "zombies": true, "text": "The story about B was a lie. My old boss told it to hide the safest floor.", "hl": ["lie"]},
+    {"scene": "supplies", "items": ["can:3", "water", "flashlight", "medkit"], "text": "Six cots, a water tank, three tins of soup. Marta had kept them alive.", "hl": ["Six cots"]},
+    {"scene": "hospital", "light": "flicker", "sfx": ["click"], "alarm": true, "text": "Then the lift hummed. The bucket skidded, and the doors closed.", "hl": ["closed"]},
+    {"scene": "elevator", "doors": "closed", "floor": 5, "power": false, "text": "The car was already rising. The display read five. My forty people.", "hl": ["five"]},
+    {"scene": "stairwell", "zombies": true, "sfx": ["thud"], "cam": "pull", "hold": 1.0, "text": "Something heavy landed on the car roof. Who sent my lift up, and what was riding it?", "hl": ["riding it"]}
   ]
 }

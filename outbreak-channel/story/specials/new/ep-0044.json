@@ -10,83 +10,18 @@
   "summary": "A snowplow driver keeps her engine loud all night to lead the dead away from a school gym. Then a second engine answers.",
   "ambience": "wind",
   "event": "journey",
+  "idea": "outbreak-2026w51-5",
   "beats": [
-    {
-      "scene": "truck",
-      "text": "Recording. I'm the snowplow driver, and my engine is keeping sixty children alive tonight.",
-      "hl": [
-        "engine"
-      ],
-      "wipers": true
-    },
-    {
-      "scene": "school",
-      "text": "The dead hunt by sound. While I rumble, they follow me, not the school gym.",
-      "hl": [
-        "sound"
-      ],
-      "light": "flicker"
-    },
-    {
-      "scene": "street",
-      "text": "Every lap draws a hundred of them into the snow.",
-      "hl": [
-        "hundred"
-      ],
-      "zombies": 6,
-      "fog": true
-    },
-    {
-      "scene": "gas_station",
-      "text": "Third lap. The fuel needle sat on a quarter, and the pumps were empty.",
-      "hl": [
-        "quarter"
-      ],
-      "light": "flicker",
-      "zombies": 2
-    },
-    {
-      "scene": "truck",
-      "text": "Snow thickened. One more lap, I whispered. Just one more.",
-      "hl": [
-        "One more lap"
-      ],
-      "wipers": true
-    },
-    {
-      "scene": "radio",
-      "text": "At two a.m. the radio crackled. For the first time in a week, somebody else was talking.",
-      "hl": [
-        "somebody else"
-      ],
-      "mode": "static",
-      "sfx": [
-        "static"
-      ]
-    },
-    {
-      "scene": "truck",
-      "text": "Then I heard it, far off in the white: a siren, answering my engine.",
-      "hl": [
-        "siren"
-      ],
-      "wipers": true,
-      "sfx": [
-        "siren@1.0"
-      ],
-      "hold": 0.8
-    },
-    {
-      "scene": "street",
-      "text": "Nobody else drives this valley. Who is out there, and are they calling the dead to my school?",
-      "hl": [
-        "Who is out there"
-      ],
-      "zombies": 3,
-      "fog": true,
-      "cam": "pull",
-      "hold": 1.0
-    }
-  ],
-  "idea": "outbreak-2026w51-5"
+    {"scene": "street", "zombies": 10, "fog": true, "sfx": ["groan@0.3"], "text": "A hundred dead were chasing my truck.", "hl": ["hundred dead"]},
+    {"scene": "truck", "wipers": true, "text": "Good. I wanted them to.", "hl": ["wanted"]},
+    {"scene": "school", "light": "flicker", "text": "Sixty children were hiding behind me.", "hl": ["Sixty children"]},
+    {"scene": "truck", "wipers": true, "text": "If my engine stopped, they'd turn around.", "hl": ["stopped"]},
+    {"scene": "street", "zombies": 6, "fog": true, "cam": "left", "text": "I'm the snowplow driver. The dead hunt by sound.", "hl": ["sound"]},
+    {"scene": "forest", "zombies": 7, "fog": true, "text": "So I drove loud laps, all night, away from the school.", "hl": ["loud laps"]},
+    {"scene": "gas_station", "light": "flicker", "zombies": 2, "text": "Third lap. The fuel needle sat on a quarter, and the pumps were empty.", "hl": ["quarter"]},
+    {"scene": "truck", "wipers": true, "text": "Snow thickened. One more lap, I whispered. Just one more.", "hl": ["One more lap"]},
+    {"scene": "radio", "mode": "static", "sfx": ["static"], "text": "At two a.m. the radio crackled. For the first time in a week, somebody else was talking.", "hl": ["somebody else"]},
+    {"scene": "truck", "wipers": true, "sfx": ["siren@1.0"], "hold": 0.8, "text": "Then I heard it, far off in the white: a siren, answering my engine.", "hl": ["siren"]},
+    {"scene": "street", "zombies": 3, "fog": true, "cam": "pull", "hold": 1.0, "text": "Nobody else drives this valley. Who is out there, and are they calling the dead to my school?", "hl": ["Who is out there"]}
+  ]
 }

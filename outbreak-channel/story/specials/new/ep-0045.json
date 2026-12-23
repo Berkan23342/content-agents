@@ -11,82 +11,16 @@
   "ambience": "wind",
   "event": "weather",
   "beats": [
-    {
-      "scene": "truck",
-      "text": "Recording. I'm the snowplow driver, and another engine was howling in the snow.",
-      "hl": [
-        "another engine"
-      ],
-      "wipers": true
-    },
-    {
-      "scene": "truck",
-      "text": "The storm hit like a wall. I couldn't see my own blade.",
-      "hl": [
-        "wall"
-      ],
-      "fog": true,
-      "wipers": true,
-      "alarm": true
-    },
-    {
-      "scene": "street",
-      "text": "I followed the siren to a quarry road. A grader sat there, lights off, a man at the wheel.",
-      "hl": [
-        "grader"
-      ],
-      "zombies": 3,
-      "fog": true
-    },
-    {
-      "scene": "gas_station",
-      "text": "Name's Joss. I've dragged them off the east road three nights. I thought I was alone.",
-      "hl": [
-        "alone"
-      ],
-      "speaker": "man",
-      "light": "flicker"
-    },
-    {
-      "scene": "gas_station",
-      "text": "Same job, opposite sides, and we never knew. His tank was dry. Mine was nearly there.",
-      "hl": [
-        "opposite sides"
-      ],
-      "light": "flicker",
-      "zombies": 2
-    },
-    {
-      "scene": "supplies",
-      "text": "One can of fuel. Enough for one engine until dawn.",
-      "hl": [
-        "one engine"
-      ],
-      "items": [
-        "can:1",
-        "flashlight",
-        "radio",
-        "rope"
-      ]
-    },
-    {
-      "scene": "radio",
-      "text": "Then my radio spoke. A boy: the lights went out, and something is scratching the door.",
-      "hl": [
-        "scratching"
-      ],
-      "speaker": "boy",
-      "mode": "voice"
-    },
-    {
-      "scene": "truck",
-      "text": "If I left, the dead would turn back toward the school. If I stayed, the door might not hold. Which way?",
-      "hl": [
-        "Which way"
-      ],
-      "wipers": true,
-      "cam": "pull",
-      "hold": 1.0
-    }
+    {"scene": "truck", "zombies": 8, "fog": true, "wipers": true, "sfx": ["groan@0.3"], "text": "I couldn't see the road. Only them.", "hl": ["Only them"]},
+    {"scene": "street", "zombies": 7, "fog": true, "sfx": ["siren"], "text": "Something out there was calling them.", "hl": ["calling them"]},
+    {"scene": "truck", "wipers": true, "alarm": true, "text": "A siren, and it wasn't mine.", "hl": ["siren"]},
+    {"scene": "school", "light": "flicker", "text": "Sixty children were counting on me.", "hl": ["Sixty children"]},
+    {"scene": "truck", "wipers": true, "text": "I'm the snowplow driver. My engine keeps the dead away from their school.", "hl": ["away"]},
+    {"scene": "street", "zombies": 3, "fog": true, "text": "I followed the siren. A grader sat there, lights off, a man at the wheel.", "hl": ["grader"]},
+    {"scene": "gas_station", "speaker": "man", "light": "flicker", "text": "Name's Joss. I've dragged them off the east road three nights. I thought I was alone.", "hl": ["alone"]},
+    {"scene": "gas_station", "light": "flicker", "zombies": 2, "text": "Same job, opposite sides, and we never knew. His tank was dry. Mine was nearly there.", "hl": ["opposite sides"]},
+    {"scene": "supplies", "items": ["can:1", "flashlight", "radio", "rope"], "text": "One can of fuel. Enough for one engine until dawn.", "hl": ["one engine"]},
+    {"scene": "radio", "speaker": "boy", "mode": "voice", "sfx": ["static"], "text": "Are you there? The lights went out. Something is scratching at the door.", "hl": ["scratching"]},
+    {"scene": "truck", "wipers": true, "cam": "pull", "hold": 1.0, "text": "If I left, the dead would turn back toward the school. If I stayed, the door might not hold. Which way?", "hl": ["Which way"]}
   ]
 }

@@ -200,6 +200,42 @@ def check_vote_fields(spec):
             raise DiaryError(f"'voted' answers the vote of Day {spec['episode'] - VOTE_AHEAD}, so 'from' is that day")
 
 
+# The first ten seconds (since 2026-12-24). The viewing curves of 12-11 to 12-17 showed that a third to a half of the
+# viewers who had not swiped away left between seconds 4 and 9, while the narrator was still explaining who she is and what the rule is,
+# over one picture. So a part opens on the danger itself, in short lines, and each line is a new picture.
+OPEN_BEATS = 4
+OPEN_WORDS = 8  # about three seconds
+INTRO = re.compile(r"\s*(i'm|i am|my name|recording|this is)\b", re.I)
+
+
+def shows_danger(beat):
+    """Is something dangerous in the picture itself, whatever the text says?"""
+    return bool(beat.get("zombies") or beat.get("zombie") or beat.get("banging") or beat.get("shadow")
+                or beat.get("cracks") or beat.get("doors") == "gap" or beat.get("who") == "zombie")
+
+
+def check_opening(spec):
+    """For the writers: the first OPEN_BEATS beats are short, the first one shows the danger, and nobody explains
+    anything before it. Raises DiaryError."""
+    beats = spec["beats"][:OPEN_BEATS]
+    first = beats[0]["text"]
+    if not shows_danger(beats[0]):
+        raise DiaryError("beat 1 must show the danger in the picture from the first frame: a scene with zombies, 'zombie', "
+                         "doors 'gap', 'banging', 'shadow' or 'cracks'")
+    if INTRO.match(first) or re.search(r"\brules?\b", first, re.I):
+        raise DiaryError("beat 1 explains; open on what is happening right now, and say who you are and what the rule is "
+                         "in beat 5 or 6 (The first ten seconds in AGENT.md)")
+    for i, b in enumerate(beats, 1):
+        n = len(words(b["text"]))
+        if n > OPEN_WORDS:
+            raise DiaryError(f"beat {i}: {n} words; the first {OPEN_BEATS} beats have at most {OPEN_WORDS} words each, so the "
+                             "picture changes about every three seconds")
+        if float(b.get("hold", 0)) > 0.5:
+            raise DiaryError(f"beat {i}: no long 'hold' in the first {OPEN_BEATS} beats")
+    if len({b["scene"] for b in beats}) < 3:
+        raise DiaryError(f"the first {OPEN_BEATS} beats need at least 3 different scenes")
+
+
 TOO_SIMILAR = 0.2  # share of three-word runs shared with an earlier script (today's scripts share at most 0.03)
 
 
@@ -327,6 +363,7 @@ def check_variety(path, spec):
     if len(same) >= EVENT_LIMIT:
         raise DiaryError(f"event '{spec['event']}' is already in {', '.join(same)}; pick another kind of day")
     if special:
+        check_opening(spec)
         if spec.get("kind") not in SPECIAL_KINDS:
             raise DiaryError(f"a special needs 'kind', one of {sorted(SPECIAL_KINDS)} (no 'broadcast': it lost viewers)")
         if spec["kind"] == "journal" and any(o.get("kind") == "journal" for p, o in _recent(path)

@@ -41,14 +41,23 @@ premises (a last bus, a ferry, a lighthouse keeper...).
   the lighthouse." "My daughter's school bus is the last one out, and I'm the driver."
 - **The name** (`mini.name`, 3-26 characters) leads the YouTube title: "The Ferry Line · Part 1/3: Last Boat Out". Short,
   concrete and new: a place, an object or a rule ("The Night Ferry", "Three Knocks", "Lighthouse Rules").
-- **Every part opens with who I am, the rule, the danger.** Our numbers (2026-11-26): the stories that opened with the
-  narrator's role and a rule (a crossing guard with a loud whistle: 125 views; a school caretaker with eleven keys:
-  105) did three to six times better than the ones that opened like an announcement (16 and 27). Part 1's first beat
-  says it in at most two short sentences. Parts 2 and 3 are someone's first video too: their first beat says again in
-  one sentence who the narrator is and what is at stake, then goes on at once ("I'm the ferry pilot, and the last
-  boat is full. Then the engine died.").
+- **The first ten seconds: the danger first, the explaining after (since 2026-12-24, in all three parts).** YouTube's
+  viewing curves showed that of the people who did not swipe away, a third to a half left between seconds 4 and 9, while the
+  narrator was still saying who she is and what the rule is, over one picture. The checker enforces this shape:
+  - **Beat 1 is the danger itself, happening now, and it is in the picture:** a scene with `zombies`, `zombie`, doors
+    `gap`, `banging`, `shadow` or `cracks`. "Dead hands pushed through my lift doors." "A hundred dead were chasing my
+    truck." Never "I'm the...", never the rule, never a greeting.
+  - **Beats 1-4 have at most 8 words each** (about three seconds) and show at least 3 different scenes: every line is a
+    new picture and makes it worse, stranger or more personal ("Good. I wanted them to." "Sixty children were hiding
+    behind me."). No long `hold` here.
+  - **Beats 5 and 6 say who I am and the rule,** each in at most about 14 words with its own picture ("I'm the snowplow
+    driver. The dead hunt by sound." "So I drove loud laps, all night, away from the school."). A role people know and
+    a clear rule still matter: they made our best one-part stories. They just no longer come first.
+  - **Parts 2 and 3 are someone's first video too:** the same shape, with who I am again in beat 5. Open on the
+    moment after the cliffhanger, never on a summary of the last part.
+  - Use words a newcomer understands. A name nobody has met yet ("Marta", "Joss") waits until it is explained.
 - **Shape:**
-  - **Part 1:** the hook, the trap tightens, and it ends on a cliffhanger that is a real question (a knock, a choice, a
+  - **Part 1:** the danger, the trap tightens, and it ends on a cliffhanger that is a real question (a knock, a choice, a
     voice, a door that should be locked): the video ends on "TO BE CONTINUED... PART 2 TOMORROW".
   - **Part 2:** a turn (the rule breaks, a mistake, a stranger, a secret); it ends on a bigger cliffhanger.
   - **Part 3:** the payoff: an ending set up in parts 1-2 (a twist, or one strong final image). The story must feel
@@ -80,13 +89,13 @@ premises (a last bus, a ferry, a lighthouse keeper...).
 
 - **Voice:** first person, past tense ("I"), in the narrator's voice (a `found` recording may be present tense). Short
   sentences, concrete details, a little dry humour.
-- **Length:** 100-125 words over 8-14 beats; each beat is one or two sentences, at most 24 words. A part lasts about a
-  minute.
+- **Length:** 100-125 words over 10-14 beats; each beat is one or two sentences, at most 24 words, and at most 8 words
+  in beats 1-4. A part lasts about a minute.
 - **Shape:**
   - The first beat is the hook, heard in the first second, with no title card before it. Open on the moment itself:
     danger, a sound, a choice, a question ("Three knocks. Then nothing. Then three knocks again."). Never start with
     "Day N."; the checker refuses it.
-  - Name what is at stake at once; a stranger knows nothing.
+  - What is at stake is clear within the first four beats (see The first ten seconds); a stranger knows nothing.
   - The last beat is the twist or the final image that ends the story. A final sting sound is added automatically.
 - **Safe for everyone 13+:** tension and danger, never gore, blood or cruelty. No swearing. Animals never die. Real
   places, brands and people never appear.

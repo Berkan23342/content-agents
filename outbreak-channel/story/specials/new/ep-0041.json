@@ -10,93 +10,18 @@
   "summary": "A hospital lift technician has one rule: never press B. Tonight the lift goes down by itself, and someone knows her name.",
   "ambience": "night",
   "event": "trap",
+  "idea": "outbreak-2026w51-4",
   "beats": [
-    {
-      "scene": "elevator",
-      "text": "I'm the lift technician at Port Ellis General. One rule: nobody presses B.",
-      "hl": [
-        "B"
-      ],
-      "doors": "closed",
-      "floor": 5
-    },
-    {
-      "scene": "hospital",
-      "text": "B is the sealed basement. The dead sleep there, and the lift's hum wakes them.",
-      "hl": [
-        "wakes"
-      ],
-      "light": "flicker"
-    },
-    {
-      "scene": "stairwell",
-      "text": "Upstairs, forty survivors sleep. I keep the lift locked.",
-      "hl": [
-        "locked"
-      ],
-      "zombies": true
-    },
-    {
-      "scene": "lobby",
-      "text": "Midnight. The lift hummed in a hospital with no power.",
-      "hl": [
-        "no power"
-      ],
-      "light": "off",
-      "sfx": [
-        "click"
-      ]
-    },
-    {
-      "scene": "lobby",
-      "text": "The display ticked down. Nobody pressed anything. The B light came on by itself.",
-      "hl": [
-        "by itself"
-      ],
-      "light": "off"
-    },
-    {
-      "scene": "elevator",
-      "text": "The doors opened on the basement. Cold air, a long dark corridor.",
-      "hl": [
-        "basement"
-      ],
-      "doors": "open",
-      "floor": 0,
-      "power": false,
-      "hold": 0.8
-    },
-    {
-      "scene": "hospital",
-      "text": "Far down the corridor a torch beam swung. Someone down there was alive.",
-      "hl": [
-        "alive"
-      ],
-      "light": "off",
-      "flashlight": true
-    },
-    {
-      "scene": "hospital",
-      "text": "Nicole! Don't let the doors close!",
-      "hl": [
-        "Nicole"
-      ],
-      "speaker": "woman",
-      "light": "off",
-      "alarm": true
-    },
-    {
-      "scene": "elevator",
-      "text": "I never told anyone my name. How did she know it?",
-      "hl": [
-        "know it"
-      ],
-      "doors": "open",
-      "floor": 0,
-      "power": false,
-      "cam": "pull",
-      "hold": 1.0
-    }
-  ],
-  "idea": "outbreak-2026w51-4"
+    {"scene": "elevator", "doors": "gap", "floor": 1, "power": false, "sfx": ["bang", "groan@0.8"], "text": "Dead hands pushed through my lift doors.", "hl": ["Dead hands"]},
+    {"scene": "lobby", "zombies": 4, "light": "flicker", "text": "The lift's hum had woken them all.", "hl": ["woken them all"]},
+    {"scene": "elevator", "doors": "closed", "floor": 0, "power": false, "sfx": ["thud@0.6"], "text": "Then the lift dropped, with me inside.", "hl": ["dropped"]},
+    {"scene": "hospital", "light": "flicker", "zombies": 3, "text": "And nobody had pressed a button.", "hl": ["nobody"]},
+    {"scene": "stairwell", "zombies": true, "text": "I'm the lift technician. We have one rule: nobody goes down to B.", "hl": ["nobody"]},
+    {"scene": "hospital", "light": "off", "zombies": 2, "text": "They told me the dead were locked in down there.", "hl": ["locked in"]},
+    {"scene": "stairwell", "zombies": true, "text": "And forty survivors were asleep upstairs.", "hl": ["forty survivors"]},
+    {"scene": "elevator", "doors": "open", "floor": 0, "power": false, "hold": 0.8, "text": "The doors opened on B. Cold air, a long dark corridor.", "hl": ["opened on B"]},
+    {"scene": "hospital", "light": "off", "flashlight": true, "text": "Far away a torch beam swung. Someone down there was alive.", "hl": ["alive"]},
+    {"scene": "hospital", "speaker": "woman", "light": "off", "alarm": true, "text": "Nicole! Don't let the doors close!", "hl": ["Nicole"]},
+    {"scene": "elevator", "doors": "open", "floor": 0, "power": false, "cam": "pull", "hold": 1.0, "text": "I never told anyone my name. How did she know it?", "hl": ["know it"]}
+  ]
 }

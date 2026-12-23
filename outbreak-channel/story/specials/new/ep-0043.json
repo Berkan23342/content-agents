@@ -11,88 +11,16 @@
   "ambience": "night",
   "event": "rescue",
   "beats": [
-    {
-      "scene": "hospital",
-      "text": "I'm the lift technician, and my lift was carrying the dead to forty sleeping people.",
-      "hl": [
-        "carrying the dead"
-      ],
-      "light": "off",
-      "alarm": true
-    },
-    {
-      "scene": "stairwell",
-      "text": "Marta and I took the stairs, five flights in the dark.",
-      "hl": [
-        "five flights"
-      ],
-      "zombies": true,
-      "sfx": [
-        "steps"
-      ]
-    },
-    {
-      "scene": "hallway",
-      "text": "The car opened on five. A dozen of the dead stepped out, following the hum.",
-      "hl": [
-        "dozen"
-      ],
-      "light": "flicker",
-      "zombie": true,
-      "sfx": [
-        "groan"
-      ]
-    },
-    {
-      "scene": "hospital",
-      "text": "The dead follow the hum. So I made it louder, and wedged the call button down.",
-      "hl": [
-        "louder"
-      ],
-      "light": "flicker",
-      "zombies": 3
-    },
-    {
-      "scene": "elevator",
-      "text": "They shuffled in, all eleven. I pulled the red lever, and the car stopped between floors.",
-      "hl": [
-        "red lever"
-      ],
-      "doors": "open",
-      "floor": 4,
-      "sfx": [
-        "click"
-      ]
-    },
-    {
-      "scene": "elevator",
-      "text": "The hum died. Eleven of the dead hung there, sealed in a box of steel.",
-      "hl": [
-        "sealed"
-      ],
-      "doors": "closed",
-      "floor": 4,
-      "power": false,
-      "hold": 0.8
-    },
-    {
-      "scene": "lobby",
-      "text": "Forty survivors cried. Marta's six came up behind me, thin and blinking, alive.",
-      "hl": [
-        "alive"
-      ],
-      "light": "on"
-    },
-    {
-      "scene": "elevator",
-      "text": "I wrote on the lift door: Never press B. Then I crossed it out. Press B, if you need a friend.",
-      "hl": [
-        "press B"
-      ],
-      "doors": "open",
-      "floor": 0,
-      "power": true,
-      "cam": "still"
-    }
+    {"scene": "elevator", "doors": "gap", "floor": 2, "power": false, "sfx": ["bang", "groan@0.8"], "text": "The dead were riding my lift.", "hl": ["riding"]},
+    {"scene": "stairwell", "zombies": true, "sfx": ["steps"], "text": "I ran up the dark stairs.", "hl": ["ran"]},
+    {"scene": "elevator", "doors": "closed", "floor": 4, "power": false, "text": "The lift was faster than me.", "hl": ["faster"]},
+    {"scene": "hospital", "light": "off", "text": "Forty people were asleep on five.", "hl": ["asleep"]},
+    {"scene": "stairwell", "zombies": true, "text": "I'm the lift technician. Marta, the nurse, ran behind me.", "hl": ["lift technician"]},
+    {"scene": "hallway", "light": "flicker", "zombie": true, "sfx": ["groan"], "text": "The doors opened. A dozen of the dead stepped out, following the hum.", "hl": ["dozen"]},
+    {"scene": "hospital", "light": "flicker", "zombies": 3, "text": "They follow the hum. So I made it louder, and wedged the call button down.", "hl": ["louder"]},
+    {"scene": "elevator", "doors": "open", "floor": 4, "sfx": ["click"], "text": "They shuffled back in, all twelve. I pulled the red lever, and the car stopped between floors.", "hl": ["red lever"]},
+    {"scene": "stairwell", "zombies": false, "hold": 0.8, "text": "The hum died. Twelve of the dead hung there, sealed in steel.", "hl": ["sealed"]},
+    {"scene": "lobby", "light": "on", "text": "Forty survivors cried. Marta's six came up behind me, thin and blinking, alive.", "hl": ["alive"]},
+    {"scene": "elevator", "doors": "open", "floor": 0, "power": true, "cam": "still", "text": "I wrote on the lift door: Never press B. Then I crossed it out. Press B, if you need a friend.", "hl": ["press B"]}
   ]
 }
