@@ -13,10 +13,11 @@ import {loadFont as loadBangers} from '@remotion/google-fonts/Bangers';
 import {loadFont as loadBungee} from '@remotion/google-fonts/Bungee';
 import {loadFont as loadMarker} from '@remotion/google-fonts/PermanentMarker';
 import {BrainLogo} from './Quiz';
+import {RichSnack} from './rich/Snack';
 
-const display = loadDisplay('normal', {weights: ['400'], subsets: ['latin']}).fontFamily;
-const body = loadBody('normal', {weights: ['800', '900'], subsets: ['latin']}).fontFamily;
-const anton = loadAnton('normal', {weights: ['400'], subsets: ['latin']}).fontFamily;
+export const display = loadDisplay('normal', {weights: ['400'], subsets: ['latin']}).fontFamily;
+export const body = loadBody('normal', {weights: ['800', '900'], subsets: ['latin']}).fontFamily;
+export const anton = loadAnton('normal', {weights: ['400'], subsets: ['latin']}).fontFamily;
 const EMOJI = '"Apple Color Emoji", "Noto Color Emoji", "Segoe UI Emoji", sans-serif';
 const latin = {subsets: ['latin']};
 // heading and caption fonts a look can use (scripts/snack.py LOOKS picks them per format and per snack)
@@ -58,14 +59,14 @@ export type LookProps = {
 	move: 'rise' | 'slide' | 'zoom';
 	seed: number;
 };
-const DEFAULT_LOOK: LookProps = {bg: 'blobs', head: 'lilita', caption: 'anton', card: 'round', move: 'rise', seed: 0};
-const LookCtx = createContext<LookProps>(DEFAULT_LOOK);
-const useLook = () => {
+export const DEFAULT_LOOK: LookProps = {bg: 'blobs', head: 'lilita', caption: 'anton', card: 'round', move: 'rise', seed: 0};
+export const LookCtx = createContext<LookProps>(DEFAULT_LOOK);
+export const useLook = () => {
 	const l = useContext(LookCtx);
 	return {...l, headFont: FONTS[l.head] ?? display, captionFont: FONTS[l.caption] ?? anton};
 };
 /** How a card sits: rounded, a tilted sticker with a white rim, or square-cornered. */
-const card = (l: LookProps, i: number, radius = 36): React.CSSProperties =>
+export const card = (l: LookProps, i: number, radius = 36): React.CSSProperties =>
 	l.card === 'sticker'
 		? {borderRadius: radius * 0.6, transform: `rotate(${(i % 2 ? 1 : -1) * (1.5 + ((l.seed + i) % 3) * 0.6)}deg)`, outline: '6px solid rgba(255,255,255,0.9)'}
 		: l.card === 'square'
@@ -82,6 +83,7 @@ export type SnackProps = {
 	beats: SnackBeat[];
 	chunks: Chunk[];
 	endAt: number;
+	gfx?: number; // 2 = the rich look (src/rich), set by scripts/snack.py gfx_for; 1 or missing = flat
 };
 
 const INK = '#1f1b3a';
@@ -91,7 +93,7 @@ const hash = (n: number) => {
 	const x = Math.sin(n * 127.1 + 311.7) * 43758.5453;
 	return x - Math.floor(x);
 };
-const TAGS: Record<string, string> = {
+export const TAGS: Record<string, string> = {
 	why: 'WHY?',
 	how: 'HOW IT WORKS',
 	mystery: 'MYSTERY',
@@ -442,7 +444,7 @@ const Captions: React.FC<{chunks: Chunk[]; accent: string; endAt: number}> = ({c
 	);
 };
 
-const ASK: Record<SnackProps['format'], string> = {
+export const ASK: Record<SnackProps['format'], string> = {
 	why: 'WHAT SHOULD WE EXPLAIN NEXT? 👇',
 	how: 'WHAT SHOULD WE TAKE APART NEXT? 👇',
 	mystery: 'DID YOU SOLVE IT? TELL US 👇',
@@ -473,7 +475,9 @@ const EndCard: React.FC<{endAt: number; theme: SnackProps['theme']; format: Snac
 };
 
 // ---------------------------------------------------------------- composition
-export const Snack: React.FC<SnackProps> = ({beats, chunks, audio, format, theme, endAt, look = DEFAULT_LOOK}) => {
+export const Snack: React.FC<SnackProps> = (p) => (p.gfx === 2 ? <RichSnack {...p} /> : <FlatSnack {...p} />);
+
+const FlatSnack: React.FC<SnackProps> = ({beats, chunks, audio, format, theme, endAt, look = DEFAULT_LOOK}) => {
 	const f = useCurrentFrame();
 	const current = beats.findIndex((b) => f >= b.from && f < b.from + b.duration);
 	return (

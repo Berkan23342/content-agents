@@ -41,7 +41,7 @@ sys.path.insert(0, os.path.join(REPO, "shared"))
 import audio  # noqa: E402
 from captions import chunks_for  # noqa: E402
 from episode import SR, Builder, mix  # noqa: E402
-from quiz import quiz_music  # noqa: E402
+from quiz import gfx_for, quiz_music  # noqa: E402
 from snackcheck import SnackError, check_against, check_snack, format_for  # noqa: E402
 
 BUILD = os.path.join(ROOT, "build")
@@ -244,6 +244,7 @@ def main():
     os.makedirs(work, exist_ok=True)
     b, props, meta = build(spec, f"{a.date}-{spec['title']}")
     props["audio"] = write_audio(b, work, name)
+    props["gfx"] = gfx_for(dt.date.fromisoformat(a.date))
     with open(os.path.join(work, "props.json"), "w") as fh:
         json.dump(props, fh, ensure_ascii=False)
     with open(os.path.join(work, "meta.json"), "w") as fh:

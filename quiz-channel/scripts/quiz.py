@@ -30,6 +30,16 @@ from episode import DRUMS, SR, Builder, Midi, mix, render_midi  # noqa: E402
 from quizcheck import PackError, check_against, check_pack  # noqa: E402
 
 BUILD = os.path.join(ROOT, "build")
+# The rich look (src/rich): lit stages, podiums and sharp emoji instead of flat cards, for Brain Snacks and trivia. On
+# for every video from this day on; None switches it off. QUIZ_GFX=1 or 2 forces one look for a test.
+RICH_FROM = "2026-12-24"
+
+
+def gfx_for(day):
+    if os.environ.get("QUIZ_GFX"):
+        return int(os.environ["QUIZ_GFX"])
+    return 2 if RICH_FROM and day.isoformat() >= RICH_FROM else 1
+
 PUBLIC = os.path.join(ROOT, "public")
 QUIZ_DIR = os.path.join(ROOT, "quizzes")
 FLAGS = os.path.join(ROOT, "node_modules", "flag-icons", "flags", "4x3")
@@ -395,7 +405,7 @@ def main():
         if q.get("flag"):
             shutil.copy(os.path.join(FLAGS, os.path.basename(q["flag"])), os.path.join(PUBLIC, q["flag"]))
     props = {"durationInFrames": b.f(b.t), "audio": write_audio(b, work, name), "theme": THEMES[fmt], "total": len(qs),
-             "scenes": b.scenes}
+             "scenes": b.scenes, "gfx": gfx_for(day)}
     with open(os.path.join(work, "props.json"), "w") as fh:
         json.dump(props, fh)
     with open(os.path.join(work, "meta.json"), "w") as fh:

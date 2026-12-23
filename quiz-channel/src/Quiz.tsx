@@ -2,9 +2,10 @@ import React from 'react';
 import {AbsoluteFill, Audio, Img, Sequence, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
 import {loadFont as loadDisplay} from '@remotion/google-fonts/LilitaOne';
 import {loadFont as loadBody} from '@remotion/google-fonts/Nunito';
+import {RichQuiz} from './rich/Quiz';
 
-const display = loadDisplay('normal', {weights: ['400'], subsets: ['latin']}).fontFamily;
-const body = loadBody('normal', {weights: ['800', '900'], subsets: ['latin']}).fontFamily;
+export const display = loadDisplay('normal', {weights: ['400'], subsets: ['latin']}).fontFamily;
+export const body = loadBody('normal', {weights: ['800', '900'], subsets: ['latin']}).fontFamily;
 
 // ---------------------------------------------------------------- props (written by scripts/quiz.py)
 // A vertical 1080x1920 Short: a hook, five questions, then "comment your score".
@@ -29,7 +30,7 @@ type End = {type: 'end'; from: number; duration: number};
 export type QuizScene = Hook | Question | End;
 export type Theme = {a: string; b: string; accent: string};
 
-export type QuizProps = {durationInFrames: number; audio: string; theme: Theme; total: number; scenes: QuizScene[]};
+export type QuizProps = {durationInFrames: number; audio: string; theme: Theme; total: number; scenes: QuizScene[]; gfx?: number}; // gfx 2 = the rich look (src/rich)
 
 const INK = '#1f1b3a';
 const GREEN = '#22C55E';
@@ -414,7 +415,9 @@ const EndScene: React.FC<{scene: End; theme: Theme}> = ({scene, theme}) => {
 };
 
 // ---------------------------------------------------------------- composition
-export const Quiz: React.FC<QuizProps> = ({scenes, audio, theme, total}) => {
+export const Quiz: React.FC<QuizProps> = (p) => (p.gfx === 2 ? <RichQuiz {...p} /> : <FlatQuiz {...p} />);
+
+const FlatQuiz: React.FC<QuizProps> = ({scenes, audio, theme, total}) => {
 	const frame = useCurrentFrame();
 	const questions = scenes.filter((s): s is Question => s.type === 'question');
 	const done = questions.filter((q) => frame >= q.from + q.revealAt).length;
