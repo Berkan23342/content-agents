@@ -85,6 +85,8 @@ with `python3 scripts/quizcheck.py quizzes/new/<file>.json` (it must print `ok`;
 - Exactly three questions, and short: at most 10 words each, so the whole video stays under 30 seconds. At most 110 characters, four options of at most 24 characters, `answer` = the index of the right one.
   Facts must be certain and current (no "trick" questions, nothing disputed). Question 1 easy (nearly everyone gets it), 2 medium, 3 hard.
 - Put the right answer in a different position each time.
+- Question 1 is the first thing the viewer sees and hears (no title card since 2026-12-23), so make it short, easy and
+  clear in one second.
 
 ## Trends
 
@@ -127,6 +129,11 @@ income, and marking it wrong breaks the rules.
 - **Play along from the first second.** Our numbers (2026-11-10): the quizzes viewers could play along with
   ("How many can you get?") got about 1,000 views each and were watched to 70%; explainers without a guess did far
   worse, and two out of three viewers swipe away in the first second. So every snack is a game:
+  - What makes people stay instead of swiping (share who stayed, 2026-11-25 to 12-22, videos with 95+ views): a short
+    question the viewer already has an opinion on, best with a yes/no or a "who did it" answer: "Is a banana a berry?"
+    60%, "Where does OK come from?" 56%, "Who drank the oat milk?" 52%, "Lightning never strikes twice?" 51%. Weakest:
+    questions nobody has an opinion on or that look like homework: "Find the heavy coin!" 34%, "Why wrinkly fingers?"
+    33%. So keep the hook's `text` to 3-6 words that are clear in one second, about something everyone knows.
   - Beat 1 (`hook`) asks the snack's question out loud, with a `?`, and the video already shows the `choice` beat's
     answers from the first frame, under "PAUSE & GUESS". Name the options in the sentence when they are short
     ("Is it the juice, a gas, or heat?"). Never "Hello", "Welcome back" or "In this video".

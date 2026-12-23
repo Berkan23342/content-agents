@@ -233,14 +233,6 @@ def pack_questions(spec):
              "note": q["note"], "reveal": f"{'True' if q['answer'] else 'False'}! {q['note']}"} for q in spec["questions"]]
 
 
-def two_lines(title):
-    words = title.upper().split()
-    if len(title) <= 10 or len(words) == 1:
-        return [title.upper()]
-    best = min(range(1, len(words)), key=lambda k: abs(len(" ".join(words[:k])) - len(" ".join(words[k:]))))
-    return [" ".join(words[:best]), " ".join(words[best:])]
-
-
 # ---------------------------------------------------------------- music: an original quiz-show groove
 CHORDS = {"C": (48, 4), "D": (50, 4), "Dm": (50, 3), "Em": (52, 3), "F": (53, 4), "G": (55, 4), "Am": (57, 3), "Bb": (58, 4)}
 PROGRESSIONS = [["Am", "F", "C", "G"], ["C", "G", "Am", "F"], ["F", "G", "Em", "Am"], ["Dm", "Bb", "F", "C"]]
@@ -290,10 +282,6 @@ def quiz_music(length_s, work, seed):
 
 
 # ---------------------------------------------------------------- the Short
-HOOKS = {
-    "flags": (["GUESS THE", "FLAG!"], "Guess the flag! Can you get all three?"),
-    "math": (["QUICK", "MATH!"], "Quick math! Can you solve all three?"),
-}
 TITLES = {
     "flags": ["Guess the Flag! 🌍 Can You Get 3/3?", "Flag Quiz 🌍 How Many Can You Name?"],  # "Can You Guess These Flags? 🌍 Easy to Hard" got 1 and 0 views (11-22, 12-10)
     "math": ["Quick Math Quiz 🧮 Can You Solve All 3?", "Math Challenge 🧮 Easy to Hard", "Can You Solve These in 3 Seconds? 🧮"],
@@ -319,28 +307,23 @@ def build(day, slot, fmt):
             fmt = "flags" if fmt == "trivia" else "math"
     if fmt == "flags":
         qs = flag_questions(day, slot, rng)
-        title, hook_say = HOOKS["flags"]
     elif fmt == "math":
         qs = math_questions(rng)
-        title, hook_say = HOOKS["math"]
     else:
         qs = pack_questions(pack)
-        title = ["TRUE OR", "FALSE?"] if fmt == "truefalse" else two_lines(pack["title"])
-        hook_say = (f"True or false? {pack['title']}! Can you get all three?" if fmt == "truefalse"
-                    else f"{pack['title']}! Can you get all three?")
 
     if len(qs) > QUESTIONS:  # flags and math make five: keep the easiest, the middle one and the hardest
         qs = [qs[0], qs[len(qs) // 2], qs[-1]]
     b = Builder()
     say = lambda at, text: b.say(at, text, voice=HOST, speed=HOST_SPEED)  # noqa: E731
-    b.sfx.append((0.05, "whoosh"))
-    end = 0.25 + say(0.25, hook_say) + 0.3
-    b.scene(0, end, type="hook", title=title, sub="CAN YOU GET 3/3?")
-    b.t = end
+    # No title card (2026-12-23): quizzes that opened on one kept 26-39% of the viewers, Brain Snacks, which show their
+    # question and answers in the first frame, about 50%. So question 1 is there at once and the voice asks it at once.
+    b.t = 0
     for i, q in enumerate(qs):
         start = b.t
+        lead = 0.3 if i else 0.05
         b.sfx.append((start + 0.05, "whoosh"))
-        cur = 0.3 + say(start + 0.3, q["say"]) + 0.15
+        cur = lead + say(start + lead, q["say"]) + 0.15
         timer_at = cur
         for k in range(int(THINK)):
             b.sfx.append((start + cur + k, "tick"))

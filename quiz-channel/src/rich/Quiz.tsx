@@ -31,15 +31,18 @@ const Hook: React.FC<{scene: Of<'hook'>; theme: Theme}> = ({scene, theme}) => {
 
 const textSize = (s: string) => (s.length < 34 ? 88 : s.length < 60 ? 78 : s.length < 90 ? 68 : 58);
 
+/** The first question opens the video: card and answers are already in place in the very first frame (no title card). */
+const headStart = (q: Question) => (q.from === 0 ? 40 : 0);
+
 const Card: React.FC<{q: Question; theme: Theme; total: number}> = ({q, theme, total}) => {
-	const f = useCurrentFrame();
+	const f = useCurrentFrame() + headStart(q);
 	const {fps} = useVideoConfig();
 	const s = 0.8 + 0.2 * spring({frame: f, fps, config: {damping: 11, stiffness: 150}});
 	return (
 		<div style={{position: 'absolute', left: 80, top: 262, width: 920, height: 620, transform: `scale(${s})`, transformOrigin: '50% 60%'}}>
 			<div style={{position: 'absolute', inset: 0, borderRadius: 56, ...slab('#ffffff', 22)}} />
 			<div style={{position: 'absolute', inset: 14, borderRadius: 44, border: `5px solid ${mix(theme.a, '#ffffff', 0.72)}`}} />
-			<div style={{position: 'absolute', top: -30, width: '100%', display: 'flex', justifyContent: 'center'}}><span style={{fontFamily: display, fontSize: 44, letterSpacing: 1, color: '#ffffff', padding: '10px 34px', borderRadius: 34, textShadow: '0 3px 0 rgba(0,0,0,0.35)', ...slab(theme.a, 9)}}>QUESTION {q.n}/{total}</span></div>
+			<div style={{position: 'absolute', top: -30, width: '100%', display: 'flex', justifyContent: 'center'}}><span style={{fontFamily: display, fontSize: 44, letterSpacing: 1, color: '#ffffff', padding: '10px 34px', borderRadius: 34, textShadow: '0 3px 0 rgba(0,0,0,0.35)', ...slab(theme.a, 9)}}>{q.from === 0 ? `CAN YOU GET ${total}/${total}?` : `QUESTION ${q.n}/${total}`}</span></div>
 			{q.kind === 'flag' && q.flag ? (
 				<div style={{position: 'absolute', left: 160, top: 78, width: 600, height: 450, borderRadius: 14, overflow: 'hidden', boxShadow: '0 16px 30px rgba(20,12,50,0.4), 0 0 0 5px #fff'}}>
 					<Img src={staticFile(q.flag)} style={{width: '100%', height: '100%', objectFit: 'cover'}} />
@@ -71,7 +74,7 @@ const Options: React.FC<{q: Question; theme: Theme}> = ({q, theme}) => {
 		return (
 			<>
 				{q.options.map((o, i) => {
-					const s = spring({frame: f - 6 - i * 4, fps, config: {damping: 11, stiffness: 150}});
+					const s = spring({frame: f + headStart(q) - 6 - i * 4, fps, config: {damping: 11, stiffness: 150}});
 					const right = i === q.answer;
 					return (
 						<div key={i} style={{position: 'absolute', left: i === 0 ? 130 : 560, top: 1030, width: 390, height: 210, borderRadius: 48, ...slab(i === 0 ? GREEN : RED, 18), filter: revealed && !right ? dim : undefined, transform: `scale(${s * (revealed && right ? pulse : revealed ? 0.94 : 1)})`, display: 'flex', alignItems: 'center', justifyContent: 'center'}}>
@@ -86,7 +89,7 @@ const Options: React.FC<{q: Question; theme: Theme}> = ({q, theme}) => {
 	return (
 		<>
 			{q.options.map((o, i) => {
-				const s = spring({frame: f - 6 - i * 3, fps, config: {damping: 12, stiffness: 150}});
+				const s = spring({frame: f + headStart(q) - 6 - i * 3, fps, config: {damping: 12, stiffness: 150}});
 				const right = i === q.answer;
 				const won = revealed && right;
 				return (

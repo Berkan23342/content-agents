@@ -238,7 +238,8 @@ def build(spec, series, day=None):
             end = sting_at + 0.6 + END_CARD + (1.2 if spec.get("vote") else 0)  # time to read the two options
         params = {k: v for k, v in beat.items() if k not in ("scene", "text", "hl", "sfx", "cam", "tone", "rain", "fog",
                                                               "flashlight", "alarm", "hold", "speaker")}
-        beats.append({"from": b.f(start), "duration": b.f(end) - b.f(start), "scene": beat["scene"], "p": params,
+        begin = b.f(start) if i else 0  # the picture is there in the very first frame (two black frames until 2026-12-23)
+        beats.append({"from": begin, "duration": b.f(end) - begin, "scene": beat["scene"], "p": params,
                       "cam": beat.get("cam", "push"), "tone": beat.get("tone", "night"), "rain": bool(beat.get("rain")),
                       "fog": bool(beat.get("fog")), "flashlight": bool(beat.get("flashlight")),
                       "alarm": bool(beat.get("alarm")), "cutIn": i > 0 and scenes[i - 1] != beat["scene"],  # the first frame is already the scene
@@ -246,6 +247,7 @@ def build(spec, series, day=None):
                       "seed": crc(f"{series['id']}-{spec['episode']}-{scene}"), "place": place, "shot": shot,
                       "flip": scene in FLIPPABLE and crc(f"{series['id']}-{spec['episode']}-{scene}-flip") % 2 == 1})
         cur = end
+    chunks[0]["at"] = 0
     b.t = cur
     b.mutes = [(sting_at - 0.6, sting_at)]  # the score drops out just before the final hit
     ambience = spec.get("ambience", "night")
