@@ -1,0 +1,706 @@
+{
+ "title": "Bear's Rainbow Feelings",
+ "lesson": "Name your feelings by color and say them out loud, and they get smaller",
+ "kind": "feelings",
+ "theme": "colors",
+ "summary": "Bear wakes with a gray feeling. Duck, Cat and Frog help him match feelings to colors, count flowers and carrots, and find that saying a feeling out loud makes it smaller.",
+ "cast": [
+  "bear",
+  "duck",
+  "cat",
+  "frog"
+ ],
+ "calm": false,
+ "hook": "Bear has a big gray feeling inside! Can you help him find its color?",
+ "shots": [
+  {
+   "bg": "playground",
+   "actors": [
+    {
+     "name": "bear",
+     "x": 900
+    }
+   ],
+   "props": [],
+   "steps": [
+    {
+     "line": "bear",
+     "text": "Oh dear. I have a big gray feeling inside.",
+     "bubble": "Big gray feeling",
+     "act": "shake"
+    },
+    {
+     "say": "Bear sat down on the playground. His shoulders were low and slow."
+    },
+    {
+     "enter": "duck",
+     "x": 1300,
+     "side": "right",
+     "speed": 650
+    },
+    {
+     "say": "Waddle, waddle! Duck came to say good morning."
+    },
+    {
+     "arrive": "duck"
+    },
+    {
+     "line": "duck",
+     "text": "Quack! Good morning, Bear. Why so gray?",
+     "bubble": "Why so gray?",
+     "act": "wave"
+    },
+    {
+     "line": "bear",
+     "text": "I do not know. It is just a gray feeling.",
+     "bubble": "Gray feeling"
+    },
+    {
+     "line": "duck",
+     "text": "Feelings have colors! Let us find yours.",
+     "bubble": "Feelings have colors!",
+     "act": "jump"
+    },
+    {
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "bg": "playground",
+   "actors": [
+    {
+     "name": "bear",
+     "x": 800
+    },
+    {
+     "name": "duck",
+     "x": 1250
+    }
+   ],
+   "props": [
+    {
+     "id": "y",
+     "icon": "sun",
+     "color": "#FFC92E",
+     "x": 700,
+     "y": 420,
+     "size": 140
+    },
+    {
+     "id": "b",
+     "icon": "drop",
+     "color": "#2F8CFF",
+     "x": 960,
+     "y": 420,
+     "size": 140
+    },
+    {
+     "id": "r",
+     "icon": "heart",
+     "color": "#FF3B3B",
+     "x": 1220,
+     "y": 420,
+     "size": 140
+    }
+   ],
+   "steps": [
+    {
+     "say": "Duck held up three bright cards, one, two, three."
+    },
+    {
+     "sfx": "pop"
+    },
+    {
+     "line": "duck",
+     "text": "Yellow is happy. Blue is sad. Red is cross.",
+     "bubble": "Yellow, blue, red",
+     "act": "spin"
+    },
+    {
+     "ask": "Which color is the sad one?",
+     "answer": "Blue! Blue is sad.",
+     "card": "Which is sad?",
+     "reveal": "BLUE!",
+     "answer_by": "duck"
+    },
+    {
+     "line": "bear",
+     "text": "Hmm. I think my feeling is a little blue.",
+     "bubble": "A little blue",
+     "act": "shake"
+    },
+    {
+     "line": "duck",
+     "text": "That is okay, Bear. Let us look for more colors.",
+     "bubble": "That is okay!",
+     "act": "wave"
+    },
+    {
+     "say": "Off they went, to see what colors they could find."
+    },
+    {
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "bg": "garden",
+   "actors": [
+    {
+     "name": "bear",
+     "x": 700
+    },
+    {
+     "name": "duck",
+     "x": 1100
+    }
+   ],
+   "props": [
+    {
+     "id": "f1",
+     "icon": "flower",
+     "color": "#FFC92E",
+     "x": 500,
+     "y": 300,
+     "size": 120
+    },
+    {
+     "id": "f2",
+     "icon": "flower",
+     "color": "#FFC92E",
+     "x": 665,
+     "y": 300,
+     "size": 120
+    },
+    {
+     "id": "f3",
+     "icon": "flower",
+     "color": "#FFC92E",
+     "x": 830,
+     "y": 300,
+     "size": 120
+    }
+   ],
+   "steps": [
+    {
+     "say": "In the garden, yellow flowers were growing in a row."
+    },
+    {
+     "ask": "How many yellow flowers can you count?",
+     "answer": "One, two, three! Three yellow flowers!",
+     "card": "How many flowers?",
+     "reveal": "THREE!",
+     "wait": 3,
+     "by": "duck"
+    },
+    {
+     "line": "duck",
+     "text": "Yellow is happy! Smile, Bear. Try it on.",
+     "bubble": "Try yellow!",
+     "act": "jump"
+    },
+    {
+     "line": "bear",
+     "text": "Okay. Hee hee... Hmm. It does not fit.",
+     "bubble": "Does not fit",
+     "act": "shake"
+    },
+    {
+     "say": "A pretend smile did not fix the blue feeling."
+    },
+    {
+     "enter": "cat",
+     "x": 1500,
+     "side": "right",
+     "speed": 650
+    },
+    {
+     "arrive": "cat"
+    },
+    {
+     "line": "cat",
+     "text": "Meow! Feelings are not hats, Bear. You cannot swap them.",
+     "bubble": "Not hats!",
+     "act": "wave"
+    },
+    {
+     "line": "cat",
+     "text": "You can only say them out loud. Then they get smaller.",
+     "bubble": "Say them out loud",
+     "act": "spin"
+    },
+    {
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "bg": "garden",
+   "actors": [
+    {
+     "name": "bear",
+     "x": 600
+    },
+    {
+     "name": "duck",
+     "x": 1000
+    },
+    {
+     "name": "cat",
+     "x": 1400
+    }
+   ],
+   "props": [
+    {
+     "id": "o1",
+     "icon": "carrot",
+     "color": "#FF8A1F",
+     "x": 560,
+     "y": 300,
+     "size": 120
+    },
+    {
+     "id": "o2",
+     "icon": "carrot",
+     "color": "#FF8A1F",
+     "x": 725,
+     "y": 300,
+     "size": 120
+    },
+    {
+     "id": "o3",
+     "icon": "carrot",
+     "color": "#FF8A1F",
+     "x": 890,
+     "y": 300,
+     "size": 120
+    },
+    {
+     "id": "o4",
+     "icon": "carrot",
+     "color": "#FF8A1F",
+     "x": 1055,
+     "y": 300,
+     "size": 120
+    }
+   ],
+   "steps": [
+    {
+     "line": "bear",
+     "text": "Maybe I can try. I feel blue and a bit lonely.",
+     "bubble": "Blue and lonely",
+     "act": "shake"
+    },
+    {
+     "say": "Cat and Duck listened. They did not hurry him."
+    },
+    {
+     "sfx": "sparkle"
+    },
+    {
+     "line": "cat",
+     "text": "Thank you for telling us. That was brave!",
+     "bubble": "So brave!",
+     "act": "wave"
+    },
+    {
+     "say": "Look, orange carrots! Cat pointed at the row."
+    },
+    {
+     "ask": "How many orange carrots are there?",
+     "answer": "One, two, three, four! Four carrots!",
+     "card": "How many carrots?",
+     "reveal": "FOUR!",
+     "wait": 3.2,
+     "by": "cat",
+     "answer_by": "cat"
+    },
+    {
+     "line": "duck",
+     "text": "Let us go to the sea. Blue is the color of the sea!",
+     "bubble": "To the sea!",
+     "act": "jump"
+    },
+    {
+     "act": "all",
+     "kind": "jump"
+    },
+    {
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "bg": "beach",
+   "actors": [
+    {
+     "name": "bear",
+     "x": 700
+    },
+    {
+     "name": "duck",
+     "x": 1050
+    },
+    {
+     "name": "cat",
+     "x": 1400
+    }
+   ],
+   "props": [
+    {
+     "id": "sh1",
+     "icon": "star",
+     "color": "#FF6FB5",
+     "x": 1500,
+     "y": 420,
+     "size": 110
+    }
+   ],
+   "steps": [
+    {
+     "say": "At the beach, big blue waves rolled in and out. Whoosh, whoosh."
+    },
+    {
+     "sfx": "whoosh"
+    },
+    {
+     "line": "bear",
+     "text": "The sea is blue like me. It looks calm.",
+     "bubble": "Blue and calm",
+     "act": "wave"
+    },
+    {
+     "line": "duck",
+     "text": "Blue feelings come and go, just like waves.",
+     "bubble": "Like waves",
+     "act": "spin"
+    },
+    {
+     "ask": "What color is the big sea?",
+     "answer": "Blue! The sea is blue!",
+     "card": "What color is it?",
+     "reveal": "BLUE!",
+     "by": "duck",
+     "answer_by": "bear"
+    },
+    {
+     "say": "Bear watched one wave come in, and one wave go out."
+    },
+    {
+     "line": "bear",
+     "text": "My blue feeling is a little smaller now.",
+     "bubble": "Smaller now",
+     "act": "jump"
+    },
+    {
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "bg": "beach",
+   "actors": [
+    {
+     "name": "bear",
+     "x": 600
+    }
+   ],
+   "props": [
+    {
+     "id": "pail",
+     "icon": "drop",
+     "color": "#2F8CFF",
+     "x": 1300,
+     "y": 830,
+     "size": 170
+    }
+   ],
+   "steps": [
+    {
+     "enter": "frog",
+     "x": 1000,
+     "side": "right",
+     "speed": 700
+    },
+    {
+     "arrive": "frog"
+    },
+    {
+     "line": "frog",
+     "text": "Ribbit! Splash, splash! I am so cross!",
+     "bubble": "So cross!",
+     "act": "shake"
+    },
+    {
+     "line": "frog",
+     "text": "My sand castle fell down. It is red cross inside!",
+     "bubble": "Red cross!",
+     "act": "shake"
+    },
+    {
+     "line": "bear",
+     "text": "Frog, I know a trick. Say the color out loud.",
+     "bubble": "Say the color!",
+     "act": "wave"
+    },
+    {
+     "line": "frog",
+     "text": "I am red! Red, red, red! Ribbit!",
+     "bubble": "Red, red, red!",
+     "act": "jump"
+    },
+    {
+     "say": "Frog stamped his feet. Stomp, stomp, stomp. Then he took a big breath."
+    },
+    {
+     "line": "frog",
+     "text": "Whoo. It is a little smaller now. Thank you, Bear!",
+     "bubble": "Thank you!",
+     "act": "spin"
+    },
+    {
+     "ask": "What color was Frog's cross feeling?",
+     "answer": "Red! Frog felt red.",
+     "card": "Frog felt...?",
+     "reveal": "RED!",
+     "by": "bear",
+     "answer_by": "bear"
+    },
+    {
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "bg": "beach",
+   "actors": [
+    {
+     "name": "bear",
+     "x": 500
+    },
+    {
+     "name": "frog",
+     "x": 900
+    },
+    {
+     "name": "duck",
+     "x": 1300
+    }
+   ],
+   "props": [],
+   "steps": [
+    {
+     "say": "The friends piled up sand to build the castle again."
+    },
+    {
+     "line": "duck",
+     "text": "Let us build it together. Bucket, scoop, pat, pat!",
+     "bubble": "Build together!",
+     "act": "jump"
+    },
+    {
+     "prop": "c1",
+     "icon": "star",
+     "color": "#FFC92E",
+     "x": 900,
+     "y": 780,
+     "size": 150
+    },
+    {
+     "sfx": "pop"
+    },
+    {
+     "line": "frog",
+     "text": "Our castle has a tower on top. Look!",
+     "bubble": "A tall tower!",
+     "act": "spin"
+    },
+    {
+     "line": "bear",
+     "text": "Now I feel a bit yellow. A happy little yellow.",
+     "bubble": "A little yellow",
+     "act": "wave"
+    },
+    {
+     "act": "all",
+     "kind": "spin"
+    },
+    {
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "bg": "day",
+   "actors": [
+    {
+     "name": "bear",
+     "x": 600
+    },
+    {
+     "name": "duck",
+     "x": 1000
+    },
+    {
+     "name": "cat",
+     "x": 1400
+    }
+   ],
+   "props": [
+    {
+     "id": "rb",
+     "icon": "rainbow",
+     "color": "#9B5CFF",
+     "x": 960,
+     "y": 330,
+     "size": 360
+    }
+   ],
+   "steps": [
+    {
+     "say": "Then a rainbow shone over the hills. All the colors were there."
+    },
+    {
+     "sfx": "sparkle"
+    },
+    {
+     "line": "cat",
+     "text": "Look! Red, orange, yellow, green, blue, purple.",
+     "bubble": "So many colors",
+     "act": "wave"
+    },
+    {
+     "line": "bear",
+     "text": "A rainbow has every color. I have every feeling!",
+     "bubble": "Every feeling!",
+     "act": "jump"
+    },
+    {
+     "ask": "How many colors are in the rainbow?",
+     "answer": "Six! Red, orange, yellow, green, blue and purple.",
+     "card": "How many colors?",
+     "reveal": "SIX!",
+     "wait": 3.4,
+     "by": "duck",
+     "answer_by": "duck"
+    },
+    {
+     "line": "duck",
+     "text": "Happy, sad, cross, calm. They all visit us.",
+     "bubble": "They all visit",
+     "act": "spin"
+    },
+    {
+     "pause": 0.6
+    }
+   ]
+  },
+  {
+   "bg": "dusk",
+   "actors": [
+    {
+     "name": "bear",
+     "x": 800
+    },
+    {
+     "name": "duck",
+     "x": 1200
+    }
+   ],
+   "props": [
+    {
+     "id": "hg",
+     "icon": "heart",
+     "color": "#FF3B3B",
+     "x": 1000,
+     "y": 420,
+     "size": 150
+    }
+   ],
+   "steps": [
+    {
+     "say": "The sky turned pink and gold. It was time to go home."
+    },
+    {
+     "line": "duck",
+     "text": "Bear, if the gray feeling comes back, tell me.",
+     "bubble": "Tell me!",
+     "act": "wave"
+    },
+    {
+     "line": "bear",
+     "text": "I will. And if you feel blue, tell me too.",
+     "bubble": "I will!",
+     "act": "jump"
+    },
+    {
+     "say": "They gave each other a long, warm hug."
+    },
+    {
+     "sfx": "sparkle"
+    },
+    {
+     "ask": "What do we do with a big feeling?",
+     "answer": "We say it out loud! Then it gets smaller.",
+     "card": "A big feeling?",
+     "reveal": "SAY IT!",
+     "by": "bear",
+     "answer_by": "bear"
+    },
+    {
+     "act": "all",
+     "kind": "spin"
+    },
+    {
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "bg": "bedroom",
+   "actors": [
+    {
+     "name": "bear",
+     "x": 800
+    }
+   ],
+   "props": [
+    {
+     "id": "m",
+     "icon": "moon",
+     "color": "#FFC92E",
+     "x": 1500,
+     "y": 300,
+     "size": 150
+    }
+   ],
+   "steps": [
+    {
+     "say": "At home, Bear sat by his bed, with a happy yawn."
+    },
+    {
+     "line": "bear",
+     "text": "I felt gray, then blue, then yellow. What a day!",
+     "bubble": "What a day!",
+     "act": "wave"
+    },
+    {
+     "line": "bear",
+     "text": "Good night, sea. Good night, rainbow. Good night, friends.",
+     "bubble": "Good night!",
+     "act": "sleep"
+    },
+    {
+     "say": "Bear felt warm and calm, with every color inside."
+    },
+    {
+     "say": "The end!"
+    },
+    {
+     "pause": 0.8
+    }
+   ]
+  }
+ ]
+}
