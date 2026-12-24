@@ -1,0 +1,739 @@
+{
+ "title": "Lion's Night Sounds",
+ "lesson": "Night sounds are friendly and help us fall asleep",
+ "kind": "bedtime",
+ "theme": "sounds",
+ "summary": "Lion cannot sleep because his ears are awake. He walks through a garden, pond, farm and park, meeting Cat, Frog and Cow, and learns that purrs, ribbits, moos and whispers are friendly lullabies.",
+ "cast": [
+  "lion",
+  "cat",
+  "frog",
+  "cow"
+ ],
+ "calm": true,
+ "hook": "Lion cannot fall asleep! Can you help him find the night sounds?",
+ "shots": [
+  {
+   "bg": "dusk",
+   "actors": [
+    {
+     "name": "lion",
+     "x": 800
+    }
+   ],
+   "props": [],
+   "steps": [
+    {
+     "line": "lion",
+     "text": "Yawn. I am so sleepy, but my ears are awake.",
+     "bubble": "Ears are awake",
+     "act": "shake"
+    },
+    {
+     "say": "Lion wanted to sleep. But the night was full of little sounds.",
+     "slow": true
+    },
+    {
+     "sfx": "tick"
+    },
+    {
+     "line": "lion",
+     "text": "What is that sound? I cannot sleep!",
+     "bubble": "What is that?"
+    },
+    {
+     "say": "So Lion went to find the sounds, one by one, to make them friends.",
+     "slow": true
+    },
+    {
+     "move": "lion",
+     "x": 1000,
+     "dur": 2.0
+    },
+    {
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "bg": "garden",
+   "actors": [
+    {
+     "name": "lion",
+     "x": 700
+    }
+   ],
+   "props": [
+    {
+     "id": "m",
+     "icon": "moon",
+     "color": "#FFC92E",
+     "x": 1500,
+     "y": 220,
+     "size": 150
+    }
+   ],
+   "steps": [
+    {
+     "say": "In the garden, the moon was big and the air was soft.",
+     "slow": true
+    },
+    {
+     "enter": "cat",
+     "x": 1150,
+     "side": "right",
+     "speed": 300
+    },
+    {
+     "say": "Tip, tap, tip, tap. Someone was walking on soft paws.",
+     "slow": true
+    },
+    {
+     "arrive": "cat"
+    },
+    {
+     "line": "cat",
+     "text": "Meow, meow. Hello, Lion. Are you awake too?",
+     "bubble": "Meow! Hello!",
+     "act": "wave"
+    },
+    {
+     "line": "lion",
+     "text": "I hear a sound, and I do not know it.",
+     "bubble": "What sound?"
+    },
+    {
+     "line": "cat",
+     "text": "That is me! I am purring. Purr, purr, purr.",
+     "bubble": "Purr, purr, purr"
+    },
+    {
+     "ask": "What sound does a cat make when she is happy?",
+     "answer": "Purr, purr, purr!",
+     "card": "What sound is it?",
+     "reveal": "PURR!",
+     "answer_by": "cat"
+    },
+    {
+     "line": "lion",
+     "text": "Purr, purr. That is a gentle sound. I like it.",
+     "bubble": "I like it",
+     "act": "spin"
+    },
+    {
+     "say": "Cat came along too. Now there were two friends, walking slowly.",
+     "slow": true
+    },
+    {
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "bg": "garden",
+   "actors": [
+    {
+     "name": "lion",
+     "x": 600
+    },
+    {
+     "name": "cat",
+     "x": 950
+    }
+   ],
+   "props": [
+    {
+     "id": "c1",
+     "icon": "carrot",
+     "color": "#FF8A1F",
+     "x": 600,
+     "y": 300,
+     "size": 130
+    },
+    {
+     "id": "c2",
+     "icon": "carrot",
+     "color": "#FF8A1F",
+     "x": 765,
+     "y": 300,
+     "size": 130
+    },
+    {
+     "id": "c3",
+     "icon": "carrot",
+     "color": "#FF8A1F",
+     "x": 930,
+     "y": 300,
+     "size": 130
+    }
+   ],
+   "steps": [
+    {
+     "say": "Near the fence, three carrots slept in their bed of soil.",
+     "slow": true
+    },
+    {
+     "say": "Can you count the sleepy carrots with me? One, two, three.",
+     "slow": true
+    },
+    {
+     "ask": "How many carrots are sleeping in the garden?",
+     "answer": "Three! Three sleepy carrots.",
+     "card": "How many carrots?",
+     "reveal": "THREE!",
+     "answer_by": "lion"
+    },
+    {
+     "line": "cat",
+     "text": "Shh. Carrots do not make a sound at all.",
+     "bubble": "Shh! Quiet.",
+     "act": "wave"
+    },
+    {
+     "line": "lion",
+     "text": "Then a quiet sound is a sleepy sound.",
+     "bubble": "Quiet is sleepy"
+    },
+    {
+     "say": "From far away came another sound. Rib-bit, rib-bit.",
+     "slow": true
+    },
+    {
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "bg": "pond",
+   "actors": [
+    {
+     "name": "lion",
+     "x": 400
+    },
+    {
+     "name": "cat",
+     "x": 700
+    }
+   ],
+   "props": [
+    {
+     "id": "l",
+     "icon": "flower",
+     "color": "#FF6FB5",
+     "x": 1300,
+     "y": 820,
+     "size": 110
+    }
+   ],
+   "steps": [
+    {
+     "say": "They followed the sound to the pond. The water shone like silver.",
+     "slow": true
+    },
+    {
+     "enter": "frog",
+     "x": 1400,
+     "side": "right",
+     "speed": 300
+    },
+    {
+     "arrive": "frog"
+    },
+    {
+     "line": "frog",
+     "text": "Ribbit, ribbit! I sing a song at night.",
+     "bubble": "Ribbit, ribbit!",
+     "act": "jump"
+    },
+    {
+     "line": "lion",
+     "text": "Your song is so loud! It is hard to sleep.",
+     "bubble": "So loud!",
+     "act": "shake"
+    },
+    {
+     "line": "frog",
+     "text": "Oh. I can sing it softly. Rib... bit... rib... bit.",
+     "bubble": "Softly now"
+    },
+    {
+     "say": "Frog sang very, very softly. The water went plink, plink.",
+     "slow": true
+    },
+    {
+     "ask": "What sound does a frog make?",
+     "answer": "Ribbit, ribbit!",
+     "card": "What does frog say?",
+     "reveal": "RIBBIT!",
+     "answer_by": "frog"
+    },
+    {
+     "line": "lion",
+     "text": "A soft song! That is like a lullaby.",
+     "bubble": "A lullaby!",
+     "act": "spin"
+    },
+    {
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "bg": "pond",
+   "actors": [
+    {
+     "name": "lion",
+     "x": 400
+    },
+    {
+     "name": "cat",
+     "x": 700
+    },
+    {
+     "name": "frog",
+     "x": 1300
+    }
+   ],
+   "props": [
+    {
+     "id": "s1",
+     "icon": "star",
+     "color": "#FFC92E",
+     "x": 1100,
+     "y": 200,
+     "size": 110
+    },
+    {
+     "id": "s2",
+     "icon": "star",
+     "color": "#FFC92E",
+     "x": 1265,
+     "y": 200,
+     "size": 110
+    },
+    {
+     "id": "s3",
+     "icon": "star",
+     "color": "#FFC92E",
+     "x": 1430,
+     "y": 200,
+     "size": 110
+    },
+    {
+     "id": "s4",
+     "icon": "star",
+     "color": "#FFC92E",
+     "x": 1595,
+     "y": 200,
+     "size": 110
+    }
+   ],
+   "steps": [
+    {
+     "say": "Above the pond, little stars came out, one by one.",
+     "slow": true
+    },
+    {
+     "say": "Let us count the stars together. One, two, three, four.",
+     "slow": true
+    },
+    {
+     "ask": "How many stars are shining over the pond?",
+     "answer": "Four! Four twinkling stars.",
+     "card": "How many stars?",
+     "reveal": "FOUR!",
+     "answer_by": "cat"
+    },
+    {
+     "line": "frog",
+     "text": "Stars make no sound. They only twinkle.",
+     "bubble": "Stars twinkle",
+     "act": "wave"
+    },
+    {
+     "line": "lion",
+     "text": "Twinkle, twinkle. I like quiet things.",
+     "bubble": "I like quiet"
+    },
+    {
+     "say": "The three friends walked on, past the pond and up the hill.",
+     "slow": true
+    },
+    {
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "bg": "farm",
+   "actors": [
+    {
+     "name": "lion",
+     "x": 800
+    },
+    {
+     "name": "cat",
+     "x": 1150
+    }
+   ],
+   "props": [],
+   "steps": [
+    {
+     "say": "At the farm, the barn was dark. The hay smelled sweet.",
+     "slow": true
+    },
+    {
+     "sfx": "tick"
+    },
+    {
+     "line": "lion",
+     "text": "Listen! A deep sound is coming from the barn.",
+     "bubble": "Deep sound!"
+    },
+    {
+     "enter": "cow",
+     "x": 300,
+     "side": "left",
+     "speed": 300
+    },
+    {
+     "arrive": "cow"
+    },
+    {
+     "line": "cow",
+     "text": "Mooo. Mooo. I am just saying good night.",
+     "bubble": "Mooo, good night",
+     "act": "wave"
+    },
+    {
+     "ask": "What sound does a cow make?",
+     "answer": "Moo, moo!",
+     "card": "What does cow say?",
+     "reveal": "MOO!",
+     "answer_by": "cow"
+    },
+    {
+     "line": "lion",
+     "text": "Moo. That is a big, slow sound. I like it.",
+     "bubble": "Big, slow sound",
+     "act": "spin"
+    },
+    {
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "bg": "farm",
+   "actors": [
+    {
+     "name": "cow",
+     "x": 300
+    },
+    {
+     "name": "lion",
+     "x": 800
+    },
+    {
+     "name": "cat",
+     "x": 1150
+    }
+   ],
+   "props": [],
+   "steps": [
+    {
+     "say": "Now Lion could name the sounds. Purr, ribbit, and moo.",
+     "slow": true
+    },
+    {
+     "line": "cat",
+     "text": "Purr is soft. Ribbit is plinky. Moo is deep.",
+     "bubble": "Soft, plinky, deep",
+     "act": "wave"
+    },
+    {
+     "ask": "Which sound is the deepest: purr or moo?",
+     "answer": "Moo! The moo is deep.",
+     "card": "Which is deepest?",
+     "reveal": "MOO!",
+     "by": "cow"
+    },
+    {
+     "line": "lion",
+     "text": "Each sound is a friend. They are not scary.",
+     "bubble": "Friends, not scary"
+    },
+    {
+     "line": "cow",
+     "text": "Yes! Night sounds say, we are here with you.",
+     "bubble": "We are here",
+     "act": "jump"
+    },
+    {
+     "say": "Lion smiled. His ears were getting sleepy now.",
+     "slow": true
+    },
+    {
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "bg": "night",
+   "actors": [
+    {
+     "name": "lion",
+     "x": 700
+    },
+    {
+     "name": "cat",
+     "x": 1050
+    },
+    {
+     "name": "cow",
+     "x": 350
+    }
+   ],
+   "props": [
+    {
+     "id": "m2",
+     "icon": "moon",
+     "color": "#FFC92E",
+     "x": 1500,
+     "y": 220,
+     "size": 170
+    }
+   ],
+   "steps": [
+    {
+     "say": "The night grew deep and blue. The moon stood high.",
+     "slow": true
+    },
+    {
+     "line": "lion",
+     "text": "I feel so sleepy now. Walk me home?",
+     "bubble": "Walk me home?",
+     "act": "wave"
+    },
+    {
+     "line": "cat",
+     "text": "Yes. We will go very, very slowly.",
+     "bubble": "Slowly, slowly"
+    },
+    {
+     "say": "Step, step, step. Soft feet on the path, one by one.",
+     "slow": true
+    },
+    {
+     "move": "lion",
+     "x": 1000,
+     "dur": 3.0
+    },
+    {
+     "move": "cat",
+     "x": 1350,
+     "dur": 3.0
+    },
+    {
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "actors": [
+    {
+     "name": "lion",
+     "x": 900
+    },
+    {
+     "name": "cat",
+     "x": 1250
+    }
+   ],
+   "props": [
+    {
+     "id": "l1",
+     "icon": "leaf",
+     "color": "#3CC75A",
+     "x": 600,
+     "y": 830,
+     "size": 100
+    }
+   ],
+   "steps": [
+    {
+     "say": "The park was quiet. A tiny breeze made the leaves go whisper.",
+     "slow": true
+    },
+    {
+     "sfx": "whoosh"
+    },
+    {
+     "line": "lion",
+     "text": "Whisper, whisper. What is that sound?",
+     "bubble": "Whisper?"
+    },
+    {
+     "line": "cat",
+     "text": "That is the wind. It says shh, shh, go to sleep.",
+     "bubble": "Shh, go to sleep"
+    },
+    {
+     "ask": "What does the wind say to the sleepy leaves?",
+     "answer": "Shh, shh!",
+     "card": "What does wind say?",
+     "reveal": "SHH, SHH!",
+     "answer_by": "cat"
+    },
+    {
+     "line": "lion",
+     "text": "Shh, shh. I will say it too, very softly.",
+     "bubble": "Shh, shh",
+     "act": "spin"
+    },
+    {
+     "say": "They walked home across the park. Lion's steps were slow and heavy.",
+     "slow": true
+    },
+    {
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "bg": "bedroom",
+   "actors": [
+    {
+     "name": "lion",
+     "x": 900
+    }
+   ],
+   "props": [],
+   "steps": [
+    {
+     "say": "At last, Lion was home, in his warm, cozy bedroom.",
+     "slow": true
+    },
+    {
+     "line": "lion",
+     "text": "Home sweet home. My bed looks so soft.",
+     "bubble": "Soft, soft bed",
+     "act": "wave"
+    },
+    {
+     "enter": "cat",
+     "x": 500,
+     "side": "left",
+     "speed": 300
+    },
+    {
+     "arrive": "cat"
+    },
+    {
+     "line": "cat",
+     "text": "Good night, Lion. I will say it softly.",
+     "bubble": "Good night, Lion"
+    },
+    {
+     "say": "Cat waved a little paw, and slipped away like a shadow.",
+     "slow": true
+    },
+    {
+     "leave": "cat",
+     "side": "left"
+    },
+    {
+     "pause": 0.6
+    }
+   ]
+  },
+  {
+   "bg": "bedroom",
+   "actors": [
+    {
+     "name": "lion",
+     "x": 1300
+    }
+   ],
+   "props": [
+    {
+     "id": "m3",
+     "icon": "moon",
+     "color": "#FFC92E",
+     "x": 1000,
+     "y": 220,
+     "size": 140
+    }
+   ],
+   "steps": [
+    {
+     "say": "Lion climbed into bed and pulled up the blanket.",
+     "slow": true
+    },
+    {
+     "say": "He listened to the night. Purr, purr. Plink, plink. Moo, moo.",
+     "slow": true
+    },
+    {
+     "line": "lion",
+     "text": "They are not noisy. They are lullabies.",
+     "bubble": "Lullabies!"
+    },
+    {
+     "ask": "How does Lion feel now, sleepy or wide awake?",
+     "answer": "Sleepy! Lion is very sleepy.",
+     "card": "Sleepy or awake?",
+     "reveal": "SLEEPY!"
+    },
+    {
+     "say": "The moon smiled through the window. Shh, shh, said the wind.",
+     "slow": true
+    },
+    {
+     "act": "lion",
+     "kind": "sleep"
+    },
+    {
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "bg": "bedroom",
+   "actors": [
+    {
+     "name": "lion",
+     "x": 1300
+    }
+   ],
+   "props": [
+    {
+     "id": "m4",
+     "icon": "moon",
+     "color": "#FFC92E",
+     "x": 1000,
+     "y": 220,
+     "size": 140
+    }
+   ],
+   "steps": [
+    {
+     "say": "Lion closed his eyes. The night sounds sang softly, softly.",
+     "slow": true
+    },
+    {
+     "say": "Now you can close your eyes too. Purr, purr, plink, plink, moo.",
+     "slow": true
+    },
+    {
+     "say": "Good night, Lion. Good night, little one. The end!",
+     "slow": true
+    },
+    {
+     "pause": 1.5
+    }
+   ]
+  }
+ ]
+}
