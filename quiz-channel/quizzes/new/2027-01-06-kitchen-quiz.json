@@ -1,0 +1,6 @@
+{"type": "trivia", "title": "Kitchen Quiz",
+ "questions": [
+   {"q": "Which appliance keeps food cold?", "options": ["Toaster", "Fridge", "Kettle", "Oven"], "answer": 1},
+   {"q": "Which spice comes from the crocus flower?", "options": ["Saffron", "Pepper", "Cumin", "Paprika"], "answer": 0},
+   {"q": "Which gas makes bread dough rise?", "options": ["Oxygen", "Helium", "Nitrogen", "Carbon dioxide"], "answer": 3}
+ ]}
