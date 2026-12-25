@@ -1,0 +1,683 @@
+{
+ "title": "Bunny's Shape Map",
+ "lesson": "Friends find more when they help each other",
+ "kind": "adventure",
+ "theme": "shapes",
+ "summary": "Bunny finds a treasure map made of shapes. With Pig and Turtle she follows a circle, a square and a triangle from the forest to the playground and under the sea, and finds a gold star together.",
+ "cast": [
+  "bunny",
+  "pig",
+  "turtle"
+ ],
+ "calm": false,
+ "hook": "Bunny found a treasure map! Can you spot the shapes to find the gold star?",
+ "shots": [
+  {
+   "bg": "park",
+   "actors": [
+    {
+     "name": "bunny",
+     "x": 700
+    }
+   ],
+   "props": [
+    {
+     "id": "map",
+     "icon": "gift",
+     "color": "#FFC92E",
+     "x": 1100,
+     "y": 780,
+     "size": 170
+    }
+   ],
+   "steps": [
+    {
+     "line": "bunny",
+     "text": "Hop, hop! Look what I found under the tree!",
+     "bubble": "A map!",
+     "act": "jump"
+    },
+    {
+     "say": "It was a treasure map, with a big gold star at the end."
+    },
+    {
+     "line": "bunny",
+     "text": "The map says: follow the shapes! Will you help me?",
+     "bubble": "Follow shapes!"
+    },
+    {
+     "say": "Bunny hopped along the path to find the first shape."
+    },
+    {
+     "move": "bunny",
+     "x": 1000,
+     "dur": 1.8
+    },
+    {
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "bg": "forest",
+   "actors": [
+    {
+     "name": "bunny",
+     "x": 600
+    }
+   ],
+   "props": [
+    {
+     "id": "b1",
+     "icon": "ball",
+     "color": "#FF3B3B",
+     "x": 1100,
+     "y": 780,
+     "size": 200
+    }
+   ],
+   "steps": [
+    {
+     "say": "In the forest, something red and round sat on the grass."
+    },
+    {
+     "line": "bunny",
+     "text": "Round and round, with no corners at all!",
+     "bubble": "No corners!"
+    },
+    {
+     "ask": "What shape is the red ball?",
+     "answer": "It is a circle! A round circle!",
+     "card": "What shape?",
+     "reveal": "CIRCLE!",
+     "by": "bunny",
+     "answer_by": "bunny"
+    },
+    {
+     "say": "Circle, circle, the first clue. Bunny drew a circle on her map."
+    },
+    {
+     "pause": 0.3
+    }
+   ]
+  },
+  {
+   "bg": "forest",
+   "actors": [
+    {
+     "name": "bunny",
+     "x": 600
+    }
+   ],
+   "props": [],
+   "steps": [
+    {
+     "enter": "pig",
+     "x": 1250,
+     "side": "right",
+     "speed": 450
+    },
+    {
+     "say": "Then, snuffle, snuffle, a friend came out of the trees."
+    },
+    {
+     "arrive": "pig"
+    },
+    {
+     "line": "pig",
+     "text": "Oink! Hello, Bunny. What are you looking for?",
+     "bubble": "Oink! Hello!",
+     "act": "wave"
+    },
+    {
+     "line": "bunny",
+     "text": "A gold star! Would you like to come along?",
+     "bubble": "Come along?"
+    },
+    {
+     "line": "pig",
+     "text": "Oink, yes please! I love a good adventure.",
+     "bubble": "Yes, please!",
+     "act": "spin"
+    },
+    {
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "bg": "playground",
+   "actors": [
+    {
+     "name": "bunny",
+     "x": 800
+    },
+    {
+     "name": "pig",
+     "x": 1130
+    }
+   ],
+   "props": [
+    {
+     "id": "g1",
+     "icon": "gift",
+     "color": "#9B5CFF",
+     "x": 1500,
+     "y": 780,
+     "size": 200
+    }
+   ],
+   "steps": [
+    {
+     "say": "Next, the friends came to a playground, full of laughing sounds."
+    },
+    {
+     "line": "pig",
+     "text": "Oink! I see a purple box by the swings.",
+     "bubble": "A purple box!"
+    },
+    {
+     "line": "bunny",
+     "text": "It has four straight sides. All the sides are the same!",
+     "bubble": "Four sides!"
+    },
+    {
+     "prop_move": "g1",
+     "x": 1000,
+     "y": 830,
+     "dur": 1.0
+    },
+    {
+     "say": "Let us count the sides of the box together. One, two, three, four."
+    },
+    {
+     "ask": "How many sides does the square have?",
+     "answer": "Four! A square has four sides.",
+     "card": "How many sides?",
+     "reveal": "FOUR!",
+     "by": "pig",
+     "answer_by": "pig"
+    },
+    {
+     "say": "Square, square, the second clue. Pig drew a square on the map."
+    },
+    {
+     "sfx": "sparkle"
+    },
+    {
+     "line": "pig",
+     "text": "Circle, square. What comes next, Bunny?",
+     "bubble": "What is next?"
+    },
+    {
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "bg": "playground",
+   "actors": [
+    {
+     "name": "bunny",
+     "x": 700
+    },
+    {
+     "name": "pig",
+     "x": 1050
+    }
+   ],
+   "props": [],
+   "steps": [
+    {
+     "line": "bunny",
+     "text": "The map has a pointy picture. It has three corners.",
+     "bubble": "Three corners!"
+    },
+    {
+     "line": "pig",
+     "text": "Oink! Where is a shape with three corners?",
+     "bubble": "Where is it?",
+     "act": "shake"
+    },
+    {
+     "say": "The friends looked up high. They looked down low."
+    },
+    {
+     "say": "A big gust of wind blew by, whoosh!"
+    },
+    {
+     "sfx": "whoosh"
+    },
+    {
+     "prop": "map",
+     "icon": "kite",
+     "color": "#FFC92E",
+     "x": 1500,
+     "y": 260,
+     "size": 170,
+     "float": true
+    },
+    {
+     "line": "bunny",
+     "text": "Oh no! The wind took our map into the sky!",
+     "bubble": "Our map!",
+     "act": "shake"
+    },
+    {
+     "line": "pig",
+     "text": "Do not worry. Let us follow it to the sea!",
+     "bubble": "Follow it!"
+    },
+    {
+     "move": "bunny",
+     "x": 1200,
+     "dur": 1.4
+    },
+    {
+     "move": "pig",
+     "x": 1550,
+     "dur": 1.4
+    },
+    {
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "bg": "beach",
+   "actors": [
+    {
+     "name": "bunny",
+     "x": 650
+    },
+    {
+     "name": "pig",
+     "x": 1000
+    }
+   ],
+   "props": [
+    {
+     "id": "sail",
+     "icon": "tree",
+     "color": "#3CC75A",
+     "x": 1450,
+     "y": 700,
+     "size": 260
+    }
+   ],
+   "steps": [
+    {
+     "say": "At the beach, the sand was warm and the waves went splash."
+    },
+    {
+     "sfx": "splash"
+    },
+    {
+     "line": "bunny",
+     "text": "There is the map! It landed by a pointy tree.",
+     "bubble": "Our map!",
+     "act": "jump"
+    },
+    {
+     "line": "pig",
+     "text": "That tree is pointy, with three corners and three sides.",
+     "bubble": "Three corners!"
+    },
+    {
+     "ask": "What shape is the pointy tree?",
+     "answer": "It is a triangle! Three sides, three corners.",
+     "card": "What shape?",
+     "reveal": "TRIANGLE!",
+     "by": "pig",
+     "answer_by": "bunny"
+    },
+    {
+     "say": "Triangle, triangle, the third clue. Bunny drew it on the map."
+    },
+    {
+     "line": "bunny",
+     "text": "Circle, square, triangle. Now where is the star?",
+     "bubble": "Where is it?"
+    },
+    {
+     "enter": "turtle",
+     "x": 1650,
+     "side": "right",
+     "speed": 200
+    },
+    {
+     "say": "Slowly, slowly, a green friend came out of the water."
+    },
+    {
+     "arrive": "turtle"
+    },
+    {
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "bg": "beach",
+   "actors": [
+    {
+     "name": "bunny",
+     "x": 500
+    },
+    {
+     "name": "pig",
+     "x": 850
+    },
+    {
+     "name": "turtle",
+     "x": 1300
+    }
+   ],
+   "props": [],
+   "steps": [
+    {
+     "line": "turtle",
+     "text": "Hello, friends. I know where the gold star is.",
+     "bubble": "I know it!",
+     "act": "wave"
+    },
+    {
+     "line": "bunny",
+     "text": "Really? Please show us, Turtle!",
+     "bubble": "Please show us!",
+     "act": "jump"
+    },
+    {
+     "line": "turtle",
+     "text": "It is under the sea. But a land friend cannot swim.",
+     "bubble": "Under the sea!"
+    },
+    {
+     "line": "pig",
+     "text": "Oink. I do not like to swim. I might sink.",
+     "bubble": "I might sink!",
+     "act": "shake"
+    },
+    {
+     "say": "Everyone thought hard. A little idea popped up, like a bubble."
+    },
+    {
+     "line": "turtle",
+     "text": "Climb on my shell, both of you. I swim slowly and kindly.",
+     "bubble": "Climb on!"
+    },
+    {
+     "act": "all",
+     "kind": "jump"
+    },
+    {
+     "sfx": "splash"
+    },
+    {
+     "say": "Splash! Down they went, safe and snug on Turtle's strong shell."
+    },
+    {
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "bg": "underwater",
+   "actors": [
+    {
+     "name": "turtle",
+     "x": 900
+    },
+    {
+     "name": "bunny",
+     "x": 600
+    },
+    {
+     "name": "pig",
+     "x": 1200
+    }
+   ],
+   "props": [
+    {
+     "id": "f1",
+     "icon": "fish",
+     "color": "#FF8A1F",
+     "x": 300,
+     "y": 300,
+     "size": 130
+    },
+    {
+     "id": "f2",
+     "icon": "fish",
+     "color": "#FF8A1F",
+     "x": 465,
+     "y": 300,
+     "size": 130
+    },
+    {
+     "id": "f3",
+     "icon": "fish",
+     "color": "#FF8A1F",
+     "x": 630,
+     "y": 300,
+     "size": 130
+    },
+    {
+     "id": "f4",
+     "icon": "fish",
+     "color": "#FF8A1F",
+     "x": 795,
+     "y": 300,
+     "size": 130
+    }
+   ],
+   "steps": [
+    {
+     "say": "Under the sea, bubbles went up and up. Blub, blub, blub."
+    },
+    {
+     "line": "bunny",
+     "text": "Wow! So many fish are swimming by.",
+     "bubble": "So many fish!",
+     "act": "spin"
+    },
+    {
+     "say": "Let us count the orange fish together. One, two, three, four."
+    },
+    {
+     "ask": "How many orange fish can you see?",
+     "answer": "Four orange fish!",
+     "card": "How many fish?",
+     "reveal": "FOUR!",
+     "by": "turtle",
+     "answer_by": "turtle"
+    },
+    {
+     "line": "pig",
+     "text": "Oink! The fish are showing us the way.",
+     "bubble": "Follow the fish!"
+    },
+    {
+     "sfx": "whoosh"
+    },
+    {
+     "prop_move": "f1",
+     "x": 1000,
+     "y": 500,
+     "dur": 1.0
+    },
+    {
+     "prop_move": "f2",
+     "x": 1100,
+     "y": 450,
+     "dur": 1.0
+    },
+    {
+     "line": "turtle",
+     "text": "Follow the fish. They know every shape in the sea.",
+     "bubble": "Follow the fish!"
+    },
+    {
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "bg": "underwater",
+   "actors": [
+    {
+     "name": "turtle",
+     "x": 900
+    },
+    {
+     "name": "bunny",
+     "x": 600
+    },
+    {
+     "name": "pig",
+     "x": 1200
+    }
+   ],
+   "props": [
+    {
+     "id": "s1",
+     "icon": "star",
+     "color": "#FFC92E",
+     "x": 1500,
+     "y": 700,
+     "size": 230
+    }
+   ],
+   "steps": [
+    {
+     "say": "Behind the big coral, something was shining."
+    },
+    {
+     "sfx": "sparkle"
+    },
+    {
+     "line": "bunny",
+     "text": "The gold star! It is the gold star!",
+     "bubble": "Gold star!",
+     "act": "spin"
+    },
+    {
+     "line": "pig",
+     "text": "Oink! But it is stuck between two rocks.",
+     "bubble": "It is stuck!",
+     "act": "shake"
+    },
+    {
+     "line": "turtle",
+     "text": "Pull gently. We can all pull together.",
+     "bubble": "Pull together!"
+    },
+    {
+     "say": "Bunny pulled. Pig pulled. Turtle pulled. One, two, three, pull!"
+    },
+    {
+     "act": "all",
+     "kind": "jump"
+    },
+    {
+     "prop_move": "s1",
+     "x": 1100,
+     "y": 500,
+     "dur": 1.0
+    },
+    {
+     "sfx": "pop"
+    },
+    {
+     "ask": "What shape did the friends find at the end?",
+     "answer": "A star! A shining gold star!",
+     "card": "What shape?",
+     "reveal": "A STAR!",
+     "by": "bunny",
+     "answer_by": "pig"
+    },
+    {
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "bg": "beach",
+   "actors": [
+    {
+     "name": "bunny",
+     "x": 500
+    },
+    {
+     "name": "pig",
+     "x": 850
+    },
+    {
+     "name": "turtle",
+     "x": 1250
+    }
+   ],
+   "props": [
+    {
+     "id": "st",
+     "icon": "star",
+     "color": "#FFC92E",
+     "x": 850,
+     "y": 300,
+     "size": 220
+    }
+   ],
+   "steps": [
+    {
+     "say": "Back on the sunny beach, the friends sat in the sand."
+    },
+    {
+     "line": "pig",
+     "text": "Oink! We did it. We followed all the shapes.",
+     "bubble": "We did it!",
+     "act": "spin"
+    },
+    {
+     "line": "bunny",
+     "text": "A circle, a square, a triangle and a star.",
+     "bubble": "Four shapes!"
+    },
+    {
+     "line": "turtle",
+     "text": "And we found it by helping each other.",
+     "bubble": "We helped!"
+    },
+    {
+     "line": "bunny",
+     "text": "Thank you, Turtle. The star is for all of us.",
+     "bubble": "For all of us!",
+     "act": "jump"
+    },
+    {
+     "prop_move": "st",
+     "x": 850,
+     "y": 200,
+     "dur": 1.2
+    },
+    {
+     "sfx": "ding"
+    },
+    {
+     "act": "all",
+     "kind": "spin"
+    },
+    {
+     "say": "The gold star twinkled over three happy friends."
+    },
+    {
+     "say": "Shapes are everywhere, if you look. Can you find one today?"
+    },
+    {
+     "say": "The end!"
+    },
+    {
+     "pause": 1.0
+    }
+   ]
+  }
+ ]
+}
