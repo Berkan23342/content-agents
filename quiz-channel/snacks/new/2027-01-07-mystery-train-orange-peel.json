@@ -1,28 +1,110 @@
 {
   "format": "mystery",
-  "title": "Can You Tell Who Peeled the Orange on the Train?",
+  "title": "Which Passenger Peeled the Orange on Your Train?",
   "summary": "A fresh orange peel is left on a train table. Three passengers, three clues, one fair answer.",
   "topic": "transport",
   "beats": [
-    {"text": "A fresh orange peel sits on the train table. Was it Ana, Leo or Sam?",
-     "visual": {"kind": "hook", "emoji": "🍊", "text": "Who peeled the orange?"}, "hl": ["orange peel"]},
-    {"text": "Three passengers, one carriage.",
-     "visual": {"kind": "suspects", "items": [
-       {"emoji": "🎧", "label": "Ana, headphones on"},
-       {"emoji": "☕", "label": "Leo, in the café car"},
-       {"emoji": "🪟", "label": "Sam, window seat"}]}},
-    {"text": "The peel is still wet. Five minutes ago, Ana was fast asleep. Leo is still in the café queue.",
-     "visual": {"kind": "clues", "items": [
-       {"emoji": "💧", "label": "Peel still wet"},
-       {"emoji": "😴", "label": "Ana asleep 5 min ago"},
-       {"emoji": "🧾", "label": "Leo still queuing"}]}, "hl": ["wet", "asleep"]},
-    {"text": "Who peeled it?",
-     "visual": {"kind": "choice", "question": "Who peeled the orange?",
-       "options": [{"emoji": "🎧", "label": "Ana"}, {"emoji": "☕", "label": "Leo"}, {"emoji": "🪟", "label": "Sam"}],
-       "answer": 2},
-     "reveal": "Sam! Ana was asleep and Leo was still in the café queue.", "hl": ["Sam"]},
-    {"text": "Only Sam sat right beside the fresh peel.",
-     "visual": {"kind": "suspects", "items": [
-       {"emoji": "🎧", "label": "Ana"}, {"emoji": "☕", "label": "Leo"}, {"emoji": "🪟", "label": "Sam"}], "pick": 2}}
+    {
+      "text": "A fresh orange peel sits on the train table. Ana, Leo or Sam?",
+      "visual": {
+        "kind": "hook",
+        "emoji": "🍊",
+        "text": "Who peeled the orange?"
+      },
+      "hl": [
+        "peel"
+      ]
+    },
+    {
+      "text": "Three passengers, one carriage.",
+      "visual": {
+        "kind": "suspects",
+        "items": [
+          {
+            "emoji": "🎧",
+            "label": "Ana, headphones on"
+          },
+          {
+            "emoji": "☕",
+            "label": "Leo, in the café car"
+          },
+          {
+            "emoji": "🪟",
+            "label": "Sam, window seat"
+          }
+        ]
+      }
+    },
+    {
+      "text": "The peel is still wet. Ana was asleep five minutes ago. Leo is queuing.",
+      "visual": {
+        "kind": "clues",
+        "items": [
+          {
+            "emoji": "💧",
+            "label": "Peel still wet"
+          },
+          {
+            "emoji": "😴",
+            "label": "Ana asleep 5 min ago"
+          },
+          {
+            "emoji": "🧾",
+            "label": "Leo still queuing"
+          }
+        ]
+      },
+      "hl": [
+        "wet",
+        "asleep"
+      ]
+    },
+    {
+      "text": "Who peeled it?",
+      "visual": {
+        "kind": "choice",
+        "question": "Who peeled the orange?",
+        "options": [
+          {
+            "emoji": "🎧",
+            "label": "Ana"
+          },
+          {
+            "emoji": "☕",
+            "label": "Leo"
+          },
+          {
+            "emoji": "🪟",
+            "label": "Sam"
+          }
+        ],
+        "answer": 2
+      },
+      "reveal": "Sam! Ana was asleep and Leo was queuing.",
+      "hl": [
+        "Sam"
+      ]
+    },
+    {
+      "text": "Only Sam sat beside the peel.",
+      "visual": {
+        "kind": "suspects",
+        "items": [
+          {
+            "emoji": "🎧",
+            "label": "Ana"
+          },
+          {
+            "emoji": "☕",
+            "label": "Leo"
+          },
+          {
+            "emoji": "🪟",
+            "label": "Sam"
+          }
+        ],
+        "pick": 2
+      }
+    }
   ]
 }
