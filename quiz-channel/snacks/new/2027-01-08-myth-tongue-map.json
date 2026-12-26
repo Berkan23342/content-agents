@@ -1,0 +1,13 @@
+{
+  "format": "myth",
+  "title": "Can You Taste Sweet Only at the Tip of Your Tongue?",
+  "summary": "The old tongue map says each taste has its own spot. Myth or fact? Taste tests show every taste works across the tongue.",
+  "topic": "body",
+  "beats": [
+    {"text": "Is each taste stuck to its own tongue spot? Myth or fact?", "visual": {"kind": "hook", "emoji": "👅", "text": "Sweet only at the tip?"}, "hl": ["tongue spot"]},
+    {"text": "The old map: sweet at the tip, bitter at the back.", "visual": {"kind": "emoji", "emoji": "🍬", "label": "Sweet at the tip?", "motion": "bounce"}, "hl": ["sweet", "bitter"]},
+    {"text": "Final answer?", "visual": {"kind": "choice", "question": "Is the tongue map true?", "options": [{"emoji": "🙅", "label": "Myth"}, {"emoji": "✅", "label": "Fact"}], "answer": 0}, "reveal": "Myth! Every taste works on every part of your tongue.", "hl": ["Myth"]},
+    {"text": "An old study was misread, then copied into textbooks.", "visual": {"kind": "pair", "a": {"emoji": "🗺️", "label": "Map: separate zones"}, "b": {"emoji": "🔬", "label": "Tests: all zones"}, "vs": true}, "hl": ["misread"]},
+    {"text": "Taste cells for all five tastes sit across your whole tongue.", "visual": {"kind": "fact", "emoji": "😋", "text": "Sweet, salty, sour, bitter and savory are sensed across your whole tongue."}, "hl": ["whole tongue"]}
+  ]
+}
