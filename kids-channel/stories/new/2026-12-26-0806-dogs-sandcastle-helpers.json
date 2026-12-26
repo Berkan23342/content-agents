@@ -1,0 +1,932 @@
+{
+ "title": "Dog's Sandcastle Helpers",
+ "lesson": "Ask everyone to join in and help a friend who is sad",
+ "kind": "kindness",
+ "theme": "helping",
+ "summary": "Dog's sandcastle is washed away by a wave. Duck, Pig and a lonely Frog help him rebuild it with wet pond sand, carrot flags and five pink starfish, counting along the way.",
+ "cast": [
+  "dog",
+  "duck",
+  "pig",
+  "frog"
+ ],
+ "calm": false,
+ "hook": "Dog is building a sandcastle! Can you help count five pink starfish for the door?",
+ "shots": [
+  {
+   "bg": "beach",
+   "actors": [
+    {
+     "name": "dog",
+     "x": 760
+    }
+   ],
+   "props": [
+    {
+     "id": "castle",
+     "icon": "crown",
+     "color": "#FFC92E",
+     "x": 1150,
+     "y": 800,
+     "size": 220
+    }
+   ],
+   "steps": [
+    {
+     "line": "dog",
+     "text": "Dig, dig, dig! My sandcastle is nearly done!",
+     "bubble": "Nearly done!",
+     "act": "jump"
+    },
+    {
+     "say": "Dog needed five pink starfish to decorate the castle door."
+    },
+    {
+     "prop": "st1",
+     "icon": "star",
+     "color": "#FF6FB5",
+     "x": 620,
+     "y": 300,
+     "size": 120
+    },
+    {
+     "sfx": "pop"
+    },
+    {
+     "say": "One!",
+     "gap": 0.2
+    },
+    {
+     "prop": "st2",
+     "icon": "star",
+     "color": "#FF6FB5",
+     "x": 785,
+     "y": 300,
+     "size": 120
+    },
+    {
+     "sfx": "pop"
+    },
+    {
+     "say": "Two!",
+     "gap": 0.2
+    },
+    {
+     "prop": "st3",
+     "icon": "star",
+     "color": "#FF6FB5",
+     "x": 950,
+     "y": 300,
+     "size": 120
+    },
+    {
+     "sfx": "pop"
+    },
+    {
+     "say": "Three!",
+     "gap": 0.2
+    },
+    {
+     "prop": "st4",
+     "icon": "star",
+     "color": "#FF6FB5",
+     "x": 1115,
+     "y": 300,
+     "size": 120
+    },
+    {
+     "sfx": "pop"
+    },
+    {
+     "say": "Four!",
+     "gap": 0.2
+    },
+    {
+     "prop": "st5",
+     "icon": "star",
+     "color": "#FF6FB5",
+     "x": 1280,
+     "y": 300,
+     "size": 120
+    },
+    {
+     "sfx": "pop"
+    },
+    {
+     "say": "Five!"
+    },
+    {
+     "ask": "How many pink starfish are there?",
+     "answer": "Five! Five pink starfish!",
+     "card": "How many starfish?",
+     "reveal": "FIVE!",
+     "by": "dog",
+     "answer_by": "dog"
+    },
+    {
+     "say": "Then, whoosh! A big wave rolled up the beach."
+    },
+    {
+     "sfx": "splash"
+    },
+    {
+     "hide": "castle"
+    },
+    {
+     "line": "dog",
+     "text": "Oh no! My castle is gone!",
+     "bubble": "Castle is gone!",
+     "act": "shake"
+    },
+    {
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "bg": "beach",
+   "actors": [
+    {
+     "name": "dog",
+     "x": 700
+    }
+   ],
+   "props": [],
+   "steps": [
+    {
+     "say": "Dog sat down on the sand. His tail went very still."
+    },
+    {
+     "enter": "duck",
+     "x": 1250,
+     "side": "right",
+     "speed": 600
+    },
+    {
+     "say": "Along the shore, waddle, waddle, came Duck."
+    },
+    {
+     "arrive": "duck"
+    },
+    {
+     "line": "duck",
+     "text": "Quack! Why do you look so sad, Dog?",
+     "bubble": "Why so sad?",
+     "act": "wave"
+    },
+    {
+     "line": "dog",
+     "text": "A wave knocked down my sandcastle. I worked all morning.",
+     "bubble": "Wave knocked it!",
+     "act": "shake"
+    },
+    {
+     "ask": "How does Dog feel now?",
+     "answer": "Sad! Dog feels sad.",
+     "card": "How does Dog feel?",
+     "reveal": "SAD",
+     "answer_by": "duck"
+    },
+    {
+     "line": "duck",
+     "text": "Let's build it again. Many hands make it quick!",
+     "bubble": "Build again!",
+     "act": "jump"
+    },
+    {
+     "line": "dog",
+     "text": "Yes! But I need strong, tall towers this time.",
+     "bubble": "Tall towers!",
+     "act": "spin"
+    },
+    {
+     "say": "They went to look for helpers."
+    }
+   ]
+  },
+  {
+   "bg": "garden",
+   "actors": [
+    {
+     "name": "dog",
+     "x": 600
+    },
+    {
+     "name": "duck",
+     "x": 950
+    }
+   ],
+   "props": [],
+   "steps": [
+    {
+     "say": "First stop was the garden, with its long row of carrots."
+    },
+    {
+     "enter": "pig",
+     "x": 1400,
+     "side": "right",
+     "speed": 600
+    },
+    {
+     "arrive": "pig"
+    },
+    {
+     "line": "pig",
+     "text": "Oink! I am picking carrots. Do you want some?",
+     "bubble": "Want carrots?",
+     "act": "wave"
+    },
+    {
+     "line": "dog",
+     "text": "Yes please! They can be flags for my castle.",
+     "bubble": "Carrot flags!",
+     "act": "jump"
+    },
+    {
+     "prop": "c1",
+     "icon": "carrot",
+     "color": "#FF8A1F",
+     "x": 850,
+     "y": 300,
+     "size": 130
+    },
+    {
+     "sfx": "pop"
+    },
+    {
+     "say": "One orange carrot.",
+     "gap": 0.2
+    },
+    {
+     "prop": "c2",
+     "icon": "carrot",
+     "color": "#FF8A1F",
+     "x": 1015,
+     "y": 300,
+     "size": 130
+    },
+    {
+     "sfx": "pop"
+    },
+    {
+     "say": "Two orange carrots.",
+     "gap": 0.2
+    },
+    {
+     "prop": "c3",
+     "icon": "carrot",
+     "color": "#FF8A1F",
+     "x": 1180,
+     "y": 300,
+     "size": 130
+    },
+    {
+     "sfx": "pop"
+    },
+    {
+     "say": "Three orange carrots."
+    },
+    {
+     "ask": "How many carrots did Pig pick?",
+     "answer": "Three! Three carrots.",
+     "card": "How many carrots?",
+     "reveal": "THREE!",
+     "by": "pig",
+     "answer_by": "pig"
+    },
+    {
+     "line": "pig",
+     "text": "Three flags for three towers. I will come too!",
+     "bubble": "I'll come too!",
+     "act": "spin"
+    },
+    {
+     "act": "all",
+     "kind": "jump"
+    }
+   ]
+  },
+  {
+   "bg": "pond",
+   "actors": [
+    {
+     "name": "dog",
+     "x": 300
+    },
+    {
+     "name": "duck",
+     "x": 600
+    },
+    {
+     "name": "pig",
+     "x": 900
+    }
+   ],
+   "props": [],
+   "steps": [
+    {
+     "say": "At the pond they heard a small, sad croak."
+    },
+    {
+     "sfx": "splash"
+    },
+    {
+     "enter": "frog",
+     "x": 1300,
+     "side": "right",
+     "speed": 500
+    },
+    {
+     "arrive": "frog"
+    },
+    {
+     "line": "frog",
+     "text": "Ribbit. Nobody asked me to play today.",
+     "bubble": "Nobody asked me.",
+     "act": "shake"
+    },
+    {
+     "line": "dog",
+     "text": "Oh, Frog! We are sorry. Please come and help us!",
+     "bubble": "Please come!",
+     "act": "wave"
+    },
+    {
+     "line": "frog",
+     "text": "Really? Ribbit! I would love to!",
+     "bubble": "Really? Yes!",
+     "act": "jump"
+    },
+    {
+     "ask": "How many friends are going to the beach?",
+     "answer": "Four! Dog, Duck, Pig and Frog.",
+     "card": "How many friends?",
+     "reveal": "FOUR!",
+     "wait": 3,
+     "answer_by": "frog"
+    },
+    {
+     "say": "Four friends set off together, singing a happy song."
+    },
+    {
+     "act": "all",
+     "kind": "spin"
+    }
+   ]
+  },
+  {
+   "bg": "beach",
+   "actors": [
+    {
+     "name": "dog",
+     "x": 420
+    },
+    {
+     "name": "duck",
+     "x": 720
+    },
+    {
+     "name": "pig",
+     "x": 1020
+    },
+    {
+     "name": "frog",
+     "x": 1320
+    }
+   ],
+   "props": [
+    {
+     "id": "pile",
+     "icon": "crown",
+     "color": "#E8C98A",
+     "x": 900,
+     "y": 800,
+     "size": 120
+    }
+   ],
+   "steps": [
+    {
+     "say": "Back at the beach, they piled up the dry, soft sand."
+    },
+    {
+     "line": "duck",
+     "text": "Pat, pat, pat! Make it nice and tall.",
+     "bubble": "Pat, pat, pat!",
+     "act": "jump"
+    },
+    {
+     "prop_move": "pile",
+     "x": 900,
+     "y": 740,
+     "dur": 1.0
+    },
+    {
+     "sfx": "pop"
+    },
+    {
+     "say": "The tower grew taller, and taller, and taller."
+    },
+    {
+     "prop_move": "pile",
+     "x": 900,
+     "y": 830,
+     "dur": 0.6
+    },
+    {
+     "sfx": "boing"
+    },
+    {
+     "say": "Then, crumble! The dry sand tumbled down."
+    },
+    {
+     "line": "pig",
+     "text": "Oink! The sand will not stay up!",
+     "bubble": "It tumbled!",
+     "act": "shake"
+    },
+    {
+     "line": "dog",
+     "text": "Oh dear. What can we try?",
+     "bubble": "What now?"
+    },
+    {
+     "line": "frog",
+     "text": "Ribbit! At my pond the sand is wet. Wet sand sticks!",
+     "bubble": "Wet sand sticks!",
+     "act": "wave"
+    },
+    {
+     "ask": "Is sand from the pond wet or dry?",
+     "answer": "Wet! The pond sand is wet.",
+     "card": "Wet or dry?",
+     "reveal": "WET!",
+     "answer_by": "frog"
+    }
+   ]
+  },
+  {
+   "bg": "pond",
+   "actors": [
+    {
+     "name": "frog",
+     "x": 1100
+    },
+    {
+     "name": "dog",
+     "x": 400
+    },
+    {
+     "name": "duck",
+     "x": 700
+    }
+   ],
+   "props": [
+    {
+     "id": "wet",
+     "icon": "drop",
+     "color": "#2F8CFF",
+     "x": 1450,
+     "y": 800,
+     "size": 130
+    }
+   ],
+   "steps": [
+    {
+     "say": "Frog led them back to the edge of the pond."
+    },
+    {
+     "line": "frog",
+     "text": "Look, friends. Squeeze it, and it holds together!",
+     "bubble": "It holds!",
+     "act": "jump"
+    },
+    {
+     "prop_move": "wet",
+     "x": 1000,
+     "y": 520,
+     "dur": 1.0
+    },
+    {
+     "sfx": "splash"
+    },
+    {
+     "line": "duck",
+     "text": "Quack! It is cool, and it is heavy too.",
+     "bubble": "Cool and heavy!",
+     "act": "spin"
+    },
+    {
+     "say": "They filled three buckets with wet sand."
+    },
+    {
+     "line": "dog",
+     "text": "Frog, you are the best sand finder!",
+     "bubble": "Best sand finder!",
+     "act": "wave"
+    },
+    {
+     "line": "frog",
+     "text": "Ribbit! Thank you. I feel so happy now.",
+     "bubble": "I feel happy!",
+     "act": "spin"
+    },
+    {
+     "act": "all",
+     "kind": "jump"
+    },
+    {
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "bg": "beach",
+   "actors": [
+    {
+     "name": "dog",
+     "x": 420
+    },
+    {
+     "name": "duck",
+     "x": 720
+    },
+    {
+     "name": "pig",
+     "x": 1020
+    },
+    {
+     "name": "frog",
+     "x": 1320
+    }
+   ],
+   "props": [
+    {
+     "id": "t1",
+     "icon": "crown",
+     "color": "#C9A86A",
+     "x": 700,
+     "y": 800,
+     "size": 180
+    }
+   ],
+   "steps": [
+    {
+     "say": "Plop, plop, plop! They packed the wet sand tight."
+    },
+    {
+     "sfx": "pop"
+    },
+    {
+     "prop": "t2",
+     "icon": "crown",
+     "color": "#C9A86A",
+     "x": 960,
+     "y": 800,
+     "size": 200
+    },
+    {
+     "sfx": "pop"
+    },
+    {
+     "prop": "t3",
+     "icon": "crown",
+     "color": "#C9A86A",
+     "x": 1220,
+     "y": 800,
+     "size": 220
+    },
+    {
+     "sfx": "pop"
+    },
+    {
+     "say": "This time the towers stood up straight and tall!"
+    },
+    {
+     "line": "pig",
+     "text": "Oink! One, two, three towers!",
+     "bubble": "Three towers!",
+     "act": "jump"
+    },
+    {
+     "ask": "How many towers can you count?",
+     "answer": "Three! Three towers.",
+     "card": "How many towers?",
+     "reveal": "THREE!",
+     "answer_by": "pig"
+    },
+    {
+     "say": "Now each tower needed a flag."
+    },
+    {
+     "prop": "f1",
+     "icon": "carrot",
+     "color": "#FF8A1F",
+     "x": 700,
+     "y": 520,
+     "size": 110
+    },
+    {
+     "sfx": "sparkle"
+    },
+    {
+     "prop": "f2",
+     "icon": "carrot",
+     "color": "#FF8A1F",
+     "x": 960,
+     "y": 500,
+     "size": 110
+    },
+    {
+     "sfx": "sparkle"
+    },
+    {
+     "prop": "f3",
+     "icon": "carrot",
+     "color": "#FF8A1F",
+     "x": 1220,
+     "y": 480,
+     "size": 110
+    },
+    {
+     "sfx": "sparkle"
+    },
+    {
+     "line": "duck",
+     "text": "What colour are our carrot flags?",
+     "bubble": "What colour?"
+    },
+    {
+     "ask": "What colour are the carrot flags?",
+     "answer": "Orange! Bright orange flags.",
+     "card": "What colour?",
+     "reveal": "ORANGE!",
+     "answer_by": "duck"
+    }
+   ]
+  },
+  {
+   "bg": "beach",
+   "actors": [
+    {
+     "name": "dog",
+     "x": 420
+    },
+    {
+     "name": "duck",
+     "x": 720
+    },
+    {
+     "name": "pig",
+     "x": 1020
+    },
+    {
+     "name": "frog",
+     "x": 1320
+    }
+   ],
+   "props": [
+    {
+     "id": "s1",
+     "icon": "star",
+     "color": "#FF6FB5",
+     "x": 620,
+     "y": 300,
+     "size": 120
+    },
+    {
+     "id": "s2",
+     "icon": "star",
+     "color": "#FF6FB5",
+     "x": 785,
+     "y": 300,
+     "size": 120
+    },
+    {
+     "id": "s3",
+     "icon": "star",
+     "color": "#FF6FB5",
+     "x": 950,
+     "y": 300,
+     "size": 120
+    },
+    {
+     "id": "s4",
+     "icon": "star",
+     "color": "#FF6FB5",
+     "x": 1115,
+     "y": 300,
+     "size": 120
+    },
+    {
+     "id": "s5",
+     "icon": "star",
+     "color": "#FF6FB5",
+     "x": 1280,
+     "y": 300,
+     "size": 120
+    }
+   ],
+   "steps": [
+    {
+     "say": "Last of all, the door. Dog remembered his five starfish."
+    },
+    {
+     "line": "dog",
+     "text": "Let's count them together as we place them!",
+     "bubble": "Count with me!",
+     "act": "jump"
+    },
+    {
+     "prop_move": "s1",
+     "x": 820,
+     "y": 760,
+     "dur": 0.8
+    },
+    {
+     "say": "One!",
+     "gap": 0.2
+    },
+    {
+     "prop_move": "s2",
+     "x": 900,
+     "y": 700,
+     "dur": 0.8
+    },
+    {
+     "say": "Two!",
+     "gap": 0.2
+    },
+    {
+     "prop_move": "s3",
+     "x": 980,
+     "y": 760,
+     "dur": 0.8
+    },
+    {
+     "say": "Three!",
+     "gap": 0.2
+    },
+    {
+     "prop_move": "s4",
+     "x": 1060,
+     "y": 700,
+     "dur": 0.8
+    },
+    {
+     "say": "Four!",
+     "gap": 0.2
+    },
+    {
+     "prop_move": "s5",
+     "x": 1140,
+     "y": 760,
+     "dur": 0.8
+    },
+    {
+     "say": "Five!"
+    },
+    {
+     "sfx": "ding"
+    },
+    {
+     "line": "frog",
+     "text": "Ribbit! It is the best castle on the whole beach!",
+     "bubble": "Best castle ever!",
+     "act": "spin"
+    },
+    {
+     "act": "all",
+     "kind": "jump"
+    },
+    {
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "bg": "beach",
+   "actors": [
+    {
+     "name": "dog",
+     "x": 420
+    },
+    {
+     "name": "duck",
+     "x": 720
+    },
+    {
+     "name": "pig",
+     "x": 1020
+    },
+    {
+     "name": "frog",
+     "x": 1320
+    }
+   ],
+   "props": [],
+   "steps": [
+    {
+     "say": "But look! Another wave was rolling in."
+    },
+    {
+     "sfx": "whoosh"
+    },
+    {
+     "line": "duck",
+     "text": "Quack! Oh no! Will it wash the castle away?",
+     "bubble": "Will it wash?",
+     "act": "shake"
+    },
+    {
+     "line": "dog",
+     "text": "Do not worry. Wet sand is strong!",
+     "bubble": "Wet sand is strong!"
+    },
+    {
+     "sfx": "splash"
+    },
+    {
+     "say": "Splash! The wave rolled up, and then it rolled back down."
+    },
+    {
+     "say": "The castle stood strong. Not one tower fell."
+    },
+    {
+     "ask": "Did the castle stay standing?",
+     "answer": "Yes! The castle stayed up.",
+     "card": "Did it stay up?",
+     "reveal": "YES!",
+     "answer_by": "dog"
+    },
+    {
+     "act": "all",
+     "kind": "spin"
+    },
+    {
+     "sfx": "sparkle"
+    }
+   ]
+  },
+  {
+   "bg": "dusk",
+   "actors": [
+    {
+     "name": "dog",
+     "x": 420
+    },
+    {
+     "name": "duck",
+     "x": 720
+    },
+    {
+     "name": "pig",
+     "x": 1020
+    },
+    {
+     "name": "frog",
+     "x": 1320
+    }
+   ],
+   "props": [],
+   "steps": [
+    {
+     "say": "The sun went down, and the sky turned pink and gold."
+    },
+    {
+     "line": "dog",
+     "text": "Thank you, my friends. I felt sad, and you helped me.",
+     "bubble": "Thank you, friends!",
+     "act": "wave"
+    },
+    {
+     "line": "frog",
+     "text": "Thank you for asking me. Now I am not left out.",
+     "bubble": "You asked me!",
+     "act": "jump"
+    },
+    {
+     "line": "duck",
+     "text": "A kind friend makes a sad day happy.",
+     "bubble": "Kind friends help.",
+     "act": "spin"
+    },
+    {
+     "line": "pig",
+     "text": "Oink! Tomorrow, let's ask everyone to play!",
+     "bubble": "Ask everyone!",
+     "act": "jump"
+    },
+    {
+     "say": "Dog, Duck, Pig and Frog waved goodbye, with sandy paws and happy hearts."
+    },
+    {
+     "act": "all",
+     "kind": "wave"
+    },
+    {
+     "say": "The end!"
+    }
+   ]
+  }
+ ]
+}
