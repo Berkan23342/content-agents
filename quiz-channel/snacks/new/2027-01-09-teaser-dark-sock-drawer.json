@@ -1,0 +1,88 @@
+{
+  "format": "teaser",
+  "title": "How Many Socks Must You Grab in the Dark?",
+  "summary": "Your flat share is dark, the drawer holds only red and blue socks. How many must you grab to be sure of a matching pair?",
+  "topic": "home",
+  "beats": [
+    {
+      "text": "Power cut. Your drawer holds mixed red and blue socks. How many must you grab to match?",
+      "visual": {
+        "kind": "hook",
+        "emoji": "🧦",
+        "text": "Socks in the dark?"
+      }
+    },
+    {
+      "text": "You cannot see colors. Only two exist.",
+      "hl": [
+        "two"
+      ],
+      "visual": {
+        "kind": "pair",
+        "a": {
+          "emoji": "🔴",
+          "label": "Red socks"
+        },
+        "b": {
+          "emoji": "🔵",
+          "label": "Blue socks"
+        },
+        "vs": false
+      }
+    },
+    {
+      "text": "Final answer?",
+      "visual": {
+        "kind": "choice",
+        "question": "Grabs needed for a sure pair?",
+        "options": [
+          {
+            "emoji": "2️⃣",
+            "label": "Two"
+          },
+          {
+            "emoji": "3️⃣",
+            "label": "Three"
+          },
+          {
+            "emoji": "4️⃣",
+            "label": "Four"
+          }
+        ],
+        "answer": 1
+      },
+      "reveal": "Three! Two can differ, the third must match."
+    },
+    {
+      "text": "Two might be red and blue. The third repeats a color.",
+      "hl": [
+        "third"
+      ],
+      "visual": {
+        "kind": "steps",
+        "items": [
+          {
+            "emoji": "🧦",
+            "label": "Sock one: red"
+          },
+          {
+            "emoji": "🧦",
+            "label": "Sock two: blue"
+          },
+          {
+            "emoji": "✅",
+            "label": "Sock three: a match"
+          }
+        ]
+      }
+    },
+    {
+      "text": "More items than colors means a repeat.",
+      "visual": {
+        "kind": "fact",
+        "emoji": "💡",
+        "text": "More items than categories guarantees a repeat."
+      }
+    }
+  ]
+}
