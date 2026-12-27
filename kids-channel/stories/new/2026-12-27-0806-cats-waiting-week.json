@@ -1,0 +1,662 @@
+{
+ "title": "Cat's Waiting Week",
+ "lesson": "Waiting patiently and learning the days of the week",
+ "kind": "learning",
+ "theme": "weather",
+ "summary": "Cat's new red kite needs wind. Each day of the week brings different weather, puddles, clouds and sunshine, until Saturday's wind lifts the kite.",
+ "cast": [
+  "cat",
+  "bunny",
+  "owl"
+ ],
+ "calm": false,
+ "hook": "Cat has a new red kite! Can you count the days until the wind comes?",
+ "shots": [
+  {
+   "bg": "garden",
+   "actors": [
+    {
+     "name": "cat",
+     "x": 800
+    }
+   ],
+   "props": [
+    {
+     "id": "kite",
+     "icon": "kite",
+     "color": "#FF3B3B",
+     "x": 1200,
+     "y": 420,
+     "size": 200
+    }
+   ],
+   "steps": [
+    {
+     "line": "cat",
+     "text": "Look at my new red kite! I want to fly it high!",
+     "bubble": "New kite!",
+     "act": "jump"
+    },
+    {
+     "say": "But there was no wind at all. The kite just fell down."
+    },
+    {
+     "prop_move": "kite",
+     "x": 1200,
+     "y": 830,
+     "dur": 0.8
+    },
+    {
+     "line": "cat",
+     "text": "Oh no. Today is Monday, and the air is still.",
+     "bubble": "No wind...",
+     "act": "shake"
+    },
+    {
+     "ask": "What colour is Cat's kite?",
+     "answer": "Red! A bright red kite!",
+     "card": "What colour?",
+     "reveal": "RED!",
+     "answer_by": "cat"
+    },
+    {
+     "say": "Cat sighed. Maybe the wind will come tomorrow."
+    },
+    {
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "bg": "garden",
+   "actors": [
+    {
+     "name": "cat",
+     "x": 700
+    }
+   ],
+   "props": [
+    {
+     "id": "kite",
+     "icon": "kite",
+     "color": "#FF3B3B",
+     "x": 1100,
+     "y": 830,
+     "size": 200
+    }
+   ],
+   "steps": [
+    {
+     "line": "cat",
+     "text": "I will wait for the wind. Waiting is hard!",
+     "bubble": "I will wait",
+     "act": "shake"
+    },
+    {
+     "say": "Cat looked up at the sky. Not one leaf was moving. Not one!"
+    },
+    {
+     "say": "Then a little friend came hopping along."
+    },
+    {
+     "enter": "bunny",
+     "x": 1300,
+     "side": "right",
+     "speed": 600
+    },
+    {
+     "arrive": "bunny"
+    },
+    {
+     "line": "bunny",
+     "text": "Hello, Cat! Why do you look so sad?",
+     "bubble": "Why sad?",
+     "act": "wave"
+    },
+    {
+     "line": "cat",
+     "text": "My kite cannot fly. There is no wind today.",
+     "bubble": "No wind",
+     "act": "shake"
+    },
+    {
+     "line": "bunny",
+     "text": "Let us ask again tomorrow. Tomorrow is Tuesday!",
+     "bubble": "Try tomorrow!",
+     "act": "jump"
+    },
+    {
+     "ask": "What day comes after Monday?",
+     "answer": "Tuesday! Monday, Tuesday!",
+     "card": "After Monday?",
+     "reveal": "TUESDAY!",
+     "answer_by": "bunny"
+    },
+    {
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "bg": "rain",
+   "actors": [
+    {
+     "name": "cat",
+     "x": 600
+    },
+    {
+     "name": "bunny",
+     "x": 1100
+    }
+   ],
+   "props": [],
+   "steps": [
+    {
+     "say": "On Tuesday, drip, drop, drip, drop! It was raining."
+    },
+    {
+     "line": "cat",
+     "text": "Rain! My kite will get wet. It cannot fly in rain.",
+     "bubble": "Too wet!",
+     "act": "shake"
+    },
+    {
+     "line": "bunny",
+     "text": "But look, Cat! The rain made puddles. Splash!",
+     "bubble": "Puddles!",
+     "act": "jump"
+    },
+    {
+     "prop": "p1",
+     "icon": "drop",
+     "color": "#2F8CFF",
+     "x": 800,
+     "y": 840,
+     "size": 130
+    },
+    {
+     "prop": "p2",
+     "icon": "drop",
+     "color": "#2F8CFF",
+     "x": 970,
+     "y": 840,
+     "size": 130
+    },
+    {
+     "prop": "p3",
+     "icon": "drop",
+     "color": "#2F8CFF",
+     "x": 1140,
+     "y": 840,
+     "size": 130
+    },
+    {
+     "sfx": "splash"
+    },
+    {
+     "say": "Cat and Bunny jumped in the puddles. Splash, splash, splash!"
+    },
+    {
+     "ask": "How many puddles can you count?",
+     "answer": "One, two, three! Three puddles!",
+     "card": "Count the puddles",
+     "reveal": "3 PUDDLES!",
+     "answer_by": "cat"
+    },
+    {
+     "line": "cat",
+     "text": "Splashing is fun! Maybe rain days are good days too.",
+     "bubble": "Rain is fun!",
+     "act": "spin"
+    },
+    {
+     "line": "bunny",
+     "text": "Rain helps the flowers grow big and tall.",
+     "bubble": "Flowers grow",
+     "act": "wave"
+    },
+    {
+     "say": "Splash, splash! Two friends, three puddles, and a lot of giggles."
+    },
+    {
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "bg": "rain",
+   "actors": [
+    {
+     "name": "cat",
+     "x": 600
+    },
+    {
+     "name": "bunny",
+     "x": 1100
+    }
+   ],
+   "props": [],
+   "steps": [
+    {
+     "say": "Soon the rain slowed down, and a little sun peeked out."
+    },
+    {
+     "line": "bunny",
+     "text": "The rain is slowing down. Wednesday comes next!",
+     "bubble": "Wednesday!",
+     "act": "wave"
+    },
+    {
+     "ask": "What comes after Tuesday?",
+     "answer": "Wednesday! Tuesday, Wednesday!",
+     "card": "After Tuesday?",
+     "reveal": "WEDNESDAY!",
+     "answer_by": "bunny"
+    },
+    {
+     "line": "cat",
+     "text": "I hope Wednesday brings the wind. Fingers crossed!",
+     "bubble": "Please wind!"
+    },
+    {
+     "say": "They said goodnight to the rain, and the puddles shone."
+    },
+    {
+     "act": "all",
+     "kind": "wave"
+    },
+    {
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "bg": "day",
+   "actors": [
+    {
+     "name": "cat",
+     "x": 600
+    },
+    {
+     "name": "bunny",
+     "x": 1000
+    }
+   ],
+   "props": [
+    {
+     "id": "kite",
+     "icon": "kite",
+     "color": "#FF3B3B",
+     "x": 1400,
+     "y": 830,
+     "size": 200
+    }
+   ],
+   "steps": [
+    {
+     "say": "On Wednesday, the sky was full of big grey clouds."
+    },
+    {
+     "line": "cat",
+     "text": "Clouds! Is the wind coming? Let me try.",
+     "bubble": "Is wind here?",
+     "act": "jump"
+    },
+    {
+     "say": "Cat ran with her kite. But the kite only flopped down."
+    },
+    {
+     "move": "cat",
+     "x": 1300,
+     "dur": 1.4
+    },
+    {
+     "sfx": "boing"
+    },
+    {
+     "line": "cat",
+     "text": "Still no wind. Clouds are not wind, silly me!",
+     "bubble": "Not yet!",
+     "act": "shake"
+    },
+    {
+     "ask": "What colour are the clouds?",
+     "answer": "Grey! Big grey clouds.",
+     "card": "What colour?",
+     "reveal": "GREY!",
+     "answer_by": "bunny"
+    },
+    {
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "bg": "playground",
+   "actors": [
+    {
+     "name": "cat",
+     "x": 800
+    },
+    {
+     "name": "bunny",
+     "x": 1150
+    }
+   ],
+   "props": [],
+   "steps": [
+    {
+     "say": "Thursday was warm and sunny. The friends went to the playground."
+    },
+    {
+     "prop": "sun",
+     "icon": "sun",
+     "color": "#FFC92E",
+     "x": 900,
+     "y": 220,
+     "size": 220
+    },
+    {
+     "line": "bunny",
+     "text": "Let us play while we wait! I will go down the slide.",
+     "bubble": "Slide time!",
+     "act": "jump"
+    },
+    {
+     "sfx": "whoop"
+    },
+    {
+     "line": "cat",
+     "text": "Whee! One, two, three swings! Count them with me!",
+     "bubble": "Count swings",
+     "act": "spin"
+    },
+    {
+     "ask": "What day is it today?",
+     "answer": "Thursday! It is Thursday.",
+     "card": "What day is it?",
+     "reveal": "THURSDAY!",
+     "answer_by": "cat"
+    },
+    {
+     "line": "bunny",
+     "text": "Thursday is for play. Friday is for the wind!",
+     "bubble": "Friday wind?",
+     "act": "wave"
+    },
+    {
+     "say": "They swung high and slid down low, up and down all afternoon."
+    },
+    {
+     "ask": "What is the opposite of up?",
+     "answer": "Down! Up and down.",
+     "card": "Opposite of up?",
+     "reveal": "DOWN!",
+     "answer_by": "bunny"
+    },
+    {
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "bg": "playground",
+   "actors": [
+    {
+     "name": "cat",
+     "x": 700
+    },
+    {
+     "name": "bunny",
+     "x": 1100
+    }
+   ],
+   "props": [
+    {
+     "id": "kite",
+     "icon": "kite",
+     "color": "#FF3B3B",
+     "x": 520,
+     "y": 830,
+     "size": 200
+    }
+   ],
+   "steps": [
+    {
+     "say": "On Friday, an owl swooped in from the sky. Hoo, hoo!"
+    },
+    {
+     "enter": "owl",
+     "x": 1500,
+     "y": 500,
+     "fly": true,
+     "side": "right",
+     "speed": 600
+    },
+    {
+     "arrive": "owl"
+    },
+    {
+     "line": "owl",
+     "text": "Hoo hoo! I know a secret. Wind loves Saturday!",
+     "bubble": "Wind loves Saturday",
+     "act": "wave"
+    },
+    {
+     "line": "cat",
+     "text": "Saturday? Is it a big wind day?",
+     "bubble": "Big wind?",
+     "act": "jump"
+    },
+    {
+     "line": "owl",
+     "text": "Yes! Tomorrow, up on the hill. Bring your kite!",
+     "bubble": "Bring the kite!"
+    },
+    {
+     "ask": "Which day will the wind come?",
+     "answer": "Saturday!",
+     "card": "Which day?",
+     "reveal": "SATURDAY!",
+     "by": "owl",
+     "answer_by": "bunny"
+    },
+    {
+     "line": "cat",
+     "text": "Hooray! Saturday is the day for my kite!",
+     "bubble": "Hooray!",
+     "act": "spin"
+    },
+    {
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "bg": "dusk",
+   "actors": [
+    {
+     "name": "cat",
+     "x": 700
+    },
+    {
+     "name": "owl",
+     "x": 1150
+    }
+   ],
+   "props": [],
+   "steps": [
+    {
+     "say": "That night, Cat was too excited to sleep."
+    },
+    {
+     "line": "cat",
+     "text": "I can hardly wait! Saturday, Saturday!",
+     "bubble": "Saturday!",
+     "act": "jump"
+    },
+    {
+     "say": "Cat hugged her kite tight. Tomorrow, tomorrow, tomorrow!"
+    },
+    {
+     "line": "owl",
+     "text": "Good things come to those who wait, Cat.",
+     "bubble": "Wait a bit",
+     "act": "wave"
+    },
+    {
+     "say": "The sun went down, and the sky turned pink and orange."
+    },
+    {
+     "line": "cat",
+     "text": "Waiting is hard, but I did it for five days."
+    },
+    {
+     "act": "all",
+     "kind": "sleep"
+    },
+    {
+     "pause": 0.8
+    }
+   ]
+  },
+  {
+   "bg": "forest",
+   "actors": [
+    {
+     "name": "cat",
+     "x": 500
+    },
+    {
+     "name": "bunny",
+     "x": 900
+    },
+    {
+     "name": "owl",
+     "x": 1300
+    }
+   ],
+   "props": [
+    {
+     "id": "kite",
+     "icon": "kite",
+     "color": "#FF3B3B",
+     "x": 500,
+     "y": 830,
+     "size": 200
+    }
+   ],
+   "steps": [
+    {
+     "say": "Saturday came! The leaves began to dance. Whoosh!"
+    },
+    {
+     "sfx": "whoosh"
+    },
+    {
+     "line": "bunny",
+     "text": "Feel that, Cat? The wind is here!",
+     "bubble": "Wind!",
+     "act": "jump"
+    },
+    {
+     "line": "cat",
+     "text": "Wind! Wind! Time to fly my kite!",
+     "bubble": "Fly it!",
+     "act": "spin"
+    },
+    {
+     "prop_move": "kite",
+     "x": 500,
+     "y": 300,
+     "dur": 1.6
+    },
+    {
+     "sfx": "whoop"
+    },
+    {
+     "say": "Up, up, up went the red kite, higher than the trees."
+    },
+    {
+     "line": "owl",
+     "text": "Hoo hoo! It is flying beautifully!",
+     "bubble": "So high!",
+     "act": "wave"
+    },
+    {
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "bg": "day",
+   "actors": [
+    {
+     "name": "cat",
+     "x": 600
+    },
+    {
+     "name": "bunny",
+     "x": 1000
+    },
+    {
+     "name": "owl",
+     "x": 1400
+    }
+   ],
+   "props": [
+    {
+     "id": "kite",
+     "icon": "kite",
+     "color": "#FF3B3B",
+     "x": 600,
+     "y": 250,
+     "size": 200
+    }
+   ],
+   "steps": [
+    {
+     "line": "cat",
+     "text": "Thank you, friends, for waiting with me!",
+     "bubble": "Thank you!",
+     "act": "wave"
+    },
+    {
+     "line": "bunny",
+     "text": "We had fun on every day of the week!",
+     "bubble": "Fun every day!",
+     "act": "jump"
+    },
+    {
+     "ask": "Which day did the kite fly?",
+     "answer": "Saturday! The kite flew on Saturday.",
+     "card": "Which day?",
+     "reveal": "SATURDAY!",
+     "answer_by": "cat"
+    },
+    {
+     "say": "Monday, Tuesday, Wednesday, Thursday, Friday, Saturday. Now count them with me!"
+    },
+    {
+     "act": "all",
+     "kind": "spin"
+    },
+    {
+     "sfx": "sparkle"
+    },
+    {
+     "line": "owl",
+     "text": "Waiting was a little hard, but it was worth it.",
+     "bubble": "Worth it!",
+     "act": "wave"
+    },
+    {
+     "say": "Patience brought the wind. The end!"
+    },
+    {
+     "pause": 1.0
+    }
+   ]
+  }
+ ]
+}
