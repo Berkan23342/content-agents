@@ -9,7 +9,7 @@ and kinds of video at the top, away from the bottom ones, always within your var
 
 ## Outbreak Diary
 
-Subscribers **50** (+1 in 8 days) · views **14,234** (+835) · 90 videos
+Subscribers **50** (+1 in 7 days) · views **14,234** (+762) · 90 videos
 
 | Group | Videos | Avg views at 2 days | Avg views now | Likes per 100 views | Comments |
 |---|---|---|---|---|---|
@@ -31,7 +31,7 @@ Videos of the last 14 days, newest first:
 
 | Date | Title | What | Views at 2 days | Views now | Likes | Comments |
 |---|---|---|---|---|---|---|
-| 2026-12-28 | The Midnight Plow · Part 1/3: Keep It Rumbling / Zombie Survival Story | special (found): Keep It Rumbling | - | 10 | 0 | 0 |
+| 2026-12-28 | The Midnight Plow · Part 1/3: Keep It Rumbling / Zombie Survival Story | special (found): Keep It Rumbling | - | 14 | 0 | 0 |
 | 2026-12-27 | The Basement Button · Part 3/3: Press B / Zombie Survival Story #short | special (story): Press B | - | 55 | 0 | 0 |
 | 2026-12-26 | The Basement Button · Part 2/3: The Woman on B / Zombie Survival Story | special (story): The Woman on B | 29 | 29 | 1 | 0 |
 | 2026-12-25 | The Basement Button · Part 1/3: Never Press B / Zombie Survival Story  | special (story): Never Press B | 342 | 345 | 1 | 0 |
@@ -52,7 +52,7 @@ Videos of the last 14 days, newest first:
 
 ## Brain Snack Quiz
 
-Subscribers **18** (+2 in 8 days) · views **18,095** (+2,594) · 66 videos
+Subscribers **18** (+1 in 7 days) · views **18,095** (+1,834) · 66 videos
 
 | Group | Videos | Avg views at 2 days | Avg views now | Likes per 100 views | Comments |
 |---|---|---|---|---|---|
@@ -71,8 +71,8 @@ Videos of the last 14 days, newest first:
 | Date | Title | What | Views at 2 days | Views now | Likes | Comments |
 |---|---|---|---|---|---|---|
 | 2026-12-28 | Would You Know Who Walked to the Snowy Cabin? 🧠 #shorts | mystery snack, topic travel | - | 0 | 0 | 0 |
-| 2026-12-27 | Colors Quiz 🧠 Can You Get 3/3? #shorts | old template quiz | - | 645 | 5 | 0 |
-| 2026-12-26 | How Many Handshakes Would You Count at a Party? 🧠 #shorts | teaser snack, topic home | - | 857 | 1 | 0 |
+| 2026-12-27 | Colors Quiz 🧠 Can You Get 3/3? #shorts | old template quiz | - | 734 | 9 | 0 |
+| 2026-12-26 | How Many Handshakes Would You Count at a Party? 🧠 #shorts | teaser snack, topic home | - | 861 | 1 | 0 |
 | 2026-12-25 | Do You Lose Most of Your Body Heat Through Your Head? 🧠 #shorts | myth snack, topic health | 201 | 201 | 1 | 0 |
 | 2026-12-24 | Would You Know Who Took Sam's Sweater? 🧠 #shorts | mystery snack, topic city | 84 | 84 | 0 | 0 |
 | 2026-12-23 | Transport Quiz 🧠 Can You Get 5/5? #shorts | old template quiz | 73 | 73 | 1 | 0 |
@@ -88,7 +88,7 @@ Videos of the last 14 days, newest first:
 
 ## Bubbly Kids TV
 
-Subscribers **39** (+5 in 8 days) · views **13,139** (+2,240) · 90 videos
+Subscribers **39** (+4 in 7 days) · views **13,139** (+1,412) · 90 videos
 
 | Group | Videos | Avg views at 2 days | Avg views now | Likes per 100 views | Comments |
 |---|---|---|---|---|---|
@@ -97,7 +97,7 @@ Subscribers **39** (+5 in 8 days) · views **13,139** (+2,240) · 90 videos
 | story: bedtime | 4 | 266 | 222 | 0.3 | 0 |
 | weekly compilations | 5 | 248 | 325 | 0.2 | 0 |
 | story: kindness | 6 | 159 | 161 | 0.3 | 0 |
-| story: feelings | 5 | 138 | 175 | 0.5 | 0 |
+| story: feelings | 5 | 139 | 176 | 0.5 | 0 |
 | old formats | 38 | 83 | 86 | 2.0 | 0 |
 | story: adventure/funny | 1 | 32 | 58 | 1.7 | 0 |
 | story: adventure | 5 | 29 | 79 | 0.3 | 0 |
@@ -111,10 +111,10 @@ Videos of the last 14 days, newest first:
 
 | Date | Title | What | Views at 2 days | Views now | Likes | Comments |
 |---|---|---|---|---|---|---|
-| 2026-12-27 | 7 Stories for Kids: Bear's Starlight Sleepover, Cat's Snowy Footprints | the week's stories in one video | - | 156 | 2 | 0 |
+| 2026-12-27 | 7 Stories for Kids: Bear's Starlight Sleepover, Cat's Snowy Footprints | the week's stories in one video | - | 157 | 2 | 0 |
 | 2026-12-27 | Bunny's Shape Map / Animated Story for Kids / Bubbly Kids TV | adventure story (1 story) | - | 3 | 0 | 0 |
 | 2026-12-26 | Lion's Night Sounds / Animated Story for Kids / Bubbly Kids TV | bedtime story (1 story) | - | 81 | 0 | 0 |
-| 2026-12-25 | Bear's Rainbow Feelings / Animated Story for Kids / Bubbly Kids TV | feelings story (1 story) | 134 | 134 | 1 | 0 |
+| 2026-12-25 | Bear's Rainbow Feelings / Animated Story for Kids / Bubbly Kids TV | feelings story (1 story) | 138 | 138 | 1 | 0 |
 | 2026-12-24 | Frog's Mixed-Up Morning / Animated Story for Kids / Bubbly Kids TV | funny story (1 story) | 311 | 359 | 0 | 0 |
 | 2026-12-23 | 6 Adventure Stories for Kids: The Autumn Leaf Pile, Dog's Opposite Map | old format (themed) | 230 | 286 | 2 | 0 |
 | 2026-12-23 | Duck's Sorting Day / Animated Story for Kids / Bubbly Kids TV | learning story (1 story) | 4 | 9 | 0 | 0 |
