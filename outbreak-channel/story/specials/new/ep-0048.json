@@ -1,0 +1,132 @@
+{
+  "episode": 48,
+  "mini": {
+    "name": "Buzz Nobody In",
+    "part": 2
+  },
+  "title": "Every Door Clicked Open",
+  "kind": "story",
+  "narrator": "ruth",
+  "summary": "The doorman learns who is teaching the dead to speak, and it is someone inside Larkin Court.",
+  "ambience": "rain",
+  "event": "stranger",
+  "beats": [
+    {
+      "scene": "lobby",
+      "zombies": 4,
+      "broken": true,
+      "light": "flicker",
+      "sfx": [
+        "glass"
+      ],
+      "text": "Glass cracked. Dead hands reached through.",
+      "hl": [
+        "Dead hands"
+      ]
+    },
+    {
+      "scene": "lobby",
+      "zombies": 4,
+      "broken": true,
+      "light": "flicker",
+      "text": "I never pressed the button.",
+      "hl": [
+        "never"
+      ]
+    },
+    {
+      "scene": "stairwell",
+      "zombies": true,
+      "text": "The voice came from upstairs now.",
+      "hl": [
+        "upstairs"
+      ]
+    },
+    {
+      "scene": "door",
+      "shadow": true,
+      "sfx": [
+        "steps"
+      ],
+      "text": "Someone was feeding the dead our voices.",
+      "hl": [
+        "voices"
+      ]
+    },
+    {
+      "scene": "lobby",
+      "light": "flicker",
+      "text": "I'm the night doorman. I climbed to six, where the intercom wires ran.",
+      "hl": [
+        "six"
+      ]
+    },
+    {
+      "scene": "hallway",
+      "light": "flicker",
+      "text": "Mr. Pell opened his door, a tape recorder in his arms.",
+      "hl": [
+        "tape recorder"
+      ]
+    },
+    {
+      "scene": "kitchen",
+      "cans": 5,
+      "speaker": "man",
+      "text": "He had recorded every neighbour for weeks. A voice bank, he called it. Dani's voice was the newest.",
+      "hl": [
+        "voice bank"
+      ]
+    },
+    {
+      "scene": "supplies",
+      "items": [
+        "radio",
+        "walkie",
+        "battery",
+        "can:3"
+      ],
+      "text": "He played names to the dead, out the back, to lure them away from his own floor.",
+      "hl": [
+        "lure"
+      ]
+    },
+    {
+      "scene": "phone",
+      "screen": "message",
+      "lines": [
+        "Pell",
+        "She's near the loading dock."
+      ],
+      "text": "Dani had called him from the road, scared. He taped her too.",
+      "hl": [
+        "taped"
+      ]
+    },
+    {
+      "scene": "hallway",
+      "light": "flicker",
+      "sfx": [
+        "click"
+      ],
+      "text": "I grabbed the tape. He grabbed the panel by his door, and pressed everything.",
+      "hl": [
+        "pressed everything"
+      ]
+    },
+    {
+      "scene": "lobby",
+      "zombies": 4,
+      "light": "flicker",
+      "sfx": [
+        "click",
+        "groan@0.8"
+      ],
+      "hold": 1.0,
+      "text": "Every door in Larkin Court clicked open. Even the glass doors on the street. Who pressed it?",
+      "hl": [
+        "clicked open"
+      ]
+    }
+  ]
+}

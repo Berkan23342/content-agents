@@ -1,0 +1,136 @@
+{
+  "episode": 49,
+  "mini": {
+    "name": "Buzz Nobody In",
+    "part": 3
+  },
+  "title": "One Real Knock",
+  "kind": "story",
+  "narrator": "ruth",
+  "summary": "The doorman turns the voice bank against the dead, and one last buzz tells her who is truly outside.",
+  "ambience": "rain",
+  "event": "plan",
+  "beats": [
+    {
+      "scene": "lobby",
+      "zombies": 4,
+      "broken": true,
+      "light": "flicker",
+      "sfx": [
+        "groan"
+      ],
+      "text": "The glass doors swung wide. Dead poured in.",
+      "hl": [
+        "Dead poured in"
+      ]
+    },
+    {
+      "scene": "stairwell",
+      "zombies": true,
+      "text": "Forty-one doors were open above me.",
+      "hl": [
+        "Forty-one"
+      ]
+    },
+    {
+      "scene": "hallway",
+      "light": "flicker",
+      "zombie": true,
+      "text": "Mr. Pell had frozen in the hall.",
+      "hl": [
+        "frozen"
+      ]
+    },
+    {
+      "scene": "kitchen",
+      "cans": 2,
+      "speaker": "woman",
+      "text": "Doorman. One tape of every name.",
+      "hl": [
+        "every name"
+      ]
+    },
+    {
+      "scene": "supplies",
+      "items": [
+        "radio",
+        "walkie",
+        "battery",
+        "rope"
+      ],
+      "text": "I'm the night doorman. The dead follow voices. We gave them a thousand, far from the stairs.",
+      "hl": [
+        "thousand"
+      ]
+    },
+    {
+      "scene": "lobby",
+      "zombies": 4,
+      "sfx": [
+        "static"
+      ],
+      "text": "Pell fed the tape to the speaker. Names rolled out the back.",
+      "hl": [
+        "Names"
+      ]
+    },
+    {
+      "scene": "street",
+      "zombies": 8,
+      "fog": true,
+      "rain": true,
+      "text": "The dead turned, and walked after our voices, down the loading dock ramp.",
+      "hl": [
+        "walked after"
+      ]
+    },
+    {
+      "scene": "lobby",
+      "zombies": 0,
+      "light": "flicker",
+      "sfx": [
+        "click"
+      ],
+      "text": "I locked the dock gate behind them. Forty-one doors slowly closed, one by one.",
+      "hl": [
+        "locked"
+      ]
+    },
+    {
+      "scene": "door",
+      "hold": 0.8,
+      "text": "Pell said sorry. I took his key.",
+      "hl": [
+        "sorry"
+      ]
+    },
+    {
+      "scene": "phone",
+      "screen": "alert",
+      "lines": [
+        "Door: Larkin Court"
+      ],
+      "sfx": [
+        "knock"
+      ],
+      "hold": 1.0,
+      "text": "Then the buzzer rang once more. Two quiet taps, a pause, then a hum. Our old knock.",
+      "hl": [
+        "old knock"
+      ]
+    },
+    {
+      "scene": "peephole",
+      "who": "empty",
+      "sfx": [
+        "click"
+      ],
+      "hold": 1.0,
+      "text": "The camera showed Dani, alive, holding her phone. I pressed the button.",
+      "hl": [
+        "Dani",
+        "pressed"
+      ]
+    }
+  ]
+}

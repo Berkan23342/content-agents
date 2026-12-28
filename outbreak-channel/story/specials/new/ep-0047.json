@@ -1,0 +1,136 @@
+{
+  "episode": 47,
+  "mini": {
+    "name": "Buzz Nobody In",
+    "part": 1
+  },
+  "title": "The Voice Knew My Name",
+  "kind": "story",
+  "narrator": "ruth",
+  "summary": "A night doorman's one rule is to never buzz anyone in, until a dead voice speaks her sister's name.",
+  "ambience": "rain",
+  "event": "trap",
+  "beats": [
+    {
+      "scene": "lobby",
+      "zombies": 4,
+      "light": "flicker",
+      "sfx": [
+        "groan@0.3"
+      ],
+      "text": "Dead faces pressed against my lobby glass.",
+      "hl": [
+        "lobby glass"
+      ]
+    },
+    {
+      "scene": "door",
+      "shadow": true,
+      "sfx": [
+        "buzz"
+      ],
+      "text": "The intercom buzzed. A voice said, Ruth.",
+      "hl": [
+        "Ruth"
+      ]
+    },
+    {
+      "scene": "stairwell",
+      "zombies": true,
+      "text": "The dead had learned to say names.",
+      "hl": [
+        "names"
+      ]
+    },
+    {
+      "scene": "phone",
+      "screen": "message",
+      "lines": [
+        "Dani",
+        "Where are you?",
+        "..."
+      ],
+      "sfx": [
+        "buzz"
+      ],
+      "text": "Mine. And my sister's.",
+      "hl": [
+        "sister's"
+      ]
+    },
+    {
+      "scene": "lobby",
+      "zombies": 3,
+      "light": "flicker",
+      "text": "I'm the night doorman of Larkin Court. My rule: never buzz anyone in.",
+      "hl": [
+        "never buzz"
+      ]
+    },
+    {
+      "scene": "hallway",
+      "light": "flicker",
+      "zombie": true,
+      "text": "They read a name off the mailboxes. Someone tired lets them in.",
+      "hl": [
+        "tired"
+      ]
+    },
+    {
+      "scene": "kitchen",
+      "cans": 3,
+      "text": "Forty-one neighbours slept upstairs, trusting one button. My sister Dani was across the city, alive, last I knew.",
+      "hl": [
+        "one button"
+      ]
+    },
+    {
+      "scene": "lobby",
+      "zombies": 4,
+      "light": "flicker",
+      "speaker": "woman",
+      "sfx": [
+        "buzz"
+      ],
+      "text": "Tonight the voice said, Ruth, it's Dani. Please let me in.",
+      "hl": [
+        "Dani"
+      ]
+    },
+    {
+      "scene": "peephole",
+      "who": "zombie",
+      "text": "The camera showed a dead woman, her mouth moving with the voice.",
+      "hl": [
+        "dead woman"
+      ]
+    },
+    {
+      "scene": "phone",
+      "screen": "alert",
+      "lines": [
+        "Dani calling..."
+      ],
+      "sfx": [
+        "buzz"
+      ],
+      "hold": 1.0,
+      "text": "Dani's old ringtone played, out there, under that coat.",
+      "hl": [
+        "ringtone"
+      ]
+    },
+    {
+      "scene": "lobby",
+      "zombies": 4,
+      "light": "flicker",
+      "speaker": "woman",
+      "hold": 1.0,
+      "text": "Then the voice whispered the secret only Dani and I know. Do I press the button?",
+      "hl": [
+        "secret",
+        "button"
+      ]
+    }
+  ]
+}
