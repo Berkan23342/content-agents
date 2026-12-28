@@ -1,0 +1,6 @@
+{"type": "trivia", "title": "Calendar Quiz",
+ "questions": [
+   {"q": "How many days are in a week?", "options": ["Seven", "Five", "Six", "Eight"], "answer": 0},
+   {"q": "Which month usually has 28 days?", "options": ["April", "February", "June", "November"], "answer": 1},
+   {"q": "How many days does a leap year have?", "options": ["364", "365", "366", "367"], "answer": 2}
+ ]}
