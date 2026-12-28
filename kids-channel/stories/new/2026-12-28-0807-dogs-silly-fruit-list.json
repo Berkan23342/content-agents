@@ -1,0 +1,866 @@
+{
+ "title": "Dog's Silly Fruit List",
+ "lesson": "Listening carefully, asking friends for help, and saying sorry",
+ "kind": "funny",
+ "theme": "food",
+ "summary": "Dog sneezes and forgets Pig's fruit list, so he brings carrots and chases the sun. With help from Cow and a hopping trick from Frog, he finds one banana, two strawberries and three oranges.",
+ "cast": [
+  "pig",
+  "dog",
+  "cow",
+  "frog"
+ ],
+ "calm": false,
+ "hook": "Dog sneezed and forgot the fruit list! Can you remember one, two, three?",
+ "shots": [
+  {
+   "bg": "farm",
+   "actors": [
+    {
+     "name": "pig",
+     "x": 900
+    },
+    {
+     "name": "dog",
+     "x": 450
+    }
+   ],
+   "props": [
+    {
+     "id": "b1",
+     "icon": "banana",
+     "color": "#FFC92E",
+     "x": 1250,
+     "y": 300,
+     "size": 150
+    },
+    {
+     "id": "s1",
+     "icon": "strawberry",
+     "color": "#FF3B3B",
+     "x": 1000,
+     "y": 520,
+     "size": 120
+    },
+    {
+     "id": "s2",
+     "icon": "strawberry",
+     "color": "#FF3B3B",
+     "x": 1180,
+     "y": 520,
+     "size": 120
+    },
+    {
+     "id": "o1",
+     "icon": "orange",
+     "color": "#FF8A1F",
+     "x": 1000,
+     "y": 720,
+     "size": 120
+    },
+    {
+     "id": "o2",
+     "icon": "orange",
+     "color": "#FF8A1F",
+     "x": 1180,
+     "y": 720,
+     "size": 120
+    },
+    {
+     "id": "o3",
+     "icon": "orange",
+     "color": "#FF8A1F",
+     "x": 1360,
+     "y": 720,
+     "size": 120
+    }
+   ],
+   "steps": [
+    {
+     "line": "pig",
+     "text": "Dog, I need fruit for my salad! Please help me!",
+     "bubble": "Fruit, please!",
+     "act": "wave"
+    },
+    {
+     "line": "dog",
+     "text": "Woof! I love to help. What do you need?",
+     "bubble": "I will help!",
+     "act": "jump"
+    },
+    {
+     "line": "pig",
+     "text": "One yellow banana, two red strawberries, three orange oranges.",
+     "bubble": "One, two, three!"
+    },
+    {
+     "ask": "How many strawberries does Pig need?",
+     "answer": "Two! Two red strawberries!",
+     "card": "How many?",
+     "reveal": "TWO!",
+     "answer_by": "dog"
+    },
+    {
+     "line": "dog",
+     "text": "One, two, three! I will remember. Woof woof!",
+     "bubble": "I remember!",
+     "act": "spin"
+    },
+    {
+     "say": "Off ran Dog, as fast as his four legs could go."
+    },
+    {
+     "leave": "dog",
+     "side": "left"
+    },
+    {
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "bg": "garden",
+   "actors": [
+    {
+     "name": "dog",
+     "x": 700
+    }
+   ],
+   "props": [
+    {
+     "id": "c1",
+     "icon": "carrot",
+     "color": "#FF8A1F",
+     "x": 1100,
+     "y": 830,
+     "size": 170
+    },
+    {
+     "id": "c2",
+     "icon": "carrot",
+     "color": "#FF8A1F",
+     "x": 1300,
+     "y": 830,
+     "size": 170
+    },
+    {
+     "id": "c3",
+     "icon": "carrot",
+     "color": "#FF8A1F",
+     "x": 1500,
+     "y": 830,
+     "size": 170
+    }
+   ],
+   "steps": [
+    {
+     "line": "dog",
+     "text": "One banana, two strawberries, three... ah-choo!",
+     "bubble": "Ah-choo!",
+     "act": "shake"
+    },
+    {
+     "sfx": "boing"
+    },
+    {
+     "say": "Dog sneezed, and the words flew right out of his head!"
+    },
+    {
+     "line": "dog",
+     "text": "Oh dear. Was it three oranges? Look, orange things!",
+     "bubble": "Orange things!",
+     "act": "jump"
+    },
+    {
+     "say": "Dog saw some long orange things in the garden."
+    },
+    {
+     "ask": "What colour are the carrots?",
+     "answer": "Orange! The carrots are orange!",
+     "card": "What colour?",
+     "reveal": "ORANGE!",
+     "answer_by": "dog"
+    },
+    {
+     "line": "dog",
+     "text": "Orange! One, two, three carrots! I did it!",
+     "bubble": "Three carrots!",
+     "act": "spin"
+    },
+    {
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "bg": "garden",
+   "actors": [
+    {
+     "name": "dog",
+     "x": 600
+    },
+    {
+     "name": "cow",
+     "x": 1250
+    }
+   ],
+   "props": [
+    {
+     "id": "c1",
+     "icon": "carrot",
+     "color": "#FF8A1F",
+     "x": 900,
+     "y": 830,
+     "size": 170
+    },
+    {
+     "id": "c2",
+     "icon": "carrot",
+     "color": "#FF8A1F",
+     "x": 1050,
+     "y": 830,
+     "size": 170
+    },
+    {
+     "id": "c3",
+     "icon": "carrot",
+     "color": "#FF8A1F",
+     "x": 1500,
+     "y": 830,
+     "size": 170
+    }
+   ],
+   "steps": [
+    {
+     "enter": "cow",
+     "x": 1250,
+     "side": "right",
+     "speed": 600
+    },
+    {
+     "arrive": "cow"
+    },
+    {
+     "line": "cow",
+     "text": "Moo! Dog, why are you hugging carrots?",
+     "bubble": "Why carrots?",
+     "act": "wave"
+    },
+    {
+     "line": "dog",
+     "text": "Pig wants three orange things for her salad!",
+     "bubble": "Orange things!"
+    },
+    {
+     "line": "cow",
+     "text": "Moo-ha-ha! Carrots are not fruit. Fruit is sweet and juicy.",
+     "bubble": "Not fruit!",
+     "act": "shake"
+    },
+    {
+     "say": "Dog's ears went flop. Then he wagged his tail."
+    },
+    {
+     "line": "dog",
+     "text": "Then I will start again. Will you help me, Cow?",
+     "bubble": "Help me, Cow?",
+     "act": "wave"
+    },
+    {
+     "line": "cow",
+     "text": "Of course! Let us look in the park.",
+     "bubble": "To the park!",
+     "act": "jump"
+    },
+    {
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "actors": [
+    {
+     "name": "dog",
+     "x": 600
+    },
+    {
+     "name": "cow",
+     "x": 1100
+    }
+   ],
+   "props": [
+    {
+     "id": "sun",
+     "icon": "sun",
+     "color": "#FFC92E",
+     "x": 1500,
+     "y": 260,
+     "size": 230
+    }
+   ],
+   "steps": [
+    {
+     "say": "Dog and Cow walked to the park, one step, two steps, three steps."
+    },
+    {
+     "line": "dog",
+     "text": "Look! A yellow thing! Is it the banana?",
+     "bubble": "Yellow thing!",
+     "act": "jump"
+    },
+    {
+     "line": "cow",
+     "text": "Moo! That is the sun, Dog. Bananas do not live in the sky.",
+     "bubble": "That's the sun!",
+     "act": "spin"
+    },
+    {
+     "sfx": "sparkle"
+    },
+    {
+     "ask": "What colour is a banana?",
+     "answer": "Yellow! A banana is yellow, like the sun!",
+     "card": "Banana colour?",
+     "reveal": "YELLOW!",
+     "answer_by": "cow"
+    },
+    {
+     "line": "dog",
+     "text": "Yellow, but not so high up. Woof! I am a silly dog.",
+     "bubble": "Silly me!",
+     "act": "shake"
+    },
+    {
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "actors": [
+    {
+     "name": "dog",
+     "x": 500
+    },
+    {
+     "name": "cow",
+     "x": 900
+    }
+   ],
+   "props": [],
+   "steps": [
+    {
+     "say": "Then, hop, hop, hop, a green friend came by."
+    },
+    {
+     "enter": "frog",
+     "x": 1400,
+     "side": "right",
+     "speed": 600
+    },
+    {
+     "arrive": "frog"
+    },
+    {
+     "line": "frog",
+     "text": "Ribbit! Why do you both look so puzzled?",
+     "bubble": "Why puzzled?",
+     "act": "wave"
+    },
+    {
+     "line": "dog",
+     "text": "I keep forgetting Pig's fruit list!",
+     "bubble": "I forget!",
+     "act": "shake"
+    },
+    {
+     "line": "frog",
+     "text": "Ribbit! I know a trick. Say it with hops!",
+     "bubble": "Use hops!",
+     "act": "jump"
+    },
+    {
+     "say": "One hop for the banana."
+    },
+    {
+     "act": "all",
+     "kind": "jump"
+    },
+    {
+     "say": "Two hops for the strawberries. Hop, hop!"
+    },
+    {
+     "act": "all",
+     "kind": "jump"
+    },
+    {
+     "say": "Three hops for the oranges. Hop, hop, hop!"
+    },
+    {
+     "act": "all",
+     "kind": "jump"
+    },
+    {
+     "ask": "How many hops for the oranges?",
+     "answer": "Three! Three hops for three oranges!",
+     "card": "How many hops?",
+     "reveal": "THREE!",
+     "answer_by": "frog"
+    },
+    {
+     "line": "dog",
+     "text": "Now I can remember! Hop, hop, hop!",
+     "bubble": "I remember!",
+     "act": "spin"
+    },
+    {
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "bg": "pond",
+   "actors": [
+    {
+     "name": "dog",
+     "x": 450
+    },
+    {
+     "name": "cow",
+     "x": 800
+    },
+    {
+     "name": "frog",
+     "x": 1350
+    }
+   ],
+   "props": [
+    {
+     "id": "bn",
+     "icon": "banana",
+     "color": "#FFC92E",
+     "x": 1100,
+     "y": 260,
+     "size": 170
+    }
+   ],
+   "steps": [
+    {
+     "line": "frog",
+     "text": "Ribbit! A banana is hanging over my pond!",
+     "bubble": "Banana!",
+     "act": "jump"
+    },
+    {
+     "say": "It hung from a little tree on the bank. Just one yellow banana."
+    },
+    {
+     "line": "dog",
+     "text": "One banana! I can reach it if I jump!",
+     "bubble": "I can jump!",
+     "act": "jump"
+    },
+    {
+     "prop_move": "bn",
+     "x": 560,
+     "y": 830,
+     "dur": 1.0
+    },
+    {
+     "sfx": "boing"
+    },
+    {
+     "line": "cow",
+     "text": "Well done, Dog! That is number one.",
+     "bubble": "Number one!",
+     "act": "wave"
+    },
+    {
+     "say": "Dog tucked the banana safely in his basket. One down, two to go."
+    },
+    {
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "bg": "pond",
+   "actors": [
+    {
+     "name": "dog",
+     "x": 450
+    },
+    {
+     "name": "cow",
+     "x": 800
+    },
+    {
+     "name": "frog",
+     "x": 1350
+    }
+   ],
+   "props": [
+    {
+     "id": "st1",
+     "icon": "strawberry",
+     "color": "#FF3B3B",
+     "x": 950,
+     "y": 830,
+     "size": 130
+    },
+    {
+     "id": "st2",
+     "icon": "strawberry",
+     "color": "#FF3B3B",
+     "x": 1100,
+     "y": 830,
+     "size": 130
+    }
+   ],
+   "steps": [
+    {
+     "line": "frog",
+     "text": "Ribbit! Strawberries are growing by the water. Two!",
+     "bubble": "Two berries!",
+     "act": "wave"
+    },
+    {
+     "line": "dog",
+     "text": "Two hops! Hop, hop! Here come the red berries.",
+     "bubble": "Hop, hop!",
+     "act": "jump"
+    },
+    {
+     "prop_move": "st1",
+     "x": 520,
+     "y": 830,
+     "dur": 0.9
+    },
+    {
+     "prop_move": "st2",
+     "x": 680,
+     "y": 830,
+     "dur": 0.9
+    },
+    {
+     "say": "But Dog hopped too hard. Splash! A drop of pond water splashed him."
+    },
+    {
+     "sfx": "splash"
+    },
+    {
+     "act": "all",
+     "kind": "shake"
+    },
+    {
+     "line": "dog",
+     "text": "Brr! Now I am a wet dog and a happy dog!",
+     "bubble": "Wet dog!",
+     "act": "spin"
+    },
+    {
+     "ask": "How many strawberries are in the basket?",
+     "answer": "Two! One, two!",
+     "card": "How many?",
+     "reveal": "TWO!",
+     "answer_by": "dog"
+    },
+    {
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "bg": "garden",
+   "actors": [
+    {
+     "name": "dog",
+     "x": 500
+    },
+    {
+     "name": "cow",
+     "x": 900
+    }
+   ],
+   "props": [
+    {
+     "id": "or1",
+     "icon": "orange",
+     "color": "#FF8A1F",
+     "x": 1300,
+     "y": 830,
+     "size": 150
+    }
+   ],
+   "steps": [
+    {
+     "say": "Last came the oranges. An orange rolled out of the garden!"
+    },
+    {
+     "prop_move": "or1",
+     "x": 1700,
+     "y": 830,
+     "dur": 1.0
+    },
+    {
+     "line": "dog",
+     "text": "Come back, orange! Woof, woof!",
+     "bubble": "Come back!",
+     "act": "jump"
+    },
+    {
+     "prop_move": "or1",
+     "x": 900,
+     "y": 830,
+     "dur": 1.0
+    },
+    {
+     "sfx": "boing"
+    },
+    {
+     "line": "cow",
+     "text": "Moo! It bounced right to us. That is one orange.",
+     "bubble": "One orange!",
+     "act": "wave"
+    },
+    {
+     "prop": "or2",
+     "icon": "orange",
+     "color": "#FF8A1F",
+     "x": 1250,
+     "y": 830,
+     "size": 150
+    },
+    {
+     "prop": "or3",
+     "icon": "orange",
+     "color": "#FF8A1F",
+     "x": 1450,
+     "y": 830,
+     "size": 150
+    },
+    {
+     "line": "cow",
+     "text": "And here are two more. One, two, three!",
+     "bubble": "Three oranges!",
+     "act": "spin"
+    },
+    {
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "bg": "garden",
+   "actors": [
+    {
+     "name": "dog",
+     "x": 500
+    },
+    {
+     "name": "cow",
+     "x": 1000
+    }
+   ],
+   "props": [
+    {
+     "id": "or1",
+     "icon": "orange",
+     "color": "#FF8A1F",
+     "x": 800,
+     "y": 300,
+     "size": 150
+    },
+    {
+     "id": "or2",
+     "icon": "orange",
+     "color": "#FF8A1F",
+     "x": 1000,
+     "y": 300,
+     "size": 150
+    }
+   ],
+   "steps": [
+    {
+     "line": "dog",
+     "text": "Hmm. My tummy rumbled. I only see two oranges.",
+     "bubble": "Only two?",
+     "act": "shake"
+    },
+    {
+     "line": "cow",
+     "text": "Moo! Dog, is there orange on your nose?",
+     "bubble": "Orange nose?"
+    },
+    {
+     "say": "Dog had nibbled one orange without noticing! He blushed."
+    },
+    {
+     "line": "dog",
+     "text": "Sorry, Cow. I was so hungry. I will pick another.",
+     "bubble": "I am sorry!",
+     "act": "shake"
+    },
+    {
+     "ask": "How many oranges are left?",
+     "answer": "Two! We need one more.",
+     "card": "How many left?",
+     "reveal": "TWO!",
+     "answer_by": "cow"
+    },
+    {
+     "prop": "or3",
+     "icon": "orange",
+     "color": "#FF8A1F",
+     "x": 1200,
+     "y": 300,
+     "size": 150
+    },
+    {
+     "sfx": "pop"
+    },
+    {
+     "line": "cow",
+     "text": "Now we have three again. Well done for saying sorry!",
+     "bubble": "Three again!",
+     "act": "jump"
+    },
+    {
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "bg": "farm",
+   "actors": [
+    {
+     "name": "pig",
+     "x": 1000
+    }
+   ],
+   "props": [],
+   "steps": [
+    {
+     "say": "Back at the farm, Pig was waiting and waiting."
+    },
+    {
+     "line": "pig",
+     "text": "Oh, where is my Dog? My salad is hungry!",
+     "bubble": "Where is Dog?",
+     "act": "shake"
+    },
+    {
+     "enter": "dog",
+     "x": 700,
+     "side": "left",
+     "speed": 700
+    },
+    {
+     "enter": "cow",
+     "x": 350,
+     "side": "left",
+     "speed": 700
+    },
+    {
+     "arrive": "dog"
+    },
+    {
+     "line": "dog",
+     "text": "I am back! One banana, two strawberries, three oranges!",
+     "bubble": "I am back!",
+     "act": "jump"
+    },
+    {
+     "prop": "b1",
+     "icon": "banana",
+     "color": "#FFC92E",
+     "x": 700,
+     "y": 830,
+     "size": 150
+    },
+    {
+     "prop": "s1",
+     "icon": "strawberry",
+     "color": "#FF3B3B",
+     "x": 1250,
+     "y": 830,
+     "size": 120
+    },
+    {
+     "prop": "o1",
+     "icon": "orange",
+     "color": "#FF8A1F",
+     "x": 1450,
+     "y": 830,
+     "size": 120
+    },
+    {
+     "sfx": "ding"
+    },
+    {
+     "line": "pig",
+     "text": "Oink! Just right! Thank you, my clever Dog.",
+     "bubble": "Thank you!",
+     "act": "spin"
+    },
+    {
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "bg": "farm",
+   "actors": [
+    {
+     "name": "pig",
+     "x": 800
+    },
+    {
+     "name": "dog",
+     "x": 1150
+    },
+    {
+     "name": "cow",
+     "x": 1500
+    }
+   ],
+   "props": [],
+   "steps": [
+    {
+     "say": "Pig mixed the fruit in a big bowl. Yum, yum!"
+    },
+    {
+     "ask": "How many kinds of fruit are in the salad?",
+     "answer": "Three! Banana, strawberries and oranges!",
+     "card": "How many kinds?",
+     "reveal": "THREE!",
+     "answer_by": "pig"
+    },
+    {
+     "line": "dog",
+     "text": "Next time, I will say it with hops. Woof!",
+     "bubble": "Hops help!",
+     "act": "jump"
+    },
+    {
+     "act": "all",
+     "kind": "jump"
+    },
+    {
+     "sfx": "sparkle"
+    },
+    {
+     "say": "They all shared the salad, and Dog never forgot a list again."
+    },
+    {
+     "say": "The end!",
+     "slow": false
+    },
+    {
+     "pause": 0.8
+    }
+   ]
+  }
+ ]
+}
