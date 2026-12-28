@@ -294,7 +294,7 @@
    ],
    "steps": [
     {
-     "say": "On Wednesday, the sky was full of big grey clouds."
+     "say": "On Wednesday, the sky was full of big white clouds."
     },
     {
      "line": "cat",
@@ -321,9 +321,9 @@
     },
     {
      "ask": "What colour are the clouds?",
-     "answer": "Grey! Big grey clouds.",
+     "answer": "White! Big white clouds.",
      "card": "What colour?",
-     "reveal": "GREY!",
+     "reveal": "WHITE!",
      "answer_by": "bunny"
     },
     {
