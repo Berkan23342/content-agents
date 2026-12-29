@@ -1,0 +1,824 @@
+{
+ "title": "Sheep's Melting Snowman",
+ "lesson": "It is okay to feel sad; breathe, talk and let friends help",
+ "kind": "feelings",
+ "theme": "seasons",
+ "summary": "Sheep's snowman melts in the sun and she feels sad. Bunny and Duck help her breathe and talk, and Bear shows cold snow in the shade where they build a new snowman of three balls.",
+ "cast": [
+  "sheep",
+  "bunny",
+  "duck",
+  "bear"
+ ],
+ "calm": false,
+ "hook": "Sheep built a big snowman! Can you count his three round balls?",
+ "shots": [
+  {
+   "bg": "park",
+   "actors": [
+    {
+     "name": "sheep",
+     "x": 1150
+    },
+    {
+     "name": "bunny",
+     "x": 1500
+    }
+   ],
+   "props": [
+    {
+     "id": "big",
+     "icon": "ball",
+     "color": "#FFFFFF",
+     "x": 700,
+     "y": 780,
+     "size": 300
+    },
+    {
+     "id": "mid",
+     "icon": "ball",
+     "color": "#FFFFFF",
+     "x": 700,
+     "y": 590,
+     "size": 220
+    },
+    {
+     "id": "sm",
+     "icon": "ball",
+     "color": "#FFFFFF",
+     "x": 700,
+     "y": 440,
+     "size": 150
+    },
+    {
+     "id": "nose",
+     "icon": "carrot",
+     "color": "#FF8A1F",
+     "x": 700,
+     "y": 445,
+     "size": 70
+    }
+   ],
+   "steps": [
+    {
+     "line": "sheep",
+     "text": "Look! My snowman is done. He is so round!",
+     "bubble": "My snowman!",
+     "act": "jump"
+    },
+    {
+     "say": "Sheep felt proud, proud, proud."
+    },
+    {
+     "line": "bunny",
+     "text": "He is lovely! How many snowy balls did you use?",
+     "bubble": "How many balls?"
+    },
+    {
+     "ask": "How many snowy balls make the snowman?",
+     "answer": "Three! A big, a middle and a small ball!",
+     "card": "How many balls?",
+     "reveal": "THREE!",
+     "answer_by": "sheep"
+    },
+    {
+     "line": "sheep",
+     "text": "Three round balls, one on top of one. Hooray!",
+     "bubble": "Three! Hooray!",
+     "act": "spin"
+    },
+    {
+     "say": "Sheep gave the snowman a big, happy smile."
+    },
+    {
+     "sfx": "sparkle"
+    },
+    {
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "actors": [
+    {
+     "name": "sheep",
+     "x": 1150
+    },
+    {
+     "name": "bunny",
+     "x": 1500
+    }
+   ],
+   "props": [
+    {
+     "id": "big",
+     "icon": "ball",
+     "color": "#FFFFFF",
+     "x": 700,
+     "y": 780,
+     "size": 300
+    },
+    {
+     "id": "mid",
+     "icon": "ball",
+     "color": "#FFFFFF",
+     "x": 700,
+     "y": 590,
+     "size": 220
+    },
+    {
+     "id": "sm",
+     "icon": "ball",
+     "color": "#FFFFFF",
+     "x": 700,
+     "y": 440,
+     "size": 150
+    },
+    {
+     "id": "nose",
+     "icon": "carrot",
+     "color": "#FF8A1F",
+     "x": 700,
+     "y": 445,
+     "size": 70
+    },
+    {
+     "id": "sun",
+     "icon": "sun",
+     "color": "#FFC92E",
+     "x": 1000,
+     "y": 200,
+     "size": 260,
+     "float": true
+    }
+   ],
+   "steps": [
+    {
+     "say": "But then the sun came out, hot and bright."
+    },
+    {
+     "sfx": "whoosh"
+    },
+    {
+     "line": "bunny",
+     "text": "Oh my! It is very warm today.",
+     "bubble": "So warm!",
+     "act": "shake"
+    },
+    {
+     "prop_move": "sm",
+     "x": 700,
+     "y": 560,
+     "dur": 1.2
+    },
+    {
+     "prop_move": "nose",
+     "x": 700,
+     "y": 560,
+     "dur": 1.2
+    },
+    {
+     "say": "Drip, drip, drip. The small ball got smaller."
+    },
+    {
+     "prop_move": "mid",
+     "x": 700,
+     "y": 700,
+     "dur": 1.2
+    },
+    {
+     "sfx": "splash"
+    },
+    {
+     "line": "sheep",
+     "text": "Oh no! My snowman is going away!",
+     "bubble": "He is melting!",
+     "act": "shake"
+    },
+    {
+     "say": "Drip, drip, drip. The middle ball got smaller too."
+    },
+    {
+     "hide": "sm"
+    },
+    {
+     "hide": "nose"
+    },
+    {
+     "pause": 0.6
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "actors": [
+    {
+     "name": "sheep",
+     "x": 1100
+    },
+    {
+     "name": "bunny",
+     "x": 1500
+    }
+   ],
+   "props": [
+    {
+     "id": "puddle",
+     "icon": "drop",
+     "color": "#2F8CFF",
+     "x": 700,
+     "y": 850,
+     "size": 150
+    }
+   ],
+   "steps": [
+    {
+     "say": "Soon there was only a puddle where the snowman stood."
+    },
+    {
+     "line": "sheep",
+     "text": "Baa... I am so sad. I do not like it.",
+     "bubble": "I am sad.",
+     "act": "shake"
+    },
+    {
+     "say": "Big tears rolled down Sheep's woolly cheeks."
+    },
+    {
+     "line": "bunny",
+     "text": "Oh, Sheep. I am here with you.",
+     "bubble": "I am here.",
+     "act": "wave"
+    },
+    {
+     "ask": "How does Sheep feel now?",
+     "answer": "Sad! Sheep feels sad.",
+     "card": "How does Sheep feel?",
+     "reveal": "SAD",
+     "answer_by": "bunny"
+    },
+    {
+     "line": "sheep",
+     "text": "Yes. And a bit cross with the hot sun.",
+     "bubble": "Cross at sun.",
+     "act": "shake"
+    },
+    {
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "bg": "garden",
+   "actors": [
+    {
+     "name": "sheep",
+     "x": 1050
+    },
+    {
+     "name": "bunny",
+     "x": 1450
+    }
+   ],
+   "props": [],
+   "steps": [
+    {
+     "say": "Bunny took Sheep's hoof, and they walked to the garden."
+    },
+    {
+     "act": "all",
+     "kind": "wave"
+    },
+    {
+     "line": "bunny",
+     "text": "It is okay to feel sad. Sad feelings come and go.",
+     "bubble": "Sad is okay.",
+     "act": "wave"
+    },
+    {
+     "line": "sheep",
+     "text": "But my chest feels tight and heavy.",
+     "bubble": "Feels heavy.",
+     "act": "shake"
+    },
+    {
+     "line": "bunny",
+     "text": "Let us breathe slowly. In through the nose, out through the mouth.",
+     "bubble": "Breathe with me.",
+     "act": "wave"
+    },
+    {
+     "say": "In, one. Out. In, two. Out. In, three. Out.",
+     "slow": true
+    },
+    {
+     "ask": "How many slow breaths did Sheep take?",
+     "answer": "Three! Three slow breaths!",
+     "card": "How many breaths?",
+     "reveal": "THREE!",
+     "answer_by": "sheep"
+    },
+    {
+     "line": "sheep",
+     "text": "Ahh. My chest feels a little lighter now.",
+     "bubble": "Feels lighter.",
+     "act": "spin"
+    },
+    {
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "bg": "garden",
+   "actors": [
+    {
+     "name": "sheep",
+     "x": 900
+    },
+    {
+     "name": "bunny",
+     "x": 1250
+    },
+    {
+     "name": "duck",
+     "x": 1600
+    }
+   ],
+   "props": [],
+   "steps": [
+    {
+     "enter": "duck",
+     "x": 1600,
+     "side": "right",
+     "speed": 600
+    },
+    {
+     "say": "Quack, quack! Duck waddled over to see the friends."
+    },
+    {
+     "arrive": "duck"
+    },
+    {
+     "line": "duck",
+     "text": "Sheep, why were you crying? Can I help?",
+     "bubble": "Can I help?",
+     "act": "wave"
+    },
+    {
+     "line": "sheep",
+     "text": "My snowman melted in the sun. I miss him.",
+     "bubble": "I miss him.",
+     "act": "shake"
+    },
+    {
+     "line": "duck",
+     "text": "Tell me about him. What do you miss most?",
+     "bubble": "Tell me more.",
+     "act": "jump"
+    },
+    {
+     "line": "sheep",
+     "text": "He was round and white, with a long orange nose.",
+     "bubble": "Round and white.",
+     "act": "wave"
+    },
+    {
+     "ask": "What colour was the snowman?",
+     "answer": "White! He was white as snow!",
+     "card": "What colour?",
+     "reveal": "WHITE!",
+     "answer_by": "duck"
+    },
+    {
+     "line": "bunny",
+     "text": "And your happy smile was just as big!",
+     "bubble": "Big smile!",
+     "act": "jump"
+    },
+    {
+     "say": "Sheep felt a tiny bit better. Talking helped her heart."
+    },
+    {
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "bg": "playground",
+   "actors": [
+    {
+     "name": "sheep",
+     "x": 700
+    },
+    {
+     "name": "bunny",
+     "x": 1000
+    },
+    {
+     "name": "duck",
+     "x": 1300
+    }
+   ],
+   "props": [],
+   "steps": [
+    {
+     "say": "The friends walked to the playground for a little play."
+    },
+    {
+     "enter": "bear",
+     "x": 1650,
+     "side": "right",
+     "speed": 600
+    },
+    {
+     "arrive": "bear"
+    },
+    {
+     "line": "bear",
+     "text": "Hello, friends! I just came from the shady trees.",
+     "bubble": "Hello, friends!",
+     "act": "wave"
+    },
+    {
+     "line": "bear",
+     "text": "The sun is hot here. But the snow in the shade is still cold!",
+     "bubble": "Cold snow!",
+     "act": "jump"
+    },
+    {
+     "ask": "What is the opposite of hot?",
+     "answer": "Cold! The opposite of hot is cold!",
+     "card": "Opposite of hot?",
+     "reveal": "COLD!",
+     "answer_by": "bear"
+    },
+    {
+     "line": "sheep",
+     "text": "Cold snow? Then I can build a new snowman!",
+     "bubble": "Build again!",
+     "act": "spin"
+    },
+    {
+     "line": "duck",
+     "text": "Quack! We will all help you build.",
+     "bubble": "We will help!",
+     "act": "jump"
+    },
+    {
+     "act": "all",
+     "kind": "jump"
+    },
+    {
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "bg": "forest",
+   "actors": [
+    {
+     "name": "sheep",
+     "x": 600
+    },
+    {
+     "name": "bunny",
+     "x": 900
+    },
+    {
+     "name": "bear",
+     "x": 1200
+    },
+    {
+     "name": "duck",
+     "x": 1500
+    }
+   ],
+   "props": [
+    {
+     "id": "b2",
+     "icon": "ball",
+     "color": "#FFFFFF",
+     "x": 1050,
+     "y": 860,
+     "size": 300
+    }
+   ],
+   "steps": [
+    {
+     "say": "In the cool shade of the trees, they began to roll snow."
+    },
+    {
+     "sfx": "whoosh"
+    },
+    {
+     "prop_move": "b2",
+     "x": 1050,
+     "y": 830,
+     "dur": 0.8
+    },
+    {
+     "line": "bear",
+     "text": "First, the biggest ball. It goes at the bottom.",
+     "bubble": "Big at bottom.",
+     "act": "wave"
+    },
+    {
+     "ask": "Which ball goes at the bottom, big or small?",
+     "answer": "Big! The big ball goes at the bottom!",
+     "card": "Big or small?",
+     "reveal": "BIG!",
+     "answer_by": "bear"
+    },
+    {
+     "prop": "m2",
+     "icon": "ball",
+     "color": "#FFFFFF",
+     "x": 1050,
+     "y": 640,
+     "size": 220
+    },
+    {
+     "say": "Next, a middle ball. Not too big and not too small."
+    },
+    {
+     "sfx": "pop"
+    },
+    {
+     "line": "bunny",
+     "text": "Roll, roll, roll. Up it goes!",
+     "bubble": "Roll, roll, roll!",
+     "act": "jump"
+    },
+    {
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "bg": "forest",
+   "actors": [
+    {
+     "name": "sheep",
+     "x": 600
+    },
+    {
+     "name": "bunny",
+     "x": 900
+    },
+    {
+     "name": "bear",
+     "x": 1500
+    },
+    {
+     "name": "duck",
+     "x": 1800
+    }
+   ],
+   "props": [
+    {
+     "id": "b2",
+     "icon": "ball",
+     "color": "#FFFFFF",
+     "x": 1200,
+     "y": 830,
+     "size": 300
+    },
+    {
+     "id": "m2",
+     "icon": "ball",
+     "color": "#FFFFFF",
+     "x": 1200,
+     "y": 640,
+     "size": 220
+    }
+   ],
+   "steps": [
+    {
+     "line": "duck",
+     "text": "Now the smallest ball, for the head!",
+     "bubble": "Small on top!",
+     "act": "jump"
+    },
+    {
+     "prop": "s2",
+     "icon": "ball",
+     "color": "#FFFFFF",
+     "x": 1200,
+     "y": 490,
+     "size": 150
+    },
+    {
+     "sfx": "pop"
+    },
+    {
+     "line": "sheep",
+     "text": "And a carrot nose. Look, it is orange!",
+     "bubble": "Orange nose!",
+     "act": "wave"
+    },
+    {
+     "prop": "n2",
+     "icon": "carrot",
+     "color": "#FF8A1F",
+     "x": 1200,
+     "y": 495,
+     "size": 70
+    },
+    {
+     "sfx": "sparkle"
+    },
+    {
+     "say": "Big ball, middle ball and small ball. The new snowman stood tall."
+    },
+    {
+     "ask": "How many balls make the new snowman?",
+     "answer": "Three! Three snowy balls!",
+     "card": "How many balls?",
+     "reveal": "THREE!",
+     "answer_by": "sheep"
+    },
+    {
+     "act": "all",
+     "kind": "spin"
+    },
+    {
+     "line": "bear",
+     "text": "Roll, stack and smile. We did it together!",
+     "bubble": "We did it!",
+     "act": "jump"
+    },
+    {
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "bg": "day",
+   "actors": [
+    {
+     "name": "sheep",
+     "x": 700
+    },
+    {
+     "name": "bunny",
+     "x": 1000
+    },
+    {
+     "name": "duck",
+     "x": 1300
+    },
+    {
+     "name": "bear",
+     "x": 1600
+    }
+   ],
+   "props": [
+    {
+     "id": "b2",
+     "icon": "ball",
+     "color": "#FFFFFF",
+     "x": 1300,
+     "y": 830,
+     "size": 300
+    },
+    {
+     "id": "m2",
+     "icon": "ball",
+     "color": "#FFFFFF",
+     "x": 1300,
+     "y": 640,
+     "size": 220
+    },
+    {
+     "id": "s2",
+     "icon": "ball",
+     "color": "#FFFFFF",
+     "x": 1300,
+     "y": 490,
+     "size": 150
+    },
+    {
+     "id": "n2",
+     "icon": "carrot",
+     "color": "#FF8A1F",
+     "x": 1300,
+     "y": 495,
+     "size": 70
+    }
+   ],
+   "steps": [
+    {
+     "line": "sheep",
+     "text": "He is not the old snowman. But he is just as nice.",
+     "bubble": "Just as nice!",
+     "act": "spin"
+    },
+    {
+     "line": "duck",
+     "text": "And one day he may melt. Will you be sad again?",
+     "bubble": "Sad again?",
+     "act": "wave"
+    },
+    {
+     "line": "sheep",
+     "text": "Maybe a little. But I know what to do now.",
+     "bubble": "I know what.",
+     "act": "wave"
+    },
+    {
+     "line": "sheep",
+     "text": "I will breathe, I will talk, and I will play.",
+     "bubble": "Breathe and talk.",
+     "act": "jump"
+    },
+    {
+     "ask": "How does Sheep feel now?",
+     "answer": "Happy! Sheep feels happy!",
+     "card": "How does Sheep feel?",
+     "reveal": "HAPPY!",
+     "answer_by": "bunny"
+    },
+    {
+     "act": "all",
+     "kind": "jump"
+    },
+    {
+     "sfx": "ding"
+    },
+    {
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "bg": "dusk",
+   "actors": [
+    {
+     "name": "sheep",
+     "x": 700
+    },
+    {
+     "name": "bunny",
+     "x": 1000
+    },
+    {
+     "name": "duck",
+     "x": 1300
+    },
+    {
+     "name": "bear",
+     "x": 1600
+    }
+   ],
+   "props": [
+    {
+     "id": "h",
+     "icon": "heart",
+     "color": "#FF6FB5",
+     "x": 1150,
+     "y": 300,
+     "size": 170
+    }
+   ],
+   "steps": [
+    {
+     "say": "The sun went down, and the sky turned pink and orange.",
+     "slow": true
+    },
+    {
+     "line": "sheep",
+     "text": "Thank you, my friends. You helped my sad heart.",
+     "bubble": "Thank you!",
+     "act": "wave"
+    },
+    {
+     "line": "bunny",
+     "text": "That is what friends are for.",
+     "bubble": "Friends help.",
+     "act": "jump"
+    },
+    {
+     "say": "Sheep learned that sad feelings are okay, and friends and slow breaths help."
+    },
+    {
+     "line": "duck",
+     "text": "Happy new year, everyone! Quack, quack!",
+     "bubble": "Happy new year!",
+     "act": "spin"
+    },
+    {
+     "act": "all",
+     "kind": "wave"
+    },
+    {
+     "say": "The end!"
+    },
+    {
+     "pause": 0.8
+    }
+   ]
+  }
+ ]
+}
