@@ -1,0 +1,28 @@
+{
+  "format": "mystery",
+  "title": "Who Cranked Up Your Office Heating Today?",
+  "summary": "On a frosty morning the office thermostat was turned up to maximum before anyone arrived. Three colleagues, three clues, one fair answer.",
+  "topic": "work",
+  "beats": [
+    {"text": "The office is boiling. Who cranked the heating: Tom, Ines or Dev?",
+     "visual": {"kind": "hook", "emoji": "🌡️", "text": "Who cranked the heating?"}, "hl": ["boiling"]},
+    {"text": "Three colleagues, one thermostat.",
+     "visual": {"kind": "suspects", "items": [
+       {"emoji": "🧣", "label": "Tom, always cold"},
+       {"emoji": "🚲", "label": "Ines, cycles in"},
+       {"emoji": "🏠", "label": "Dev, works from home"}]}},
+    {"text": "The thermostat changed at 7:15. Only one badge opened the door before nine.",
+     "visual": {"kind": "clues", "items": [
+       {"emoji": "🌡️", "label": "Turned up at 7:15"},
+       {"emoji": "🔑", "label": "One badge before 9"},
+       {"emoji": "🕘", "label": "Ines arrived at 9"}]}, "hl": ["7:15", "one badge"]},
+    {"text": "Final answer?",
+     "visual": {"kind": "choice", "question": "Who turned the heating up?",
+       "options": [{"emoji": "🧣", "label": "Tom"}, {"emoji": "🚲", "label": "Ines"}, {"emoji": "🏠", "label": "Dev"}],
+       "answer": 0},
+     "reveal": "Tom! Dev wasn't there, and Ines arrived after 9."},
+    {"text": "Tom was alone, freezing, and in charge of the thermostat.",
+     "visual": {"kind": "suspects", "items": [
+       {"emoji": "🧣", "label": "Tom"}, {"emoji": "🚲", "label": "Ines"}, {"emoji": "🏠", "label": "Dev"}], "pick": 0}}
+  ]
+}
