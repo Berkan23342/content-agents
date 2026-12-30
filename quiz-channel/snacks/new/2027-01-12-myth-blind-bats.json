@@ -1,0 +1,13 @@
+{
+  "format": "myth",
+  "title": "Do You Think Bats Are Really Blind?",
+  "summary": "\"Blind as a bat\" is a famous saying. Myth or fact? Every bat species can see, and many see well.",
+  "topic": "animals",
+  "beats": [
+    {"text": "Blind as a bat: are bats really blind? Myth or fact?", "visual": {"kind": "hook", "emoji": "🦇", "text": "Are bats really blind?"}, "hl": ["blind"]},
+    {"text": "They fly through caves at night and never crash.", "visual": {"kind": "emoji", "emoji": "🌙", "label": "Night flight", "motion": "float"}, "hl": ["never crash"]},
+    {"text": "Final answer?", "visual": {"kind": "choice", "question": "Are bats blind?", "options": [{"emoji": "🙅", "label": "Myth"}, {"emoji": "✅", "label": "Fact"}], "answer": 0}, "reveal": "Myth! Every bat species can see, some quite well.", "hl": ["Myth"]},
+    {"text": "Bats use sound echoes and eyesight together.", "visual": {"kind": "pair", "a": {"emoji": "🔊", "label": "Echoes in the dark"}, "b": {"emoji": "👀", "label": "Eyes in dim light"}, "vs": false}, "hl": ["echoes", "eyesight"]},
+    {"text": "Some fruit bats rely mostly on big, sharp eyes.", "visual": {"kind": "fact", "emoji": "🍌", "text": "Many fruit bats see well enough to find food using mainly their eyes."}, "hl": ["fruit bats"]}
+  ]
+}
