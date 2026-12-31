@@ -460,17 +460,7 @@
      "x": 1500
     }
    ],
-   "props": [
-    {
-     "id": "moon",
-     "icon": "moon",
-     "color": "#FFF3B0",
-     "x": 900,
-     "y": 300,
-     "size": 260,
-     "float": true
-    }
-   ],
+   "props": [],
    "steps": [
     {
      "say": "Then the big, round moon rose over the hill.",
@@ -561,13 +551,13 @@
     },
     {
      "line": "frog",
-     "text": "Ribbit. Two fireflies are glowing for you.",
-     "bubble": "Glowing fireflies",
+     "text": "Ribbit. Two stars are glowing for you.",
+     "bubble": "Glowing stars",
      "act": "wave"
     },
     {
-     "ask": "How many fireflies are glowing?",
-     "answer": "Two! One, two fireflies!",
+     "ask": "How many stars are glowing?",
+     "answer": "Two! One, two little stars!",
      "card": "How many?",
      "reveal": "TWO!",
      "answer_by": "frog"

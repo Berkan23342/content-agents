@@ -110,6 +110,14 @@ own fits there too.
   shows while the child answers, then a ding and the answer. Good questions: "What is the opposite of big?", "How
   many apples are in the basket?", "What colour is the kite?", "How does Bunny feel now?" The answer must be on
   screen or clear from the story, so a small child can say it.
+- **Only ask about what is drawn (since 2026-12-31).** We once asked "How many boots?" while the screen showed water
+  drops. A counting, colour, shape or "which one" question is only about a prop from the prop list, a character or
+  something in the background that is on screen at that moment, called by its own name: never a drop called a boot, a
+  heart called a mitten or a star called a firefly. "How many...?" must match the number of those props on screen when it
+  is asked. No drawing for it (boots, mittens, hats, shells, puddles, fireflies...)? Ask about something else. The colour
+  you say must be the colour the prop has. The moon prop is a
+  crescent; the round moon is already in the `night` background, so ask its shape there, without the prop. Questions without an object (opposites, days, feelings, sounds, what do we
+  say) are always fine. The checker refuses the others.
 - Repeat a phrase or a pattern; little children love it. Use the characters' animal sounds.
 
 ## Script format

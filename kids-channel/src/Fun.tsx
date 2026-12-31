@@ -962,7 +962,7 @@ const StoryCard: React.FC<{card: Card}> = ({card}) => {
 	const frame = useCurrentFrame();
 	const {fps} = useVideoConfig();
 	const out = clamp((card.until - frame) / 8);
-	const color = card.kind === 'title' ? RAINBOW : card.kind === 'ask' ? '#FFE14D' : '#5BE36B';
+	const color = card.kind === 'title' ? RAINBOW : card.kind === 'ask' ? '#3B2A8C' : '#137A3A';
 	const size = card.text.length > 16 ? 96 : 118;
 	let count: React.ReactNode = null;
 	if (card.kind === 'ask' && card.count !== undefined && card.countLen && frame >= card.count) {

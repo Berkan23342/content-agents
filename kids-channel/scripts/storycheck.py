@@ -10,6 +10,7 @@ import datetime as dt
 import glob
 import json
 import os
+import re
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -99,6 +100,70 @@ def check_story(spec):
                     raise StoryError(f"{w}: wait is 1.5-4 seconds")
             if kind not in ("say", "line", "enter", "move", "leave", "arrive", "act", "prop", "prop_move", "hide", "sfx", "pause", "ask"):
                 raise StoryError(f"{w}: unknown step type")
+
+
+# What a question can be about: the child must see it. 2026-12-22: "How many boots?" was asked over two water drops.
+DRAWN = {**{i: i for i in PROP_ICONS}, "starfish": "star", "cone": "icecream", "present": "gift",
+         "box": "gift", "raindrop": "drop", "grape": "grapes"}
+SCENERY = CHARACTERS | {"sky", "sea", "water", "sand", "grass", "snow", "cloud", "ice", "sunset", "bird", "slide", "swing", "animal",
+                        "friend", "toy", "fruit", "face"}
+# counted or named without a drawing: things people do, and ideas
+IDEAS = {"side", "corner", "day", "color", "colour", "kind", "hop", "jump", "breath", "clap", "step", "sound", "time", "feeling", "leg",
+         "ear", "eye", "wing", "number", "shape", "season", "letter", "finger", "hug", "opposite"}
+NOT_DRAWN = {"boot", "mitten", "glove", "sock", "shoe", "hat", "scarf", "shell", "puddle", "firefly", "tower",
+             "bucket", "blanket", "lantern", "boat", "drum", "bell", "cup", "book", "snowflake"}
+NUMBERS = {n: i for i, n in enumerate("one two three four five six seven eight nine ten".split(), 1)}
+
+
+def _single(word):
+    """apples -> apple, cherries -> cherr(y), leaves -> leaf (roughly: enough to look a thing up)."""
+    if word in DRAWN or word in SCENERY or word in IDEAS:
+        return word
+    if word.endswith("ies"):
+        return word[:-3] + "y"
+    return "leaf" if word == "leaves" else word[:-1] if word.endswith("s") else word
+
+
+def check_question(where, st, icons):
+    """An ask step is only about things that are drawn; icons = the props on screen when it is asked."""
+    text = st["ask"].lower().replace("\u2019", "'").replace("ice cream", "icecream")
+    words = [_single(w) for w in re.findall(r"[a-z']+", text) if not w.endswith("'s")]
+    reveal = re.findall(r"[a-z]+|\d+", st["reveal"].lower())
+    if any(_single(w) in icons for w in reveal):
+        return  # "What shape is the card?" HEART, and a heart is on screen
+    bad = next((w for w in words if w in NOT_DRAWN), None)
+    if bad:
+        raise StoryError(f"{where}: the child cannot see '{bad}', there is no drawing of it; ask about a prop, a character or "
+                         "something in the background that is on screen")
+    m = re.search(r"how many (.+?)(?: (?:is|are|do|does|did|can|has|have|had|will|make|makes|got|in|on|for|now|were|was)\b|[?.!,]|$)", text)
+    c = re.search(r"what (?:colou?r|shape) (?:is|are|was|were) (.+?)[?.!,]", text)
+    if not m and not c:
+        return
+    names = [_single(w) for w in re.findall(r"[a-z']+", (m or c).group(1)) if not w.endswith("'s")]
+    thing = next((w for w in reversed(names) if w in DRAWN or w in SCENERY or w in IDEAS), None)
+    if m and names and names[-1] not in DRAWN and names[-1] not in SCENERY and names[-1] not in IDEAS:
+        thing = None
+    if names and thing is None and names != ["it"]:
+        raise StoryError(f"{where}: is there a drawing of '{' '.join(names)}'? Ask about a prop, a character or something in the "
+                         "background that is on screen, and call it by its own name")
+    if m and thing in DRAWN:
+        n = next((NUMBERS.get(w) or (int(w) if w.isdigit() else None) for w in reveal if w in NUMBERS or w.isdigit()), None)
+        seen = icons.count(DRAWN[thing])
+        if n and seen != n:
+            raise StoryError(f"{where}: the answer is {n}, but {seen} '{DRAWN[thing]}' props are on screen when it is asked")
+
+
+def check_questions(spec):
+    for i, shot in enumerate(spec["shots"], 1):
+        props = {p["id"]: p["icon"] for p in shot.get("props", [])}
+        for j, st in enumerate(shot["steps"], 1):
+            kind = next(iter(st))
+            if kind == "prop":
+                props[st["prop"]] = st["icon"]
+            elif kind == "hide":
+                props.pop(st["hide"], None)
+            elif kind == "ask":
+                check_question(f"shot {i} step {j} (ask)", st, list(props.values()))
 
 
 ASK_WAIT = 2.6  # seconds the child gets to answer an "ask" step (a 3-2-1 count on screen)
@@ -266,6 +331,7 @@ def main():
         if os.sep + "new" + os.sep in os.path.abspath(sys.argv[1]):  # stories still waiting; published ones stand
             check_variety(sys.argv[1], spec)
             check_hook(spec)
+            check_questions(spec)
     except StoryError as e:
         raise SystemExit(f"story error: {e}")
     t = estimate_seconds(spec)
