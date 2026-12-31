@@ -1,6 +1,0 @@
-{"type": "trivia", "title": "Inventions Quiz",
- "questions": [
-   {"q": "Which invention shows the time?", "options": ["Clock", "Compass", "Telescope", "Magnet"], "answer": 0},
-   {"q": "Who invented the telephone?", "options": ["Thomas Edison", "Graham Bell", "Nikola Tesla", "James Watt"], "answer": 1},
-   {"q": "Which material is paper originally from?", "options": ["Ancient Egypt", "Ancient Rome", "Ancient China", "Ancient Greece"], "answer": 2}
- ]}

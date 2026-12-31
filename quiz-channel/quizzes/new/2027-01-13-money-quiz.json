@@ -1,0 +1,6 @@
+{"type": "trivia", "title": "Money Quiz",
+ "questions": [
+   {"q": "What do you earn on savings?", "options": ["Tax", "Interest", "Rent", "Fees"], "answer": 1},
+   {"q": "What does a card PIN protect?", "options": ["Your account", "Loan rates", "Tax filing", "Coin sorting"], "answer": 0},
+   {"q": "What does inflation do to prices?", "options": ["Freezes them", "Cuts them", "Raises them", "Hides them"], "answer": 2}
+ ]}
