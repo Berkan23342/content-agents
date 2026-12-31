@@ -1,0 +1,123 @@
+{
+  "episode": 51,
+  "mini": {
+    "name": "The Quiet Stacks",
+    "part": 2
+  },
+  "title": "The Boy Under the Desk",
+  "kind": "found",
+  "narrator": "tess",
+  "summary": "A boy hides in the stacks, and a phone call that should be impossible rings through the silence.",
+  "ambience": "night",
+  "event": "discovery",
+  "beats": [
+    {
+      "scene": "school",
+      "zombies": 5,
+      "light": "flicker",
+      "sfx": [
+        "groan@0.2"
+      ],
+      "text": "The dead turned toward aisle twelve together.",
+      "hl": [
+        "turned"
+      ]
+    },
+    {
+      "scene": "door",
+      "banging": true,
+      "shadow": true,
+      "sfx": [
+        "bang@0.2"
+      ],
+      "text": "A boy dropped his book. It banged.",
+      "hl": [
+        "banged"
+      ]
+    },
+    {
+      "scene": "stairwell",
+      "zombies": true,
+      "sfx": [
+        "steps@0.3"
+      ],
+      "text": "Fast, he whispered. Up the stairs.",
+      "hl": [
+        "Up the stairs"
+      ]
+    },
+    {
+      "scene": "room",
+      "light": "candle",
+      "cam": "still",
+      "text": "He pulled me into the reading room.",
+      "hl": [
+        "reading room"
+      ]
+    },
+    {
+      "scene": "office",
+      "light": "on",
+      "text": "I'm the night librarian, and the boy was Wren. He hid here nine days.",
+      "hl": [
+        "Wren"
+      ]
+    },
+    {
+      "scene": "room",
+      "light": "candle",
+      "speaker": "boy",
+      "text": "He whispered, 'There's a way out. Under the returns desk.'",
+      "hl": [
+        "way out"
+      ]
+    },
+    {
+      "scene": "lobby",
+      "zombies": 3,
+      "light": "flicker",
+      "broken": true,
+      "text": "I crawled under the desk and found the old chute. The doors outside were chained.",
+      "hl": [
+        "chained"
+      ]
+    },
+    {
+      "scene": "phone",
+      "screen": "alert",
+      "lines": [
+        "WREN",
+        "MOM"
+      ],
+      "sfx": [
+        "buzz@0.5"
+      ],
+      "text": "Beside the chain hung the key. Then Wren's phone buzzed, loud.",
+      "hl": [
+        "buzzed"
+      ]
+    },
+    {
+      "scene": "hallway",
+      "light": "off",
+      "zombie": true,
+      "hold": 0.9,
+      "text": "Every dead head in the library lifted. Then the lights went out.",
+      "hl": [
+        "lights went out"
+      ]
+    },
+    {
+      "scene": "door",
+      "shadow": true,
+      "banging": true,
+      "sfx": [
+        "knock@0.3"
+      ],
+      "text": "And Wren whispered, 'That isn't my mum calling. She's been dead for weeks.'",
+      "hl": [
+        "dead for weeks"
+      ]
+    }
+  ]
+}

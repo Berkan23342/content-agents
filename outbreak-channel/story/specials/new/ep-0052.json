@@ -1,0 +1,126 @@
+{
+  "episode": 52,
+  "mini": {
+    "name": "The Quiet Stacks",
+    "part": 3
+  },
+  "title": "Shh",
+  "kind": "found",
+  "narrator": "tess",
+  "summary": "The librarian and the boy use the one thing the dead cannot resist to slip out of the silent library.",
+  "ambience": "night",
+  "event": "escape",
+  "beats": [
+    {
+      "scene": "lobby",
+      "zombies": 4,
+      "broken": true,
+      "light": "flicker",
+      "sfx": [
+        "bang@0.2"
+      ],
+      "text": "The glass doors shook. The dead pressed in.",
+      "hl": [
+        "dead pressed in"
+      ]
+    },
+    {
+      "scene": "phone",
+      "screen": "message",
+      "lines": [
+        "MOM",
+        "Open the doors"
+      ],
+      "sfx": [
+        "buzz@0.3"
+      ],
+      "text": "The caller whispered, 'Tess. Open the doors.'",
+      "hl": [
+        "Open the doors"
+      ]
+    },
+    {
+      "scene": "hallway",
+      "zombie": true,
+      "light": "off",
+      "text": "It was the dead, copying a voice.",
+      "hl": [
+        "copying"
+      ]
+    },
+    {
+      "scene": "room",
+      "light": "candle",
+      "cam": "still",
+      "text": "Wren held my sleeve, shaking.",
+      "hl": [
+        "shaking"
+      ]
+    },
+    {
+      "scene": "office",
+      "light": "on",
+      "text": "I'm the librarian. Whisper only. So I would never answer it.",
+      "hl": [
+        "never answer"
+      ]
+    },
+    {
+      "scene": "stairwell",
+      "zombies": true,
+      "sfx": [
+        "steps"
+      ],
+      "text": "We crept to the roof, one soft step at a time.",
+      "hl": [
+        "soft step"
+      ]
+    },
+    {
+      "scene": "rooftop",
+      "fire": true,
+      "sfx": [
+        "buzz@0.3",
+        "whoosh@0.8"
+      ],
+      "text": "I threw the phone far across the square, buzzing loudly.",
+      "hl": [
+        "buzzing"
+      ]
+    },
+    {
+      "scene": "street",
+      "zombies": 10,
+      "fog": true,
+      "sfx": [
+        "groan@0.2"
+      ],
+      "text": "Every dead one in the library poured out after the sound.",
+      "hl": [
+        "poured out"
+      ]
+    },
+    {
+      "scene": "lobby",
+      "zombies": 0,
+      "light": "on",
+      "sfx": [
+        "click@0.4"
+      ],
+      "text": "We slipped out by the chute, whispering thanks to each shelf we passed.",
+      "hl": [
+        "whispering"
+      ]
+    },
+    {
+      "scene": "street",
+      "tone": "dawn",
+      "cam": "still",
+      "hold": 1.0,
+      "text": "Wren put a finger to his lips. The whole street was silent, and we were free.",
+      "hl": [
+        "silent"
+      ]
+    }
+  ]
+}

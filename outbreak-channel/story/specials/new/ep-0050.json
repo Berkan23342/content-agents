@@ -1,0 +1,120 @@
+{
+  "episode": 50,
+  "mini": {
+    "name": "The Quiet Stacks",
+    "part": 1
+  },
+  "title": "Aisle Twelve Whispers",
+  "kind": "found",
+  "narrator": "tess",
+  "summary": "A night librarian keeps her library silent from the dead, until a voice in aisle twelve whispers her name.",
+  "ambience": "night",
+  "event": "quiet",
+  "inspired_by": "https://youtu.be/ptGNZF60o_U (premise only: a quiet shelter with one rule and a stranger that tests it)",
+  "idea": "outbreak-2026w51-6",
+  "beats": [
+    {
+      "scene": "school",
+      "zombies": 4,
+      "light": "flicker",
+      "sfx": [
+        "groan@0.3"
+      ],
+      "text": "Dead shuffled between the bookshelves.",
+      "hl": [
+        "Dead"
+      ]
+    },
+    {
+      "scene": "door",
+      "shadow": true,
+      "sfx": [
+        "thud@0.2"
+      ],
+      "text": "One loud sound, and they'd come.",
+      "hl": [
+        "loud"
+      ]
+    },
+    {
+      "scene": "hallway",
+      "light": "flicker",
+      "zombie": true,
+      "text": "Then a whisper. From aisle twelve.",
+      "hl": [
+        "whisper"
+      ]
+    },
+    {
+      "scene": "phone",
+      "screen": "nosignal",
+      "sfx": [
+        "static@0.2"
+      ],
+      "text": "It said my name. Tess.",
+      "hl": [
+        "my name"
+      ]
+    },
+    {
+      "scene": "lobby",
+      "zombies": 2,
+      "light": "flicker",
+      "text": "I'm the night librarian. Recording. The dead hunt by sound, so we whisper.",
+      "hl": [
+        "whisper"
+      ]
+    },
+    {
+      "scene": "office",
+      "light": "on",
+      "text": "Thirty nights I've kept this place silent, and not one has found me.",
+      "hl": [
+        "silent"
+      ]
+    },
+    {
+      "scene": "school",
+      "zombies": 3,
+      "light": "off",
+      "text": "Tonight a stranger in the stacks whispered back to me, calling for help.",
+      "hl": [
+        "whispered back"
+      ]
+    },
+    {
+      "scene": "hallway",
+      "light": "off",
+      "zombie": true,
+      "sfx": [
+        "steps"
+      ],
+      "text": "I tiptoed toward aisle twelve, past the dead, holding my breath.",
+      "hl": [
+        "holding my breath"
+      ]
+    },
+    {
+      "scene": "school",
+      "zombies": 2,
+      "light": "off",
+      "hold": 1.0,
+      "text": "A small voice breathed, 'Please. Don't say my name out loud.'",
+      "hl": [
+        "my name"
+      ]
+    },
+    {
+      "scene": "door",
+      "shadow": true,
+      "banging": true,
+      "sfx": [
+        "knock@0.3"
+      ],
+      "text": "But the dead heard it anyway. Who was whispering? And what did it want?",
+      "hl": [
+        "Who"
+      ]
+    }
+  ]
+}
