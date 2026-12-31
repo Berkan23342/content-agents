@@ -1,0 +1,1117 @@
+{
+ "id": "marlow",
+ "title": "30 Nights Locked in a Hotel. The Dead Remember Their Rooms",
+ "thumb": [
+  "THE DEAD",
+  "REMEMBER",
+  "THEIR ROOM"
+ ],
+ "summary": "When the outbreak starts, a night receptionist is locked inside the Marlow Hotel with nine guests and one master key. Then the dead guests start coming back, and every one of them walks to their own room.",
+ "narrator": "nicole",
+ "ambience": "night",
+ "grade": "#8a4b52",
+ "beats": [
+  {
+   "scene": "hallway",
+   "text": "The dead man stopped at room 908. He had stayed there before.",
+   "hl": [
+    "stayed there before"
+   ],
+   "sfx": [
+    "steps@0.3"
+   ],
+   "zombie": true,
+   "light": "flicker",
+   "say": "The dead man stopped at room nine-oh-eight. He had stayed there before."
+  },
+  {
+   "scene": "door",
+   "text": "He tried the handle. Once. Twice. Then he knocked, politely.",
+   "hl": [
+    "politely"
+   ],
+   "sfx": [
+    "creak",
+    "knock@2.6"
+   ],
+   "shadow": true,
+   "shot": 1
+  },
+  {
+   "scene": "lobby",
+   "text": "Downstairs, hundreds more were coming through my front doors.",
+   "hl": [
+    "hundreds"
+   ],
+   "sfx": [
+    "groan"
+   ],
+   "zombies": 4,
+   "light": "flicker",
+   "alarm": true
+  },
+  {
+   "scene": "stairwell",
+   "text": "And every one of them was looking for a room.",
+   "hl": [
+    "a room"
+   ],
+   "sfx": [
+    "groan"
+   ],
+   "zombies": true
+  },
+  {
+   "scene": "building",
+   "text": "I was the night receptionist at the Marlow Hotel. I was locked inside it for thirty nights.",
+   "hl": [
+    "thirty nights"
+   ],
+   "lit": true,
+   "zombies": 6,
+   "cam": "pull"
+  },
+  {
+   "scene": "supplies",
+   "text": "This is the one thing I learned in there. The dead remember their room.",
+   "hl": [
+    "remember their room"
+   ],
+   "sfx": [
+    "click"
+   ],
+   "items": [
+    "keys",
+    "flashlight",
+    "map"
+   ],
+   "hold": 0.9
+  },
+  {
+   "scene": "building",
+   "text": "The Marlow had nine floors, sixty rooms, and an ice machine that never worked.",
+   "hl": [
+    "ice machine"
+   ],
+   "lit": true,
+   "zombies": 0,
+   "night": 1,
+   "chapter": "The phones",
+   "cam": "down"
+  },
+  {
+   "scene": "phone",
+   "text": "A little after three in the morning, every phone in the building screamed at once.",
+   "hl": [
+    "screamed"
+   ],
+   "sfx": [
+    "buzz",
+    "siren@1.5"
+   ],
+   "screen": "alert",
+   "lines": [
+    "Stay indoors.",
+    "Lock all doors."
+   ]
+  },
+  {
+   "scene": "window",
+   "text": "I looked outside. People were running. Then I saw what they were running from.",
+   "hl": [
+    "running from"
+   ],
+   "zombies": 10,
+   "fire": true,
+   "survivor": true,
+   "hold": 0.7
+  },
+  {
+   "scene": "street",
+   "text": "They weren't fast. They didn't need to be. There were just so many.",
+   "hl": [
+    "so many"
+   ],
+   "sfx": [
+    "groan"
+   ],
+   "zombies": 9,
+   "fire": true
+  },
+  {
+   "scene": "lobby",
+   "text": "I locked the glass doors and pushed the luggage cart against them.",
+   "hl": [
+    "locked"
+   ],
+   "sfx": [
+    "click"
+   ],
+   "zombies": 0,
+   "light": "on"
+  },
+  {
+   "scene": "lobby",
+   "text": "A minute later, the hands arrived.",
+   "hl": [
+    "hands"
+   ],
+   "sfx": [
+    "thud@0.6"
+   ],
+   "zombies": 4,
+   "light": "flicker",
+   "shot": 1,
+   "hold": 0.8
+  },
+  {
+   "scene": "room",
+   "text": "Nine guests were still inside. Mrs. Bell from 902 came down first, in a very good coat.",
+   "hl": [
+    "Nine guests"
+   ],
+   "guest": "okafor",
+   "light": "lamp",
+   "say": "Nine guests were still inside. Missus Bell from nine-oh-two came down first, in a very good coat."
+  },
+  {
+   "scene": "room",
+   "text": "Is breakfast still at seven?",
+   "guest": "okafor",
+   "light": "lamp",
+   "speaker": "woman",
+   "shot": 3
+  },
+  {
+   "scene": "lobby",
+   "text": "I told her it was. I don't know why. It helped us both.",
+   "hl": [
+    "helped"
+   ],
+   "zombies": 3,
+   "light": "on",
+   "shot": 2
+  },
+  {
+   "scene": "kitchen",
+   "text": "The hotel kitchen had food for weeks, as long as nobody got picky.",
+   "hl": [
+    "food for weeks"
+   ],
+   "power": true,
+   "cans": 8,
+   "night": 3,
+   "chapter": "Mr. Hale comes home"
+  },
+  {
+   "scene": "office",
+   "text": "Somebody got picky. Mr. Doyle from 905, a retired guard who still wore the cap, wanted to know who was in charge.",
+   "hl": [
+    "in charge"
+   ],
+   "guest": "dev",
+   "light": "on",
+   "shot": 1,
+   "say": "Somebody got picky. Mister Doyle from nine-oh-five, a retired guard who still wore the cap, wanted to know who was in charge."
+  },
+  {
+   "scene": "office",
+   "text": "Nobody was. So they all looked at me, because I had the name badge.",
+   "hl": [
+    "name badge"
+   ],
+   "guest": "dev",
+   "light": "on",
+   "shot": 3
+  },
+  {
+   "scene": "stairwell",
+   "text": "That night we heard shoes on the stairs. Slow ones. Something had come in through the laundry.",
+   "hl": [
+    "Slow ones"
+   ],
+   "sfx": [
+    "steps",
+    "steps@1.6"
+   ],
+   "zombies": true,
+   "hold": 0.6
+  },
+  {
+   "scene": "hallway",
+   "text": "It was Mr. Hale, from 908. He had checked in on Monday. He had been very nice about the ice machine.",
+   "hl": [
+    "Mr. Hale"
+   ],
+   "zombie": true,
+   "light": "flicker",
+   "say": "It was Mister Hale, from nine-oh-eight. He had checked in on Monday. He had been very nice about the ice machine."
+  },
+  {
+   "scene": "peephole",
+   "text": "He walked past seven doors with people breathing behind them. He didn't stop at one.",
+   "hl": [
+    "breathing"
+   ],
+   "sfx": [
+    "heartbeat"
+   ],
+   "who": "zombie"
+  },
+  {
+   "scene": "door",
+   "text": "He stopped at his own. He tried the handle for an hour.",
+   "hl": [
+    "his own"
+   ],
+   "sfx": [
+    "creak@0.4",
+    "creak@2.2"
+   ],
+   "shadow": true,
+   "shot": 1,
+   "flip": false
+  },
+  {
+   "scene": "supplies",
+   "text": "So I did the stupidest thing I have ever done. I took the master key, and I let him in.",
+   "hl": [
+    "let him in"
+   ],
+   "sfx": [
+    "click@3.2"
+   ],
+   "items": [
+    "keys",
+    "flashlight",
+    "bat"
+   ]
+  },
+  {
+   "scene": "hallway",
+   "text": "I unlocked 908 and stood flat behind the door. I could hear his sleeve brush the wood.",
+   "hl": [
+    "his sleeve"
+   ],
+   "sfx": [
+    "click",
+    "steps@1.5"
+   ],
+   "light": "off",
+   "flashlight": true,
+   "zombie": true,
+   "shot": 1,
+   "say": "I unlocked nine-oh-eight and stood flat behind the door. I could hear his sleeve brush the wood."
+  },
+  {
+   "scene": "door",
+   "text": "He walked in. I pulled it shut. And the handle never moved again.",
+   "hl": [
+    "never moved again"
+   ],
+   "sfx": [
+    "thud@1.0"
+   ],
+   "hold": 0.9,
+   "shot": 2
+  },
+  {
+   "scene": "room",
+   "text": "No groaning. No banging. He was home.",
+   "hl": [
+    "home"
+   ],
+   "light": "off",
+   "hold": 0.9,
+   "shot": 1
+  },
+  {
+   "scene": "supplies",
+   "text": "I took out the hotel register, and I read every name in it.",
+   "hl": [
+    "every name"
+   ],
+   "items": [
+    "map",
+    "flashlight",
+    "candle"
+   ],
+   "night": 5,
+   "chapter": "Check-in"
+  },
+  {
+   "scene": "building",
+   "text": "Fifty-one guests had gone out the evening it started. Fifty-one people with a room to come back to.",
+   "hl": [
+    "Fifty-one"
+   ],
+   "lit": true,
+   "zombies": 5,
+   "cam": "up"
+  },
+  {
+   "scene": "lobby",
+   "text": "And they came back. Two or three every night. They stood at the glass like it was check-in.",
+   "hl": [
+    "came back"
+   ],
+   "sfx": [
+    "thud@2.5"
+   ],
+   "zombies": 2,
+   "light": "flicker"
+  },
+  {
+   "scene": "elevator",
+   "text": "So I checked them in.",
+   "hl": [
+    "checked them in"
+   ],
+   "sfx": [
+    "click"
+   ],
+   "doors": "open",
+   "floor": 6,
+   "hold": 0.7
+  },
+  {
+   "scene": "hallway",
+   "text": "Side door. Lift. Corridor. Key. I said good evening to each of them. It felt rude not to.",
+   "hl": [
+    "good evening"
+   ],
+   "sfx": [
+    "steps"
+   ],
+   "zombie": true,
+   "light": "on"
+  },
+  {
+   "scene": "office",
+   "text": "You're filling the place with monsters.",
+   "guest": "dev",
+   "speaker": "man",
+   "light": "flicker",
+   "shot": 3
+  },
+  {
+   "scene": "street",
+   "text": "He wasn't wrong. But a monster behind a locked door isn't on the street, and it isn't at the glass.",
+   "hl": [
+    "locked door"
+   ],
+   "zombies": 6,
+   "rain": true
+  },
+  {
+   "scene": "hallway",
+   "text": "I only made one rule. Nobody sleeps in a room that belongs to somebody else.",
+   "hl": [
+    "one rule"
+   ],
+   "light": "on",
+   "zombie": false,
+   "shot": 2,
+   "hold": 0.7
+  },
+  {
+   "scene": "radio",
+   "text": "Boats will leave the harbour at dawn, on the last day of the month.",
+   "sfx": [
+    "static"
+   ],
+   "mode": "voice",
+   "speaker": "announcer",
+   "night": 9,
+   "chapter": "Boats at dawn"
+  },
+  {
+   "scene": "radio",
+   "text": "We played it again. Three weeks away. It was the best news I had ever heard.",
+   "hl": [
+    "best news"
+   ],
+   "mode": "static",
+   "shot": 1
+  },
+  {
+   "scene": "rooftop",
+   "text": "From the roof, the harbour was two miles off. Every one of those miles was burning.",
+   "hl": [
+    "two miles"
+   ],
+   "fire": true
+  },
+  {
+   "scene": "window",
+   "text": "And they were on every street of it. I stopped counting at four hundred.",
+   "hl": [
+    "four hundred"
+   ],
+   "sfx": [
+    "groan"
+   ],
+   "zombies": 20
+  },
+  {
+   "scene": "kitchen",
+   "text": "We counted the tins instead. If we were careful, there was just enough to reach thirty.",
+   "hl": [
+    "just enough"
+   ],
+   "power": false,
+   "cans": 6,
+   "shot": 1
+  },
+  {
+   "scene": "hallway",
+   "text": "The power went at midnight. And with it went every electric lock in the hotel.",
+   "hl": [
+    "every electric lock"
+   ],
+   "sfx": [
+    "click",
+    "buzz@0.6"
+   ],
+   "light": "off",
+   "zombie": false,
+   "flashlight": true,
+   "night": 12,
+   "chapter": "Every lock at once"
+  },
+  {
+   "scene": "stairwell",
+   "text": "Floors one to eight had card locks. I heard them open. One long click, going down and down.",
+   "hl": [
+    "One long click"
+   ],
+   "sfx": [
+    "click",
+    "click@1.8",
+    "click@2.4",
+    "click@3.0"
+   ],
+   "zombies": false,
+   "hold": 0.8
+  },
+  {
+   "scene": "hallway",
+   "text": "The click woke them. Thirty-one guests stepped out into the corridors.",
+   "hl": [
+    "Thirty-one"
+   ],
+   "sfx": [
+    "groan@1.0"
+   ],
+   "zombie": true,
+   "light": "flicker",
+   "alarm": true,
+   "shot": 1
+  },
+  {
+   "scene": "stairwell",
+   "text": "We ran for nine. Nine was the old wing. Nine had real keys.",
+   "hl": [
+    "real keys"
+   ],
+   "sfx": [
+    "steps",
+    "steps@1.2"
+   ],
+   "zombies": true,
+   "shot": 1
+  },
+  {
+   "scene": "door",
+   "text": "Mr. Doyle held the stair door shut with his back.",
+   "hl": [
+    "held"
+   ],
+   "sfx": [
+    "bang",
+    "bang@1.6"
+   ],
+   "banging": true,
+   "shot": 0,
+   "say": "Mister Doyle held the stair door shut with his back."
+  },
+  {
+   "scene": "door",
+   "text": "Do something, front desk!",
+   "sfx": [
+    "bang"
+   ],
+   "banging": true,
+   "speaker": "man",
+   "shot": 2
+  },
+  {
+   "scene": "peephole",
+   "text": "I tried to think what any guest wants, when the lights go out in the middle of the night.",
+   "hl": [
+    "any guest wants"
+   ],
+   "sfx": [
+    "heartbeat"
+   ],
+   "who": "zombie"
+  },
+  {
+   "scene": "room",
+   "text": "They want to go back to bed.",
+   "hl": [
+    "back to bed"
+   ],
+   "light": "off",
+   "shot": 1,
+   "hold": 0.8
+  },
+  {
+   "scene": "supplies",
+   "text": "There was a generator in the basement, with ten minutes of fuel. Enough to wake the locks.",
+   "hl": [
+    "ten minutes"
+   ],
+   "items": [
+    "flashlight",
+    "battery",
+    "rope"
+   ]
+  },
+  {
+   "scene": "stairwell",
+   "text": "So I went down nine floors in the dark, in my socks, past people I had handed towels to.",
+   "hl": [
+    "in my socks"
+   ],
+   "sfx": [
+    "steps"
+   ],
+   "zombies": true,
+   "flashlight": true
+  },
+  {
+   "scene": "hallway",
+   "text": "They brushed my arm. Nobody grabbed. I wasn't standing between them and their rooms. That was the whole trick.",
+   "hl": [
+    "the whole trick"
+   ],
+   "sfx": [
+    "heartbeat"
+   ],
+   "zombie": true,
+   "light": "off",
+   "flashlight": true,
+   "shot": 1
+  },
+  {
+   "scene": "elevator",
+   "text": "I pulled the cord. Nothing. I pulled it again.",
+   "hl": [
+    "Nothing"
+   ],
+   "sfx": [
+    "thud",
+    "thud@2.0"
+   ],
+   "doors": "gap",
+   "power": false,
+   "floor": 0,
+   "hold": 0.6
+  },
+  {
+   "scene": "elevator",
+   "text": "The lights coughed. And thirty-one guests turned around, and went to bed.",
+   "hl": [
+    "went to bed"
+   ],
+   "sfx": [
+    "buzz"
+   ],
+   "doors": "closed",
+   "floor": 0,
+   "shot": 1
+  },
+  {
+   "scene": "hallway",
+   "text": "Click. Click. Click.",
+   "sfx": [
+    "click",
+    "click@0.8",
+    "click@1.6"
+   ],
+   "light": "on",
+   "zombie": false,
+   "hold": 1.0,
+   "shot": 0
+  },
+  {
+   "scene": "hallway",
+   "text": "I was doing my rounds when the handle of 906 moved. From the inside.",
+   "hl": [
+    "From the inside"
+   ],
+   "sfx": [
+    "creak@2.6"
+   ],
+   "light": "flicker",
+   "zombie": false,
+   "night": 19,
+   "chapter": "Room 906",
+   "shot": 1,
+   "say": "I was doing my rounds when the handle of nine-oh-six moved. From the inside."
+  },
+  {
+   "scene": "supplies",
+   "text": "I checked the register twice. Nobody had been in 906 for a month.",
+   "hl": [
+    "Nobody"
+   ],
+   "items": [
+    "map",
+    "keys",
+    "flashlight"
+   ],
+   "say": "I checked the register twice. Nobody had been in nine-oh-six for a month."
+  },
+  {
+   "scene": "door",
+   "text": "The dead don't hide. So I knocked.",
+   "hl": [
+    "I knocked"
+   ],
+   "sfx": [
+    "knock@2.0"
+   ],
+   "shadow": true,
+   "shot": 1,
+   "hold": 1.0
+  },
+  {
+   "scene": "door",
+   "text": "Please don't tell the front desk.",
+   "speaker": "boy",
+   "shadow": true,
+   "shot": 2
+  },
+  {
+   "scene": "room",
+   "text": "His name was Theo. He was thirteen. He had slipped in on the first night, and lived on minibars.",
+   "hl": [
+    "Theo"
+   ],
+   "guest": "leo",
+   "light": "candle",
+   "shot": 0
+  },
+  {
+   "scene": "room",
+   "text": "I told him I was the front desk. He looked so disappointed.",
+   "hl": [
+    "disappointed"
+   ],
+   "guest": "leo",
+   "light": "candle",
+   "shot": 3
+  },
+  {
+   "scene": "room",
+   "text": "My mum works at the harbour. She said to wait here. She said she'd come.",
+   "guest": "leo",
+   "light": "candle",
+   "speaker": "boy",
+   "shot": 3
+  },
+  {
+   "scene": "window",
+   "text": "I looked down at the street. I didn't say what I was thinking.",
+   "sfx": [
+    "groan@1.0"
+   ],
+   "zombies": 14,
+   "hold": 0.8
+  },
+  {
+   "scene": "lobby",
+   "text": "One man stood alone at the glass, in a grey suit. I knew the name before I looked it up.",
+   "hl": [
+    "alone"
+   ],
+   "zombies": 1,
+   "light": "on",
+   "shot": 0,
+   "night": 24,
+   "chapter": "Mr. Bell forgets his key"
+  },
+  {
+   "scene": "hallway",
+   "text": "Mr. Bell. Room 902.",
+   "hl": [
+    "902"
+   ],
+   "light": "on",
+   "zombie": false,
+   "shot": 1,
+   "say": "Mister Bell. Room nine-oh-two.",
+   "hold": 0.8
+  },
+  {
+   "scene": "room",
+   "text": "His wife was awake. She had left the lamp on for him, every single night.",
+   "hl": [
+    "the lamp"
+   ],
+   "guest": "okafor",
+   "light": "lamp",
+   "shot": 0
+  },
+  {
+   "scene": "room",
+   "text": "He always forgets his key, you know.",
+   "guest": "okafor",
+   "light": "lamp",
+   "speaker": "woman",
+   "shot": 3
+  },
+  {
+   "scene": "room",
+   "text": "I told her what he was now. She said they had been married forty-four years. She knew what he was.",
+   "hl": [
+    "forty-four years"
+   ],
+   "guest": "okafor",
+   "light": "lamp",
+   "shot": 0
+  },
+  {
+   "scene": "hallway",
+   "text": "She moved her things across the corridor. Then I brought him up, and let him into 902.",
+   "hl": [
+    "brought him up"
+   ],
+   "sfx": [
+    "steps"
+   ],
+   "zombie": true,
+   "light": "on",
+   "shot": 1,
+   "say": "She moved her things across the corridor. Then I brought him up, and let him into nine-oh-two."
+  },
+  {
+   "scene": "door",
+   "text": "She put her hand on the wood, and said goodnight.",
+   "hl": [
+    "goodnight"
+   ],
+   "shot": 0,
+   "hold": 1.0
+  },
+  {
+   "scene": "door",
+   "text": "And something on the other side knocked back. Twice. Softly.",
+   "hl": [
+    "knocked back"
+   ],
+   "sfx": [
+    "knock@1.8"
+   ],
+   "shadow": true,
+   "shot": 1,
+   "hold": 1.2
+  },
+  {
+   "scene": "kitchen",
+   "text": "The food ran out three days early.",
+   "hl": [
+    "ran out"
+   ],
+   "power": false,
+   "cans": 0,
+   "night": 27,
+   "chapter": "No room left"
+  },
+  {
+   "scene": "window",
+   "text": "And the street had filled. Hundreds of them, following the ones who knew the way.",
+   "hl": [
+    "Hundreds"
+   ],
+   "sfx": [
+    "groan"
+   ],
+   "zombies": 20,
+   "fire": true
+  },
+  {
+   "scene": "lobby",
+   "text": "These weren't our guests. They had no rooms to go to. They just leaned on the glass, and leaned.",
+   "hl": [
+    "no rooms"
+   ],
+   "sfx": [
+    "thud@1.0",
+    "thud@3.0"
+   ],
+   "zombies": 4,
+   "light": "flicker"
+  },
+  {
+   "scene": "lobby",
+   "text": "The first crack went across the door like a hair.",
+   "hl": [
+    "crack"
+   ],
+   "sfx": [
+    "glass@0.4"
+   ],
+   "zombies": 4,
+   "light": "flicker",
+   "shot": 1,
+   "hold": 0.7
+  },
+  {
+   "scene": "office",
+   "text": "So that's it, then. We're full.",
+   "guest": "dev",
+   "speaker": "man",
+   "light": "flicker",
+   "shot": 3
+  },
+  {
+   "scene": "supplies",
+   "text": "And I looked at him. Because we weren't.",
+   "hl": [
+    "weren't"
+   ],
+   "sfx": [
+    "click@1.4"
+   ],
+   "items": [
+    "keys:9",
+    "map",
+    "candle"
+   ],
+   "hold": 1.0
+  },
+  {
+   "scene": "building",
+   "text": "We opened every empty room in the Marlow, and we turned on every light.",
+   "hl": [
+    "every light"
+   ],
+   "sfx": [
+    "click"
+   ],
+   "lit": true,
+   "full": true,
+   "sign": "VACANCY",
+   "zombies": 10,
+   "shot": 0,
+   "night": 30,
+   "chapter": "Vacancies",
+   "cam": "pull"
+  },
+  {
+   "scene": "hallway",
+   "text": "The ballroom. The spa. Twenty-nine bedrooms, with the beds made. Mrs. Bell insisted.",
+   "hl": [
+    "insisted"
+   ],
+   "light": "on",
+   "zombie": false,
+   "say": "The ballroom. The spa. Twenty-nine bedrooms, with the beds made. Missus Bell insisted."
+  },
+  {
+   "scene": "phone",
+   "text": "Theo sat at the switchboard and rang every telephone we had, from the top floor down.",
+   "hl": [
+    "rang every telephone"
+   ],
+   "sfx": [
+    "buzz",
+    "buzz@1.4",
+    "buzz@2.8"
+   ],
+   "screen": "message",
+   "lines": [
+    "Marlow Hotel",
+    "Your room is ready."
+   ]
+  },
+  {
+   "scene": "lobby",
+   "text": "And I walked to the front doors, in my uniform, with the key.",
+   "hl": [
+    "the key"
+   ],
+   "sfx": [
+    "heartbeat"
+   ],
+   "zombies": 4,
+   "light": "on",
+   "shot": 0
+  },
+  {
+   "scene": "lobby",
+   "text": "I opened them, stepped behind the glass, and said what I always say.",
+   "hl": [
+    "opened them"
+   ],
+   "sfx": [
+    "click",
+    "glass@1.2"
+   ],
+   "zombies": 4,
+   "light": "on",
+   "broken": true,
+   "shot": 1,
+   "hold": 0.6
+  },
+  {
+   "scene": "lobby",
+   "text": "Welcome to the Marlow.",
+   "hl": [
+    "Welcome"
+   ],
+   "zombies": 4,
+   "light": "on",
+   "broken": true,
+   "shot": 0,
+   "hold": 1.0
+  },
+  {
+   "scene": "stairwell",
+   "text": "They poured past me. Up the stairs, along the corridors, towards the bells and the light.",
+   "hl": [
+    "poured past me"
+   ],
+   "sfx": [
+    "groan",
+    "steps@1.0"
+   ],
+   "zombies": true,
+   "alarm": true
+  },
+  {
+   "scene": "hallway",
+   "text": "Hundreds of them. And not one looked back.",
+   "hl": [
+    "not one"
+   ],
+   "sfx": [
+    "groan"
+   ],
+   "zombie": true,
+   "light": "flicker",
+   "shot": 1
+  },
+  {
+   "scene": "kitchen",
+   "text": "We went the other way. Out through the kitchen. Nine guests, one boy, and me.",
+   "hl": [
+    "the other way"
+   ],
+   "sfx": [
+    "steps"
+   ],
+   "power": false,
+   "cans": 0,
+   "shot": 1
+  },
+  {
+   "scene": "door",
+   "text": "I locked the last door from the outside. And I hung up the sign.",
+   "hl": [
+    "the sign"
+   ],
+   "sfx": [
+    "click@1.6"
+   ],
+   "shot": 2,
+   "hold": 0.6
+  },
+  {
+   "scene": "building",
+   "text": "No vacancy.",
+   "hl": [
+    "No vacancy"
+   ],
+   "sfx": [
+    "thud"
+   ],
+   "lit": true,
+   "full": true,
+   "sign": "NO VACANCY",
+   "zombies": 0,
+   "shot": 0,
+   "tone": "dawn",
+   "cam": "pull",
+   "hold": 1.2
+  },
+  {
+   "scene": "street",
+   "text": "The street was empty. For two miles, the only footsteps were ours.",
+   "hl": [
+    "empty"
+   ],
+   "sfx": [
+    "steps"
+   ],
+   "zombies": 0,
+   "tone": "dawn",
+   "cam": "push",
+   "shot": 1
+  },
+  {
+   "scene": "lake",
+   "text": "At the water, a woman was shouting one name, over and over. Theo got there before the rest of us.",
+   "hl": [
+    "one name"
+   ],
+   "zombies": 0,
+   "canoe": true,
+   "tone": "dawn",
+   "cam": "left"
+  },
+  {
+   "scene": "lake",
+   "text": "Mrs. Bell asked me if I would miss it. I laughed. I said I had lived there six years. Room 901.",
+   "hl": [
+    "six years"
+   ],
+   "zombies": 0,
+   "tone": "dawn",
+   "shot": 1,
+   "say": "Missus Bell asked me if I would miss it. I laughed. I said I had lived there six years. Room nine-oh-one.",
+   "hold": 0.9
+  },
+  {
+   "scene": "lake",
+   "text": "But last night, on the boat, I woke up standing at the rail. I was facing the city.",
+   "hl": [
+    "facing the city"
+   ],
+   "sfx": [
+    "heartbeat"
+   ],
+   "zombies": 0,
+   "tone": "night",
+   "shot": 0,
+   "hold": 0.8
+  },
+  {
+   "scene": "hallway",
+   "text": "And my hand was turning a handle that wasn't there.",
+   "hl": [
+    "wasn't there"
+   ],
+   "sfx": [
+    "creak@0.8"
+   ],
+   "light": "flicker",
+   "zombie": false,
+   "cam": "push",
+   "shot": 0
+  }
+ ]
+}

@@ -122,8 +122,8 @@ export const Building: React.FC<SceneProps> = ({p, f, s = 0}) => {
 						const y = top + row * 136 + 22;
 						const ours = row === 1 && c === 1;
 						const tv = !ours && hash(row * 3 + c + 5 + s) < 0.14;
-						const broken = !ours && hash(row * 5 + c + s + 2) < 0.18;
-						const on = ours && lit;
+						const broken = !ours && !p.full && hash(row * 5 + c + s + 2) < 0.18;
+						const on = (ours && lit) || Boolean(p.full); // full: every window lit (the long hotel story)
 						return (
 							<g key={`${row}-${c}`}>
 								<rect x={x - 9} y={y - 9} width={128} height={110} fill="#444f75" />
@@ -133,14 +133,14 @@ export const Building: React.FC<SceneProps> = ({p, f, s = 0}) => {
 									<>
 										<rect x={x + 4} y={y} width={28} height={92} fill="#b05c40" />
 										<rect x={x + 78} y={y} width={28} height={92} fill="#b05c40" />
-										<path data-flat d={`M${x + 46} ${y + 92} L${x + 46} ${y + 52} Q${x + 55} ${y + 32} ${x + 64} ${y + 52} L${x + 64} ${y + 92} Z`} fill="#3a2020" />
-										<circle data-flat cx={x + 55} cy={y + 36} r={9} fill="#3a2020" />
+										{ours ? <><path data-flat d={`M${x + 46} ${y + 92} L${x + 46} ${y + 52} Q${x + 55} ${y + 32} ${x + 64} ${y + 52} L${x + 64} ${y + 92} Z`} fill="#3a2020" />
+										<circle data-flat cx={x + 55} cy={y + 36} r={9} fill="#3a2020" /></> : null}
 									</>
 								) : (
 									<path d={`M${x + 8} ${y + 86} L${x + 60} ${y + 4} L${x + 84} ${y + 4} L${x + 32} ${y + 86} Z`} fill="#8fb0f0" opacity={0.12} />
 								)}
 								{broken ? <path data-flat d={`M${x + 20} ${y + 92} L${x + 34} ${y + 40} L${x + 52} ${y + 58} L${x + 66} ${y + 22} L${x + 92} ${y + 92} Z`} fill="#05070e" /> : null}
-								{hash(row + c * 7 + s) < 0.3 && !ours ? <path d={`M${x + 8} ${y + 20} L${x + 102} ${y + 40} L${x + 102} ${y + 56} L${x + 8} ${y + 36} Z`} fill="#6a5034" /> : null}
+								{hash(row + c * 7 + s) < 0.3 && !ours && !p.full ? <path d={`M${x + 8} ${y + 20} L${x + 102} ${y + 40} L${x + 102} ${y + 56} L${x + 8} ${y + 36} Z`} fill="#6a5034" /> : null}
 								<rect x={x + 52} y={y} width={6} height={92} fill="#444f75" />
 								<rect x={x - 12} y={y + 92} width={134} height={12} fill="#7683a8" />
 							</g>
@@ -152,7 +152,7 @@ export const Building: React.FC<SceneProps> = ({p, f, s = 0}) => {
 				<Crowd n={zombies} f={f} s={s} y0={1860} y1={1908} h0={120} h1={170} />
 			</Svg>
 			<Grunge k={0.45} />
-			<Lights ambient={fire ? '#4a3f58' : '#3d4a74'} lamps={[...(lit ? [{x: 540, y: 806, r: 460, c: '#ffbf6a', k: 0.95 * flicker(f, 2, 0.99), bloom: 0.5}] : []), {x: 210, y: 260, r: 900, c: '#8fa8e0', k: 0.55, bloom: 0.05}, ...(fire ? [{x: 930, y: 1180, r: 760, c: '#ff8a3a', k: 0.85 + 0.12 * Math.sin(f / 2.7), bloom: 0.25}] : []), {x: 540, y: 1900, r: 620, ry: 260, c: '#8fa8d8', k: 0.5, bloom: 0}]} />
+			<Lights ambient={fire ? '#4a3f58' : '#3d4a74'} lamps={[...(p.full ? [{x: 540, y: 900, r: 900, ry: 1100, c: '#ffbf6a', k: 0.9, bloom: 0.3}] : []), ...(lit ? [{x: 540, y: 806, r: 460, c: '#ffbf6a', k: 0.95 * flicker(f, 2, 0.99), bloom: 0.5}] : []), {x: 210, y: 260, r: 900, c: '#8fa8e0', k: 0.55, bloom: 0.05}, ...(fire ? [{x: 930, y: 1180, r: 760, c: '#ff8a3a', k: 0.85 + 0.12 * Math.sin(f / 2.7), bloom: 0.25}] : []), {x: 540, y: 1900, r: 620, ry: 260, c: '#8fa8d8', k: 0.5, bloom: 0}]} />
 		</>
 	);
 };

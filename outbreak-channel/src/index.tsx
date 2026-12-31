@@ -3,6 +3,7 @@ import {AbsoluteFill, Composition, registerRoot} from 'remotion';
 import {Defs, Walker} from './art';
 import {Diary, DiaryProps} from './Diary';
 import {Film, FilmProps, FilmThumb} from './Film';
+import {Long, LongProps, LongThumb, WideSheet} from './Long';
 
 // Real props come from build/<id>/props.json via `--props`; this is only a Studio placeholder.
 const placeholder: DiaryProps = {
@@ -28,6 +29,8 @@ const filmPlaceholder: FilmProps = {
 	parts: [],
 	outro: {from: 90, duration: 1},
 };
+
+const longPlaceholder: LongProps = {durationInFrames: 90, audio: '', title: '', thumb: ['30 NIGHTS'], beats: placeholder.beats, chunks: [], nights: [], endAt: 90};
 
 /** Channel avatar: a lone walker under a red moon. */
 const Avatar: React.FC = () => (
@@ -65,6 +68,18 @@ const Root: React.FC = () => (
 			height={1080}
 		/>
 		<Composition id="FilmThumb" component={FilmThumb} defaultProps={filmPlaceholder} durationInFrames={1} fps={30} width={1280} height={720} />
+		<Composition
+			id="Long"
+			component={Long}
+			defaultProps={longPlaceholder}
+			calculateMetadata={({props}) => ({durationInFrames: props.durationInFrames})}
+			durationInFrames={90}
+			fps={30}
+			width={1920}
+			height={1080}
+		/>
+		<Composition id="LongThumb" component={LongThumb} defaultProps={longPlaceholder} durationInFrames={90} fps={30} width={1280} height={720} />
+		<Composition id="WideSheet" component={WideSheet} defaultProps={{}} durationInFrames={90} fps={30} width={1920} height={3720} />
 		<Composition id="Avatar" component={Avatar} durationInFrames={1} fps={30} width={800} height={800} />
 	</>
 );

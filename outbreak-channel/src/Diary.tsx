@@ -44,7 +44,7 @@ export type Beat = {
 	duration: number;
 	scene: string;
 	p: Params;
-	cam: 'push' | 'pull' | 'left' | 'right' | 'still';
+	cam: 'push' | 'pull' | 'left' | 'right' | 'still' | 'up' | 'down'; // up and down: only in the wide film (Long.tsx)
 	tone: 'night' | 'dawn' | 'dusk';
 	rain: boolean;
 	fog: boolean;
@@ -116,13 +116,13 @@ const Grain: React.FC<{f: number}> = ({f}) => (
 
 const Vignette: React.FC<{k?: number}> = ({k = 0.75}) => <AbsoluteFill style={{background: `radial-gradient(ellipse at 50% 45%, rgba(0,0,0,0) 45%, rgba(0,0,0,${k}) 100%)`}} />;
 
-const TONES: Record<string, React.CSSProperties | null> = {
+export const TONES: Record<string, React.CSSProperties | null> = {
 	night: null,
 	dawn: {background: 'linear-gradient(#9fb2cf, #6d7f9c)', mixBlendMode: 'screen', opacity: 0.22},
 	dusk: {background: 'linear-gradient(#ff8a4c, #8a2a4a)', mixBlendMode: 'overlay', opacity: 0.35},
 };
 
-const OUTDOORS = new Set(['building', 'window', 'street', 'rooftop', 'tower', 'forest', 'lake', 'gas_station', 'skybridge']); // the truck draws its own rain
+export const OUTDOORS = new Set(['building', 'window', 'street', 'rooftop', 'tower', 'forest', 'lake', 'gas_station', 'skybridge']); // the truck draws its own rain
 
 // ---------------------------------------------------------------- one beat: a scene, a camera move and its overlays
 export const BeatView: React.FC<{b: Beat}> = ({b}) => {
