@@ -1,0 +1,864 @@
+{
+ "title": "Chick's Card for Grandpa",
+ "lesson": "Showing love to family, and finding the way with over, under and through",
+ "kind": "adventure",
+ "theme": "family",
+ "summary": "Chick carries a red heart card to Grandpa Turtle over the farm hill, through the forest, along the beach and down the playground slide, learning position words over, under, through, up and down.",
+ "cast": [
+  "chick",
+  "dog",
+  "duck",
+  "turtle"
+ ],
+ "calm": false,
+ "hook": "Chick has a red card for Grandpa Turtle! Can you help her find the way?",
+ "shots": [
+  {
+   "bg": "farm",
+   "actors": [
+    {
+     "name": "chick",
+     "x": 1000
+    },
+    {
+     "name": "dog",
+     "x": 1450
+    }
+   ],
+   "props": [
+    {
+     "id": "card",
+     "icon": "heart",
+     "color": "#FF3B3B",
+     "x": 1000,
+     "y": 420,
+     "size": 140
+    }
+   ],
+   "steps": [
+    {
+     "line": "chick",
+     "text": "Peep, peep! I have a card for Grandpa Turtle!",
+     "bubble": "A card for Grandpa!",
+     "act": "jump"
+    },
+    {
+     "say": "Little Chick held her card high. It was a big red heart."
+    },
+    {
+     "ask": "What shape is Chick's card?",
+     "answer": "A heart! A big red heart!",
+     "card": "What shape?",
+     "reveal": "HEART!",
+     "answer_by": "chick"
+    },
+    {
+     "line": "dog",
+     "text": "Woof! Grandpa lives far away. I know the way.",
+     "bubble": "I know the way!",
+     "act": "wave"
+    },
+    {
+     "line": "dog",
+     "text": "Go over the hill. Go under the tree. Go through the woods.",
+     "bubble": "Over, under, through!"
+    },
+    {
+     "line": "chick",
+     "text": "Over, under, through! I can do it!",
+     "bubble": "I can do it!",
+     "act": "spin"
+    },
+    {
+     "say": "Can you say it with Chick? Over, under, through!"
+    },
+    {
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "bg": "farm",
+   "actors": [
+    {
+     "name": "chick",
+     "x": 400
+    },
+    {
+     "name": "dog",
+     "x": 1450
+    }
+   ],
+   "props": [
+    {
+     "id": "card",
+     "icon": "heart",
+     "color": "#FF3B3B",
+     "x": 400,
+     "y": 420,
+     "size": 140
+    }
+   ],
+   "steps": [
+    {
+     "say": "Off went Chick, tip, tap, tip, tap, across the farm."
+    },
+    {
+     "move": "chick",
+     "x": 900,
+     "speed": 300
+    },
+    {
+     "say": "There was a hill of soft hay. Up, up, up went Chick!"
+    },
+    {
+     "act": "chick",
+     "kind": "jump"
+    },
+    {
+     "prop_move": "card",
+     "x": 900,
+     "y": 300,
+     "dur": 1.0
+    },
+    {
+     "sfx": "whoop"
+    },
+    {
+     "line": "chick",
+     "text": "I am on top! Now I go over the hill.",
+     "bubble": "Over the hill!",
+     "act": "wave"
+    },
+    {
+     "move": "chick",
+     "x": 1500,
+     "speed": 300
+    },
+    {
+     "say": "Down, down, down she slid, and landed with a plop."
+    },
+    {
+     "sfx": "boing"
+    },
+    {
+     "line": "chick",
+     "text": "Over the hill! One word done.",
+     "bubble": "Over! Done!",
+     "act": "spin"
+    },
+    {
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "bg": "forest",
+   "actors": [
+    {
+     "name": "chick",
+     "x": 500
+    }
+   ],
+   "props": [
+    {
+     "id": "card",
+     "icon": "heart",
+     "color": "#FF3B3B",
+     "x": 500,
+     "y": 420,
+     "size": 140
+    }
+   ],
+   "steps": [
+    {
+     "say": "Next came the forest. The trees were tall and green."
+    },
+    {
+     "enter": "duck",
+     "x": 1200,
+     "side": "right",
+     "speed": 500
+    },
+    {
+     "arrive": "duck"
+    },
+    {
+     "line": "duck",
+     "text": "Quack! Hello, Chick. Where are you going?",
+     "bubble": "Where to?",
+     "act": "wave"
+    },
+    {
+     "line": "chick",
+     "text": "To Grandpa Turtle with a card. Under the tree, please!",
+     "bubble": "Under the tree!"
+    },
+    {
+     "prop": "leaf1",
+     "icon": "leaf",
+     "color": "#3CC75A",
+     "x": 800,
+     "y": 300,
+     "size": 120
+    },
+    {
+     "prop": "leaf2",
+     "icon": "leaf",
+     "color": "#3CC75A",
+     "x": 965,
+     "y": 300,
+     "size": 120
+    },
+    {
+     "prop": "leaf3",
+     "icon": "leaf",
+     "color": "#3CC75A",
+     "x": 1130,
+     "y": 300,
+     "size": 120
+    },
+    {
+     "say": "Above them, green leaves hung from a branch. Let us count them."
+    },
+    {
+     "ask": "How many green leaves are on the branch?",
+     "answer": "One, two, three! Three leaves!",
+     "card": "How many leaves?",
+     "reveal": "THREE!",
+     "answer_by": "duck",
+     "wait": 3
+    },
+    {
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "bg": "forest",
+   "actors": [
+    {
+     "name": "chick",
+     "x": 600
+    },
+    {
+     "name": "duck",
+     "x": 1250
+    }
+   ],
+   "props": [
+    {
+     "id": "card",
+     "icon": "heart",
+     "color": "#FF3B3B",
+     "x": 600,
+     "y": 420,
+     "size": 140
+    }
+   ],
+   "steps": [
+    {
+     "say": "Under the branch they walked, and Chick ducked down low."
+    },
+    {
+     "move": "chick",
+     "x": 1000,
+     "speed": 280
+    },
+    {
+     "say": "Whoosh! A big wind came. Where did the card go?"
+    },
+    {
+     "sfx": "whoosh"
+    },
+    {
+     "prop_move": "card",
+     "x": 1500,
+     "y": 160,
+     "dur": 1.2
+    },
+    {
+     "line": "chick",
+     "text": "Oh no! My card flew up, up, up!",
+     "bubble": "It flew up!",
+     "act": "shake"
+    },
+    {
+     "ask": "Is Chick's card up high or down low?",
+     "answer": "Up high! It is up in the tree!",
+     "card": "Up or down?",
+     "reveal": "UP HIGH!",
+     "by": "duck",
+     "answer_by": "chick"
+    },
+    {
+     "line": "duck",
+     "text": "Do not worry. Let us wait and see.",
+     "bubble": "Let us wait.",
+     "act": "wave"
+    },
+    {
+     "pause": 0.8
+    }
+   ]
+  },
+  {
+   "bg": "forest",
+   "actors": [
+    {
+     "name": "chick",
+     "x": 600
+    },
+    {
+     "name": "duck",
+     "x": 1250
+    }
+   ],
+   "props": [
+    {
+     "id": "card",
+     "icon": "heart",
+     "color": "#FF3B3B",
+     "x": 1500,
+     "y": 160,
+     "size": 140
+    }
+   ],
+   "steps": [
+    {
+     "say": "Chick waited. Duck waited. The wind got soft and slow."
+    },
+    {
+     "prop_move": "card",
+     "x": 1400,
+     "y": 500,
+     "dur": 2.0
+    },
+    {
+     "say": "Down, down, down came the card, like a little red leaf."
+    },
+    {
+     "prop_move": "card",
+     "x": 1100,
+     "y": 780,
+     "dur": 1.5
+    },
+    {
+     "sfx": "sparkle"
+    },
+    {
+     "line": "chick",
+     "text": "Hooray! The card came down! Thank you, wind!",
+     "bubble": "It came down!",
+     "act": "spin"
+    },
+    {
+     "line": "duck",
+     "text": "Let me walk with you through the woods. Quack!",
+     "bubble": "Walk with you!",
+     "act": "jump"
+    },
+    {
+     "say": "Through the tall, green trees they went, side by side."
+    },
+    {
+     "move": "chick",
+     "x": 1500,
+     "speed": 300
+    },
+    {
+     "hide": "card"
+    },
+    {
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "bg": "beach",
+   "actors": [
+    {
+     "name": "chick",
+     "x": 500
+    },
+    {
+     "name": "duck",
+     "x": 900
+    }
+   ],
+   "props": [
+    {
+     "id": "card",
+     "icon": "heart",
+     "color": "#FF3B3B",
+     "x": 500,
+     "y": 420,
+     "size": 140
+    }
+   ],
+   "steps": [
+    {
+     "say": "Now the woods were done. Splash! The sea was next."
+    },
+    {
+     "sfx": "splash"
+    },
+    {
+     "line": "duck",
+     "text": "Quack! Look at the sand. Starfish are sleeping here.",
+     "bubble": "Starfish!",
+     "act": "wave"
+    },
+    {
+     "prop": "s1",
+     "icon": "star",
+     "color": "#FF8A1F",
+     "x": 1100,
+     "y": 830,
+     "size": 110
+    },
+    {
+     "prop": "s2",
+     "icon": "star",
+     "color": "#FF8A1F",
+     "x": 1265,
+     "y": 830,
+     "size": 110
+    },
+    {
+     "prop": "s3",
+     "icon": "star",
+     "color": "#FF8A1F",
+     "x": 1430,
+     "y": 830,
+     "size": 110
+    },
+    {
+     "prop": "s4",
+     "icon": "star",
+     "color": "#FF8A1F",
+     "x": 1595,
+     "y": 830,
+     "size": 110
+    },
+    {
+     "ask": "How many orange starfish are on the sand?",
+     "answer": "One, two, three, four! Four starfish!",
+     "card": "How many stars?",
+     "reveal": "FOUR!",
+     "by": "chick"
+    },
+    {
+     "line": "chick",
+     "text": "Shh. Walk beside the sea, very quietly.",
+     "bubble": "Walk beside it.",
+     "act": "wave"
+    },
+    {
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "bg": "beach",
+   "actors": [
+    {
+     "name": "chick",
+     "x": 600
+    },
+    {
+     "name": "duck",
+     "x": 1000
+    }
+   ],
+   "props": [
+    {
+     "id": "card",
+     "icon": "heart",
+     "color": "#FF3B3B",
+     "x": 600,
+     "y": 420,
+     "size": 140
+    }
+   ],
+   "steps": [
+    {
+     "say": "They tiptoed beside the sea. Then, splash! A little wave came."
+    },
+    {
+     "sfx": "splash"
+    },
+    {
+     "prop_move": "card",
+     "x": 600,
+     "y": 700,
+     "dur": 0.8
+    },
+    {
+     "line": "chick",
+     "text": "Oh no! My card is wet and soggy.",
+     "bubble": "It is wet!",
+     "act": "shake"
+    },
+    {
+     "line": "duck",
+     "text": "Do not be sad, Chick. We can dry it.",
+     "bubble": "We can dry it.",
+     "act": "wave"
+    },
+    {
+     "prop": "sun",
+     "icon": "sun",
+     "color": "#FFC92E",
+     "x": 900,
+     "y": 200,
+     "size": 220,
+     "float": true
+    },
+    {
+     "say": "Up in the sky, the warm sun was shining."
+    },
+    {
+     "ask": "What can make the wet card dry?",
+     "answer": "The warm, bright sun!",
+     "card": "What dries it?",
+     "reveal": "THE SUN!",
+     "by": "duck",
+     "answer_by": "chick"
+    },
+    {
+     "pause": 0.6
+    }
+   ]
+  },
+  {
+   "bg": "beach",
+   "actors": [
+    {
+     "name": "chick",
+     "x": 700
+    },
+    {
+     "name": "duck",
+     "x": 1100
+    }
+   ],
+   "props": [
+    {
+     "id": "card",
+     "icon": "heart",
+     "color": "#FF3B3B",
+     "x": 700,
+     "y": 600,
+     "size": 140
+    }
+   ],
+   "steps": [
+    {
+     "say": "Chick held the card up to the sun. One minute went by. Then two."
+    },
+    {
+     "prop_move": "card",
+     "x": 700,
+     "y": 420,
+     "dur": 1.0
+    },
+    {
+     "sfx": "sparkle"
+    },
+    {
+     "line": "chick",
+     "text": "It is dry! It is warm and red again!",
+     "bubble": "It is dry!",
+     "act": "spin"
+    },
+    {
+     "line": "duck",
+     "text": "Now let us go across the sand, quickly!",
+     "bubble": "Across the sand!",
+     "act": "jump"
+    },
+    {
+     "move": "chick",
+     "x": 1500,
+     "speed": 330
+    },
+    {
+     "move": "duck",
+     "x": 1100,
+     "speed": 330
+    },
+    {
+     "say": "Across the sand they went, tip, tap, tip, tap."
+    },
+    {
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "bg": "playground",
+   "actors": [
+    {
+     "name": "chick",
+     "x": 900
+    },
+    {
+     "name": "duck",
+     "x": 1250
+    }
+   ],
+   "props": [
+    {
+     "id": "card",
+     "icon": "heart",
+     "color": "#FF3B3B",
+     "x": 900,
+     "y": 420,
+     "size": 140
+    }
+   ],
+   "steps": [
+    {
+     "say": "Next was the playground, with a slide and swings."
+    },
+    {
+     "line": "chick",
+     "text": "The slide is a short way. I will go down!",
+     "bubble": "Down the slide!",
+     "act": "wave"
+    },
+    {
+     "move": "chick",
+     "x": 380,
+     "speed": 300
+    },
+    {
+     "prop_move": "card",
+     "x": 380,
+     "y": 250,
+     "dur": 1.2
+    },
+    {
+     "say": "Up the steps went Chick. Up, up, up to the top."
+    },
+    {
+     "prop_move": "card",
+     "x": 560,
+     "y": 700,
+     "dur": 1.0
+    },
+    {
+     "sfx": "whoosh"
+    },
+    {
+     "move": "chick",
+     "x": 600,
+     "speed": 500
+    },
+    {
+     "line": "chick",
+     "text": "Wheee! Down, down, down!",
+     "bubble": "Wheee!",
+     "act": "spin"
+    },
+    {
+     "ask": "Is Chick going up or down the slide?",
+     "answer": "Down! Down the slide!",
+     "card": "Up or down?",
+     "reveal": "DOWN!",
+     "by": "duck",
+     "answer_by": "chick"
+    },
+    {
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "bg": "garden",
+   "actors": [
+    {
+     "name": "chick",
+     "x": 600
+    },
+    {
+     "name": "duck",
+     "x": 950
+    },
+    {
+     "name": "turtle",
+     "x": 1450
+    }
+   ],
+   "props": [
+    {
+     "id": "card",
+     "icon": "heart",
+     "color": "#FF3B3B",
+     "x": 600,
+     "y": 420,
+     "size": 140
+    }
+   ],
+   "steps": [
+    {
+     "say": "At last Chick saw the garden. Who was sitting by the carrots?"
+    },
+    {
+     "line": "turtle",
+     "text": "Hello, hello. It is a slow, sunny day.",
+     "bubble": "Hello, hello!",
+     "act": "wave"
+    },
+    {
+     "line": "chick",
+     "text": "Grandpa Turtle! I came over the hill and under the branch.",
+     "bubble": "I came over!",
+     "act": "jump"
+    },
+    {
+     "line": "chick",
+     "text": "I came through the woods, beside the sea, and down the slide!",
+     "bubble": "Down the slide!",
+     "act": "spin"
+    },
+    {
+     "line": "turtle",
+     "text": "My, my. That is a long way for a little chick.",
+     "bubble": "Such a long way!"
+    },
+    {
+     "prop_move": "card",
+     "x": 1300,
+     "y": 420,
+     "dur": 1.0
+    },
+    {
+     "say": "Chick gave Grandpa Turtle her red heart card."
+    },
+    {
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "bg": "garden",
+   "actors": [
+    {
+     "name": "chick",
+     "x": 600
+    },
+    {
+     "name": "duck",
+     "x": 950
+    },
+    {
+     "name": "turtle",
+     "x": 1450
+    }
+   ],
+   "props": [
+    {
+     "id": "card",
+     "icon": "heart",
+     "color": "#FF3B3B",
+     "x": 1300,
+     "y": 420,
+     "size": 140
+    }
+   ],
+   "steps": [
+    {
+     "line": "turtle",
+     "text": "A heart! It is warm and dry and lovely.",
+     "bubble": "Lovely card!",
+     "act": "spin"
+    },
+    {
+     "line": "turtle",
+     "text": "Thank you. I love you, Chick.",
+     "bubble": "I love you!"
+    },
+    {
+     "act": "all",
+     "kind": "jump"
+    },
+    {
+     "ask": "What did Chick bring to Grandpa Turtle?",
+     "answer": "A card with a big red heart!",
+     "card": "What did she bring?",
+     "reveal": "A HEART CARD!",
+     "by": "duck",
+     "answer_by": "chick",
+     "wait": 3
+    },
+    {
+     "line": "chick",
+     "text": "Over, under, through! We did it!",
+     "bubble": "We did it!",
+     "act": "spin"
+    },
+    {
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "bg": "garden",
+   "actors": [
+    {
+     "name": "chick",
+     "x": 600
+    },
+    {
+     "name": "duck",
+     "x": 950
+    },
+    {
+     "name": "turtle",
+     "x": 1450
+    }
+   ],
+   "props": [
+    {
+     "id": "card",
+     "icon": "heart",
+     "color": "#FF3B3B",
+     "x": 1300,
+     "y": 420,
+     "size": 140
+    }
+   ],
+   "steps": [
+    {
+     "say": "Grandpa Turtle shared sweet carrots with his two visitors."
+    },
+    {
+     "line": "duck",
+     "text": "Crunch, crunch. Quack! The best day ever.",
+     "bubble": "Best day ever!",
+     "act": "jump"
+    },
+    {
+     "line": "chick",
+     "text": "Peep! A card is a happy way to say I care.",
+     "bubble": "I care about you.",
+     "act": "wave"
+    },
+    {
+     "say": "And over the hill, the sun began to set."
+    },
+    {
+     "say": "Now you know the way too. Over, under, through!"
+    },
+    {
+     "say": "The end!"
+    },
+    {
+     "pause": 1.0
+    }
+   ]
+  }
+ ]
+}
