@@ -34,7 +34,7 @@ sys.path.insert(0, os.path.join(os.path.dirname(ROOT), "shared"))
 import audio  # noqa: E402
 from episode import SR, Builder, mix  # noqa: E402
 import dread  # noqa: E402,F401  (registers the horror sounds)
-from diarycheck import MINI_PARTS, DiaryError, check_against, check_episode, sfx_name  # noqa: E402
+from diarycheck import MINI_PARTS, DiaryError, check_against, check_episode, key_of, parse_who, sfx_name  # noqa: E402
 from captions import chunks_for  # noqa: E402
 
 # The rich look (src/rich): real light, texture and depth instead of flat drawings. On for everything made from this
@@ -202,16 +202,16 @@ def build(spec, series, day=None):
     # Variety: details change per part (seed); a story keeps its own doors, lift and radio (place), while every special
     # is a new place; repeated scenes cut between wide and close shots; some outdoor scenes are mirrored per part.
     crc = lambda text: zlib.crc32(text.encode()) % 997  # noqa: E731
-    place = crc(f"{series['id']}-{spec['episode']}" if series.get("label") else series["id"])
+    place = crc(spec["mini"]["name"] if spec.get("places") and spec.get("mini") else f"{series['id']}-{spec['episode']}" if series.get("label") else series["id"])
     runs, shot, prev = {}, 0, None
     b.sfx.append((0.0, "thud"))
     cur = 0.05  # no title card: the first line starts at once
-    scenes = [x["scene"] for x in spec["beats"]]
+    scenes = [key_of(x) for x in spec["beats"]]
     sting_at = None
     for i, beat in enumerate(spec["beats"]):
         start = cur
         voice, text = lines[i]
-        scene = beat["scene"]
+        scene = scenes[i]
         if scene != prev:
             runs[scene] = runs.get(scene, 0) + 1
             shot = runs[scene] - 1  # the first visit opens wide, a return opens on a close-up
@@ -237,13 +237,17 @@ def build(spec, series, day=None):
                 hits.append(b.f(sting_at - start))
             end = sting_at + 0.6 + END_CARD + (1.2 if spec.get("vote") else 0)  # time to read the two options
         params = {k: v for k, v in beat.items() if k not in ("scene", "text", "hl", "sfx", "cam", "tone", "rain", "fog",
-                                                              "flashlight", "alarm", "hold", "speaker")}
+                                                              "flashlight", "alarm", "hold", "speaker", "unseen", "place", "who")}
+        if beat["scene"] == "set":  # the story's own place and people, as the script describes them
+            params["set"] = spec["places"][beat["place"]]
+            params["people"] = [{"look": spec["cast"][w], "pose": pose, "mood": mood, "item": item}
+                                for w, pose, mood, item in map(parse_who, beat.get("who", []))]
         begin = b.f(start) if i else 0  # the picture is there in the very first frame (two black frames until 2026-12-23)
         beats.append({"from": begin, "duration": b.f(end) - begin, "scene": beat["scene"], "p": params,
                       "cam": beat.get("cam", "push"), "tone": beat.get("tone", "night"), "rain": bool(beat.get("rain")),
                       "fog": bool(beat.get("fog")), "flashlight": bool(beat.get("flashlight")),
-                      "alarm": bool(beat.get("alarm")), "cutIn": i > 0 and scenes[i - 1] != beat["scene"],  # the first frame is already the scene
-                      "cutOut": not last and scenes[i + 1] != beat["scene"], "hits": hits,
+                      "alarm": bool(beat.get("alarm")), "cutIn": i > 0 and scenes[i - 1] != scene,  # the first frame is already the scene
+                      "cutOut": not last and scenes[i + 1] != scene, "hits": hits,
                       "seed": crc(f"{series['id']}-{spec['episode']}-{scene}"), "place": place, "shot": shot,
                       "flip": scene in FLIPPABLE and crc(f"{series['id']}-{spec['episode']}-{scene}-flip") % 2 == 1})
         cur = end

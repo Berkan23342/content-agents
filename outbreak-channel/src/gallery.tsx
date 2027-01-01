@@ -6,7 +6,10 @@ import React from 'react';
 import {AbsoluteFill, Composition, Freeze, registerRoot, useCurrentFrame} from 'remotion';
 import {Defs, Dog, Sitter, TopWalker, Walker} from './art';
 import {Beat, BeatView} from './Diary';
-import {Gfx, RichDefs} from './rich/kit';
+import {Gfx, Mat, RichDefs} from './rich/kit';
+import {Look, Person} from './rich/cast';
+import {PROPS} from './rich/set';
+import {Thing} from './rich/things';
 import {RichDog, RichSitter, RichTopWalker, RichWalker} from './rich/people';
 
 /** The surface texture: stains, dirt and scratches in grey around 50%, for an overlay blend. */
@@ -79,10 +82,55 @@ const Tour: React.FC<{gfx: number; shot: number}> = ({gfx, shot}) => {
 		</Gfx.Provider>
 	);
 };
+/** Story sets (src/rich/set.tsx): every piece, every look and sample places. Used when something is added there. */
+const L: Record<string, Look> = {
+	a: {skin: 'light', hair: 'brown', style: 'bun', outfit: 'cardigan', color: 'green', glasses: true}, b: {skin: 'tan', hair: 'black', style: 'short', outfit: 'hoodie', color: 'orange', age: 'child'},
+	c: {skin: 'dark', hair: 'grey', style: 'short', outfit: 'uniform', color: 'blue', age: 'old', beard: true}, d: {skin: 'brown', hair: 'black', style: 'curly', outfit: 'scrubs', color: 'teal'},
+	e: {skin: 'light', hair: 'red', style: 'long', outfit: 'coat', color: 'brown'}, g: {skin: 'tan', hair: 'black', style: 'scarf', outfit: 'dress', color: 'purple'},
+	h: {skin: 'light', hair: 'blonde', style: 'ponytail', outfit: 'vest', color: 'grey'}, i: {skin: 'brown', style: 'bald', outfit: 'apron', color: 'red', beard: true},
+	j: {skin: 'tan', hair: 'brown', style: 'cap', outfit: 'overalls', color: 'blue'}, k: {skin: 'light', hair: 'black', style: 'beanie', outfit: 'shirt', color: 'yellow'}, l: {skin: 'dark', hair: 'black', style: 'hood', outfit: 'hoodie', color: 'red', age: 'child'},
+};
+const POSES = ['stand', 'hide', 'sit', 'run', 'back', 'whisper', 'cover', 'point', 'reach', 'stand', 'hide'];
+const MOODS = ['scared', 'calm', 'sad', 'happy', 'angry'];
+const People: React.FC = () => (
+	<AbsoluteFill style={{background: '#8a93ab'}}><svg width={2200} height={1700}><RichDefs />
+		{Object.values(L).map((l, i) => <Person key={i} x={190 + (i % 6) * 360} y={790 + Math.floor(i / 6) * 820} s={0.95} f={9} l={l} pose={POSES[i]} mood={MOODS[i % 5]} item={i === 9 ? 'lantern' : undefined} seed={i} />)}
+	</svg></AbsoluteFill>
+);
+const Pieces: React.FC = () => (
+	<AbsoluteFill style={{background: '#8a93ab'}}><svg width={3000} height={2700}><RichDefs />
+		{Object.entries(PROPS).map(([n, q], i) => <g key={n} transform={`translate(${170 + (i % 9) * 330} ${480 + Math.floor(i / 9) * 540}) scale(0.5)`}><Mat>{q.d({f: 9, s: 4, sign: 'RETURNS'})}</Mat><text y={60} textAnchor="middle" fontSize={40}>{n}</text></g>)}
+	</svg></AbsoluteFill>
+);
+const things = ['book', 'key', 'note', 'padlock', 'photo', 'tape', 'bell', 'badge', 'clock', 'phone', 'lantern', 'crowbar', 'matches', 'cup', 'bag', 'box', 'toy', 'mask'];
+const Things: React.FC = () => (
+	<AbsoluteFill style={{background: '#8a93ab'}}><svg width={2200} height={1150}><RichDefs />
+		{things.map((n, i) => <g key={n} transform={`translate(${190 + (i % 6) * 360} ${200 + Math.floor(i / 6) * 370})`}><Thing name={n} f={9} lines={['WREN', 'Stay quiet', 'Use the chute']} /></g>)}
+	</svg></AbsoluteFill>
+);
+const at = (look: string, pose = 'stand', mood = 'scared', item?: string) => ({look: L[look], pose, mood, item});
+const STACKS = {layout: 'aisle', sides: 'books', color: 'cream', floor: 'carpet', end: 'dark', sign: 'AISLE 12'};
+const DESK = {layout: 'room', wall: 'wood', color: 'green', floor: 'wood', props: ['bookcase', 'hatch', 'bookcase'], front: ['desk'], sign: 'RETURNS'};
+export const SETS: [string, Record<string, unknown>, Partial<Beat>?][] = [
+	['set', {set: STACKS, zombies: 4, light: 'flicker'}], ['set', {set: STACKS, people: [at('a', 'whisper')], zombies: 3, light: 'flicker'}], ['set', {set: STACKS, people: [at('a', 'run'), at('b', 'run')], zombies: 4, light: 'on'}],
+	['set', {set: DESK, people: [at('a', 'point'), at('b', 'stand')], light: 'on'}], ['set', {set: DESK, people: [at('b', 'hide')], light: 'candle'}], ['set', {set: {layout: 'room', wall: 'brick', color: 'grey', floor: 'concrete', props: ['generator', 'pipes', 'shelves']}, zombies: 3, light: 'off'}, {flashlight: true}],
+	['set', {set: {layout: 'outside', view: 'building', color: 'brown', floor: 'road', sign: 'CITY LIBRARY', props: ['streetlamp'], front: ['bench']}, zombies: 6}], ['set', {set: {layout: 'outside', view: 'sea', floor: 'dock', props: ['boat', 'signpost'], sign: 'PIER 9'}, people: [at('h', 'back'), at('c')], light: 'on'}, {fog: true}],
+	['set', {set: {layout: 'outside', view: 'trees', floor: 'grass', props: ['tent', 'graves']}, zombies: 2, people: [at('e', 'stand', 'scared', 'lantern')]}], ['set', {set: {layout: 'aisle', sides: 'doors', color: 'red', floor: 'carpet', end: 'exit'}, zombies: 1, light: 'on'}],
+	['set', {set: {layout: 'aisle', sides: 'pipes', color: 'teal', floor: 'metal', end: 'door'}, people: [at('j')], zombies: 2, light: 'flicker'}], ['set', {set: {layout: 'room', wall: 'tile', color: 'teal', floor: 'tile', props: ['bed', 'window', 'cabinet']}, people: [at('d'), at('i', 'sit'), at('g')], light: 'on'}],
+	['item', {item: 'key', lines: ['CHUTE'], on: 'wood'}], ['item', {item: 'note', lines: ['Whisper only.', 'They hear', 'everything.'], on: 'cloth'}], ['item', {item: 'phone', lines: ['MOM'], on: 'stone'}], ['item', {item: 'padlock', on: 'metal'}],
+];
+const SetTour: React.FC<{shot: number}> = ({shot}) => {
+	const f = useCurrentFrame();
+	return <Gfx.Provider value={2}><Freeze frame={40 + f}><BeatView b={beat(SETS[f % SETS.length], shot)} /></Freeze></Gfx.Provider>;
+};
 registerRoot(() => (
 	<>
 		<Composition id="Texture" component={Texture} durationInFrames={1} fps={30} width={1080} height={1920} />
 		<Composition id="Cast" component={Cast} durationInFrames={1} fps={30} width={1920} height={1500} />
 		<Composition id="Tour" component={Tour} defaultProps={{gfx: 2, shot: 0}} durationInFrames={TOUR.length} fps={30} width={1080} height={1920} />
+		<Composition id="SetTour" component={SetTour} defaultProps={{shot: 0}} durationInFrames={SETS.length} fps={30} width={1080} height={1920} />
+		<Composition id="People" component={People} durationInFrames={1} fps={30} width={2200} height={1700} />
+		<Composition id="Pieces" component={Pieces} durationInFrames={1} fps={30} width={3000} height={2700} />
+		<Composition id="Things" component={Things} durationInFrames={1} fps={30} width={2200} height={1150} />
 	</>
 ));

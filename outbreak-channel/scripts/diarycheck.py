@@ -45,11 +45,38 @@ SCENES = {  # scene: {param: allowed values, a (min, max) range, BOOL, or "lines
     "skybridge": {"zombies": (0, 5), "light": {"on", "flicker", "off"}, "cracks": BOOL},
     "lobby": {"zombies": (0, 4), "light": {"on", "flicker", "off"}, "broken": BOOL},
 }
+# A place made for one story (src/rich/set.tsx) and one thing in close-up (src/rich/things.tsx). The story defines its
+# places and its people at the top of the script ("places", "cast"); beats use them with scene "set". Keep in step with
+# PROPS and the layouts in set.tsx, and with Look and the poses in cast.tsx.
+COLORS = {"red", "blue", "green", "yellow", "orange", "purple", "pink", "brown", "grey", "black", "white", "teal", "cream"}
+PROPS = {"bookcase", "desk", "counter", "table", "chair", "couch", "bed", "bunk", "shelves", "crates", "barrels", "cabinet",
+         "lockers", "door", "chained_door", "shutter", "window", "boarded_window", "board", "clock", "monitors", "generator",
+         "machine", "pipes", "sink", "stove", "fireplace", "piano", "bench", "seats", "ladder", "hatch", "stairs", "pillar",
+         "statue", "plant", "trolley", "curtain", "fence", "sandbags", "tent", "car", "van", "boat", "tree", "streetlamp",
+         "signpost", "graves"}
+PLACE = {  # field: allowed values, by layout
+    "room": {"wall": {"plain", "brick", "wood", "tile", "stone", "metal", "paper"},
+             "floor": {"wood", "tile", "carpet", "concrete", "metal", "stone"}},
+    "aisle": {"sides": {"books", "goods", "doors", "lockers", "pipes", "crates", "windows", "curtains", "cells", "plain"},
+              "floor": {"wood", "tile", "carpet", "concrete", "metal", "stone"}, "end": {"wall", "door", "exit", "window", "dark"}},
+    "outside": {"view": {"city", "trees", "hills", "sea", "building"},
+                "floor": {"road", "grass", "sand", "snow", "dock", "concrete", "stone"}},
+}
+LOOK = {"skin": {"light", "tan", "brown", "dark"}, "hair": {"black", "brown", "blonde", "red", "grey", "white"},
+        "style": {"short", "long", "bun", "ponytail", "curly", "bald", "cap", "beanie", "hood", "scarf"},
+        "outfit": {"shirt", "cardigan", "uniform", "hoodie", "coat", "vest", "apron", "overalls", "scrubs", "dress"},
+        "color": COLORS, "age": {"child", "adult", "old"}, "glasses": BOOL, "beard": BOOL}
+POSES = {"stand", "hide", "sit", "run", "back", "whisper", "cover", "point", "reach"}
+MOODS = {"scared", "calm", "sad", "happy", "angry"}
 ITEMS = {"can", "water", "dogfood", "flashlight", "candle", "radio", "battery", "medkit", "map", "rope", "bat", "backpack",
          "keys", "walkie"}
+THINGS = ITEMS | {"book", "key", "note", "padlock", "photo", "tape", "bell", "badge", "clock", "phone", "lantern", "crowbar",
+                  "matches", "cup", "bag", "box", "toy", "mask"}
+SCENES["set"] = {"place": "place", "who": "who", "zombies": (0, 6), "light": {"on", "flicker", "off", "candle"}}
+SCENES["item"] = {"item": THINGS, "lines": "lines", "on": {"wood", "metal", "stone", "cloth"}}
 SFX = {"heartbeat", "knock", "bang", "creak", "static", "siren", "groan", "glass", "steps", "sting", "thud", "scratch",
        "buzz", "click", "drip", "thunder", "whoosh"}
-BEAT_KEYS = {"scene", "text", "hl", "sfx", "cam", "tone", "rain", "fog", "flashlight", "alarm", "hold", "speaker"}
+BEAT_KEYS = {"scene", "text", "hl", "sfx", "cam", "tone", "rain", "fog", "flashlight", "alarm", "hold", "speaker", "unseen"}
 CAMS = {"push", "pull", "left", "right", "still"}
 TONES = {"night", "dawn", "dusk"}
 AMBIENCE = {"rain", "wind", "night", "none"}
@@ -93,6 +120,55 @@ def sfx_name(entry):
     return name
 
 
+def parse_who(entry):
+    """"wren", "wren:hide", "me:stand:calm:lantern" -> (id, pose, mood, item)."""
+    parts = (str(entry).split(":") + ["", "", ""])[:4]
+    return parts[0], parts[1] or "stand", parts[2] or "scared", parts[3] or None
+
+
+def key_of(beat):
+    """What counts as one place: every story set and every thing in close-up is its own scene."""
+    return f"{beat['scene']}:{beat.get('place') or beat.get('item')}" if beat["scene"] in ("set", "item") else beat["scene"]
+
+
+def check_places(spec):
+    """The shape of 'places' and 'cast': only what the renderer can draw."""
+    places, cast = spec.get("places", {}), spec.get("cast", {})
+    if not isinstance(places, dict) or not isinstance(cast, dict):
+        raise DiaryError("'places' and 'cast' are objects: {\"<name>\": {...}}")
+    for name, pl in places.items():
+        where = f"place '{name}'"
+        rules = PLACE.get(pl.get("layout"))
+        if not rules:
+            raise DiaryError(f"{where}: 'layout' must be one of {sorted(PLACE)}")
+        for k, v in pl.items():
+            if k == "layout":
+                continue
+            if k in ("props", "front"):
+                most = {"room": {"props": 4, "front": 2}, "aisle": {"props": 1, "front": 1}, "outside": {"props": 3, "front": 2}}[pl["layout"]][k]
+                if not isinstance(v, list) or len(v) > most or any(x not in PROPS for x in v):
+                    raise DiaryError(f"{where}: '{k}' is a list of at most {most} of {sorted(PROPS)}")
+            elif k == "sign":
+                if not isinstance(v, str) or not 1 <= len(v) <= 16:
+                    raise DiaryError(f"{where}: 'sign' is a text of at most 16 characters")
+            elif k == "color":
+                if v not in COLORS:
+                    raise DiaryError(f"{where}: 'color' must be one of {sorted(COLORS)}")
+            elif k not in rules:
+                raise DiaryError(f"{where}: a {pl['layout']} has no '{k}', it takes {sorted(rules) + ['color', 'front', 'props', 'sign']}")
+            elif v not in rules[k]:
+                raise DiaryError(f"{where}: '{k}' must be one of {sorted(rules[k])}")
+    for who, look in cast.items():
+        for k, v in look.items():
+            if k in ("name", "voice"):
+                if not isinstance(v, str):
+                    raise DiaryError(f"cast '{who}': '{k}' is a word")
+            elif k not in LOOK:
+                raise DiaryError(f"cast '{who}': no '{k}', use {sorted(LOOK) + ['name', 'voice']}")
+            elif (LOOK[k] == BOOL and not isinstance(v, bool)) or (LOOK[k] != BOOL and v not in LOOK[k]):
+                raise DiaryError(f"cast '{who}': '{k}' must be {'true or false' if LOOK[k] == BOOL else 'one of ' + str(sorted(LOOK[k]))}")
+
+
 def check_episode(spec, cast=None):
     """Raises DiaryError with a readable message when an episode uses something the renderer does not have.
     cast: the characters of this story who can speak a line ("speaker"), from story/series.json."""
@@ -109,6 +185,7 @@ def check_episode(spec, cast=None):
         raise DiaryError(f"title is {len(spec['title'])} characters, keep it to 28")
     if spec.get("ambience", "night") not in AMBIENCE:
         raise DiaryError(f"ambience must be one of {sorted(AMBIENCE)}")
+    check_places(spec)
     beats = spec["beats"]
     if not BEATS[0] <= len(beats) <= BEATS[1]:
         raise DiaryError(f"use {BEATS[0]}-{BEATS[1]} beats, this episode has {len(beats)}")
@@ -139,6 +216,18 @@ def check_episode(spec, cast=None):
                 raise DiaryError(f"{where}: '{key}' must be one of {sorted(rule)}")
             if rule == "lines" and (not isinstance(value, list) or len(value) > 4 or any(len(str(l)) > 60 for l in value)):
                 raise DiaryError(f"{where}: 'lines' is a list of up to 4 lines of 60 characters")
+            if rule == "place" and value not in spec.get("places", {}):
+                raise DiaryError(f"{where}: place {value!r} is not in 'places'")
+            if rule == "who":
+                if not isinstance(value, list) or not 1 <= len(value) <= 3:
+                    raise DiaryError(f"{where}: 'who' is a list of 1-3 people")
+                for w in value:
+                    person, pose, mood, item = parse_who(w)
+                    if person not in spec.get("cast", {}):
+                        raise DiaryError(f"{where}: {person!r} is not in 'cast'")
+                    if pose not in POSES or mood not in MOODS or (item and item not in THINGS):
+                        raise DiaryError(f"{where}: {w!r}: write person:pose:mood:item, pose {sorted(POSES)}, mood "
+                                         f"{sorted(MOODS)}, item {sorted(THINGS)}")
             if rule == "items":
                 if not isinstance(value, list) or not 1 <= len(value) <= 9:
                     raise DiaryError(f"{where}: 'items' is a list of 1-9 items")
@@ -146,6 +235,10 @@ def check_episode(spec, cast=None):
                     name, _, count = str(it).partition(":")
                     if name not in ITEMS or (count and not count.isdigit()):
                         raise DiaryError(f"{where}: item {it!r}: use {sorted(ITEMS)}, optionally with a count like 'can:3'")
+        if scene == "set" and "place" not in b or scene == "item" and "item" not in b:
+            raise DiaryError(f"{where}: {scene} needs '{'place' if scene == 'set' else 'item'}'")
+        if not isinstance(b.get("unseen", []), list):
+            raise DiaryError(f"{where}: 'unseen' is a list of words")
         for s in b.get("sfx", []):
             sfx_name(s)
         if "speaker" in b and cast is not None and b["speaker"] not in cast:
@@ -232,8 +325,96 @@ def check_opening(spec):
                              "picture changes about every three seconds")
         if float(b.get("hold", 0)) > 0.5:
             raise DiaryError(f"beat {i}: no long 'hold' in the first {OPEN_BEATS} beats")
-    if len({b["scene"] for b in beats}) < 3:
+    if len({key_of(b) for b in beats}) < 3:
         raise DiaryError(f"the first {OPEN_BEATS} beats need at least 3 different scenes")
+
+
+# The picture shows the sentence (since 2027-01-02, the owner: "kareleri hikayeye göre oluştursak"). Before, a library story was told
+# over school lockers and an apartment lobby, and the people in it were never seen.
+PICTURES_SINCE = 50  # the first specials episode these rules apply to
+# word in the text -> what may show it: a scene, "prop:<piece>", "sides:<kind>", "thing:<item>" (close-up, supplies or in a hand)
+NOUNS = [
+    (r"books?|bookshel\w+|bookcases?|library", ["prop:bookcase", "prop:trolley", "sides:books", "thing:book", "sign:LIBRARY"]),
+    (r"keys?", ["thing:key", "thing:keys"]), (r"padlock|chains?|chained", ["thing:padlock", "prop:chained_door", "door"]),
+    (r"lift|elevator", ["elevator"]), (r"stairs|stairwell|staircase|stairway", ["stairwell", "prop:stairs"]),
+    (r"roof|rooftop", ["rooftop"]), (r"windows?", ["window", "room", "lobby", "building", "cabin", "office", "subway", "prop:window", "prop:boarded_window", "sides:windows", "view:building"]),
+    (r"phones?", ["phone", "thing:phone"]), (r"radio", ["radio", "thing:radio", "thing:walkie"]), (r"walkie\S*", ["thing:walkie"]),
+    (r"truck|snowplow|plow", ["truck", "prop:van"]), (r"van|ambulance", ["prop:van"]), (r"cars?", ["prop:car", "window", "street", "gas_station"]),
+    (r"boats?|ferry|ship", ["prop:boat", "lake"]), (r"lake", ["lake", "view:sea"]), (r"sea|harbou?r|ocean", ["view:sea", "lake", "street"]),
+    (r"forest|woods|trees?", ["forest", "view:trees", "prop:tree"]), (r"doors?", ["door", "lobby", "hallway", "elevator", "peephole", "hospital", "school", "prop:door", "prop:chained_door", "prop:shutter", "sides:doors", "end:door", "end:exit"]),
+    (r"desk|counter", ["prop:desk", "prop:counter", "office"]), (r"beds?|bunks?", ["prop:bed", "prop:bunk", "sides:curtains", "hospital"]),
+    (r"generator", ["prop:generator"]), (r"note|letter", ["thing:note"]), (r"tapes?|cassette", ["thing:tape"]), (r"photo\w*", ["thing:photo"]),
+    (r"lantern", ["thing:lantern", "cabin"]), (r"flashlight|torch", ["thing:flashlight"]), (r"maps?", ["thing:map"]),
+    (r"fence", ["prop:fence"]), (r"tent", ["prop:tent"]), (r"ladder", ["prop:ladder"]), (r"chute|hatch", ["prop:hatch"]),
+    (r"piano", ["prop:piano"]), (r"clock", ["prop:clock", "thing:clock"]), (r"graves?|graveyard|cemetery", ["prop:graves"]),
+    (r"lockers?", ["prop:lockers", "sides:lockers", "school"]), (r"candles?", ["thing:candle", "light:candle"]),
+]
+NOT_THERE = 3  # at most this many words a part may list in "unseen"
+LISTENING = {"phone", "radio"}  # a voice without a face
+
+
+def shown_in(spec, beat):
+    """Everything that can be seen in a beat, in the words of NOUNS."""
+    out = {beat["scene"], f"light:{beat.get('light')}"}
+    if beat["scene"] == "set":
+        pl = spec["places"][beat["place"]]
+        out |= {f"place:{w}" for w in beat["place"].lower().split("_")}  # a place called "roof" is a roof
+        out |= {f"prop:{x}" for x in pl.get("props", []) + pl.get("front", [])}
+        out |= {f"{k}:{pl[k]}" for k in ("sides", "end", "view") if k in pl}
+        out |= {f"sign:{w}" for w in pl.get("sign", "").upper().split()}
+        out |= {f"thing:{parse_who(w)[3]}" for w in beat.get("who", [])}
+    out |= {f"thing:{str(i).partition(':')[0]}" for i in beat.get("items", [])} | {f"thing:{beat.get('item')}"}
+    return out
+
+
+def check_pictures(path, spec):
+    """For the writers: the picture shows what the sentence says, in places and with people made for this story."""
+    beats, cast, places = spec["beats"], spec.get("cast", {}), spec.get("places", {})
+    if "me" not in cast:
+        raise DiaryError("describe the narrator in 'cast' as \"me\", so viewers see who is talking (Places and people in AGENT.md)")
+    used = {b["place"] for b in beats if b["scene"] == "set"}
+    if len(used) < 2:
+        raise DiaryError("use at least 2 places made for this story ('places', scene \"set\")")
+    own = sum(b["scene"] in ("set", "item") for b in beats)
+    if own * 2 < len(beats):
+        raise DiaryError(f"only {own} of {len(beats)} beats are in this story's own places; at least half must be")
+    here = [{parse_who(w)[0] for w in b.get("who", [])} for b in beats]
+    if sum("me" in h for h in here) < 3:
+        raise DiaryError("show the narrator ('me') in at least 3 beats")
+    if not any("me" in h for h in here[4:6]):
+        raise DiaryError("show the narrator ('me') in beat 5 or 6, where she says who she is")
+    skipped = sum(len(b.get("unseen", [])) for b in beats)
+    if skipped > NOT_THERE:
+        raise DiaryError(f"{skipped} words are 'unseen'; at most {NOT_THERE} in a part, for things that are mentioned but not there")
+    sights = [shown_in(spec, b) for b in beats]
+    for i, b in enumerate(beats):
+        near = range(max(0, i - 1), min(len(beats), i + 2))  # the sentence before or after may show it
+        skip = {w.lower() for w in b.get("unseen", [])}
+        for pattern, ways in NOUNS:
+            m = re.search(rf"\b({pattern})\b", b["text"], re.I)
+            if m and m.group(1).lower() not in skip and not any(w in sights[j] for j in near for w in ways + [f"place:{m.group(1).lower()}"]):
+                raise DiaryError(f"beat {i + 1} says '{m.group(1)}' but nobody sees it; show it here or in the next beat with one of "
+                                 f"{ways}, or, if it is not there, add \"unseen\": [\"{m.group(1)}\"]")
+        for who, look in cast.items():
+            name = look.get("name")
+            if who != "me" and name and re.search(rf"\b{re.escape(name)}\b", b["text"]) and name.lower() not in skip \
+                    and not any(who in here[j] for j in near):
+                raise DiaryError(f"beat {i + 1} names {name}, who is not in the picture: add \"{who}\" to 'who'")
+        if "speaker" in b and b["speaker"] != "announcer" and b["scene"] not in LISTENING and b.get("item") not in ("phone", "tape", "walkie", "radio"):
+            if not any(cast[w].get("voice") == b["speaker"] for w in here[i]):
+                raise DiaryError(f"beat {i + 1}: the one who speaks must be seen: a cast member with \"voice\": \"{b['speaker']}\" in 'who' "
+                                 "(or a phone, radio or tape)")
+    name = (spec.get("mini") or {}).get("name")
+    for p, o in _all_specials(path):
+        if name and (o.get("mini") or {}).get("name") == name:
+            for kind in ("places", "cast"):
+                for k in set(spec.get(kind, {})) & set(o.get(kind, {})):
+                    if spec[kind][k] != o[kind][k]:
+                        raise DiaryError(f"{kind} '{k}' is not the same as in {os.path.relpath(p, ROOT)}; copy it, so it looks the same in every part")
+        elif name:
+            for k, pl in places.items():
+                if pl in o.get("places", {}).values():
+                    raise DiaryError(f"place '{k}' is exactly a place of {os.path.relpath(p, ROOT)}; every story gets its own")
 
 
 TOO_SIMILAR = 0.2  # share of three-word runs shared with an earlier script (today's scripts share at most 0.03)
@@ -352,7 +533,7 @@ def check_variety(path, spec):
     """For the writers: a part has to be different from the last ones. At least 4 places (3 in a special), no place
     in more than 40% of the beats, not the same set of places as the story's previous part, an event that is not the
     previous part's and not over-used lately; a special changes its kind and its narrator every time. Raises DiaryError."""
-    scenes = [b["scene"] for b in spec["beats"]]
+    scenes = [key_of(b) for b in spec["beats"]]
     special = "specials" in os.path.abspath(path).split(os.sep)
     if re.match(r"\s*day\b", spec["beats"][0]["text"], re.I):
         raise DiaryError("beat 1 starts with the day; the day is on screen already, so open on the moment itself "
@@ -376,7 +557,7 @@ def check_variety(path, spec):
     if len(set(scenes)) < need:
         raise DiaryError(f"only {len(set(scenes))} different scenes; use at least {need} so the part does not look the same throughout")
     top = max(set(scenes), key=scenes.count)
-    if scenes.count(top) > max(3, int(len(scenes) * 0.4)):
+    if scenes.count(top) > max(3, int(len(scenes) * (0.5 if top.startswith("set:") else 0.4))):
         raise DiaryError(f"'{top}' fills {scenes.count(top)} of {len(scenes)} beats; spread the part over more places")
     story = os.path.dirname(os.path.dirname(os.path.abspath(path)))
     if story.endswith("used"):
@@ -389,7 +570,7 @@ def check_variety(path, spec):
                 earlier.append(o)
     previous = max(earlier, key=lambda o: o["episode"]) if earlier else None
     if previous and not special:
-        last = {b["scene"] for b in previous["beats"]}
+        last = {key_of(b) for b in previous["beats"]}
         mine = set(scenes)
         if len(mine & last) / len(mine | last) >= 0.8:
             raise DiaryError(f"almost the same places as the previous part ({sorted(last)}); take the story somewhere new")
@@ -397,6 +578,8 @@ def check_variety(path, spec):
         raise DiaryError(f"the previous part was also '{spec['event']}'; make this day about something else")
     if special:
         check_mini(path, spec, previous)
+        if spec["episode"] >= PICTURES_SINCE:
+            check_pictures(path, spec)
     same_story = previous and (spec.get("mini") or {}).get("part", 1) > 1
     if previous and special and not same_story:
         if previous.get("kind") == spec["kind"]:

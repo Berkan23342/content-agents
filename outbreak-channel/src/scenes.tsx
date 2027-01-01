@@ -872,6 +872,8 @@ export const SHOTS: Record<string, [number, number][]> = {
 	subway: [[540, 960], [540, 860], [250, 1200]],
 	skybridge: [[540, 960], [540, 760], [260, 640]],
 	lobby: [[540, 960], [540, 860], [140, 900], [950, 900]],
+	set: [[540, 960], [540, 880], [440, 860], [600, 860]],
+	item: [[540, 860], [540, 820]],
 };
 
 /** Outdoor scenes without writing in them can be mirrored from part to part, which changes the whole composition. */

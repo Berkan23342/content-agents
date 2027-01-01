@@ -85,6 +85,48 @@ premises (a last bus, a ferry, a lighthouse keeper...).
 - **Approved ideas:** `ideas/approved.md` (repository root) lists ideas the channel owner approved. Write an approved
   `outbreak-...` idea that no script uses yet before your own, and record it in part 1 as `"idea": "<id>"`.
 
+## Places and people: the picture shows the sentence (since 2027-01-02)
+
+The channel's owner noticed that the same ready-made pictures kept coming round whatever the story was: a library story
+was told over school lockers, and nobody ever saw the narrator. So **every story is drawn for itself**. Plan the
+pictures with the story, not after it: before writing, decide the 2-5 places it happens in and who is in it.
+
+- **`places`** (top of the script): at least 2 used in every part. Name them yourself and use them with
+  `{"scene": "set", "place": "stacks", ...}`. Build what the story says: a library has `sides: "books"`, a laundry has
+  machines and pipes. No other story may have the same place. Three layouts:
+  - `room`: seen from the front. `wall` plain/brick/wood/tile/stone/metal/paper, `floor` wood/tile/carpet/concrete/metal/stone,
+    `props` (up to 4, along the back wall, left to right), `front` (up to 2, close to the viewer).
+  - `aisle`: a long passage. `sides` books/goods/doors/lockers/pipes/crates/windows/curtains/cells/plain, `floor` as above,
+    `end` wall/door/exit/window/dark, one `props` or `front` piece.
+  - `outside`: `view` city/trees/hills/sea/building, `floor` road/grass/sand/snow/dock/concrete/stone, `props` (up to 3),
+    `front` (up to 2).
+  - All of them: `color` (the walls) red/blue/green/yellow/orange/purple/pink/brown/grey/black/white/teal/cream, and `sign`,
+    a text of at most 16 characters (a street name, "ROOM 9", "PUMP HOUSE").
+  - Pieces: bookcase, desk, counter, table, chair, couch, bed, bunk, shelves, crates, barrels, cabinet, lockers, door,
+    chained_door, shutter, window, boarded_window, board, clock, monitors, generator, machine, pipes, sink, stove,
+    fireplace, piano, bench, seats, ladder, hatch, stairs, pillar, statue, plant, trolley, curtain, fence, sandbags, tent,
+    car, van, boat, tree, streetlamp, signpost, graves. A premise that needs a piece that is not here: change the
+    premise's place, never pretend.
+- **`cast`**: `"me"` is the narrator; add everyone who matters (1-4 people). `name`, `voice` (the `speaker` they talk with:
+  man/woman/boy/girl), `skin` light/tan/brown/dark, `hair` black/brown/blonde/red/grey/white, `style` short/long/bun/ponytail/
+  curly/bald/cap/beanie/hood/scarf, `outfit` shirt/cardigan/uniform/hoodie/coat/vest/apron/overalls/scrubs/dress, `color` (of the
+  clothes), `age` child/adult/old, `glasses`, `beard`. Make people of one story easy to tell apart (different colours).
+- **`who`** in a `set` beat: 1-3 people as `"person:pose:mood:item"`; the last parts can be left out. Poses stand, hide, sit,
+  run, back, whisper, cover (hands over the mouth), point, reach. Moods scared, calm, sad, happy, angry. The item is held in
+  both hands. `"me:run"`, `"wren:hide:sad"`, `"me:stand:calm:lantern"`. Also in a set: `zombies` 0-6 and `light`
+  on/flicker/off/candle.
+- **`{"scene": "item", "item": "key", "lines": ["ROOM 9"], "on": "wood"}`**: one thing in close-up, when the sentence is about
+  it. Everything in the supplies list, plus book, key, note, padlock, photo, tape, bell, badge, clock, phone, lantern, crowbar,
+  matches, cup, bag, box, toy, mask. `lines` is the writing on it (a note up to 4 short lines), `on` wood/metal/stone/cloth.
+- **Copy `places` and `cast` unchanged into all three parts** (leave out a place a part does not use), so the story looks the
+  same every day.
+- **The checker refuses a part when** fewer than half of its beats are in its own places or close-ups; the narrator is in fewer than 3
+  beats, or not in beat 5 or 6; a sentence names a thing (a door, a key, the stairs, a phone...) or a person that neither
+  this beat nor the one before or after shows; or someone speaks without being seen. A thing that is only mentioned
+  ("the boat never came") goes into that beat's `"unseen": ["boat"]`, at most 3 in a part.
+- The ready-made scenes below are still good for what they really show (a stairwell, a lift, the roof, a street).
+- Look at each beat once more at the end: **with the sound off, would a stranger understand what is happening?**
+
 ## Writing rules
 
 - **Voice:** first person, past tense ("I"), in the narrator's voice (a `found` recording may be present tense). Short
@@ -114,8 +156,10 @@ premises (a last bus, a ferry, a lighthouse keeper...).
   "summary": "One sentence for the YouTube description, without spoilers for the ending.",
   "ambience": "rain",
   "event": "stranger",
+  "cast": {"me": {"name": "Ines", "skin": "tan", "hair": "black", "style": "ponytail", "outfit": "overalls", "color": "blue"}},
+  "places": {"attic_room": {"layout": "room", "wall": "wood", "color": "teal", "floor": "wood", "props": ["bed", "boarded_window"], "front": ["table"]}},
   "beats": [
-    {"scene": "room", "light": "candle", "guest": "okafor", "dog": "sleep", "cam": "push",
+    {"scene": "set", "place": "attic_room", "who": ["me:stand:scared:candle"], "light": "candle", "cam": "push",
      "text": "Someone was walking across my ceiling. I live on the top floor.", "hl": ["ceiling"], "sfx": ["steps@1.0"]},
     {"scene": "hallway", "light": "flicker", "zombie": true, "text": "...", "hl": ["..."]}
   ]
@@ -132,6 +176,7 @@ premises (a last bus, a ferry, a lighthouse keeper...).
 | `kind`, `narrator` | How it is told and who tells it, the same in all three parts (see Three-part stories). |
 | `vote` | Optional: this part asks the viewers to choose (see Viewers decide). |
 | `voted` | Required on the day a vote decides: what the viewers chose (see Viewers decide). |
+| `places`, `cast`, `who`, `unseen` | The story's own places and people, see Places and people. |
 | `text` | What Sam says in this beat. It is also the caption. |
 | `hl` | Words from `text` to show in red. |
 | `sfx` | A list of sounds: `"name"` plays at the start of the beat, `"name@1.5"` 1.5 seconds in. |
@@ -183,7 +228,8 @@ in Harbor View.
 - Use the same scene for two or three beats in a row when the action stays in one place. The video cuts between a wide
   shot and close-ups, so this feels like one scene filmed from several angles.
 - Change the scene when the narrator looks at something new.
-- A part needs at least 4 different scenes (a special at least 3), and no scene may fill more than 40% of the beats.
+- A part needs at least 4 different scenes (a special at least 3), and no scene may fill more than 40% of the beats (one of the
+  story's own places: 50%). Each own place and each close-up counts as a different scene.
 - A part must not use almost the same set of places as the story's previous part. The checker enforces all of this.
 - Take the characters somewhere new often: the lake, the gas station, the supermarket, the school, the hospital, the
   subway, the skybridge or the lobby. Each place is drawn a little differently in every part, and every story has its
