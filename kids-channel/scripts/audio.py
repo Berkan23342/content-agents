@@ -290,6 +290,59 @@ SFX = {"pop": sfx_pop, "boing": sfx_boing, "whoop": sfx_whoop, "whoosh": sfx_who
        "ding": sfx_ding, "tick": sfx_tick, "splash": sfx_splash, "thunder": sfx_thunder, "cheer": sfx_cheer}
 
 
+# Long videos: the same steps in one-minute pieces, so half an hour of sound does not need 10 GB of memory. Every piece
+# starts PRE seconds early so the filters and the compressor have settled, and that part is thrown away.
+PRE = 8
+
+
+def pieces(fn, x, sr, seconds=60):
+    """fn(piece, first sample) over x; returns one float32 array as long as x."""
+    out = None
+    step, pre = int(seconds * sr), PRE * sr
+    for s in range(0, len(x), step):
+        a = max(0, s - pre)
+        b = min(len(x), s + step + sr)  # a second more, for the limiter's look-ahead
+        y = fn(x[a:b], a)[s - a:s - a + step]
+        if out is None:
+            out = np.empty((len(x), *y.shape[1:]), dtype=np.float32)
+        out[s:s + len(y)] = y
+    return out
+
+
+def loudness_long(x, sr):
+    """Integrated loudness (BS.1770, 400 ms blocks every 100 ms), measured minute by minute."""
+    import pyloudnorm as pyln
+
+    filters = list(pyln.Meter(sr)._filters.values())
+    hop, win, step = int(0.1 * sr), int(0.4 * sr), 60 * sr
+    power = []
+    for s in range(0, len(x), step):
+        a = max(0, s - sr)
+        y = x[a:s + step + win].astype(np.float64)
+        for f in filters:
+            y = f.passband_gain * signal.lfilter(f.b, f.a, y, axis=0)
+        y = (y[s - a:] ** 2).sum(axis=1)
+        c = np.concatenate([[0.0], np.cumsum(y)])
+        starts = np.arange(0, min(step, len(y) - win + 1), hop)
+        power.append((c[starts + win] - c[starts]) / win)
+    z = np.concatenate(power)
+    lk = -0.691 + 10 * np.log10(z + 1e-20)
+    gate = -0.691 + 10 * np.log10(z[lk > -70].mean()) - 10
+    return -0.691 + 10 * np.log10(z[(lk > -70) & (lk > gate)].mean())
+
+
+def master_long(x, sr=SR, target_lufs=-14.0):
+    x = pieces(lambda p, a: compress(p, sr, threshold_db=-16, ratio=1.8, attack=0.01, release=0.25), x, sr)
+    x *= np.float32(db(target_lufs - loudness_long(x, sr)))
+    for _ in range(2):
+        y = pieces(lambda p, a: limiter(p, sr), x, sr)
+        diff = target_lufs - loudness_long(y, sr)
+        if abs(diff) < 0.3:
+            return y
+        x *= np.float32(db(diff))
+    return pieces(lambda p, a: limiter(p, sr), x, sr)
+
+
 def render_sfx(events, n, seed=7):
     """events: (seconds, kind); returns a stereo track n samples long."""
     rng = np.random.default_rng(seed)

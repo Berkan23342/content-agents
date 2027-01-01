@@ -100,6 +100,8 @@ class Shot:
         self.cam = []  # {"at", "until", "x"}: the camera leans towards whoever is speaking
         self.cards = []  # big words at the top: {"text", "at", "until", "kind": "title"|"ask"|"answer", "count"?}
 
+    sleepy = False  # the sleep video (sleepy() below): the same stories slower, without sounds, cards, bubbles and jumps
+
     @staticmethod
     def fr(sec):
         return round(sec * FPS)
@@ -123,6 +125,7 @@ class Shot:
         """Walks (or flies) an actor to (x, y); returns the arrival time."""
         keys = self.actors[self.names[name]]["keys"]
         last = keys[-1]
+        speed *= 0.6 if self.sleepy else 1
         dist = math.hypot(x - last["x"], (last["y"] if y is None else y) - last["y"])
         end = self._go(keys, x, y, self.cur if at is None else at, dur or max(0.6, dist / speed))
         if wait:
@@ -137,9 +140,13 @@ class Shot:
         return self.move(name, OFF_R if side == "right" else OFF_L, speed=speed, wait=wait)
 
     def act(self, name, kind, at=None):
+        if self.sleepy and kind in ("jump", "spin", "shake"):
+            return
         self.actors[self.names[name]]["acts"].append({"t": self.fr(self.cur if at is None else at), "kind": kind})
 
     def say(self, text, gap=0.4, speed=0.92):
+        if self.sleepy:
+            text, speed, gap = text.replace("!", "."), speed * 0.88, gap + 0.7
         d = self.b.say(self.start + self.cur, text, speed=speed)
         self.cur += d + gap
         return d
@@ -156,7 +163,10 @@ class Shot:
 
     def line(self, name, text, bubble=None, act=None, gap=0.35, gain=1.0):
         voice, pitch, _, color = CAST[name]
-        d = self.b.say(self.start + self.cur, text, voice=voice, speed=0.9, pitch=pitch, gain=gain)
+        speed = 0.9
+        if self.sleepy:
+            text, speed, gap, gain, bubble = text.replace("!", "."), 0.78, gap + 0.7, gain * 0.85, None
+        d = self.b.say(self.start + self.cur, text, voice=voice, speed=speed, pitch=pitch, gain=gain)
         self.cam.append({"at": self.fr(self.cur), "until": self.fr(self.cur + d), "x": round(self.x_at(name, self.cur))})
         self.actors[self.names[name]]["talk"].append({"at": self.fr(self.cur), "m": mouth(self.b.voices[-1][1])})
         if bubble:
@@ -168,6 +178,8 @@ class Shot:
         return d
 
     def sfx(self, kind, at=None):
+        if self.sleepy:
+            return
         self.b.sfx.append((self.start + (self.cur if at is None else at), kind))
 
     def prop(self, hero, x, y, size=200, at=None, float_=False):
@@ -196,6 +208,10 @@ class Shot:
     def ask(self, question, answer, card, reveal, by=None, answer_by=None, wait=ASK_WAIT):
         """A question to the child: asked (by the narrator or a character), a 3-2-1 count on screen while the child
         answers, then a ding and the answer. Interactive guessing held viewers four times longer than plain telling."""
+        if self.sleepy:  # the question stays, quietly: a pause to think, then the answer
+            self.line(by, question, gap=0.9) if by else self.say(question, gap=0.9, speed=0.9)
+            self.line(answer_by, answer, gap=0.5) if answer_by else self.say(answer, gap=0.5)
+            return
         t0 = self.cur
         self.sfx("pop")
         if by:
@@ -1188,7 +1204,10 @@ def main():
     p.add_argument("--short", action="store_true", help="the vertical Short cut from the day's story, into build/<date>-story-short")
     p.add_argument("--weekly", action="store_true", help="Sunday's video: the past week's stories, into build/<date>-weekly")
     p.add_argument("--themed", action="store_true", help="Wednesday's video: earlier stories of one kind, into build/<date>-themed")
+    p.add_argument("--sleepy", action="store_true", help="Wednesday's sleep video from stories/sleepy/<date>.json, into build/<date>-sleepy")
     a = p.parse_args()
+    if a.sleepy:
+        return sleepy(a.date)
     if a.check_story:
         return check_only(a.check_story)
     if a.daily:
@@ -1381,6 +1400,57 @@ def themed(date):
     lines.append(f"{date} {kind} {' '.join(os.path.basename(p) for p, _ in picked)}\n")
     open(THEMED_LOG, "w").writelines(lines)
     print(f"themed {date}: {label}, {len(specs)} stories, {b.t / 60:.1f} min")
+
+
+# Wednesday's video since 2027-01-06: one long, calm story to fall asleep to, in place of the themed collection. Always a
+# whole new story with its own beginning, middle and end (stories/sleepy/<date>.json), never earlier stories stuck
+# together: YouTube does not pay for the same situation with the same outcome again and again. Told slowly, without sound
+# effects; it is night everywhere, the picture gets darker, and the last minutes are only slow breathing and music.
+# {title, video, summary, cast, season, thumb: {title, badge}, chapters: [{title, shots}], ending: [shots], approved}:
+# it goes out only when the owner has seen it ("approved", scripts/ci_video.py). Until the ending the sky has no moon.
+SLEEPY_DIR = os.path.join(STORY_DIR, "sleepy")
+SLEEPY_SONGS = ["twinkle", "ode", "mary", "frere", "twinkle", "london", "ode", "twinkle"]
+
+
+def sleepy(date):
+    day = dt.date.fromisoformat(date)
+    with open(os.path.join(SLEEPY_DIR, f"{date}.json")) as fh:
+        plan_ = json.load(fh)
+    parts = [*plan_["chapters"], {"title": "Goodnight, everyone", "shots": plan_["ending"]}]
+    b = Builder()
+    b.narrator, b.lufs = NARRATOR, -19.0  # quieter than the other videos
+    Shot.sleepy = True
+    try:
+        for i, part in enumerate(parts):
+            spec = {"title": plan_["title"], "summary": plan_["summary"], "lesson": "", "shots": part["shots"]}
+            check_story(spec)
+            start = b.t
+            b.chapters.append((start, part["title"]))
+            story_script(spec)(b, random.Random(f"sleepy-{date}"))
+            b.music.append((start, b.t, SLEEPY_SONGS[i % len(SLEEPY_SONGS)], "lullaby"))  # a new melody with every chapter
+    finally:
+        Shot.sleepy = False
+    b.music_gain = 0.2
+    minutes, tail = int(b.t // 60), b.chapters[-1][0]
+    meta = {"title": plan_["video"].replace("{minutes}", str(minutes)),
+            "intro": plan_["summary"] + f" One calm {minutes}-minute bedtime story for toddlers and preschoolers, told slowly and softly, "
+                     "with no loud sounds. The picture gets darker as the story goes on, and the last minutes are only slow breathing and "
+                     "quiet lullabies. 🌙",
+            "lines": [],
+            "tags": ["bedtime stories for kids", "sleep stories for kids", "calm bedtime stories", "bedtime stories for toddlers",
+                     "stories to fall asleep", "lullaby", "bubbly kids tv"]}
+    ep_no = (day - FIRST_EPISODE).days + 1
+    name = f"{date}-sleepy"
+    work = os.path.join(BUILD, name)
+    os.makedirs(work, exist_ok=True)
+    wav_rel = write_audio(b, work, name)
+    season, look = plan_.get("season") or look_for(day, "sleepy")[0], look_for(day, "sleepy")[1]
+    thumb = {"title": [plan_["thumb"]["title"]], "heroes": [body(icon(c)) if c in CAST else icon(c) for c in plan_["cast"][:2]], "bg": "pond", "layout": 0,
+             "badge": plan_["thumb"]["badge"], "badgeColor": "#5B6BFF", "rays": "#C9D2FF"}
+    props = {"durationInFrames": b.f(b.t), "audio": wav_rel, "scenes": b.scenes, "thumb": thumb, "season": season, "look": look,
+             "gfx": gfx_for(day), "night": True, "moonAt": b.f(tail), "dim": [[0, 0], [b.f(tail * 0.5), 0.12], [b.f(tail), 0.34], [b.f(b.t - 60), 0.66], [b.f(b.t), 0.9]]}
+    write_json(work, props, {"title": meta["title"][:100], "description": description(b, meta, ep_no), "tags": meta["tags"]})
+    print(f"sleepy {date}: {meta['title']!r}, {b.t / 60:.1f} min, {len(b.scenes)} scenes; quiet part from {fmt(tail)}")
 
 
 SHORT_SECONDS = (30, 58)

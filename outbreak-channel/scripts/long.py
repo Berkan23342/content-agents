@@ -19,7 +19,7 @@ sys.path.insert(0, os.path.join(ROOT, "scripts"))
 
 import diary  # noqa: E402
 from diary import SHAKES, SR, Builder, chunks_for, clip, dread, mix, radio, sfx_name, speak_all  # noqa: E402
-from diarycheck import SCENES, SFX  # noqa: E402
+from diarycheck import LOOK, MOODS, POSES, SCENES as SHORT_SCENES, SFX, THINGS, parse_who  # noqa: E402
 from episode import fmt  # noqa: E402
 from film import write_audio  # noqa: E402
 
@@ -28,10 +28,44 @@ NIGHT_GAP = 1.6  # quiet before a new night
 END = 9.0
 KEYS = {"scene", "text", "hl", "sfx", "cam", "tone", "rain", "fog", "flashlight", "alarm", "hold", "speaker", "say", "night",
         "chapter", "shot", "flip"}
+# Drawn for the wide film only (src/rich/train.tsx); the writers of the Shorts cannot use them. "who" works as in a Short:
+# person:pose:mood:item from the story's "cast". "nell" is the one person seen in the signal box's window.
+TRAIN = {"rail": {"cars", "stopped", "bridge", "sea", "dawn", "zombies", "roll", "dark", "empty", "broken"},
+         "cab": {"zombies", "signal", "stopped", "lamps", "dawn", "who"},
+         "train_car": {"zombies", "light", "laps", "blanket", "stopped", "dawn", "alone", "who"},
+         "signal_box": {"name", "zombies", "sheet", "nell", "blink", "red", "dark", "dawn"},
+         "levers": {"zombies", "tied", "who"}, "gauge": {"level"}}
+SCENES = {**SHORT_SCENES, **{k: dict.fromkeys(v) for k, v in TRAIN.items()}}
+
+
+def person(spec, entry):
+    who, pose, mood, item = parse_who(entry)
+    return {"look": spec["cast"][who], "pose": pose, "mood": mood, "item": item}
+
+
+def scene_params(spec, x):
+    """What the drawing gets: the beat's own settings, with the people looked up in the cast."""
+    p = {k: v for k, v in x.items() if k not in KEYS | {"who"}}
+    if "who" in x and x["scene"] in TRAIN:
+        p["people"] = [person(spec, w) for w in x["who"]]
+    elif "who" in x:
+        p["who"] = x["who"]
+    if "nell" in x:
+        p["nell"] = person(spec, x["nell"])
+    return p
 
 
 def check(spec):
+    for name, look in spec.get("cast", {}).items():
+        for k, v in look.items():
+            if k not in LOOK or (isinstance(LOOK[k], set) and v not in LOOK[k]):
+                raise SystemExit(f"cast {name}: {k}={v!r} cannot be drawn")
     for i, b in enumerate(spec["beats"], 1):
+        if b["scene"] in TRAIN:
+            for w in [*b.get("who", []), *([b["nell"]] if "nell" in b else [])]:
+                who, pose, mood, item = parse_who(w)
+                if who not in spec.get("cast", {}) or pose not in POSES or mood not in MOODS or (item and item not in THINGS):
+                    raise SystemExit(f"beat {i}: {w!r} cannot be drawn")
         if b["scene"] not in SCENES:
             raise SystemExit(f"beat {i}: unknown scene {b['scene']!r}")
         extra = set(b) - KEYS - set(SCENES[b["scene"]]) - {"sign", "full"}  # drawn only in the long film
@@ -121,7 +155,7 @@ def build(spec):
         nxt = raw[i + 1] if not last else None
         cams = ["push", "left", "pull", "right"]
         begin = b.f(start) if i else 0
-        beats.append({"from": begin, "duration": 0, "scene": x["scene"], "p": {k: v for k, v in x.items() if k not in KEYS},
+        beats.append({"from": begin, "duration": 0, "scene": x["scene"], "p": scene_params(spec, x),
                       "cam": x.get("cam", cams[i % 4]), "tone": x.get("tone", "night"), "rain": bool(x.get("rain")),
                       "fog": bool(x.get("fog")), "flashlight": bool(x.get("flashlight")), "alarm": bool(x.get("alarm")),
                       "cutIn": i > 0 and (prev != x["scene"] or "night" in x), "cutOut": bool(nxt) and (nxt["scene"] != x["scene"] or "night" in nxt),
@@ -141,8 +175,9 @@ def build(spec):
     b.mutes = mutes + [(sting - 0.6, sting)]
     b.music_gain = 0.2
     props = {"durationInFrames": b.f(b.t), "audio": "", "title": spec["title"], "thumb": spec["thumb"], "grade": spec.get("grade"),
-             "beats": beats, "chunks": chunks, "nights": nights, "endAt": b.f(end_at)}
-    marks = [(0, "The dead remember")] + [(n["at"] / 30, f"Night {n['n']}: {n['name']}") for n in nights]
+             "beats": beats, "chunks": chunks, "nights": nights, "endAt": b.f(end_at),
+             **{k: spec[k] for k in ("question", "thumbBeat") if k in spec}}
+    marks = [(0, spec.get("opening", "The dead remember"))] + [(n["at"] / 30, f"Night {n['n']}: {n['name']}") for n in nights]
     meta = {"title": spec["title"][:100],
             "description": "\n".join([spec["summary"], "", "Chapters", *[f"{fmt(t)} {name}" for t, name in marks], "",
                                       "A complete animated story. New Outbreak Diary stories every week.",

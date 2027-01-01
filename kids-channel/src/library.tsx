@@ -341,6 +341,8 @@ const EXTRA: Record<string, React.FC<P>> = {
 			<path d="M100 8 L160 64 L100 64 Z" fill="#fff" opacity={0.25} />
 		</>
 	),
+	fullmoon: ({blink}) => <FullMoon blink={blink} />, // the moon as somebody in a story (stories/sleepy)
+	fullmoon_scarf: ({blink}) => <FullMoon blink={blink} scarf />,
 	moon: ({color, blink}) => (
 		<>
 			<path d="M128 18 A86 86 0 1 0 182 140 A70 70 0 1 1 128 18 Z" fill={color} />
@@ -456,6 +458,20 @@ const EXTRA: Record<string, React.FC<P>> = {
 };
 
 export const ALL_ICONS: Record<string, React.FC<P>> = {...ICONS, ...EXTRA, ...ANIMALS};
+
+const FullMoon: React.FC<{blink: number; scarf?: boolean}> = ({blink, scarf}) => (
+	<g>
+		<defs>
+			<radialGradient id="fmGlow"><stop offset="45%" stopColor="#fff3c0" stopOpacity={0.6} /><stop offset="70%" stopColor="#dfe4ff" stopOpacity={0.22} /><stop offset="100%" stopColor="#c9d4ff" stopOpacity={0} /></radialGradient>
+			<radialGradient id="fmBall" cx="0.38" cy="0.32" r="0.8"><stop offset="0%" stopColor="#fffdf2" /><stop offset="55%" stopColor="#fdeebb" /><stop offset="100%" stopColor="#dcbf82" /></radialGradient>
+		</defs>
+		<circle cx={100} cy={100} r={190} fill="url(#fmGlow)" />
+		<circle cx={100} cy={100} r={86} fill="url(#fmBall)" />
+		{[[48, 62, 13], [150, 58, 9], [158, 122, 14], [60, 152, 9], [112, 34, 7]].map(([x, y, r]) => <ellipse key={x} cx={x} cy={y} rx={r} ry={r * 0.86} fill="#dcc48c" opacity={0.6} />)}
+		<Face x={100} y={100} scale={0.75} blink={blink} />
+		{scarf ? <g><path d="M20 138 Q100 196 180 138 L172 166 Q100 222 28 166 Z" fill="#f4f1ff" stroke="#d6d0ee" strokeWidth={4} /><path d="M128 176 q16 30 6 60 l24 -5 q8 -36 -8 -66 Z" fill="#e9e4fb" stroke="#d6d0ee" strokeWidth={4} /></g> : null}
+	</g>
+);
 
 export const Icon: React.FC<{name: string; color: string; size: number; blink: number}> = ({name, color, size, blink}) => {
 	const Comp = ALL_ICONS[name];

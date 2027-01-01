@@ -47,6 +47,12 @@ export const WIDE: Record<string, [number, number, number][]> = {
 	subway: [[540, 960, 1], [540, 950, 1.5], [540, 1250, 1.1]],
 	skybridge: [[540, 960, 1], [540, 850, 1.4], [540, 1250, 1]],
 	lobby: [[540, 850, 1], [540, 900, 1.35], [540, 1250, 1]],
+	rail: [[540, 960, 1], [700, 980, 1.3]],
+	cab: [[540, 960, 1], [540, 920, 1.3]],
+	train_car: [[540, 960, 1], [540, 930, 1.2]],
+	signal_box: [[540, 960, 1], [600, 880, 1.5]],
+	levers: [[540, 960, 1], [590, 980, 1.35]],
+	gauge: [[540, 960, 1]],
 };
 
 const keep = (v: number, lo: number, hi: number) => Math.min(hi, Math.max(lo, v));
@@ -134,10 +140,26 @@ export const WideSheet: React.FC<{names?: string[]; p?: Record<string, unknown>;
 	);
 };
 
+/** The beats of one story on a sheet (props: s), to look at every picture before the long render. */
+export const BeatSheet: React.FC<{s?: {scene: string; p: Record<string, unknown>; shot: number; t: string}[]}> = ({s = []}) => (
+	<AbsoluteFill style={{background: '#333'}}>
+		<Gfx.Provider value={2}>
+			{s.map((x, k) => (
+				<div key={k} style={{position: 'absolute', left: (k % 4) * 480, top: Math.floor(k / 4) * 300, width: 476, height: 268, overflow: 'hidden'}}>
+					<div style={{width: LW, height: LH, position: 'absolute', transform: `scale(${476 / LW})`, transformOrigin: '0 0'}}>
+						<WideBeat b={{from: 0, duration: 120, scene: x.scene, p: x.p, cam: 'still', tone: 'night', rain: false, fog: false, flashlight: false, alarm: false, cutIn: false, cutOut: false, hits: [], seed: k, place: 3, shot: x.shot}} />
+					</div>
+				</div>
+			))}
+			{s.map((x, k) => <div key={k} style={{position: 'absolute', left: (k % 4) * 480 + 4, top: Math.floor(k / 4) * 300 + 270, color: '#fff', fontSize: 16, fontFamily: 'sans-serif'}}>{x.t}</div>)}
+		</Gfx.Provider>
+	</AbsoluteFill>
+);
+
 // ---------------------------------------------------------------- the whole film
 type Chunk = {words: string[]; hl: boolean[]; at: number; until: number; talk?: boolean};
 type Night = {at: number; n: number; name: string};
-export type LongProps = {durationInFrames: number; audio: string; title: string; thumb: string[]; grade?: string | null; beats: Beat[]; chunks: Chunk[]; nights: Night[]; endAt: number};
+export type LongProps = {durationInFrames: number; audio: string; title: string; thumb: string[]; grade?: string | null; beats: Beat[]; chunks: Chunk[]; nights: Night[]; endAt: number; question?: string; thumbBeat?: Partial<Beat>};
 
 const PAPER = '#efe6d2';
 
@@ -175,20 +197,20 @@ const NightCard: React.FC<{nights: Night[]; endAt: number}> = ({nights, endAt}) 
 	);
 };
 
-const End: React.FC<{endAt: number}> = ({endAt}) => {
+const End: React.FC<{endAt: number; question?: string}> = ({endAt, question = 'WHICH ROOM WOULD YOU GO BACK TO?'}) => {
 	const f = useCurrentFrame() - endAt;
 	if (f < 0) return null;
 	const show = (at: number) => clamp((f - at) / 14);
 	return (
 		<AbsoluteFill style={{background: '#000', opacity: clamp(f / 8), justifyContent: 'center', alignItems: 'center', textAlign: 'center'}}>
 			<div style={{fontFamily: elite, fontSize: 130, color: PAPER}}>{'THE END'.slice(0, Math.max(0, Math.floor((f - 14) / 4)))}</div>
-			<div style={{fontFamily: anton, fontSize: 70, color: C.red, marginTop: 60, opacity: show(60)}}>WHICH ROOM WOULD YOU GO BACK TO?</div>
+			<div style={{fontFamily: anton, fontSize: 70, color: C.red, marginTop: 60, opacity: show(60)}}>{question}</div>
 			<div style={{fontFamily: elite, fontSize: 46, color: PAPER, marginTop: 26, opacity: 0.85 * show(90)}}>Tell me in the comments, and subscribe for the next story</div>
 		</AbsoluteFill>
 	);
 };
 
-export const Long: React.FC<LongProps> = ({beats, chunks, nights, endAt, grade, audio}) => (
+export const Long: React.FC<LongProps> = ({beats, chunks, nights, endAt, grade, audio, question}) => (
 	<Gfx.Provider value={2}>
 		<AbsoluteFill style={{background: '#000'}}>
 			{beats.map((b, i) => (
@@ -200,18 +222,18 @@ export const Long: React.FC<LongProps> = ({beats, chunks, nights, endAt, grade, 
 			<AbsoluteFill style={{background: 'radial-gradient(ellipse at 50% 46%, rgba(0,0,0,0) 52%, rgba(0,0,0,0.5) 100%), linear-gradient(rgba(0,0,0,0) 70%, rgba(0,0,0,0.5) 100%)'}} />
 			<NightCard nights={nights} endAt={endAt} />
 			<Subtitles chunks={chunks} />
-			<End endAt={endAt} />
+			<End endAt={endAt} question={question} />
 			{audio ? <Audio src={staticFile(audio)} /> : null}
 		</AbsoluteFill>
 	</Gfx.Provider>
 );
 
 /** The thumbnail (1280x720): the corridor, the dead man, and three short lines. */
-export const LongThumb: React.FC<LongProps> = ({thumb}) => (
+export const LongThumb: React.FC<LongProps> = ({thumb, thumbBeat}) => (
 	<Gfx.Provider value={2}>
 		<AbsoluteFill style={{background: '#000', overflow: 'hidden'}}>
 			<div style={{position: 'absolute', left: 0, top: 0, width: LW, height: LH, transform: 'scale(0.6667) translateX(330px)', transformOrigin: '0 0'}}>
-				<WideBeat b={{from: 0, duration: 90, scene: 'hallway', p: {light: 'on', zombie: true}, cam: 'still', tone: 'night', rain: false, fog: false, flashlight: false, alarm: false, cutIn: false, cutOut: false, hits: [], seed: 5, place: 3, shot: 1}} />
+				<WideBeat b={{from: 0, duration: 90, scene: 'hallway', p: {light: 'on', zombie: true}, cam: 'still', tone: 'night', rain: false, fog: false, flashlight: false, alarm: false, cutIn: false, cutOut: false, hits: [], seed: 5, place: 3, shot: 1, ...thumbBeat}} />
 			</div>
 			<AbsoluteFill style={{background: 'linear-gradient(90deg, #050308 0%, #050308 18%, rgba(5,3,8,0.82) 38%, rgba(5,3,8,0) 62%)'}} />
 			<div style={{position: 'absolute', left: 50, top: 0, bottom: 0, display: 'flex', flexDirection: 'column', justifyContent: 'center'}}>

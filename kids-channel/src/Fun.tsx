@@ -2,7 +2,7 @@ import React from 'react';
 import {AbsoluteFill, interpolate, spring, useCurrentFrame, useVideoConfig} from 'remotion';
 import {Background, Birds, Cloud, LEAVES, Land, LandColors, Look, PopWord, RAINBOW, Weather, blinkAt, textStyle} from './common';
 import {Gfx} from './rich/kit';
-import {RichPlace, hasPlace} from './rich/places';
+import {Blanket, RichPlace, hasPlace} from './rich/places';
 import {Pose} from './critter';
 import {Character, EggView, Hero, HeroView, Pop, SpeechBubble} from './hero';
 import {Icon} from './library';
@@ -935,6 +935,7 @@ export const StoryScene: React.FC<{scene: Extract<FunScene, {type: 'story'}>}> =
 					</div>
 				);
 			})}
+			{gfx === 2 && scene.bg === 'bedroom' && scene.actors.some((a, i) => a.size === 300 && poses[i].x > 1400) ? <Blanket /> : null}
 			{scene.bubbles.map((b, i) => {
 				if (frame < b.at || frame >= b.until) return null;
 				const a = scene.actors[b.actor];

@@ -1,0 +1,1143 @@
+{
+ "id": "bayloop",
+ "title": "30 Nights on a Train That Can't Stop. The Dead Can Feel the Rails",
+ "thumb": [
+  "30 NIGHTS",
+  "ON A TRAIN",
+  "THAT CAN'T STOP"
+ ],
+ "question": "WOULD YOU HAVE STOPPED FOR NELL?",
+ "opening": "Two hundred on the track",
+ "summary": "When the outbreak starts, a night train driver learns the one rule of the Bay Loop: if the train stops for ninety seconds, the dead will feel it in the rails. So she doesn't stop. But on every lap, somebody she has never met keeps turning the signals green.",
+ "narrator": "grace",
+ "ambience": "wind",
+ "grade": "#4a6a8a",
+ "thumbBeat": {
+  "scene": "cab",
+  "p": {
+   "zombies": 20
+  },
+  "shot": 0
+ },
+ "cast": {
+  "ines": {
+   "skin": "tan",
+   "hair": "black",
+   "style": "ponytail",
+   "outfit": "uniform",
+   "color": "blue"
+  },
+  "abbot": {
+   "skin": "dark",
+   "hair": "grey",
+   "style": "cap",
+   "outfit": "uniform",
+   "color": "red",
+   "age": "old"
+  },
+  "posy": {
+   "skin": "light",
+   "hair": "red",
+   "style": "curly",
+   "outfit": "overalls",
+   "color": "yellow",
+   "age": "child"
+  },
+  "nell": {
+   "skin": "brown",
+   "hair": "black",
+   "style": "bun",
+   "outfit": "cardigan",
+   "color": "orange"
+  },
+  "crane": {
+   "skin": "light",
+   "hair": "grey",
+   "style": "short",
+   "outfit": "coat",
+   "color": "grey",
+   "age": "old",
+   "beard": true
+  },
+  "man": {
+   "skin": "brown",
+   "hair": "black",
+   "style": "beanie",
+   "outfit": "hoodie",
+   "color": "green"
+  },
+  "other": {
+   "skin": "light",
+   "hair": "white",
+   "style": "scarf",
+   "outfit": "coat",
+   "color": "purple",
+   "age": "old"
+  }
+ },
+ "beats": [
+  {
+   "scene": "cab",
+   "text": "Two hundred dead people were standing on the track.",
+   "hl": [
+    "Two hundred"
+   ],
+   "zombies": 26,
+   "cam": "push",
+   "sfx": [
+    "groan@0.4"
+   ]
+  },
+  {
+   "scene": "cab",
+   "text": "I was driving straight at them. And I couldn't stop.",
+   "hl": [
+    "couldn't stop"
+   ],
+   "zombies": 26,
+   "shot": 1,
+   "who": [
+    "ines:back"
+   ],
+   "cam": "push"
+  },
+  {
+   "scene": "train_car",
+   "text": "Behind me, thirty-one people were holding their breath.",
+   "hl": [
+    "holding their breath"
+   ],
+   "who": [
+    "posy:cover",
+    "abbot:stand",
+    "man:cover"
+   ],
+   "light": "flicker"
+  },
+  {
+   "scene": "cab",
+   "text": "And somewhere in the dark ahead, somebody turned the light green.",
+   "hl": [
+    "green"
+   ],
+   "signal": "green",
+   "cam": "push",
+   "sfx": [
+    "click@1.6"
+   ]
+  },
+  {
+   "scene": "rail",
+   "text": "I drove the Bay Loop. One round track, sixty miles long, with no end.",
+   "hl": [
+    "no end"
+   ],
+   "sea": true,
+   "cars": 3,
+   "cam": "pull"
+  },
+  {
+   "scene": "rail",
+   "text": "For thirty nights, that train did not stop. This is why.",
+   "hl": [
+    "did not stop"
+   ],
+   "bridge": true,
+   "cars": 3,
+   "hold": 0.8
+  },
+  {
+   "scene": "rail",
+   "text": "It was the last train on a Friday. I was eleven minutes late, and I was upset about it.",
+   "hl": [
+    "eleven minutes late"
+   ],
+   "night": 1,
+   "chapter": "The last train",
+   "cars": 3,
+   "cam": "left"
+  },
+  {
+   "scene": "train_car",
+   "text": "At Fenwick the platform was full. But nobody was pushing, and nobody was looking at a phone.",
+   "hl": [
+    "nobody"
+   ],
+   "who": [
+    "abbot:stand:calm"
+   ],
+   "zombies": 2,
+   "shot": 1
+  },
+  {
+   "scene": "train_car",
+   "text": "Then they turned around. All of them. Together.",
+   "hl": [
+    "Together"
+   ],
+   "zombies": 2,
+   "light": "flicker",
+   "sfx": [
+    "bang@1.9"
+   ]
+  },
+  {
+   "scene": "cab",
+   "text": "I have never closed a set of doors so fast in my life.",
+   "hl": [
+    "never"
+   ],
+   "who": [
+    "ines:reach"
+   ],
+   "cam": "push",
+   "sfx": [
+    "thud@0.5"
+   ]
+  },
+  {
+   "scene": "train_car",
+   "text": "Mr. Abbot, the conductor, came up to the front. Forty-one years on the railway. He straightened his tie.",
+   "hl": [
+    "straightened his tie"
+   ],
+   "who": [
+    "abbot:stand:calm"
+   ],
+   "shot": 1
+  },
+  {
+   "scene": "train_car",
+   "text": "Driver. We appear to have left some passengers behind.",
+   "speaker": "okafor",
+   "who": [
+    "abbot:stand:calm"
+   ]
+  },
+  {
+   "scene": "cab",
+   "text": "I told him to sit down.",
+   "who": [
+    "ines:back"
+   ],
+   "hold": 0.9
+  },
+  {
+   "scene": "rail",
+   "text": "I stopped once that night. Just once, out by the marsh, to think.",
+   "hl": [
+    "stopped once"
+   ],
+   "stopped": true,
+   "cars": 3,
+   "cam": "still"
+  },
+  {
+   "scene": "rail",
+   "text": "After ninety seconds, the rails began to hum.",
+   "hl": [
+    "ninety seconds"
+   ],
+   "stopped": true,
+   "cars": 2,
+   "shot": 1,
+   "zombies": 3,
+   "cam": "push",
+   "sfx": [
+    "buzz@0.6"
+   ]
+  },
+  {
+   "scene": "rail",
+   "text": "The dead could feel us. Sixty miles of steel, and every one of them had a hand on it.",
+   "hl": [
+    "feel us"
+   ],
+   "stopped": true,
+   "zombies": 9,
+   "cam": "pull",
+   "sfx": [
+    "groan@1.5"
+   ]
+  },
+  {
+   "scene": "cab",
+   "text": "So I pushed the handle forward. And I didn't pull it back.",
+   "hl": [
+    "didn't pull it back"
+   ],
+   "who": [
+    "ines:back:calm"
+   ],
+   "shot": 1,
+   "sfx": [
+    "thud@0.6"
+   ]
+  },
+  {
+   "scene": "rail",
+   "text": "One lap took eighty minutes. You'd be amazed what starts to feel normal.",
+   "hl": [
+    "eighty minutes"
+   ],
+   "night": 4,
+   "chapter": "The green light",
+   "sea": true,
+   "cars": 3
+  },
+  {
+   "scene": "train_car",
+   "text": "Mr. Abbot still checked the tickets. Every morning. He said standards mattered.",
+   "hl": [
+    "checked the tickets"
+   ],
+   "who": [
+    "abbot:stand:calm:note",
+    "man:sit:calm"
+   ],
+   "dawn": true
+  },
+  {
+   "scene": "train_car",
+   "text": "A girl called Posy drew a line on the window for every lap. By Thursday she needed another window.",
+   "hl": [
+    "a line on the window"
+   ],
+   "who": [
+    "posy:reach:happy"
+   ],
+   "laps": true,
+   "shot": 1
+  },
+  {
+   "scene": "cab",
+   "text": "But something bothered me. The signals.",
+   "hl": [
+    "The signals"
+   ],
+   "signal": "green",
+   "cam": "push"
+  },
+  {
+   "scene": "cab",
+   "text": "When a railway dies, every signal drops to red. Ours were green. All of them. Every lap.",
+   "hl": [
+    "drops to red"
+   ],
+   "signal": "red",
+   "shot": 1
+  },
+  {
+   "scene": "levers",
+   "text": "Signals don't turn green by themselves. Somebody has to pull a lever.",
+   "hl": [
+    "Somebody"
+   ],
+   "cam": "left",
+   "sfx": [
+    "creak@2.0"
+   ]
+  },
+  {
+   "scene": "signal_box",
+   "text": "So the next time around, I looked up. One signal box. One lamp.",
+   "hl": [
+    "One lamp"
+   ],
+   "zombies": 5,
+   "cam": "push"
+  },
+  {
+   "scene": "signal_box",
+   "text": "And a woman at the window, with her hand in the air.",
+   "hl": [
+    "a woman"
+   ],
+   "nell": "nell:reach:calm",
+   "shot": 1,
+   "zombies": 5,
+   "cam": "push"
+  },
+  {
+   "scene": "signal_box",
+   "text": "I flashed my headlight, twice. And her lamp blinked back. Twice.",
+   "hl": [
+    "blinked back"
+   ],
+   "nell": "nell:reach:calm",
+   "blink": true,
+   "shot": 1,
+   "hold": 1.0,
+   "sfx": [
+    "click@1.4",
+    "click@3.2"
+   ]
+  },
+  {
+   "scene": "gauge",
+   "text": "A diesel train does not run on hope. I had looked at the gauge once, and decided not to look again.",
+   "hl": [
+    "does not run on hope"
+   ],
+   "night": 9,
+   "chapter": "Eleven minutes",
+   "level": 0.12
+  },
+  {
+   "scene": "cab",
+   "text": "The fuel was at Harrow Yard. Filling the tank takes eleven minutes.",
+   "hl": [
+    "eleven minutes"
+   ],
+   "who": [
+    "ines:back"
+   ]
+  },
+  {
+   "scene": "rail",
+   "text": "And we had ninety seconds.",
+   "hl": [
+    "ninety seconds"
+   ],
+   "stopped": true,
+   "zombies": 9,
+   "cam": "push",
+   "sfx": [
+    "groan@0.3"
+   ]
+  },
+  {
+   "scene": "train_car",
+   "text": "It was Posy who worked it out. She was lying with her ear on the floor.",
+   "hl": [
+    "Posy"
+   ],
+   "who": [
+    "posy:hide:calm"
+   ],
+   "shot": 1
+  },
+  {
+   "scene": "train_car",
+   "text": "They don't listen to the train. They listen to the rails.",
+   "speaker": "girl",
+   "who": [
+    "posy:whisper:calm",
+    "ines:stand:calm"
+   ]
+  },
+  {
+   "scene": "rail",
+   "text": "So we gave the rails something else to say.",
+   "hl": [
+    "something else"
+   ],
+   "cars": 3,
+   "cam": "pull"
+  },
+  {
+   "scene": "rail",
+   "text": "On the hill above the yard, we let the last carriage go. Empty. Rolling back the way we came.",
+   "hl": [
+    "let the last carriage go"
+   ],
+   "roll": true,
+   "empty": true,
+   "sfx": [
+    "bang@1.2"
+   ]
+  },
+  {
+   "scene": "rail",
+   "text": "Four hundred heads turned. And four hundred dead followed an empty carriage into the sea.",
+   "hl": [
+    "into the sea"
+   ],
+   "roll": true,
+   "empty": true,
+   "zombies": 9,
+   "sea": true,
+   "cam": "left",
+   "sfx": [
+    "groan@0.5"
+   ]
+  },
+  {
+   "scene": "rail",
+   "text": "Mr. Abbot held the hose, and watched his watch.",
+   "stopped": true,
+   "cars": 2,
+   "cam": "still"
+  },
+  {
+   "scene": "train_car",
+   "text": "Eleven minutes exactly. We are departing on time.",
+   "speaker": "okafor",
+   "who": [
+    "abbot:stand:happy:clock"
+   ],
+   "shot": 1
+  },
+  {
+   "scene": "train_car",
+   "text": "I have never seen a man so proud.",
+   "hl": [
+    "proud"
+   ],
+   "who": [
+    "posy:stand:happy",
+    "abbot:stand:happy"
+   ],
+   "hold": 0.8
+  },
+  {
+   "scene": "signal_box",
+   "text": "The woman in the signal box had no radio. But she had bedsheets, and a pot of paint.",
+   "hl": [
+    "bedsheets"
+   ],
+   "night": 14,
+   "chapter": "One word a lap",
+   "nell": "nell:stand:calm",
+   "zombies": 6
+  },
+  {
+   "scene": "signal_box",
+   "text": "At forty miles an hour, I could read one word. So we got one word a lap.",
+   "hl": [
+    "one word a lap"
+   ],
+   "nell": "nell:stand:happy",
+   "sheet": "HELLO",
+   "zombies": 6,
+   "cam": "push"
+  },
+  {
+   "scene": "rail",
+   "text": "Eighty minutes of dark. Then the next one.",
+   "bridge": true,
+   "cars": 2,
+   "cam": "right"
+  },
+  {
+   "scene": "signal_box",
+   "text": "Alone.",
+   "hl": [
+    "Alone"
+   ],
+   "nell": "nell:stand:sad",
+   "sheet": "ALONE",
+   "zombies": 6,
+   "shot": 1,
+   "cam": "push",
+   "hold": 1.2
+  },
+  {
+   "scene": "train_car",
+   "text": "Posy painted our answer on a blanket, and we hung it out of the window.",
+   "hl": [
+    "our answer"
+   ],
+   "who": [
+    "posy:reach:happy"
+   ],
+   "blanket": "NOT ALONE",
+   "shot": 0,
+   "hold": 0.8
+  },
+  {
+   "scene": "signal_box",
+   "text": "It took a whole night to learn her name. It was Nell.",
+   "hl": [
+    "Nell"
+   ],
+   "nell": "nell:reach:happy",
+   "sheet": "NELL",
+   "zombies": 6
+  },
+  {
+   "scene": "signal_box",
+   "text": "And it took four laps to learn the rest. Food. Is. All. Gone.",
+   "hl": [
+    "All. Gone"
+   ],
+   "nell": "nell:stand:sad",
+   "sheet": "GONE",
+   "zombies": 8,
+   "shot": 1,
+   "cam": "push"
+  },
+  {
+   "scene": "train_car",
+   "text": "Everyone on that train was alive because of her. And we passed her window eighteen times a day.",
+   "hl": [
+    "because of her"
+   ],
+   "who": [
+    "man:sit:sad",
+    "ines:stand:sad",
+    "posy:sit:sad"
+   ],
+   "light": "flicker"
+  },
+  {
+   "scene": "train_car",
+   "text": "So Mr. Abbot leaned out of the door with a bag of sandwiches.",
+   "hl": [
+    "sandwiches"
+   ],
+   "who": [
+    "abbot:point:calm:bag"
+   ],
+   "shot": 1
+  },
+  {
+   "scene": "signal_box",
+   "text": "He missed. He missed for eleven laps.",
+   "hl": [
+    "eleven laps"
+   ],
+   "nell": "nell:cover:sad",
+   "zombies": 8,
+   "cam": "left"
+  },
+  {
+   "scene": "signal_box",
+   "text": "The twelfth one went straight through her window.",
+   "hl": [
+    "straight through"
+   ],
+   "nell": "nell:reach:happy",
+   "shot": 1,
+   "zombies": 8,
+   "sfx": [
+    "glass@1.0"
+   ]
+  },
+  {
+   "scene": "train_car",
+   "text": "You could have heard the cheering from the sea. So could they. We didn't care.",
+   "hl": [
+    "cheering"
+   ],
+   "who": [
+    "posy:reach:happy",
+    "abbot:reach:happy",
+    "man:reach:happy"
+   ],
+   "hold": 0.7
+  },
+  {
+   "scene": "train_car",
+   "text": "Mr. Crane, in carriage two, always wore gloves. Even at noon. Even to eat.",
+   "hl": [
+    "gloves"
+   ],
+   "night": 20,
+   "chapter": "Carriage two",
+   "who": [
+    "crane:sit:calm"
+   ],
+   "alone": true
+  },
+  {
+   "scene": "train_car",
+   "text": "On the twentieth night, Posy asked him why his fingers were grey.",
+   "hl": [
+    "grey"
+   ],
+   "who": [
+    "posy:stand:calm",
+    "crane:sit:sad"
+   ],
+   "light": "flicker",
+   "shot": 1
+  },
+  {
+   "scene": "train_car",
+   "text": "He had been bitten on the platform, on the very first night. It was slow. It was taking its time.",
+   "hl": [
+    "bitten"
+   ],
+   "who": [
+    "crane:stand:sad"
+   ],
+   "alone": true,
+   "light": "flicker",
+   "cam": "push",
+   "sfx": [
+    "heartbeat@0.5"
+   ]
+  },
+  {
+   "scene": "train_car",
+   "text": "If I had told you, you'd have put me off the train.",
+   "speaker": "hale",
+   "who": [
+    "crane:stand:sad",
+    "ines:stand:scared"
+   ]
+  },
+  {
+   "scene": "cab",
+   "text": "He was right. I would have.",
+   "hl": [
+    "I would have"
+   ],
+   "who": [
+    "ines:back:sad"
+   ],
+   "hold": 0.9
+  },
+  {
+   "scene": "train_car",
+   "text": "He asked for the last carriage, and a lock on the door. And he asked us to leave the light on.",
+   "hl": [
+    "leave the light on"
+   ],
+   "who": [
+    "crane:back:sad"
+   ],
+   "alone": true,
+   "shot": 1,
+   "sfx": [
+    "click@2.2"
+   ]
+  },
+  {
+   "scene": "rail",
+   "text": "So we did.",
+   "cars": 2,
+   "cam": "right",
+   "hold": 0.9
+  },
+  {
+   "scene": "signal_box",
+   "text": "Nell's sheet said one word. Bridge.",
+   "hl": [
+    "Bridge"
+   ],
+   "night": 26,
+   "chapter": "Breaking",
+   "nell": "nell:point:scared",
+   "sheet": "BRIDGE",
+   "zombies": 10,
+   "cam": "push"
+  },
+  {
+   "scene": "signal_box",
+   "text": "I drove eighty minutes with that word in my head. And the next one was breaking.",
+   "hl": [
+    "breaking"
+   ],
+   "nell": "nell:cover:scared",
+   "sheet": "BREAKING",
+   "zombies": 10,
+   "shot": 1,
+   "sfx": [
+    "creak@2.6"
+   ]
+  },
+  {
+   "scene": "rail",
+   "text": "Thousands of dead feet had crossed it, night after night. One of its legs was already in the water.",
+   "hl": [
+    "already in the water"
+   ],
+   "bridge": true,
+   "broken": true,
+   "cars": 2,
+   "zombies": 0,
+   "cam": "left",
+   "sfx": [
+    "creak@1.0"
+   ]
+  },
+  {
+   "scene": "rail",
+   "text": "We had four nights, if we were lucky. After that, the loop wasn't a loop anymore.",
+   "hl": [
+    "wasn't a loop"
+   ],
+   "bridge": true,
+   "cars": 2,
+   "cam": "push"
+  },
+  {
+   "scene": "levers",
+   "text": "There was another way. An old mine line, north, up into the mountains. One lever could send us there.",
+   "hl": [
+    "One lever"
+   ],
+   "cam": "push"
+  },
+  {
+   "scene": "levers",
+   "text": "But that lever is on a spring. Somebody has to hold it down, until the last wheel has passed.",
+   "hl": [
+    "hold it down"
+   ],
+   "who": [
+    "nell:point:scared"
+   ],
+   "shot": 0
+  },
+  {
+   "scene": "signal_box",
+   "text": "The lever was in Nell's signal box. So her next word was go.",
+   "hl": [
+    "go"
+   ],
+   "nell": "nell:stand:calm",
+   "sheet": "GO",
+   "zombies": 10,
+   "cam": "push",
+   "hold": 1.0
+  },
+  {
+   "scene": "train_car",
+   "text": "We took a vote. It was over in four seconds.",
+   "hl": [
+    "four seconds"
+   ],
+   "night": 30,
+   "chapter": "The lever",
+   "who": [
+    "abbot:reach:calm",
+    "ines:reach:calm",
+    "posy:reach:calm",
+    "man:reach:calm"
+   ]
+  },
+  {
+   "scene": "train_car",
+   "text": "Posy painted the answer. Her biggest letters yet.",
+   "hl": [
+    "the answer"
+   ],
+   "who": [
+    "posy:stand:angry"
+   ],
+   "blanket": "NO",
+   "shot": 0,
+   "hold": 0.9
+  },
+  {
+   "scene": "signal_box",
+   "text": "Forty steps up to that window. Forty steps down. And ninety seconds, before the rails gave us away.",
+   "hl": [
+    "ninety seconds"
+   ],
+   "nell": "nell:stand:scared",
+   "zombies": 11,
+   "cam": "pull"
+  },
+  {
+   "scene": "train_car",
+   "text": "Then somebody knocked on the door of the last carriage. From the inside.",
+   "hl": [
+    "From the inside"
+   ],
+   "who": [
+    "ines:stand:scared"
+   ],
+   "light": "flicker",
+   "sfx": [
+    "knock@0.6",
+    "knock@2.6"
+   ]
+  },
+  {
+   "scene": "train_car",
+   "text": "You need a noise, going the other way. Let me be the noise.",
+   "speaker": "hale",
+   "who": [
+    "crane:stand:calm"
+   ],
+   "alone": true,
+   "shot": 1
+  },
+  {
+   "scene": "train_car",
+   "text": "His arm was grey to the shoulder. But his hand could still hold a bell.",
+   "hl": [
+    "a bell"
+   ],
+   "who": [
+    "crane:stand:calm:bell"
+   ],
+   "alone": true,
+   "shot": 1,
+   "cam": "push"
+  },
+  {
+   "scene": "rail",
+   "text": "We let him go at the top of the hill, with the light on. He rang that bell the whole way down.",
+   "hl": [
+    "the light on"
+   ],
+   "roll": true,
+   "zombies": 4,
+   "cam": "left",
+   "sfx": [
+    "bang@0.6"
+   ]
+  },
+  {
+   "scene": "rail",
+   "text": "And the dead turned around, and followed him. Hundreds of them. I never heard a bell ring like that.",
+   "hl": [
+    "followed him"
+   ],
+   "roll": true,
+   "zombies": 10,
+   "sea": true,
+   "cam": "pull",
+   "sfx": [
+    "groan@0.5"
+   ],
+   "hold": 0.9
+  },
+  {
+   "scene": "cab",
+   "text": "Then, for the first time in thirty nights, I pulled the handle back.",
+   "hl": [
+    "pulled the handle back"
+   ],
+   "stopped": true,
+   "who": [
+    "ines:back:scared"
+   ],
+   "sfx": [
+    "creak@1.8"
+   ]
+  },
+  {
+   "scene": "rail",
+   "text": "The quiet was the worst part.",
+   "hl": [
+    "The quiet"
+   ],
+   "stopped": true,
+   "cars": 1,
+   "cam": "still",
+   "hold": 1.3
+  },
+  {
+   "scene": "signal_box",
+   "text": "Ninety. Mr. Abbot ran up the steps. He was sixty-eight years old.",
+   "hl": [
+    "Ninety"
+   ],
+   "nell": "nell:reach:scared",
+   "red": true,
+   "zombies": 0,
+   "sfx": [
+    "steps@0.8"
+   ]
+  },
+  {
+   "scene": "rail",
+   "text": "Sixty. The rails began to hum.",
+   "hl": [
+    "Sixty"
+   ],
+   "stopped": true,
+   "cars": 1,
+   "zombies": 2,
+   "shot": 1,
+   "sfx": [
+    "buzz@0.6"
+   ]
+  },
+  {
+   "scene": "levers",
+   "text": "Forty. Nell had both hands on the lever, and she would not let go.",
+   "hl": [
+    "Forty"
+   ],
+   "who": [
+    "nell:point:scared",
+    "abbot:stand:scared"
+   ],
+   "cam": "push",
+   "sfx": [
+    "heartbeat@0.4"
+   ]
+  },
+  {
+   "scene": "levers",
+   "text": "If I let go, the line closes. You'll all go onto the bridge.",
+   "speaker": "ava",
+   "who": [
+    "nell:point:scared",
+    "abbot:stand:scared"
+   ],
+   "shot": 1
+  },
+  {
+   "scene": "levers",
+   "text": "Mr. Abbot looked at the lever. Then he took off his tie.",
+   "hl": [
+    "his tie"
+   ],
+   "who": [
+    "nell:point:scared",
+    "abbot:stand:calm"
+   ],
+   "cam": "push",
+   "hold": 0.8
+  },
+  {
+   "scene": "levers",
+   "text": "Forty-one years he had worn it. It took him four seconds to tie the knot.",
+   "hl": [
+    "tie the knot"
+   ],
+   "who": [
+    "nell:stand:happy",
+    "abbot:stand:happy"
+   ],
+   "tied": true,
+   "shot": 1,
+   "hold": 0.7
+  },
+  {
+   "scene": "rail",
+   "text": "Ten. I was already moving.",
+   "hl": [
+    "Ten"
+   ],
+   "cars": 1,
+   "zombies": 8,
+   "cam": "right",
+   "sfx": [
+    "groan@0.4"
+   ]
+  },
+  {
+   "scene": "train_car",
+   "text": "Posy held the door. They jumped.",
+   "hl": [
+    "They jumped"
+   ],
+   "who": [
+    "posy:reach:scared",
+    "nell:run:scared",
+    "abbot:run:scared"
+   ],
+   "light": "flicker",
+   "sfx": [
+    "thud@1.6"
+   ],
+   "hold": 0.9
+  },
+  {
+   "scene": "cab",
+   "text": "And that is when I saw them. Two hundred, on the track, between us and the mountains.",
+   "hl": [
+    "Two hundred"
+   ],
+   "zombies": 26,
+   "cam": "push",
+   "sfx": [
+    "groan@0.5"
+   ]
+  },
+  {
+   "scene": "cab",
+   "text": "I was driving straight at them. And I couldn't stop.",
+   "hl": [
+    "couldn't stop"
+   ],
+   "zombies": 26,
+   "shot": 1,
+   "who": [
+    "ines:back"
+   ],
+   "cam": "push"
+  },
+  {
+   "scene": "rail",
+   "text": "A train weighs three hundred tons. I don't think it noticed.",
+   "hl": [
+    "three hundred tons"
+   ],
+   "cars": 1,
+   "cam": "push",
+   "sfx": [
+    "bang@0.3",
+    "thud@1.1"
+   ],
+   "hold": 0.9
+  },
+  {
+   "scene": "cab",
+   "text": "Then the track went quiet. And far ahead, in the dark, a signal turned green.",
+   "hl": [
+    "a signal turned green"
+   ],
+   "signal": "green",
+   "cam": "push",
+   "sfx": [
+    "click@3.0"
+   ]
+  },
+  {
+   "scene": "train_car",
+   "text": "I looked at Nell. She was standing right behind me.",
+   "hl": [
+    "right behind me"
+   ],
+   "who": [
+    "nell:stand:scared",
+    "ines:stand:scared"
+   ]
+  },
+  {
+   "scene": "train_car",
+   "text": "That isn't mine. That's the next box.",
+   "speaker": "ava",
+   "who": [
+    "nell:stand:scared"
+   ],
+   "shot": 1,
+   "hold": 0.9
+  },
+  {
+   "scene": "signal_box",
+   "text": "Somebody else was up there. Somebody had been there the whole time, keeping the light on, for anyone who came.",
+   "hl": [
+    "Somebody else"
+   ],
+   "nell": "other:stand:calm",
+   "name": "HIGH MINE",
+   "cam": "push"
+  },
+  {
+   "scene": "cab",
+   "text": "So I flashed my headlight. Twice.",
+   "hl": [
+    "Twice"
+   ],
+   "who": [
+    "ines:back:calm"
+   ],
+   "hold": 1.0,
+   "sfx": [
+    "click@1.0",
+    "click@1.5"
+   ]
+  },
+  {
+   "scene": "cab",
+   "text": "And all the way up the mountain, one after another, the lamps blinked back.",
+   "hl": [
+    "blinked back"
+   ],
+   "lamps": true,
+   "cam": "pull",
+   "hold": 2.0
+  }
+ ]
+}

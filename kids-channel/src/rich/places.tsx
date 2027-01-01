@@ -192,6 +192,7 @@ const CLOUD: Record<Time, [string, string, string]> = {day: ['#ffffff', '#e3eefa
 
 const Sky: React.FC<{time: Time; season: Season; seed: number}> = ({time, season, seed}) => {
 	const frame = useCurrentFrame();
+	const {moonless} = React.useContext(Look);
 	const sunX = [1640, 300, 1420][seed % 3];
 	const stops = time === 'dusk' ? '#4b3f8f 0%, #a04f93 26%, #f0785f 50%, #ffb765 66%, #ffe3a0 78%' : time === 'night' ? '#070d33 0%, #152258 38%, #2f4590 66%, #5a6fb8 82%' : time === 'rain' ? '#5d7189 0%, #8b9db3 45%, #bccada 75%' : SKY[season][seed % SKY[season].length];
 	const c = CLOUD[time];
@@ -213,9 +214,8 @@ const Sky: React.FC<{time: Time; season: Season; seed: number}> = ({time, season
 							const o = 0.35 + 0.65 * Math.abs(Math.sin(frame / (16 + (i % 7) * 4) + i));
 							return i % 9 === 0 ? <path key={i} d={`M${x} ${y - r * 4} Q${x} ${y} ${x + r * 4} ${y} Q${x} ${y} ${x} ${y + r * 4} Q${x} ${y} ${x - r * 4} ${y} Q${x} ${y} ${x} ${y - r * 4}Z`} fill="#fffbe0" opacity={o} /> : <circle key={i} cx={x} cy={y} r={r} fill={i % 4 ? '#fffbe0' : '#cfe0ff'} opacity={o} />;
 						})}
-						<circle cx={1640} cy={190} r={390} fill="url(#moonGlow)" />
-						<circle cx={1640} cy={190} r={104} fill="url(#moon)" />
-						{[[1605, 160, 20], [1672, 214, 26], [1618, 236, 13], [1680, 150, 11]].map(([x, y, r]) => <ellipse key={x} cx={x} cy={y} rx={r} ry={r * 0.88} fill="#d9c28c" opacity={0.5} />)}
+						{moonless ? null : <><circle cx={1640} cy={190} r={390} fill="url(#moonGlow)" /><circle cx={1640} cy={190} r={104} fill="url(#moon)" /></>}
+						{moonless ? null : [[1605, 160, 20], [1672, 214, 26], [1618, 236, 13], [1680, 150, 11]].map(([x, y, r]) => <ellipse key={x} cx={x} cy={y} rx={r} ry={r * 0.88} fill="#d9c28c" opacity={0.5} />)}
 						{frame % 260 < 34 ? <path d={`M${400 + (frame % 260) * 20} ${90 + (frame % 260) * 7} l-150 -52`} stroke="#fff8d8" strokeWidth={4} strokeLinecap="round" opacity={1 - (frame % 260) / 34} /> : null}
 					</>
 				) : time === 'dusk' ? (
@@ -238,7 +238,8 @@ const Sky: React.FC<{time: Time; season: Season; seed: number}> = ({time, season
 
 // ---------------------------------------------------------------- the world: hills, grass and light shared by the outdoor places
 const FLOWERS = ['#ff6fa8', '#ffffff', '#ffb52e', '#b07cff', '#ff5b5b'];
-const World: React.FC<{time?: Time; season: Season; seed: number; woods?: boolean; flowers?: number; back?: React.ReactNode; near?: React.ReactNode; children?: React.ReactNode}> = ({time = 'day', season, seed, woods, flowers = 15, back, near, children}) => {
+const World: React.FC<{time?: Time; season: Season; seed: number; woods?: boolean; flowers?: number; back?: React.ReactNode; near?: React.ReactNode; children?: React.ReactNode}> = ({time: asked = 'day', season, seed, woods, flowers = 15, back, near, children}) => {
+	const time: Time = React.useContext(Look).night ? 'night' : asked; // the sleep video: it is night in every place
 	const frame = useCurrentFrame();
 	const [lc, la] = time === 'dusk' && season === 'winter' ? SNOW_DUSK : LIGHT[time];
 	const t = (c: string) => (la ? blend(c, lc, la) : c);
@@ -506,7 +507,7 @@ const Beach: React.FC<{seed: number}> = ({seed}) => {
 	const wave = (y: number, amp: number, sp: number, k: number) => `M-80 ${y} ${range(17).map((i) => `Q${-80 + i * 130 + 65} ${y + Math.sin(frame / sp + i * 1.7 + k) * amp - amp} ${-80 + (i + 1) * 130} ${y}`).join(' ')}`;
 	return (
 		<AbsoluteFill>
-			<Sky time="day" season="summer" seed={seed} />
+			<Sky time={React.useContext(Look).night ? 'night' : 'day'} season="summer" seed={seed} />
 			<Full>
 				<defs>
 					<Lin id="sea" stops={['#2b8fd6', '#37b3e2', '#7fe0dc']} /><Lin id="beach" stops={['#ffeec2', '#f8d995', '#e2b468']} /><Lin id="wet" stops={['#d9b478', '#efd097']} />
@@ -559,6 +560,7 @@ const Beach: React.FC<{seed: number}> = ({seed}) => {
 					return <path key={i} d={`M${x - 34} ${y - f} Q${x - 16} ${y - 13 - f * 0.4} ${x} ${y} Q${x + 16} ${y - 13 - f * 0.4} ${x + 34} ${y - f} Q${x + 14} ${y - 3} ${x} ${y + 7} Q${x - 14} ${y - 3} ${x - 34} ${y - f}Z`} fill="#ffffff" />;
 				})}
 			</Full>
+			{React.useContext(Look).night ? <AbsoluteFill style={{background: '#3d4fa8', mixBlendMode: 'multiply', opacity: 0.85}} /> : null}
 		</AbsoluteFill>
 	);
 };
@@ -642,13 +644,13 @@ const Bedroom: React.FC = () => {
 				<g>
 					<rect x={740} y={130} width={440} height={400} rx={24} fill="url(#woodV)" /><rect x={760} y={150} width={400} height={360} rx={12} fill="url(#pane)" />
 					{range(22).map((i) => <circle key={i} cx={776 + hash(i) * 368} cy={164 + hash(i + 7) * 300} r={1.6 + hash(i + 3) * 2.6} fill="#fffbe0" opacity={0.35 + 0.65 * Math.abs(Math.sin(frame / 22 + i))} />)}
-					<circle cx={1062} cy={246} r={86} fill="#e6ecff" opacity={0.16} /><circle cx={1062} cy={246} r={50} fill="url(#moon)" /><ellipse cx={1046} cy={236} rx={9} ry={8} fill="#d9c28c" opacity={0.5} /><ellipse cx={1078} cy={262} rx={12} ry={10} fill="#d9c28c" opacity={0.5} />
+					{React.useContext(Look).moonless ? null : <><circle cx={1062} cy={246} r={86} fill="#e6ecff" opacity={0.16} /><circle cx={1062} cy={246} r={50} fill="url(#moon)" /><ellipse cx={1046} cy={236} rx={9} ry={8} fill="#d9c28c" opacity={0.5} /><ellipse cx={1078} cy={262} rx={12} ry={10} fill="#d9c28c" opacity={0.5} /></>}
 					<path d="M760 460 Q860 404 960 452 T1160 440 V510 H760Z" fill="#15245e" />
 					<path d="M960 150 V510 M760 330 H1160" stroke="url(#woodV)" strokeWidth={14} /><rect x={724} y={522} width={472} height={24} rx={10} fill="url(#woodV)" />
 					{[0, 1].map((s) => <path key={s} d={s ? 'M1236 112 H1076 C1108 260 1112 400 1150 560 Q1190 574 1236 560Z' : 'M684 112 H844 C812 260 808 400 770 560 Q730 574 684 560Z'} fill="url(#cur)" />)}
 					<path d="M660 104 H1260" stroke="#e0b070" strokeWidth={15} strokeLinecap="round" /><circle cx={656} cy={104} r={14} fill="#ffd98a" /><circle cx={1264} cy={104} r={14} fill="#ffd98a" />
 				</g>
-				<path d="M790 520 H1130 L1290 1080 H560Z" fill="url(#moonbeam)" />
+				{React.useContext(Look).moonless ? null : <path d="M790 520 H1130 L1290 1080 H560Z" fill="url(#moonbeam)" />}
 				<path d="M-10 30 Q330 120 660 50 T1300 50 T1940 40" fill="none" stroke="#4a3a70" strokeWidth={4} />
 				{range(15).map((i) => { const x = 40 + i * 132; const y = 62 + Math.sin(x / 208 - 0.2) * 24; const o = 0.65 + 0.35 * Math.sin(frame / 15 + i * 1.3); const c = ['#ffd66b', '#ff9fc0', '#9fd8ff', '#b8f09a'][i % 4]; return <g key={i} opacity={o}><circle cx={x} cy={y + 14} r={24} fill={c} opacity={0.22} /><ellipse cx={x} cy={y + 14} rx={9} ry={12} fill={c} /><circle cx={x + 3} cy={y + 10} r={3} fill="#fff" /></g>; })}
 				<ellipse cx={940} cy={972} rx={440} ry={78} fill="url(#rug)" /><ellipse cx={940} cy={970} rx={350} ry={58} fill="#ffd7e6" /><ellipse cx={940} cy={968} rx={250} ry={38} fill="#ffa6c8" />
@@ -672,6 +674,15 @@ const Bedroom: React.FC = () => {
 		</AbsoluteFill>
 	);
 };
+
+/** The blanket over somebody who lies in the bed of the bedroom (actor at x 1430, y 865, size 300). */
+export const Blanket: React.FC = () => (
+	<AbsoluteFill><Full><g transform="translate(1262 560)">
+		<path d="M66 196 Q110 160 168 168 Q330 146 612 166 Q640 176 636 290 Q360 318 68 300 Q58 240 66 196Z" fill="url(#quilt)" />
+		<path d="M62 200 Q110 158 168 166 Q240 156 300 158 Q306 184 296 204 Q180 196 68 226 Q58 214 62 200Z" fill="#cfe3ff" />
+		{range(12).map((i) => { const [x, y] = [120 + (i % 6) * 88 + (i > 5 ? 30 : 0), 232 + Math.floor(i / 6) * 44 - (i % 6) * 4]; return <path key={i} d={`M${x} ${y - 15} l5 10 l11 1 l-8 8 l2 11 l-10 -5 l-10 5 l2 -11 l-8 -8 l11 -1Z`} fill="#ffe27a" />; })}
+	</g></Full></AbsoluteFill>
+);
 
 /** The rich version of a place. The party room keeps its own look (it is only used by the old dance videos). */
 export const hasPlace = (bg: string) => bg !== 'party';
@@ -700,7 +711,9 @@ const Playtrees: React.FC = () => <g><Tree x={760} y={870} s={0.5} seed={4} /><T
 
 // ---------------------------------------------------------------- in front of the characters
 /** Weather, light and things close to the lens, drawn over the characters (but under the big words). */
-export const RichFront: React.FC<{bg: Bg}> = ({bg}) => {
+export const RichFront: React.FC<{bg: Bg}> = ({bg: asked}) => {
+	const {night} = React.useContext(Look);
+	const bg: Bg = night && !['bedroom', 'beach', 'underwater'].includes(asked) ? 'night' : asked;
 	const frame = useCurrentFrame();
 	const {season} = React.useContext(Look);
 	const drift = Math.sin(frame / 240) * 60;

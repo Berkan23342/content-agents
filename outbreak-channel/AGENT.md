@@ -127,6 +127,14 @@ pictures with the story, not after it: before writing, decide the 2-5 places it 
 - The ready-made scenes below are still good for what they really show (a stairwell, a lift, the roof, a street).
 - Look at each beat once more at the end: **with the sound off, would a stranger understand what is happening?**
 
+## What YouTube pays for (since 2027-01-01)
+
+YouTube does not pay for templated storylines or for disturbing themes without a real story, and it judges the whole
+channel. So a new story never repeats the skeleton of the last ones. "Someone alone in a building has one rule; a voice or
+a stranger breaks it; the rule turns out to be backwards" has been told many times: do not use it again for now. Change the
+situation, what the hero wants, and how it ends. Danger must always serve the story: a person wants something, decides,
+and the decision changes the ending. Titles and covers show only what really happens.
+
 ## Writing rules
 
 - **Voice:** first person, past tense ("I"), in the narrator's voice (a `found` recording may be present tense). Short

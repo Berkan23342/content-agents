@@ -1,0 +1,1763 @@
+{
+ "title": "The Moon in the Pond",
+ "video": "Little Bear Carries the Moon Home 🌙 {minutes} Minute Calm Bedtime Story for Kids | Bubbly Kids TV",
+ "summary": "One night the moon slips out of the sky and lands in a pond. Little Bear only wanted to say goodnight, so he carries it home, past the farm, the forest and the sea.",
+ "cast": [
+  "bear",
+  "fullmoon"
+ ],
+ "season": "summer",
+ "approved": false,
+ "thumb": {
+  "title": "Who Lost the Moon?",
+  "badge": "Bedtime Story"
+ },
+ "chapters": [
+  {
+   "title": "The night without a moon",
+   "shots": [
+    {
+     "bg": "bedroom",
+     "actors": [
+      {
+       "name": "bear",
+       "x": 960
+      }
+     ],
+     "props": [],
+     "steps": [
+      {
+       "say": "Once, not very long ago, there was a little bear who said goodnight to the moon.",
+       "slow": true,
+       "gap": 0.6
+      },
+      {
+       "say": "He did it every single evening. He brushed his teeth. He found his blanket. And then he looked up.",
+       "slow": true,
+       "gap": 0.6
+      },
+      {
+       "line": "bear",
+       "text": "Goodnight, moon.",
+       "gap": 0.6,
+       "act": "wave"
+      },
+      {
+       "say": "And the moon would shine on his floor, as soft as milk.",
+       "slow": true,
+       "gap": 0.6
+      },
+      {
+       "pause": 1
+      },
+      {
+       "say": "But tonight, when Little Bear looked up, the floor was dark.",
+       "slow": true,
+       "gap": 0.6
+      },
+      {
+       "say": "He looked out of the window, to the left. He looked out of the window, to the right.",
+       "slow": true,
+       "gap": 0.6
+      },
+      {
+       "say": "There were stars. There were clouds. But there was no moon.",
+       "slow": true,
+       "gap": 0.6
+      },
+      {
+       "line": "bear",
+       "text": "Oh. Where did you go?",
+       "gap": 0.6
+      },
+      {
+       "pause": 1
+      },
+      {
+       "say": "Little Bear was not frightened. But he did wonder.",
+       "slow": true,
+       "gap": 0.6
+      },
+      {
+       "say": "What if the moon was lost? What if nobody had told the moon goodnight?",
+       "slow": true,
+       "gap": 0.6
+      },
+      {
+       "line": "bear",
+       "text": "I wish I could find you. I only want to say goodnight.",
+       "gap": 0.6
+      },
+      {
+       "say": "So he opened the door, and he went outside, very quietly, to look.",
+       "slow": true,
+       "gap": 0.6
+      }
+     ],
+     "tail": 2.0
+    },
+    {
+     "bg": "garden",
+     "actors": [
+      {
+       "name": "bear",
+       "x": -250
+      }
+     ],
+     "props": [],
+     "steps": [
+      {
+       "move": "bear",
+       "x": 760,
+       "dur": 11
+      },
+      {
+       "say": "The grass was cool. The air was warm. And the whole garden was the colour of blueberries.",
+       "slow": true,
+       "gap": 0.6
+      },
+      {
+       "say": "Little Bear walked slowly, because there was no hurry. One step. And another step. And another.",
+       "slow": true,
+       "gap": 0.6
+      },
+      {
+       "say": "Behind him, the little house grew smaller. In front of him, the path was quiet.",
+       "slow": true,
+       "gap": 0.6
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "say": "And then, far away, between the trees, he saw a tiny glow.",
+       "slow": true,
+       "gap": 0.6
+      }
+     ],
+     "tail": 2.0
+    }
+   ]
+  },
+  {
+   "title": "A light in the pond",
+   "shots": [
+    {
+     "bg": "pond",
+     "actors": [
+      {
+       "name": "bear",
+       "x": -250
+      },
+      {
+       "name": "frog",
+       "x": 1500
+      }
+     ],
+     "props": [
+      {
+       "id": "m",
+       "icon": "fullmoon",
+       "x": 1120,
+       "y": 800,
+       "size": 170,
+       "float": true
+      }
+     ],
+     "steps": [
+      {
+       "move": "bear",
+       "x": 640,
+       "dur": 9
+      },
+      {
+       "say": "The glow was coming from the pond.",
+       "slow": true,
+       "gap": 0.6
+      },
+      {
+       "say": "Frog was standing at the edge, with his feet in the water, looking at something round.",
+       "slow": true,
+       "gap": 0.6
+      },
+      {
+       "line": "frog",
+       "text": "Good evening, Little Bear. Something has fallen into my pond. I think it is yours.",
+       "gap": 0.6
+      },
+      {
+       "pause": 0.8
+      },
+      {
+       "say": "Little Bear looked down. And there, in the shallow water, between two lily pads, was the moon.",
+       "slow": true,
+       "gap": 0.6
+      },
+      {
+       "say": "It was much smaller than he had expected. It was about as big as a cushion.",
+       "slow": true,
+       "gap": 0.6
+      },
+      {
+       "line": "bear",
+       "text": "Hello, moon. Are you hurt?",
+       "gap": 0.6
+      },
+      {
+       "say": "No, said the moon, in a voice like a little bell, a long way off. I am only tired.",
+       "slow": true,
+       "gap": 0.6
+      },
+      {
+       "say": "I have been climbing up the sky every evening, for such a long time. Tonight I sat down on a cloud to rest. And the cloud was softer than I thought.",
+       "slow": true,
+       "gap": 0.6
+      },
+      {
+       "say": "And so I slipped. Down, and down, and down. And plop.",
+       "slow": true,
+       "gap": 0.6
+      },
+      {
+       "pause": 1
+      },
+      {
+       "line": "frog",
+       "text": "It was a very small plop. It hardly woke me.",
+       "gap": 0.6
+      },
+      {
+       "line": "bear",
+       "text": "Can you climb back up?",
+       "gap": 0.6
+      },
+      {
+       "say": "I do not think so, said the moon. I have forgotten how to be light.",
+       "slow": true,
+       "gap": 0.6
+      },
+      {
+       "pause": 1.5
+      }
+     ],
+     "tail": 2.0
+    },
+    {
+     "bg": "pond",
+     "actors": [
+      {
+       "name": "bear",
+       "x": 640
+      },
+      {
+       "name": "frog",
+       "x": 1500
+      }
+     ],
+     "props": [
+      {
+       "id": "m",
+       "icon": "fullmoon",
+       "x": 1120,
+       "y": 800,
+       "size": 170,
+       "float": true
+      }
+     ],
+     "steps": [
+      {
+       "say": "Little Bear thought about this for a while. He was good at thinking slowly.",
+       "slow": true,
+       "gap": 0.6
+      },
+      {
+       "line": "bear",
+       "text": "Then I will carry you. We can walk to the top of the hill. It is very near the sky up there.",
+       "gap": 0.6
+      },
+      {
+       "prop_move": "m",
+       "x": 875,
+       "y": 720,
+       "dur": 5
+      },
+      {
+       "say": "So he put his two paws into the cool water, and he lifted the moon out.",
+       "slow": true,
+       "gap": 0.6
+      },
+      {
+       "say": "It was not hot. It was not cold. It felt like holding a warm stone that had been lying in the sun.",
+       "slow": true,
+       "gap": 0.6
+      },
+      {
+       "say": "But it was heavy. Oh, it was heavy. As heavy as a day when you have done too many things.",
+       "slow": true,
+       "gap": 0.6
+      },
+      {
+       "pause": 1
+      },
+      {
+       "line": "frog",
+       "text": "Go slowly, Little Bear. Heavy things like to go slowly.",
+       "gap": 0.6
+      },
+      {
+       "line": "bear",
+       "text": "Thank you, Frog. Goodnight.",
+       "gap": 0.6
+      },
+      {
+       "line": "frog",
+       "text": "Goodnight. Goodnight, moon.",
+       "gap": 0.6,
+       "act": "sleep"
+      },
+      {
+       "say": "And do you know, when Frog said goodnight, the moon became a tiny bit brighter.",
+       "slow": true,
+       "gap": 0.6
+      },
+      {
+       "say": "And a tiny bit lighter. Only as much as a feather. But Little Bear noticed.",
+       "slow": true,
+       "gap": 0.6
+      },
+      {
+       "move": "bear",
+       "x": 2250,
+       "dur": 9
+      },
+      {
+       "prop_move": "m",
+       "x": 2485,
+       "y": 720,
+       "dur": 9
+      },
+      {
+       "pause": 7
+      }
+     ],
+     "tail": 2.0
+    }
+   ]
+  },
+  {
+   "title": "The sheep who gave some wool",
+   "shots": [
+    {
+     "bg": "farm",
+     "actors": [
+      {
+       "name": "bear",
+       "x": -250
+      },
+      {
+       "name": "sheep",
+       "x": 1480
+      }
+     ],
+     "props": [
+      {
+       "id": "m",
+       "icon": "fullmoon",
+       "x": -20,
+       "y": 720,
+       "size": 190,
+       "float": true
+      }
+     ],
+     "steps": [
+      {
+       "move": "bear",
+       "x": 620,
+       "dur": 10
+      },
+      {
+       "prop_move": "m",
+       "x": 855,
+       "y": 720,
+       "dur": 10
+      },
+      {
+       "say": "The path went past the farm, where the hay smelled sweet.",
+       "slow": true,
+       "gap": 0.6
+      },
+      {
+       "say": "Sheep was standing by the fence. She was chewing, and thinking about nothing at all.",
+       "slow": true,
+       "gap": 0.6
+      },
+      {
+       "line": "sheep",
+       "text": "Is that a lamp you have there?",
+       "gap": 0.6
+      },
+      {
+       "line": "bear",
+       "text": "It is the moon. I am taking it home.",
+       "gap": 0.6
+      },
+      {
+       "line": "sheep",
+       "text": "Oh, my. It does look chilly.",
+       "gap": 0.6
+      },
+      {
+       "say": "And it was true. The moon was still a little damp from the pond. It was shivering, very slightly, the way water shivers.",
+       "slow": true,
+       "gap": 0.6
+      },
+      {
+       "pause": 1
+      },
+      {
+       "line": "sheep",
+       "text": "I have more wool than I need. I always do. Please, take some.",
+       "gap": 0.6
+      },
+      {
+       "say": "So Sheep gave them a handful of wool, and Little Bear tucked it around the moon, like a scarf.",
+       "slow": true,
+       "gap": 0.6
+      },
+      {
+       "say": "Soft on this side. Soft on that side. Soft underneath.",
+       "slow": true,
+       "gap": 0.6
+      },
+      {
+       "say": "Nobody has ever given me a scarf before, said the moon. It is usually so cold, where I live.",
+       "slow": true,
+       "gap": 0.6
+      },
+      {
+       "pause": 1
+      }
+     ],
+     "tail": 2.0
+    },
+    {
+     "bg": "farm",
+     "actors": [
+      {
+       "name": "bear",
+       "x": 620
+      },
+      {
+       "name": "sheep",
+       "x": 1480
+      },
+      {
+       "name": "cow",
+       "x": 1130
+      }
+     ],
+     "props": [
+      {
+       "id": "m",
+       "icon": "fullmoon_scarf",
+       "x": 855,
+       "y": 720,
+       "size": 190,
+       "float": true
+      }
+     ],
+     "steps": [
+      {
+       "line": "cow",
+       "text": "I could not help hearing. Would you both like to rest here a little?",
+       "gap": 0.6
+      },
+      {
+       "say": "Cow was big, and warm, and very still. Leaning on Cow was like leaning on a hill.",
+       "slow": true,
+       "gap": 0.6
+      },
+      {
+       "say": "So they all stood close together, and nobody said anything.",
+       "slow": true,
+       "gap": 0.6
+      },
+      {
+       "pause": 2.5
+      },
+      {
+       "say": "They listened to the hay. Hush, said the hay.",
+       "slow": true,
+       "gap": 0.6
+      },
+      {
+       "pause": 2
+      },
+      {
+       "say": "They listened to Cow, breathing in. And breathing out.",
+       "slow": true,
+       "gap": 0.6
+      },
+      {
+       "pause": 2.5
+      },
+      {
+       "say": "When you are warm, said the moon, it is easier to remember things.",
+       "slow": true,
+       "gap": 0.6
+      },
+      {
+       "say": "And it glowed a little more, and it was lighter than before. About as light as a loaf of bread.",
+       "slow": true,
+       "gap": 0.6
+      },
+      {
+       "line": "bear",
+       "text": "Goodnight, Sheep. Goodnight, Cow.",
+       "gap": 0.6
+      },
+      {
+       "line": "sheep",
+       "text": "Goodnight, dear. Mind the step.",
+       "gap": 0.6,
+       "act": "sleep"
+      },
+      {
+       "line": "cow",
+       "text": "Goodnight, moon.",
+       "gap": 0.6,
+       "act": "sleep"
+      },
+      {
+       "move": "bear",
+       "x": 2250,
+       "dur": 9
+      },
+      {
+       "prop_move": "m",
+       "x": 2485,
+       "y": 720,
+       "dur": 9
+      },
+      {
+       "pause": 7
+      }
+     ],
+     "tail": 2.0
+    }
+   ]
+  },
+  {
+   "title": "The slow way through the forest",
+   "shots": [
+    {
+     "bg": "forest",
+     "actors": [
+      {
+       "name": "bear",
+       "x": -250
+      }
+     ],
+     "props": [
+      {
+       "id": "m",
+       "icon": "fullmoon_scarf",
+       "x": -20,
+       "y": 720,
+       "size": 190,
+       "float": true
+      }
+     ],
+     "steps": [
+      {
+       "move": "bear",
+       "x": 640,
+       "dur": 11
+      },
+      {
+       "prop_move": "m",
+       "x": 875,
+       "y": 720,
+       "dur": 11
+      },
+      {
+       "say": "After the farm came the forest. And the forest was very dark, and very tall.",
+       "slow": true,
+       "gap": 0.6
+      },
+      {
+       "say": "Little Bear stopped at the first tree.",
+       "slow": true,
+       "gap": 0.6
+      },
+      {
+       "line": "bear",
+       "text": "I have never been in the forest at night.",
+       "gap": 0.6
+      },
+      {
+       "say": "Neither have I, said the moon. I have only seen it from above. From above, it looks like a big, soft blanket.",
+       "slow": true,
+       "gap": 0.6
+      },
+      {
+       "pause": 1
+      },
+      {
+       "line": "bear",
+       "text": "A blanket?",
+       "gap": 0.6
+      },
+      {
+       "say": "Yes. A green one. With everybody tucked in underneath.",
+       "slow": true,
+       "gap": 0.6
+      },
+      {
+       "say": "Little Bear liked that. He looked at the trees again. And now they did not look so tall. They looked as if they were leaning over, to keep everyone warm.",
+       "slow": true,
+       "gap": 0.6
+      },
+      {
+       "pause": 1.5
+      }
+     ],
+     "tail": 2.0
+    },
+    {
+     "bg": "forest",
+     "actors": [
+      {
+       "name": "bear",
+       "x": 640
+      },
+      {
+       "name": "turtle",
+       "x": 1420
+      }
+     ],
+     "props": [
+      {
+       "id": "m",
+       "icon": "fullmoon_scarf",
+       "x": 875,
+       "y": 720,
+       "size": 190,
+       "float": true
+      }
+     ],
+     "steps": [
+      {
+       "say": "On the path in front of them, something was moving. It was moving so slowly that it was nearly not moving.",
+       "slow": true,
+       "gap": 0.6
+      },
+      {
+       "line": "turtle",
+       "text": "Good evening. I am walking home. I started on Tuesday.",
+       "gap": 0.6
+      },
+      {
+       "line": "bear",
+       "text": "Do you not get tired?",
+       "gap": 0.6
+      },
+      {
+       "line": "turtle",
+       "text": "No. I have a secret. Would you like to know it?",
+       "gap": 0.6
+      },
+      {
+       "say": "Little Bear nodded. The moon nodded, too.",
+       "slow": true,
+       "gap": 0.6
+      },
+      {
+       "line": "turtle",
+       "text": "I never walk the whole way. I only walk one step. And then, when that one is finished, I walk one more.",
+       "gap": 0.6
+      },
+      {
+       "pause": 1
+      },
+      {
+       "say": "So they tried it. They walked through the forest the way Turtle did.",
+       "slow": true,
+       "gap": 0.6
+      },
+      {
+       "say": "One step.",
+       "slow": true,
+       "gap": 0.6
+      },
+      {
+       "pause": 2.2
+      },
+      {
+       "say": "And when that one was finished, one more.",
+       "slow": true,
+       "gap": 0.6
+      },
+      {
+       "pause": 2.2
+      },
+      {
+       "say": "And when that one was finished, one more.",
+       "slow": true,
+       "gap": 0.6
+      },
+      {
+       "pause": 2.5
+      },
+      {
+       "say": "The leaves were soft. The moss was soft. Somewhere above them, a branch said creak, like an old chair.",
+       "slow": true,
+       "gap": 0.6
+      },
+      {
+       "line": "turtle",
+       "text": "Here is my house. Well. I was wearing it all along.",
+       "gap": 0.6
+      },
+      {
+       "line": "bear",
+       "text": "Goodnight, Turtle.",
+       "gap": 0.6
+      },
+      {
+       "line": "turtle",
+       "text": "Goodnight, Little Bear. Goodnight, moon.",
+       "gap": 0.6,
+       "act": "sleep"
+      },
+      {
+       "say": "And the moon was brighter now. Bright enough to make a small, round path of light on the ground.",
+       "slow": true,
+       "gap": 0.6
+      },
+      {
+       "say": "And Little Bear walked inside it, all the way to the other side of the trees.",
+       "slow": true,
+       "gap": 0.6
+      },
+      {
+       "move": "bear",
+       "x": 2250,
+       "dur": 9
+      },
+      {
+       "prop_move": "m",
+       "x": 2485,
+       "y": 720,
+       "dur": 9
+      },
+      {
+       "pause": 7
+      }
+     ],
+     "tail": 2.0
+    }
+   ]
+  },
+  {
+   "title": "The flowers who woke up",
+   "shots": [
+    {
+     "bg": "garden",
+     "actors": [
+      {
+       "name": "bear",
+       "x": -250
+      },
+      {
+       "name": "bunny",
+       "x": 1560
+      }
+     ],
+     "props": [
+      {
+       "id": "m",
+       "icon": "fullmoon_scarf",
+       "x": -20,
+       "y": 720,
+       "size": 190,
+       "float": true
+      },
+      {
+       "id": "f1",
+       "icon": "flower",
+       "color": "#9B5CFF",
+       "x": 1100,
+       "y": 850,
+       "size": 120
+      },
+      {
+       "id": "f2",
+       "icon": "flower",
+       "color": "#FF6FB5",
+       "x": 1240,
+       "y": 870,
+       "size": 110
+      },
+      {
+       "id": "f3",
+       "icon": "flower",
+       "color": "#8CCBFF",
+       "x": 1370,
+       "y": 850,
+       "size": 120
+      }
+     ],
+     "steps": [
+      {
+       "move": "bear",
+       "x": 560,
+       "dur": 10
+      },
+      {
+       "prop_move": "m",
+       "x": 795,
+       "y": 720,
+       "dur": 10
+      },
+      {
+       "say": "On the other side of the trees was a meadow, full of flowers. They were all closed up tight, because flowers go to bed early.",
+       "slow": true,
+       "gap": 0.6
+      },
+      {
+       "say": "But when the moon came by, the first flower opened one petal.",
+       "slow": true,
+       "gap": 0.6
+      },
+      {
+       "say": "Is it morning, asked the flower.",
+       "slow": true,
+       "gap": 0.6
+      },
+      {
+       "say": "No, whispered the moon. It is only me. Go back to sleep.",
+       "slow": true,
+       "gap": 0.6
+      },
+      {
+       "pause": 1
+      },
+      {
+       "say": "The flower was so pleased to meet the moon that it gave a little sigh. And the sigh smelled of honey, and rain, and warm grass.",
+       "slow": true,
+       "gap": 0.6
+      },
+      {
+       "say": "And the next flower sighed. And the next one. And the next one. Until the whole meadow smelled like the nicest day of summer.",
+       "slow": true,
+       "gap": 0.6
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "line": "bunny",
+       "text": "I thought I heard sighing. Is something the matter?",
+       "gap": 0.6
+      },
+      {
+       "line": "bear",
+       "text": "No. Everything is all right. We are just going home.",
+       "gap": 0.6
+      },
+      {
+       "line": "bunny",
+       "text": "Then you should have this. It is a leaf. I use it as a pillow. But I have two.",
+       "gap": 0.6
+      }
+     ],
+     "tail": 2.0
+    },
+    {
+     "bg": "garden",
+     "actors": [
+      {
+       "name": "bear",
+       "x": 560
+      },
+      {
+       "name": "bunny",
+       "x": 1560
+      }
+     ],
+     "props": [
+      {
+       "id": "m",
+       "icon": "fullmoon_scarf",
+       "x": 795,
+       "y": 720,
+       "size": 190,
+       "float": true
+      },
+      {
+       "id": "lf",
+       "icon": "leaf",
+       "x": 1250,
+       "y": 800,
+       "size": 130
+      },
+      {
+       "id": "f1",
+       "icon": "flower",
+       "color": "#9B5CFF",
+       "x": 1100,
+       "y": 850,
+       "size": 120
+      }
+     ],
+     "steps": [
+      {
+       "prop_move": "lf",
+       "x": 795,
+       "y": 840,
+       "dur": 5
+      },
+      {
+       "say": "Little Bear put the leaf under the moon. And now the moon had a scarf, and a pillow.",
+       "slow": true,
+       "gap": 0.6
+      },
+      {
+       "say": "I have been looking down at all of you for such a long time, said the moon. I did not know that you were all so kind, close up.",
+       "slow": true,
+       "gap": 0.6
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "line": "bear",
+       "text": "Did you think nobody knew you?",
+       "gap": 0.6
+      },
+      {
+       "say": "I thought I was only a light, said the moon.",
+       "slow": true,
+       "gap": 0.6
+      },
+      {
+       "line": "bear",
+       "text": "You are not only a light. You are the one I say goodnight to.",
+       "gap": 0.6
+      },
+      {
+       "pause": 2
+      },
+      {
+       "say": "The moon did not say anything for a while. But it glowed, and glowed.",
+       "slow": true,
+       "gap": 0.6
+      },
+      {
+       "say": "And it was so light now that Little Bear could carry it with one paw.",
+       "slow": true,
+       "gap": 0.6
+      },
+      {
+       "line": "bunny",
+       "text": "Goodnight, moon.",
+       "gap": 0.6,
+       "act": "sleep"
+      },
+      {
+       "move": "bear",
+       "x": 2250,
+       "dur": 9
+      },
+      {
+       "prop_move": "m",
+       "x": 2485,
+       "y": 720,
+       "dur": 9
+      },
+      {
+       "pause": 7
+      }
+     ],
+     "tail": 2.0
+    }
+   ]
+  },
+  {
+   "title": "The sea breathes in, the sea breathes out",
+   "shots": [
+    {
+     "bg": "beach",
+     "actors": [
+      {
+       "name": "bear",
+       "x": -250
+      },
+      {
+       "name": "duck",
+       "x": 1500
+      }
+     ],
+     "props": [
+      {
+       "id": "m",
+       "icon": "fullmoon_scarf",
+       "x": -20,
+       "y": 720,
+       "size": 190,
+       "float": true
+      }
+     ],
+     "steps": [
+      {
+       "move": "bear",
+       "x": 600,
+       "dur": 10
+      },
+      {
+       "prop_move": "m",
+       "x": 835,
+       "y": 720,
+       "dur": 10
+      },
+      {
+       "say": "The path went down to the beach. And the sea was very quiet, as if it was waiting for something.",
+       "slow": true,
+       "gap": 0.6
+      },
+      {
+       "line": "duck",
+       "text": "The sea cannot sleep. It does not know whether to come in, or to go out.",
+       "gap": 0.6
+      },
+      {
+       "say": "Oh dear, said the moon. That is my job. Every night, I tell the sea when to breathe.",
+       "slow": true,
+       "gap": 0.6
+      },
+      {
+       "line": "bear",
+       "text": "How do you tell it?",
+       "gap": 0.6
+      },
+      {
+       "say": "I will show you, said the moon. It is easy. We can all do it together.",
+       "slow": true,
+       "gap": 0.6
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "say": "Breathe in, slowly, and the water comes up the sand.",
+       "slow": true,
+       "gap": 0.6
+      },
+      {
+       "pause": 4
+      },
+      {
+       "say": "Breathe out, slowly, and the water goes back again.",
+       "slow": true,
+       "gap": 0.6
+      },
+      {
+       "pause": 4.5
+      },
+      {
+       "say": "Breathe in. Up comes the sea.",
+       "slow": true,
+       "gap": 0.6
+      },
+      {
+       "pause": 4
+      },
+      {
+       "say": "Breathe out. Back goes the sea.",
+       "slow": true,
+       "gap": 0.6
+      },
+      {
+       "pause": 4.5
+      },
+      {
+       "say": "In.",
+       "slow": true,
+       "gap": 0.6
+      },
+      {
+       "pause": 4
+      },
+      {
+       "say": "And out.",
+       "slow": true,
+       "gap": 0.6
+      },
+      {
+       "pause": 5
+      }
+     ],
+     "tail": 2.0
+    },
+    {
+     "bg": "beach",
+     "actors": [
+      {
+       "name": "bear",
+       "x": 600
+      },
+      {
+       "name": "duck",
+       "x": 1500
+      }
+     ],
+     "props": [
+      {
+       "id": "m",
+       "icon": "fullmoon_scarf",
+       "x": 835,
+       "y": 720,
+       "size": 190,
+       "float": true
+      }
+     ],
+     "steps": [
+      {
+       "say": "And the sea remembered. It came in, and it went out. And it has been doing it ever since.",
+       "slow": true,
+       "gap": 0.6
+      },
+      {
+       "line": "duck",
+       "text": "That is much better. Listen. It is snoring.",
+       "gap": 0.6
+      },
+      {
+       "say": "And it was. Shhh, said the sea. And then, a little later. Shhh.",
+       "slow": true,
+       "gap": 0.6
+      },
+      {
+       "pause": 3
+      },
+      {
+       "say": "The moon was so light now that it was floating beside Little Bear, all by itself.",
+       "slow": true,
+       "gap": 0.6
+      },
+      {
+       "prop_move": "m",
+       "x": 880,
+       "y": 560,
+       "dur": 6
+      },
+      {
+       "line": "bear",
+       "text": "You remembered.",
+       "gap": 0.6
+      },
+      {
+       "say": "I think I did, said the moon. I think I only needed a rest. And some company.",
+       "slow": true,
+       "gap": 0.6
+      },
+      {
+       "line": "duck",
+       "text": "Goodnight, Little Bear. Goodnight, moon.",
+       "gap": 0.6,
+       "act": "sleep"
+      },
+      {
+       "move": "bear",
+       "x": 2250,
+       "dur": 9
+      },
+      {
+       "prop_move": "m",
+       "x": 2485,
+       "y": 560,
+       "dur": 9
+      },
+      {
+       "pause": 7
+      }
+     ],
+     "tail": 2.0
+    }
+   ]
+  },
+  {
+   "title": "The top of the hill",
+   "shots": [
+    {
+     "bg": "day",
+     "actors": [
+      {
+       "name": "bear",
+       "x": -250
+      },
+      {
+       "name": "owl",
+       "x": 1480
+      }
+     ],
+     "props": [
+      {
+       "id": "m",
+       "icon": "fullmoon_scarf",
+       "x": -20,
+       "y": 560,
+       "size": 190,
+       "float": true
+      }
+     ],
+     "steps": [
+      {
+       "move": "bear",
+       "x": 700,
+       "dur": 12
+      },
+      {
+       "prop_move": "m",
+       "x": 960,
+       "y": 520,
+       "dur": 12
+      },
+      {
+       "say": "And so they came to the top of the hill. It was not a big hill. But it was the nearest place to the sky.",
+       "slow": true,
+       "gap": 0.6
+      },
+      {
+       "say": "Owl was there, because Owl is always awake.",
+       "slow": true,
+       "gap": 0.6
+      },
+      {
+       "line": "owl",
+       "text": "There you are. The stars have been asking.",
+       "gap": 0.6
+      },
+      {
+       "say": "And Little Bear looked up. And all of the stars were leaning down, just a little, to see.",
+       "slow": true,
+       "gap": 0.6
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "say": "Now, said the moon. This is where I go up.",
+       "slow": true,
+       "gap": 0.6
+      },
+      {
+       "pause": 1
+      },
+      {
+       "say": "But Little Bear did not open his paw.",
+       "slow": true,
+       "gap": 0.6
+      },
+      {
+       "line": "bear",
+       "text": "Will you come back?",
+       "gap": 0.6
+      },
+      {
+       "pause": 1
+      },
+      {
+       "say": "Every night, said the moon.",
+       "slow": true,
+       "gap": 0.6
+      },
+      {
+       "line": "bear",
+       "text": "What if there are clouds?",
+       "gap": 0.6
+      },
+      {
+       "say": "Then I will be behind the clouds.",
+       "slow": true,
+       "gap": 0.6
+      },
+      {
+       "line": "bear",
+       "text": "What if you are only a small piece? Sometimes you are only a small piece.",
+       "gap": 0.6
+      },
+      {
+       "say": "Then the rest of me is there too, resting in the dark. I am always the whole moon, Little Bear. Even when you can only see a slice.",
+       "slow": true,
+       "gap": 0.6
+      },
+      {
+       "pause": 2
+      },
+      {
+       "line": "owl",
+       "text": "It is true. I have watched for years.",
+       "gap": 0.6
+      },
+      {
+       "say": "Little Bear thought about it, slowly. And then he opened his paw.",
+       "slow": true,
+       "gap": 0.6
+      }
+     ],
+     "tail": 2.0
+    },
+    {
+     "bg": "day",
+     "actors": [
+      {
+       "name": "bear",
+       "x": 700
+      },
+      {
+       "name": "owl",
+       "x": 1480
+      }
+     ],
+     "props": [
+      {
+       "id": "m",
+       "icon": "fullmoon_scarf",
+       "x": 960,
+       "y": 520,
+       "size": 190,
+       "float": true
+      }
+     ],
+     "steps": [
+      {
+       "prop_move": "m",
+       "x": 1050,
+       "y": 330,
+       "dur": 14
+      },
+      {
+       "say": "And the moon went up.",
+       "slow": true,
+       "gap": 0.6
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "say": "Past the top of the grass. Past the top of the trees.",
+       "slow": true,
+       "gap": 0.6
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "say": "Past the soft cloud. It did not sit down this time.",
+       "slow": true,
+       "gap": 0.6
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "prop_move": "m",
+       "x": 1640,
+       "y": 190,
+       "dur": 12
+      },
+      {
+       "say": "Up, and up, and up. Until it was back in its own place, with its scarf on.",
+       "slow": true,
+       "gap": 0.6
+      },
+      {
+       "pause": 2
+      },
+      {
+       "say": "And all over the world, the light came back. On the meadow. On the forest. On the farm. And on the pond, where a small frog smiled in his sleep.",
+       "slow": true,
+       "gap": 0.6
+      },
+      {
+       "pause": 2
+      },
+      {
+       "line": "bear",
+       "text": "Goodnight, moon.",
+       "gap": 0.6,
+       "act": "wave"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "say": "Goodnight, Little Bear, said the moon.",
+       "slow": true,
+       "gap": 0.6
+      },
+      {
+       "say": "And this time, somebody had said it first, and somebody had said it back.",
+       "slow": true,
+       "gap": 0.6
+      },
+      {
+       "pause": 3
+      }
+     ],
+     "tail": 2.0
+    }
+   ]
+  }
+ ],
+ "ending": [
+  {
+   "bg": "night",
+   "actors": [
+    {
+     "name": "bear",
+     "x": 760
+    },
+    {
+     "name": "owl",
+     "x": 1300,
+     "y": 520,
+     "fly": true
+    }
+   ],
+   "props": [],
+   "steps": [
+    {
+     "say": "Owl flew home with him, so that he would not be lonely. But he was not lonely at all.",
+     "slow": true,
+     "gap": 0.6
+    },
+    {
+     "move": "bear",
+     "x": 1100,
+     "dur": 16
+    },
+    {
+     "say": "His shadow walked beside him, because there was moonlight now. And the way home is always a little shorter than the way out.",
+     "slow": true,
+     "gap": 0.6
+    },
+    {
+     "pause": 3
+    }
+   ],
+   "tail": 2.0
+  },
+  {
+   "bg": "bedroom",
+   "actors": [
+    {
+     "name": "bear",
+     "x": 1430,
+     "y": 865,
+     "size": 300,
+     "fly": true
+    }
+   ],
+   "props": [],
+   "steps": [
+    {
+     "say": "Little Bear climbed back into his bed. He found his blanket. He found his pillow.",
+     "slow": true,
+     "gap": 0.6
+    },
+    {
+     "say": "And there it was, on the floor. A square of light, as soft as milk.",
+     "slow": true,
+     "gap": 0.6
+    },
+    {
+     "pause": 2
+    },
+    {
+     "say": "His feet were tired. They had walked a long way. Now they could rest.",
+     "slow": true,
+     "gap": 0.6
+    },
+    {
+     "pause": 2.5
+    },
+    {
+     "say": "His arms were tired. They had carried the moon. Now they could rest.",
+     "slow": true,
+     "gap": 0.6
+    },
+    {
+     "pause": 2.5
+    },
+    {
+     "say": "And his eyes were tired, too. They had seen so many things. Now they could close.",
+     "slow": true,
+     "gap": 0.6
+    },
+    {
+     "pause": 1.5
+    },
+    {
+     "act": "bear",
+     "kind": "sleep"
+    },
+    {
+     "pause": 4
+    },
+    {
+     "say": "You can close your eyes, too.",
+     "slow": true,
+     "gap": 0.6
+    },
+    {
+     "pause": 5
+    },
+    {
+     "say": "You have done enough today.",
+     "slow": true,
+     "gap": 0.6
+    },
+    {
+     "pause": 6
+    }
+   ],
+   "tail": 2.0
+  },
+  {
+   "bg": "pond",
+   "actors": [
+    {
+     "name": "frog",
+     "x": 1000,
+     "asleep": true
+    }
+   ],
+   "props": [],
+   "steps": [
+    {
+     "pause": 3
+    },
+    {
+     "say": "Goodnight, Frog, beside the pond.",
+     "slow": true,
+     "gap": 0.6
+    },
+    {
+     "pause": 16
+    }
+   ],
+   "tail": 2.0
+  },
+  {
+   "bg": "farm",
+   "actors": [
+    {
+     "name": "sheep",
+     "x": 760,
+     "asleep": true
+    },
+    {
+     "name": "cow",
+     "x": 1180,
+     "asleep": true
+    }
+   ],
+   "props": [],
+   "steps": [
+    {
+     "pause": 3
+    },
+    {
+     "say": "Goodnight, Sheep. Goodnight, Cow. Goodnight, hay.",
+     "slow": true,
+     "gap": 0.6
+    },
+    {
+     "pause": 18
+    }
+   ],
+   "tail": 2.0
+  },
+  {
+   "bg": "forest",
+   "actors": [
+    {
+     "name": "turtle",
+     "x": 1000,
+     "asleep": true
+    }
+   ],
+   "props": [],
+   "steps": [
+    {
+     "pause": 3
+    },
+    {
+     "say": "Goodnight, Turtle, in your own small house.",
+     "slow": true,
+     "gap": 0.6
+    },
+    {
+     "pause": 20
+    }
+   ],
+   "tail": 2.0
+  },
+  {
+   "bg": "garden",
+   "actors": [
+    {
+     "name": "bunny",
+     "x": 1000,
+     "asleep": true
+    }
+   ],
+   "props": [],
+   "steps": [
+    {
+     "pause": 3
+    },
+    {
+     "say": "Goodnight, Bunny. Goodnight, flowers.",
+     "slow": true,
+     "gap": 0.6
+    },
+    {
+     "pause": 22
+    }
+   ],
+   "tail": 2.0
+  },
+  {
+   "bg": "beach",
+   "actors": [
+    {
+     "name": "duck",
+     "x": 1000,
+     "asleep": true
+    }
+   ],
+   "props": [],
+   "steps": [
+    {
+     "pause": 3
+    },
+    {
+     "say": "Breathe in, like the sea.",
+     "slow": true,
+     "gap": 0.6
+    },
+    {
+     "pause": 5
+    },
+    {
+     "say": "And out.",
+     "slow": true,
+     "gap": 0.6
+    },
+    {
+     "pause": 6
+    },
+    {
+     "say": "Breathe in.",
+     "slow": true,
+     "gap": 0.6
+    },
+    {
+     "pause": 5
+    },
+    {
+     "say": "And out.",
+     "slow": true,
+     "gap": 0.6
+    },
+    {
+     "pause": 7
+    },
+    {
+     "say": "Goodnight, Duck.",
+     "slow": true,
+     "gap": 0.6
+    },
+    {
+     "pause": 20
+    }
+   ],
+   "tail": 2.0
+  },
+  {
+   "bg": "night",
+   "actors": [
+    {
+     "name": "owl",
+     "x": 1000
+    }
+   ],
+   "props": [],
+   "steps": [
+    {
+     "pause": 4
+    },
+    {
+     "say": "Goodnight, Owl. You can keep watch for us.",
+     "slow": true,
+     "gap": 0.6
+    },
+    {
+     "pause": 40
+    }
+   ],
+   "tail": 2.0
+  },
+  {
+   "bg": "bedroom",
+   "actors": [
+    {
+     "name": "bear",
+     "x": 1430,
+     "y": 865,
+     "size": 300,
+     "fly": true,
+     "asleep": true
+    }
+   ],
+   "props": [],
+   "steps": [
+    {
+     "pause": 6
+    },
+    {
+     "say": "And goodnight to you.",
+     "slow": true,
+     "gap": 0.6
+    },
+    {
+     "pause": 20
+    },
+    {
+     "say": "The moon is there. Even if you cannot see it.",
+     "slow": true,
+     "gap": 0.6
+    },
+    {
+     "pause": 85
+    }
+   ],
+   "tail": 2.0
+  },
+  {
+   "bg": "night",
+   "actors": [],
+   "props": [],
+   "steps": [
+    {
+     "pause": 100
+    }
+   ],
+   "tail": 2.0
+  }
+ ]
+}

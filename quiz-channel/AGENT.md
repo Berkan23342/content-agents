@@ -116,6 +116,12 @@ income, and marking it wrong breaks the rules.
   restaurant kitchen, a museum. Not small children, not talking animals.
 - Real-life snacks are situations a teenager or adult meets: at work, travelling, at home alone, with a phone, money.
 
+## What YouTube pays for (since 2027-01-01)
+
+The whole channel is judged on whether videos feel interchangeable or made from a template. Every snack needs its own
+little story, its own reasoning and something learned at the end; two snacks in a week never have the same build-up. Never
+speak as an expert giving health, legal or money advice. A title never promises more than the video shows.
+
 ## What makes a good snack
 
 - **True above all.** Only facts you are sure of, that experts agree on and that will not change. No records,

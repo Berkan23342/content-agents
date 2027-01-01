@@ -76,7 +76,7 @@ export type LandColors = {
 // ---------------------------------------------------------------- the look of a video: season and a seed
 // Every video gets a season from its date and a seed, so skies, hills and trees are not the same picture every day.
 export type Season = 'spring' | 'summer' | 'autumn' | 'winter';
-export const Look = React.createContext<{season: Season; seed: number}>({season: 'spring', seed: 0});
+export const Look = React.createContext<{season: Season; seed: number; night?: boolean; moonless?: boolean}>({season: 'spring', seed: 0});
 
 /** Leaf colours for trees and bushes in each season. */
 export const LEAVES: Record<Season, string[]> = {

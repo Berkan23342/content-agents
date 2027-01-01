@@ -13,6 +13,7 @@ the afternoon before (due_now). YouTube publishes them at
 """
 import argparse
 import glob
+import json
 import datetime as dt
 import os
 import subprocess
@@ -21,7 +22,7 @@ from zoneinfo import ZoneInfo
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TZ = ZoneInfo("Europe/Istanbul")
-PUBLISH_HOUR = {"story": 17, "story-short": 20, "weekly": 10, "themed": 10, "learn": 10, "short1": 13, "fun": 18, "short2": 21}
+PUBLISH_HOUR = {"story": 17, "story-short": 20, "weekly": 10, "themed": 10, "sleepy": 18, "learn": 10, "short1": 13, "fun": 18, "short2": 21}
 # The daily story Short was stopped on 2026-11-16: made-for-kids Shorts got almost no views in the Shorts feed
 # (0-4 each in a week), so it only used an upload. It can still be made by hand ("story-short").
 DAILY = ("story",)
@@ -48,7 +49,10 @@ def due(date):
         todo.append("weekly")
     # on Wednesdays (since 2026-12-23) a themed collection of earlier stories of one kind (scripts/fun.py --themed)
     if dt.date.fromisoformat(date).weekday() == 2 and date >= "2026-12-23" and not uploaded(video_id("themed", date)):
-        todo.append("themed")
+        # since 2027-01-06 a sleep video takes its place, once the owner has seen it ("approved" in stories/sleepy/<date>.json)
+        plan = os.path.join(ROOT, "stories", "sleepy", f"{date}.json")
+        if not uploaded(video_id("sleepy", date)):
+            todo.append("sleepy" if os.path.exists(plan) and json.load(open(plan)).get("approved") else "themed")
     return todo
 
 
@@ -60,7 +64,7 @@ def due_now():
     today, tomorrow = now.date().isoformat(), (now.date() + dt.timedelta(days=1)).isoformat()
     todo = [(kind, today) for kind in due(today)]
     if now.hour >= 12 and not todo:
-        todo = [(kind, tomorrow) for kind in due(tomorrow) if kind in ("weekly", "themed")]
+        todo = [(kind, tomorrow) for kind in due(tomorrow) if kind in ("weekly", "themed", "sleepy")]
     return todo
 
 
@@ -81,7 +85,7 @@ def make(kind, date, upload):
     short = kind.startswith("short") or kind == "story-short"
     if kind == "story":
         run(py, "scripts/fun.py", "--date", date, "--daily")
-    elif kind in ("weekly", "themed"):
+    elif kind in ("weekly", "themed", "sleepy"):
         run(py, "scripts/fun.py", "--date", date, f"--{kind}")
         if not os.path.exists(os.path.join(ROOT, "build", vid, "props.json")):
             print(f"{vid}: not enough stories this week, no video")
@@ -118,7 +122,7 @@ def make(kind, date, upload):
 
 def main():
     p = argparse.ArgumentParser()
-    p.add_argument("kind", choices=["story", "story-short", "weekly", "themed", "learn", "fun", "short1", "short2", "auto", "due"])
+    p.add_argument("kind", choices=["story", "story-short", "weekly", "themed", "sleepy", "learn", "fun", "short1", "short2", "auto", "due"])
     p.add_argument("--date", default="")
     p.add_argument("--no-upload", action="store_true")
     a = p.parse_args()

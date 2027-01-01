@@ -18,6 +18,7 @@ import hashlib
 import json
 import os
 import random
+import re
 import shutil
 import struct
 import subprocess
@@ -174,10 +175,22 @@ def voice_style(voice):
     return sum(_kokoro.get_voice_style(name) * (w / total) for name, w in parts)
 
 
+# The voice spells words without a vowel letter by letter ("Shh" came out as "ess aitch aitch"), so it gets a word it can say.
+SPOKEN = [(r"\bsh{2,}\b", "shush"), (r"\bbr{2,}\b", "burr"), (r"\bgr{2,}\b", "gurr"), (r"\br{3,}\b", "rawr"), (r"\bm{2,}\b", "hmm"),
+          (r"\bhm{2,}\b", "hmm"), (r"\bmo{3,}\b", "moo"), (r"\bya{2,}wn", "yawn"), (r"\bz{2,}\b", "zuzz")]
+
+
+def spoken(text):
+    for pattern, word in SPOKEN:
+        text = re.sub(pattern, lambda m: word.capitalize() if m[0][0].isupper() else word, text, flags=re.I)
+    return text
+
+
 def tts(text, voice=None, speed=SPEED, pitch=1.0):
     """Processed mono narration clip at SR (see audio.voice), with the raw TTS cached on disk by text.
     pitch > 1 raises pitch and tempo together (cartoon voices)."""
     global _kokoro
+    text = spoken(text)
     voice = voice or VOICE
     model, tag = kokoro_model()
     cache = os.path.join(BUILD, "tts-cache", tag, voice)
@@ -608,6 +621,23 @@ def mix(b: Builder, work, music_level=None, duck_depth=None):
         voice[i:j] += clip[: j - i]
     fx = audio.render_sfx(b.sfx, n)
 
+    if total > 1200:  # the sleep video: the same mix, made in pieces (audio.pieces)
+        lvl = b.music_gain * (MUSIC_LEVEL if music_level is None else music_level)
+        depth = DUCK_DEPTH if duck_depth is None else duck_depth
+
+        def piece(m, a):
+            v = voice[a:a + len(m)]
+            g = 1.0 - depth * np.clip(audio.envelope(v, SR, attack=0.05, release=0.45) / 0.05, 0, 1)
+            g = g * np.minimum(1, (n - np.arange(a, a + len(m))) / (2.5 * SR))
+            for ms, me in b.mutes:
+                g[max(0, int(ms * SR) - a):max(0, int(me * SR) - a)] = 0
+            m = audio.eq(audio.highpass(m, SR, 40), SR, "peak", 3000, -2.5, 0.7)
+            return m * (g * lvl)[:, None].astype(np.float32) + v[:, None] * 0.9 + fx[a:a + len(m)] * 0.55
+
+        music = audio.pieces(piece, music, SR)
+        del voice, fx
+        return audio.master_long(music, SR, getattr(b, "lufs", -14.0))
+
     # music dips under speech: fast attack, slow release, so it breathes back between lines
     speaking = audio.envelope(voice, SR, attack=0.05, release=0.45)
     duck = 1.0 - (DUCK_DEPTH if duck_depth is None else duck_depth) * np.clip(speaking / 0.05, 0, 1)
@@ -620,7 +650,7 @@ def mix(b: Builder, work, music_level=None, duck_depth=None):
     music = audio.eq(music, SR, "peak", 3000, -2.5, 0.7)  # leave room for the voice
     level = MUSIC_LEVEL if music_level is None else music_level
     out = music * (b.music_gain * level * duck * fade)[:, None] + voice[:, None] * 0.9 + fx * 0.55
-    return audio.master(out, SR)
+    return audio.master(out, SR, getattr(b, "lufs", -14.0))
 
 
 def fmt(sec):

@@ -89,6 +89,19 @@ the weakest, but look for patterns over several stories, never one lucky video, 
 Every Sunday the week's stories also go out together in one long video, so a story that is calm and complete on its
 own fits there too.
 
+## What YouTube pays for (since 2027-01-01)
+
+YouTube refuses to pay channels whose videos feel interchangeable: "characters put in the same situation over and over with
+the same outcome", or one storyline used as a template. The whole channel is judged. So:
+
+- **A new plot, not a new animal.** Before you write, say the last ten stories of any kind in one line each (who wants what, what goes
+  wrong, how it ends). Yours must differ in the situation AND in the way it is solved. Not again: somebody cannot sleep
+  and walks until sleepy; somebody visits friends one by one and counts; a lost thing is found at the end.
+- **Beginning, middle, end.** The hero wants something, tries, something changes because of what the hero does.
+- **Honest titles.** A title or hook that promises counting, colours or shapes must really teach that, correctly. No
+  keyword lists in the title or the summary.
+- No brands, no buying, no wasting food, no dangerous, mean or dishonest behaviour shown as fun.
+
 ## Writing rules
 
 - Toddler English: short, warm, simple sentences.

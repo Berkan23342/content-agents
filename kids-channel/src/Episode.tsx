@@ -34,8 +34,11 @@ export type EpisodeProps = {
 	audio: string;
 	scenes: Scene[];
 	// badge: the story's kind ("A Kindness Story") in its colour; with a badge the thumbnail uses the story layout
-	thumb: {title: string[]; heroes: Hero[]; bg?: Bg; badge?: string; badgeColor?: string; rays?: string; layout?: number; prop?: Hero};
+	thumb: {title: string[]; heroes: Hero[]; bg?: Bg; badge?: string; badgeColor?: string; rays?: string; layout?: number; prop?: Hero; night?: boolean};
 	season?: Season; // from the video's date
+	night?: boolean; // the sleep video: night in every place; until moonAt there is no moon in the sky
+	moonAt?: number;
+	dim?: [number, number][]; // the sleep video gets darker: [frame, 0..1], straight lines between
 	look?: number; // a seed: sky, sun and small details differ from video to video
 };
 
@@ -215,7 +218,7 @@ const Outro: React.FC<{byeAt: number; top?: string}> = ({byeAt, top = 'Great job
 );
 
 // ---------------------------------------------------------------- compositions
-export const Episode: React.FC<EpisodeProps> = ({scenes, audio, season = 'spring', look = 0, gfx = 1}) => {
+export const Episode: React.FC<EpisodeProps> = ({scenes, audio, season = 'spring', look = 0, gfx = 1, dim, night, moonAt}) => {
 	const frame = useCurrentFrame();
 	const current = scenes.find((s) => frame >= s.from && frame < s.from + s.duration);
 	const tint = current && current.type === 'focus' ? current.tint : null;
@@ -227,7 +230,7 @@ export const Episode: React.FC<EpisodeProps> = ({scenes, audio, season = 'spring
 	const ty = Math.min(0, Math.max(1080 - 1080 * z, 540 - 560 * z));
 	return (
 		<Gfx.Provider value={gfx}>
-		<Look.Provider value={{season, seed: look}}>
+		<Look.Provider value={{season, seed: look, night, moonless: night && frame < (moonAt ?? 0)}}>
 		{gfx === 2 ? <RichDefs /> : null}
 		<AbsoluteFill style={{transform: `translate(${tx}px, ${ty}px) scale(${z})`, transformOrigin: '0 0'}}>
 			<Scenery bg={bg} tint={tint} />
@@ -255,8 +258,21 @@ export const Episode: React.FC<EpisodeProps> = ({scenes, audio, season = 'spring
 				</Sequence>
 			) : null,
 		)}
+		{dim ? <NightFall dim={dim} bg={bg} /> : null}
 		</Look.Provider>
 		</Gfx.Provider>
+	);
+};
+
+/** Evening light for the sleep video: blue over the daytime places, then slowly darker for everyone. */
+const NightFall: React.FC<{dim: [number, number][]; bg: Bg}> = ({dim, bg}) => {
+	const frame = useCurrentFrame();
+	const k = interpolate(frame, dim.map((d) => d[0]), dim.map((d) => d[1]), {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+	return (
+		<>
+			<AbsoluteFill style={{background: '#4a5cb4', mixBlendMode: 'multiply', opacity: bg === 'bedroom' ? 0.4 : 0}} />
+			<AbsoluteFill style={{background: '#04071c', opacity: k}} />
+		</>
 	);
 };
 
@@ -265,7 +281,7 @@ export const Episode: React.FC<EpisodeProps> = ({scenes, audio, season = 'spring
 // Four layouts, a different one each day (fun.py "layout"), so the channel page does not look like one template:
 //   0 hero left, title right   1 hero right, title left   2 title on top, heroes and the story's prop below
 //   3 a big close-up of the hero, the title in a speech bubble
-const StoryThumbnail: React.FC<EpisodeProps> = ({thumb, season = 'spring', look = 0, gfx = 1}) => {
+const StoryThumbnail: React.FC<EpisodeProps> = ({thumb, season = 'spring', look = 0, gfx = 1, night}) => {
 	const [main, second] = thumb.heroes;
 	const layout = (thumb.layout ?? 0) % 4;
 	const words = thumb.title.join(' ').split(' ');
@@ -302,7 +318,7 @@ const StoryThumbnail: React.FC<EpisodeProps> = ({thumb, season = 'spring', look 
 		) : null;
 	const prop = (x: number, y: number, size: number) => (thumb.prop ? <HeroView hero={thumb.prop} x={x} y={y} size={size} blink={1} /> : null);
 	return (
-		<Look.Provider value={{season, seed: look}}>
+		<Look.Provider value={{season, seed: look, night, moonless: night}}>
 			<AbsoluteFill>
 				<Scenery bg={thumb.bg ?? 'day'} tint={null} />
 				<AbsoluteFill style={{background: gfx === 2 ? 'radial-gradient(ellipse at 50% 60%, rgba(255,255,255,0) 45%, rgba(20,40,100,0.2) 100%)' : 'radial-gradient(ellipse at 50% 60%, rgba(255,255,255,0) 35%, rgba(0,0,0,0.28) 100%)'}} />

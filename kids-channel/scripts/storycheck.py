@@ -23,7 +23,8 @@ SCRIPT_ACTS = {"jump", "shake", "spin", "sleep", "wake", "wave"}
 SCRIPT_SFX = {"whoop", "pop", "tick", "ding", "sparkle", "whoosh", "boing", "thunder", "splash"}
 PROP_ICONS = {"apple", "heart", "carrot", "pumpkin", "sun", "star", "leaf", "fish", "drop", "grapes", "flower", "icecream",
               "ball", "gift", "cake", "banana", "strawberry", "orange", "cookie", "egg", "jellyfish", "kite", "moon", "nest",
-              "crown", "rainbow", "tree", "umbrella", "van", "watermelon", "xylophone", "yoyo", "balloon"}
+              "crown", "rainbow", "tree", "umbrella", "van", "watermelon", "xylophone", "yoyo", "balloon",
+              "fullmoon", "fullmoon_scarf"}  # the last two only for the sleep videos (stories/sleepy)
 
 
 # The daily story's kind takes turns, one a day; each kind has its own narrator, music and opening (scripts/fun.py

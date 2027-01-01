@@ -3,7 +3,7 @@ import {AbsoluteFill, Composition, registerRoot} from 'remotion';
 import {Defs, Walker} from './art';
 import {Diary, DiaryProps} from './Diary';
 import {Film, FilmProps, FilmThumb} from './Film';
-import {Long, LongProps, LongThumb, WideSheet} from './Long';
+import {Long, LongProps, LongThumb, WideSheet, BeatSheet} from './Long';
 
 // Real props come from build/<id>/props.json via `--props`; this is only a Studio placeholder.
 const placeholder: DiaryProps = {
@@ -79,6 +79,7 @@ const Root: React.FC = () => (
 			height={1080}
 		/>
 		<Composition id="LongThumb" component={LongThumb} defaultProps={longPlaceholder} durationInFrames={90} fps={30} width={1280} height={720} />
+		<Composition id="BeatSheet" component={BeatSheet} defaultProps={{s: []}} durationInFrames={120} fps={30} width={1920} height={1800} />
 		<Composition id="WideSheet" component={WideSheet} defaultProps={{}} durationInFrames={90} fps={30} width={1920} height={3720} />
 		<Composition id="Avatar" component={Avatar} durationInFrames={1} fps={30} width={800} height={800} />
 	</>
