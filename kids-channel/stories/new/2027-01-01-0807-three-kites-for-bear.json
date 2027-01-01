@@ -1,0 +1,884 @@
+{
+ "title": "Three Kites for Bear",
+ "lesson": "Big, middle and small, and waiting patiently for the wind",
+ "kind": "learning",
+ "theme": "play",
+ "summary": "Bear finds a small red, a middle yellow and a big blue kite. With Cat, Sheep and Dog he learns sizes, order, counting and opposites while waiting for the wind to come back.",
+ "cast": [
+  "bear",
+  "cat",
+  "sheep",
+  "dog"
+ ],
+ "calm": false,
+ "hook": "Bear found three kites, big, middle and small! Can you help him fly them?",
+ "shots": [
+  {
+   "bg": "day",
+   "actors": [
+    {
+     "name": "bear",
+     "x": 500
+    }
+   ],
+   "props": [
+    {
+     "id": "kr",
+     "icon": "kite",
+     "color": "#FF3B3B",
+     "x": 900,
+     "y": 320,
+     "size": 100
+    },
+    {
+     "id": "ky",
+     "icon": "kite",
+     "color": "#FFC92E",
+     "x": 1100,
+     "y": 320,
+     "size": 170
+    },
+    {
+     "id": "kb",
+     "icon": "kite",
+     "color": "#2F8CFF",
+     "x": 1350,
+     "y": 320,
+     "size": 250
+    }
+   ],
+   "steps": [
+    {
+     "line": "bear",
+     "text": "Wow! Three kites! A small one, a middle one, and a big one!",
+     "bubble": "Three kites!",
+     "act": "jump"
+    },
+    {
+     "say": "Bear had found three kites in a box. One, two, three!"
+    },
+    {
+     "ask": "How many kites can you see?",
+     "answer": "Three! One, two, three!",
+     "card": "How many kites?",
+     "reveal": "THREE!",
+     "by": "bear",
+     "answer_by": "bear"
+    },
+    {
+     "line": "bear",
+     "text": "Let us fly them! Who wants to play?",
+     "bubble": "Who wants to play?",
+     "act": "wave"
+    },
+    {
+     "enter": "cat",
+     "x": 1500,
+     "side": "right",
+     "speed": 650
+    },
+    {
+     "arrive": "cat"
+    },
+    {
+     "line": "cat",
+     "text": "Meow! Can I fly a kite too?",
+     "bubble": "Can I play?",
+     "act": "jump"
+    },
+    {
+     "line": "bear",
+     "text": "Yes! Pick one, Cat.",
+     "bubble": "Pick one!"
+    }
+   ]
+  },
+  {
+   "bg": "day",
+   "actors": [
+    {
+     "name": "bear",
+     "x": 500
+    },
+    {
+     "name": "cat",
+     "x": 1500
+    }
+   ],
+   "props": [
+    {
+     "id": "kr",
+     "icon": "kite",
+     "color": "#FF3B3B",
+     "x": 900,
+     "y": 320,
+     "size": 100
+    },
+    {
+     "id": "ky",
+     "icon": "kite",
+     "color": "#FFC92E",
+     "x": 1100,
+     "y": 320,
+     "size": 170
+    },
+    {
+     "id": "kb",
+     "icon": "kite",
+     "color": "#2F8CFF",
+     "x": 1350,
+     "y": 320,
+     "size": 250
+    }
+   ],
+   "steps": [
+    {
+     "line": "cat",
+     "text": "I want the big blue kite! It is the biggest.",
+     "bubble": "The big one!",
+     "act": "spin"
+    },
+    {
+     "ask": "What colour is the biggest kite?",
+     "answer": "Blue! The biggest kite is blue!",
+     "card": "Which is biggest?",
+     "reveal": "BLUE!",
+     "by": "bear",
+     "answer_by": "cat"
+    },
+    {
+     "line": "bear",
+     "text": "And the smallest is red. Look, it is tiny.",
+     "bubble": "The tiny red one!"
+    },
+    {
+     "ask": "What colour is the smallest kite?",
+     "answer": "Red! The smallest kite is red!",
+     "card": "Which is smallest?",
+     "reveal": "RED!"
+    },
+    {
+     "line": "bear",
+     "text": "The yellow one is in the middle. Not big, not small.",
+     "bubble": "The middle one!"
+    },
+    {
+     "say": "Small, middle, big. Can you say it with Bear?"
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "actors": [
+    {
+     "name": "bear",
+     "x": 450
+    },
+    {
+     "name": "cat",
+     "x": 1400
+    }
+   ],
+   "props": [
+    {
+     "id": "kb",
+     "icon": "kite",
+     "color": "#2F8CFF",
+     "x": 1000,
+     "y": 830,
+     "size": 250
+    }
+   ],
+   "steps": [
+    {
+     "say": "Cat took the big blue kite to the park. It was so big!"
+    },
+    {
+     "line": "cat",
+     "text": "I will run. Run, run, run!",
+     "bubble": "Run, run, run!"
+    },
+    {
+     "move": "cat",
+     "x": 1700,
+     "speed": 900
+    },
+    {
+     "prop_move": "kb",
+     "x": 1500,
+     "y": 600,
+     "dur": 1.4
+    },
+    {
+     "pause": 0.3
+    },
+    {
+     "say": "But the big kite was too heavy. It would not fly!"
+    },
+    {
+     "prop_move": "kb",
+     "x": 1500,
+     "y": 830,
+     "dur": 0.8
+    },
+    {
+     "sfx": "boing"
+    },
+    {
+     "line": "cat",
+     "text": "Oh no! It is too big for me.",
+     "bubble": "Too big for me!",
+     "act": "shake"
+    },
+    {
+     "line": "bear",
+     "text": "Big kites need a big wind, Cat.",
+     "bubble": "Big kites need wind!"
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "actors": [
+    {
+     "name": "bear",
+     "x": 450
+    },
+    {
+     "name": "cat",
+     "x": 1400
+    }
+   ],
+   "props": [
+    {
+     "id": "kr",
+     "icon": "kite",
+     "color": "#FF3B3B",
+     "x": 1000,
+     "y": 830,
+     "size": 100
+    }
+   ],
+   "steps": [
+    {
+     "line": "bear",
+     "text": "Try the little red one, Cat. It is light.",
+     "bubble": "Try the small one!"
+    },
+    {
+     "line": "cat",
+     "text": "Meow! It is so small. Can it fly?",
+     "bubble": "Can it fly?"
+    },
+    {
+     "move": "cat",
+     "x": 1700,
+     "speed": 900
+    },
+    {
+     "prop_move": "kr",
+     "x": 1500,
+     "y": 250,
+     "dur": 1.4
+    },
+    {
+     "sfx": "whoosh"
+    },
+    {
+     "line": "cat",
+     "text": "It is flying! Up, up, up!",
+     "bubble": "Up, up, up!",
+     "act": "spin"
+    },
+    {
+     "ask": "Is the red kite big or small?",
+     "answer": "Small! It is small and light.",
+     "card": "Big or small?",
+     "reveal": "SMALL!",
+     "by": "bear",
+     "answer_by": "cat"
+    },
+    {
+     "say": "Small things are light. Big things are heavy. Opposites!"
+    }
+   ]
+  },
+  {
+   "bg": "beach",
+   "actors": [
+    {
+     "name": "bear",
+     "x": 500
+    },
+    {
+     "name": "cat",
+     "x": 900
+    },
+    {
+     "name": "sheep",
+     "x": 1500
+    }
+   ],
+   "props": [
+    {
+     "id": "ky",
+     "icon": "kite",
+     "color": "#FFC92E",
+     "x": 1300,
+     "y": 830,
+     "size": 170
+    }
+   ],
+   "steps": [
+    {
+     "say": "The friends walked to the beach. The wind blew softly. Whoosh!"
+    },
+    {
+     "enter": "sheep",
+     "x": 1500,
+     "side": "right",
+     "speed": 650
+    },
+    {
+     "line": "sheep",
+     "text": "Baa! I love the beach. What are you doing?",
+     "bubble": "What are you doing?",
+     "act": "wave"
+    },
+    {
+     "line": "bear",
+     "text": "We are flying kites. Will you try the yellow one?",
+     "bubble": "Try the yellow one!"
+    },
+    {
+     "line": "sheep",
+     "text": "Baa! It is not big and not small. It is just right.",
+     "bubble": "Just right!",
+     "act": "jump"
+    },
+    {
+     "prop_move": "ky",
+     "x": 1300,
+     "y": 220,
+     "dur": 1.6
+    },
+    {
+     "sfx": "whoosh"
+    },
+    {
+     "line": "sheep",
+     "text": "Look! My yellow kite is flying high!",
+     "bubble": "Flying high!",
+     "act": "spin"
+    }
+   ]
+  },
+  {
+   "bg": "beach",
+   "actors": [
+    {
+     "name": "bear",
+     "x": 400
+    },
+    {
+     "name": "cat",
+     "x": 800
+    },
+    {
+     "name": "sheep",
+     "x": 1200
+    },
+    {
+     "name": "dog",
+     "x": 1600
+    }
+   ],
+   "props": [
+    {
+     "id": "kr",
+     "icon": "kite",
+     "color": "#FF3B3B",
+     "x": 700,
+     "y": 250,
+     "size": 100
+    },
+    {
+     "id": "ky",
+     "icon": "kite",
+     "color": "#FFC92E",
+     "x": 1200,
+     "y": 220,
+     "size": 170
+    },
+    {
+     "id": "kb",
+     "icon": "kite",
+     "color": "#2F8CFF",
+     "x": 1650,
+     "y": 300,
+     "size": 250
+    }
+   ],
+   "steps": [
+    {
+     "say": "Then a dog came along, with a wet nose and a wagging tail."
+    },
+    {
+     "line": "dog",
+     "text": "Woof! Three kites! Who has the first kite?",
+     "bubble": "Who is first?",
+     "act": "jump"
+    },
+    {
+     "line": "bear",
+     "text": "Cat has the first kite. It is red.",
+     "bubble": "Red is first!"
+    },
+    {
+     "line": "sheep",
+     "text": "Baa! I have the second kite. It is yellow.",
+     "bubble": "Yellow is second!"
+    },
+    {
+     "line": "dog",
+     "text": "And the third kite is big and blue!",
+     "bubble": "Blue is third!",
+     "act": "spin"
+    },
+    {
+     "ask": "Which kite is the biggest?",
+     "answer": "The blue kite! The blue kite is big!",
+     "card": "Which is biggest?",
+     "reveal": "BLUE!",
+     "by": "dog",
+     "answer_by": "sheep"
+    }
+   ]
+  },
+  {
+   "bg": "beach",
+   "actors": [
+    {
+     "name": "bear",
+     "x": 400
+    },
+    {
+     "name": "cat",
+     "x": 800
+    },
+    {
+     "name": "sheep",
+     "x": 1200
+    },
+    {
+     "name": "dog",
+     "x": 1600
+    }
+   ],
+   "props": [
+    {
+     "id": "kb",
+     "icon": "kite",
+     "color": "#2F8CFF",
+     "x": 1650,
+     "y": 300,
+     "size": 250
+    }
+   ],
+   "steps": [
+    {
+     "line": "dog",
+     "text": "Woof! I want to fly the big blue kite!",
+     "bubble": "I want the big one!"
+    },
+    {
+     "line": "bear",
+     "text": "It needs a big wind. Can we make a big wind?",
+     "bubble": "A big wind?"
+    },
+    {
+     "line": "cat",
+     "text": "Let us all blow! Big breath in. Big breath out!",
+     "bubble": "Blow, blow, blow!",
+     "act": "jump"
+    },
+    {
+     "ask": "Can you blow with us? How many breaths?",
+     "answer": "Three big breaths!",
+     "card": "Blow three times!",
+     "reveal": "THREE!",
+     "by": "cat",
+     "answer_by": "cat"
+    },
+    {
+     "sfx": "whoosh"
+    },
+    {
+     "prop_move": "kb",
+     "x": 1500,
+     "y": 150,
+     "dur": 1.8
+    },
+    {
+     "line": "dog",
+     "text": "Woof! It is flying! It is flying!",
+     "bubble": "It is flying!",
+     "act": "spin"
+    }
+   ]
+  },
+  {
+   "bg": "playground",
+   "actors": [
+    {
+     "name": "bear",
+     "x": 600
+    },
+    {
+     "name": "cat",
+     "x": 950
+    },
+    {
+     "name": "sheep",
+     "x": 1250
+    },
+    {
+     "name": "dog",
+     "x": 1500
+    }
+   ],
+   "props": [
+    {
+     "id": "kr",
+     "icon": "kite",
+     "color": "#FF3B3B",
+     "x": 700,
+     "y": 250,
+     "size": 100
+    },
+    {
+     "id": "ky",
+     "icon": "kite",
+     "color": "#FFC92E",
+     "x": 1000,
+     "y": 250,
+     "size": 170
+    },
+    {
+     "id": "kb",
+     "icon": "kite",
+     "color": "#2F8CFF",
+     "x": 1400,
+     "y": 250,
+     "size": 250
+    }
+   ],
+   "steps": [
+    {
+     "say": "Up on the hill by the playground, all three kites flew together."
+    },
+    {
+     "line": "bear",
+     "text": "Look at them dance in the sky!",
+     "bubble": "Dancing kites!",
+     "act": "jump"
+    },
+    {
+     "line": "cat",
+     "text": "Small, middle, big. They are all so pretty.",
+     "bubble": "All so pretty!"
+    },
+    {
+     "say": "Then, the wind went to sleep. Shhh."
+    },
+    {
+     "prop_move": "kr",
+     "x": 700,
+     "y": 560,
+     "dur": 1.2
+    },
+    {
+     "prop_move": "ky",
+     "x": 1000,
+     "y": 600,
+     "dur": 1.2
+    },
+    {
+     "prop_move": "kb",
+     "x": 1400,
+     "y": 640,
+     "dur": 1.2
+    },
+    {
+     "sfx": "tick"
+    },
+    {
+     "line": "sheep",
+     "text": "Oh no! The kites are falling down.",
+     "bubble": "They are falling!",
+     "act": "shake"
+    }
+   ]
+  },
+  {
+   "bg": "playground",
+   "actors": [
+    {
+     "name": "bear",
+     "x": 600
+    },
+    {
+     "name": "cat",
+     "x": 950
+    },
+    {
+     "name": "sheep",
+     "x": 1250
+    },
+    {
+     "name": "dog",
+     "x": 1500
+    }
+   ],
+   "props": [
+    {
+     "id": "kr",
+     "icon": "kite",
+     "color": "#FF3B3B",
+     "x": 700,
+     "y": 640,
+     "size": 100
+    },
+    {
+     "id": "ky",
+     "icon": "kite",
+     "color": "#FFC92E",
+     "x": 1000,
+     "y": 640,
+     "size": 170
+    },
+    {
+     "id": "kb",
+     "icon": "kite",
+     "color": "#2F8CFF",
+     "x": 1400,
+     "y": 640,
+     "size": 250
+    }
+   ],
+   "steps": [
+    {
+     "line": "dog",
+     "text": "Woof! What do we need to make kites fly?",
+     "bubble": "What do we need?"
+    },
+    {
+     "ask": "What makes kites fly high?",
+     "answer": "The wind! The wind makes kites fly!",
+     "card": "What do they need?",
+     "reveal": "WIND!",
+     "by": "dog",
+     "answer_by": "bear"
+    },
+    {
+     "line": "bear",
+     "text": "We can wait. Waiting is hard, but we can be patient.",
+     "bubble": "Let us be patient!"
+    },
+    {
+     "say": "They sat down on the grass. They took one slow breath, in and out."
+    },
+    {
+     "say": "They counted clouds. One, two, three, four. Can you count with them?"
+    },
+    {
+     "pause": 0.6
+    },
+    {
+     "sfx": "whoosh"
+    },
+    {
+     "line": "cat",
+     "text": "I feel it! The wind is back!",
+     "bubble": "The wind is back!",
+     "act": "jump"
+    }
+   ]
+  },
+  {
+   "bg": "day",
+   "actors": [
+    {
+     "name": "bear",
+     "x": 600
+    },
+    {
+     "name": "cat",
+     "x": 950
+    },
+    {
+     "name": "sheep",
+     "x": 1250
+    },
+    {
+     "name": "dog",
+     "x": 1500
+    }
+   ],
+   "props": [
+    {
+     "id": "kr",
+     "icon": "kite",
+     "color": "#FF3B3B",
+     "x": 700,
+     "y": 200,
+     "size": 100
+    },
+    {
+     "id": "ky",
+     "icon": "kite",
+     "color": "#FFC92E",
+     "x": 1000,
+     "y": 200,
+     "size": 170
+    },
+    {
+     "id": "kb",
+     "icon": "kite",
+     "color": "#2F8CFF",
+     "x": 1400,
+     "y": 200,
+     "size": 250
+    }
+   ],
+   "steps": [
+    {
+     "say": "Whoosh! The wind came back. The kites went up, up, up!"
+    },
+    {
+     "act": "all",
+     "kind": "jump"
+    },
+    {
+     "sfx": "whoop"
+    },
+    {
+     "line": "sheep",
+     "text": "The small kite is the lightest.",
+     "bubble": "Light as a feather!"
+    },
+    {
+     "line": "dog",
+     "text": "The big kite is the strongest.",
+     "bubble": "Strong and big!"
+    },
+    {
+     "ask": "Can you count the kites one last time?",
+     "answer": "Three! One, two, three!",
+     "card": "Count the kites!",
+     "reveal": "THREE!",
+     "by": "bear",
+     "answer_by": "cat"
+    },
+    {
+     "prop_move": "kr",
+     "x": 700,
+     "y": 120,
+     "dur": 1.0
+    },
+    {
+     "prop_move": "ky",
+     "x": 1000,
+     "y": 160,
+     "dur": 1.0
+    },
+    {
+     "prop_move": "kb",
+     "x": 1400,
+     "y": 100,
+     "dur": 1.0
+    }
+   ]
+  },
+  {
+   "bg": "dusk",
+   "actors": [
+    {
+     "name": "bear",
+     "x": 500
+    },
+    {
+     "name": "cat",
+     "x": 900
+    },
+    {
+     "name": "sheep",
+     "x": 1300
+    },
+    {
+     "name": "dog",
+     "x": 1650
+    }
+   ],
+   "props": [
+    {
+     "id": "kr",
+     "icon": "kite",
+     "color": "#FF3B3B",
+     "x": 800,
+     "y": 830,
+     "size": 100
+    },
+    {
+     "id": "ky",
+     "icon": "kite",
+     "color": "#FFC92E",
+     "x": 1050,
+     "y": 830,
+     "size": 170
+    },
+    {
+     "id": "kb",
+     "icon": "kite",
+     "color": "#2F8CFF",
+     "x": 1400,
+     "y": 830,
+     "size": 250
+    }
+   ],
+   "steps": [
+    {
+     "say": "The sun went down. It was time to go home."
+    },
+    {
+     "line": "bear",
+     "text": "Thank you, friends. Big, middle and small, every kite had a turn.",
+     "bubble": "Every kite had a turn!"
+    },
+    {
+     "line": "cat",
+     "text": "And every friend had a turn too.",
+     "bubble": "Every friend too!",
+     "act": "spin"
+    },
+    {
+     "line": "dog",
+     "text": "Tomorrow, let us fly them again!",
+     "bubble": "Fly again tomorrow!",
+     "act": "jump"
+    },
+    {
+     "say": "Now you know big, middle and small. Remember: a small kite is light, and a big kite needs more wind."
+    },
+    {
+     "act": "all",
+     "kind": "wave"
+    },
+    {
+     "say": "The end!",
+     "slow": true
+    }
+   ]
+  }
+ ]
+}

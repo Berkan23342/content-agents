@@ -1,0 +1,943 @@
+{
+ "title": "Frog's Get-Well Basket",
+ "lesson": "Caring for a sick friend with kind gifts, and saying sorry",
+ "kind": "kindness",
+ "theme": "kindness",
+ "summary": "Frog is sick in bed, so Duck, Pig, Cow and Owl gather strawberries, oranges and bananas in a basket, counting and naming colours, and tiptoe home to surprise him.",
+ "cast": [
+  "frog",
+  "duck",
+  "pig",
+  "cow",
+  "owl"
+ ],
+ "calm": false,
+ "hook": "Frog is sick and sniffly today! Can you help his friends fill a get-well basket?",
+ "shots": [
+  {
+   "bg": "bedroom",
+   "actors": [
+    {
+     "name": "frog",
+     "x": 1500
+    }
+   ],
+   "props": [],
+   "steps": [
+    {
+     "line": "frog",
+     "text": "Ah-choo! Ribbit. I have a sniffly nose.",
+     "bubble": "Ah-choo!",
+     "act": "shake"
+    },
+    {
+     "say": "Poor Frog was sick in bed. He felt tired and sad."
+    },
+    {
+     "enter": "duck",
+     "x": 800,
+     "side": "left",
+     "speed": 600
+    },
+    {
+     "arrive": "duck"
+    },
+    {
+     "line": "duck",
+     "text": "Quack! Frog, are you sick? Do not worry!",
+     "bubble": "Do not worry!",
+     "act": "wave"
+    },
+    {
+     "line": "duck",
+     "text": "I will bring you a get-well basket.",
+     "bubble": "A get-well basket!"
+    },
+    {
+     "line": "frog",
+     "text": "Thank you, Duck. That is so kind.",
+     "bubble": "So kind!"
+    },
+    {
+     "say": "Can you help Duck fill the basket? Off they go!",
+     "gap": 0.5
+    }
+   ]
+  },
+  {
+   "bg": "garden",
+   "actors": [
+    {
+     "name": "duck",
+     "x": 500
+    },
+    {
+     "name": "pig",
+     "x": 1300
+    }
+   ],
+   "props": [
+    {
+     "id": "nest",
+     "icon": "nest",
+     "color": "#B5793A",
+     "x": 880,
+     "y": 830,
+     "size": 230
+    },
+    {
+     "id": "s1",
+     "icon": "strawberry",
+     "color": "#FF3B3B",
+     "x": 800,
+     "y": 300,
+     "size": 140
+    },
+    {
+     "id": "s2",
+     "icon": "strawberry",
+     "color": "#FF3B3B",
+     "x": 965,
+     "y": 300,
+     "size": 140
+    },
+    {
+     "id": "s3",
+     "icon": "strawberry",
+     "color": "#FF3B3B",
+     "x": 1130,
+     "y": 300,
+     "size": 140
+    }
+   ],
+   "steps": [
+    {
+     "line": "duck",
+     "text": "Look, Pig! Strawberries for Frog!",
+     "bubble": "Strawberries!",
+     "act": "jump"
+    },
+    {
+     "line": "pig",
+     "text": "Oink! They look so juicy.",
+     "bubble": "So juicy!",
+     "act": "spin"
+    },
+    {
+     "ask": "How many strawberries can you see?",
+     "answer": "Three! One, two, three!",
+     "card": "How many?",
+     "reveal": "THREE!",
+     "by": "duck",
+     "answer_by": "pig"
+    },
+    {
+     "line": "duck",
+     "text": "Let us put them in our basket.",
+     "bubble": "Into the basket!"
+    },
+    {
+     "prop_move": "s1",
+     "x": 860,
+     "y": 780,
+     "dur": 0.9
+    },
+    {
+     "sfx": "pop"
+    },
+    {
+     "prop_move": "s2",
+     "x": 900,
+     "y": 780,
+     "dur": 0.9
+    },
+    {
+     "prop_move": "s3",
+     "x": 940,
+     "y": 780,
+     "dur": 0.9
+    },
+    {
+     "sfx": "pop"
+    },
+    {
+     "say": "Three red strawberries went into the basket."
+    }
+   ]
+  },
+  {
+   "bg": "garden",
+   "actors": [
+    {
+     "name": "duck",
+     "x": 500
+    },
+    {
+     "name": "pig",
+     "x": 1300
+    }
+   ],
+   "props": [
+    {
+     "id": "nest",
+     "icon": "nest",
+     "color": "#B5793A",
+     "x": 880,
+     "y": 830,
+     "size": 230
+    },
+    {
+     "id": "s1",
+     "icon": "strawberry",
+     "color": "#FF3B3B",
+     "x": 860,
+     "y": 770,
+     "size": 140
+    },
+    {
+     "id": "s2",
+     "icon": "strawberry",
+     "color": "#FF3B3B",
+     "x": 900,
+     "y": 770,
+     "size": 140
+    },
+    {
+     "id": "s3",
+     "icon": "strawberry",
+     "color": "#FF3B3B",
+     "x": 940,
+     "y": 770,
+     "size": 140
+    }
+   ],
+   "steps": [
+    {
+     "say": "Then Pig's tummy rumbled. Grumble, grumble!"
+    },
+    {
+     "line": "pig",
+     "text": "Oink. Those smell so good. Just one bite.",
+     "bubble": "Just one bite...",
+     "act": "shake"
+    },
+    {
+     "hide": "s3"
+    },
+    {
+     "sfx": "pop"
+    },
+    {
+     "line": "pig",
+     "text": "Oh no! I ate one. I am sorry, Duck.",
+     "bubble": "I am sorry!",
+     "act": "shake"
+    },
+    {
+     "line": "duck",
+     "text": "That is okay, Pig. You said sorry.",
+     "bubble": "That is okay!"
+    },
+    {
+     "ask": "How many strawberries are left in the basket?",
+     "answer": "Two! One, two!",
+     "card": "How many left?",
+     "reveal": "TWO!",
+     "by": "duck",
+     "answer_by": "duck"
+    },
+    {
+     "line": "duck",
+     "text": "Frog needs more. Let us find more friends!",
+     "bubble": "Find more friends!",
+     "act": "jump"
+    }
+   ]
+  },
+  {
+   "bg": "farm",
+   "actors": [
+    {
+     "name": "duck",
+     "x": 1000
+    },
+    {
+     "name": "pig",
+     "x": 1400
+    }
+   ],
+   "props": [],
+   "steps": [
+    {
+     "say": "They walked to the farm. Moo, moo! Who is that?"
+    },
+    {
+     "enter": "cow",
+     "x": 1700,
+     "side": "right",
+     "speed": 600
+    },
+    {
+     "move": "duck",
+     "x": 950
+    },
+    {
+     "move": "pig",
+     "x": 1300
+    },
+    {
+     "arrive": "cow"
+    },
+    {
+     "line": "cow",
+     "text": "Moo! Where are you going, friends?",
+     "bubble": "Where to?",
+     "act": "wave"
+    },
+    {
+     "line": "duck",
+     "text": "Frog is sick. We are making a basket.",
+     "bubble": "For sick Frog!"
+    },
+    {
+     "line": "cow",
+     "text": "Moo! I have something sweet to share.",
+     "bubble": "Something sweet!",
+     "act": "jump"
+    },
+    {
+     "pause": 0.3
+    }
+   ]
+  },
+  {
+   "bg": "farm",
+   "actors": [
+    {
+     "name": "duck",
+     "x": 900
+    },
+    {
+     "name": "pig",
+     "x": 1200
+    },
+    {
+     "name": "cow",
+     "x": 1600
+    }
+   ],
+   "props": [
+    {
+     "id": "o1",
+     "icon": "orange",
+     "color": "#FF8A1F",
+     "x": 800,
+     "y": 300,
+     "size": 140
+    },
+    {
+     "id": "o2",
+     "icon": "orange",
+     "color": "#FF8A1F",
+     "x": 965,
+     "y": 300,
+     "size": 140
+    },
+    {
+     "id": "o3",
+     "icon": "orange",
+     "color": "#FF8A1F",
+     "x": 1130,
+     "y": 300,
+     "size": 140
+    },
+    {
+     "id": "o4",
+     "icon": "orange",
+     "color": "#FF8A1F",
+     "x": 1295,
+     "y": 300,
+     "size": 140
+    }
+   ],
+   "steps": [
+    {
+     "line": "cow",
+     "text": "Four big oranges from my tree!",
+     "bubble": "Four oranges!",
+     "act": "spin"
+    },
+    {
+     "ask": "What colour are the oranges?",
+     "answer": "Orange! Round and orange!",
+     "card": "What colour?",
+     "reveal": "ORANGE!",
+     "by": "cow",
+     "answer_by": "pig"
+    },
+    {
+     "line": "pig",
+     "text": "Thank you, Cow. Frog will love them.",
+     "bubble": "Thank you, Cow!",
+     "act": "jump"
+    },
+    {
+     "say": "Cow put the oranges in the basket and came along."
+    },
+    {
+     "ask": "Can you count the oranges again?",
+     "answer": "Four! One, two, three, four!",
+     "card": "Count them!",
+     "reveal": "FOUR!"
+    },
+    {
+     "sfx": "sparkle"
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "actors": [
+    {
+     "name": "duck",
+     "x": 400
+    },
+    {
+     "name": "pig",
+     "x": 800
+    },
+    {
+     "name": "cow",
+     "x": 1200
+    }
+   ],
+   "props": [
+    {
+     "id": "b1",
+     "icon": "banana",
+     "color": "#FFC92E",
+     "x": 1000,
+     "y": 300,
+     "size": 140
+    },
+    {
+     "id": "b2",
+     "icon": "banana",
+     "color": "#FFC92E",
+     "x": 1165,
+     "y": 300,
+     "size": 140
+    }
+   ],
+   "steps": [
+    {
+     "say": "In the park they saw something yellow on the grass."
+    },
+    {
+     "line": "duck",
+     "text": "Bananas! Two yellow bananas!",
+     "bubble": "Two bananas!",
+     "act": "jump"
+    },
+    {
+     "line": "cow",
+     "text": "Moo! Someone dropped them. Whose are they?",
+     "bubble": "Whose are they?",
+     "act": "shake"
+    },
+    {
+     "say": "They looked left. They looked right. Nobody was there."
+    },
+    {
+     "line": "pig",
+     "text": "Oink! We must ask before we take them.",
+     "bubble": "We must ask!"
+    },
+    {
+     "enter": "owl",
+     "x": 1650,
+     "side": "right",
+     "speed": 600,
+     "fly": true,
+     "y": 450
+    },
+    {
+     "arrive": "owl"
+    },
+    {
+     "line": "owl",
+     "text": "Whoo! Those are for Frog. I left them here.",
+     "bubble": "They are for Frog!",
+     "act": "wave"
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "actors": [
+    {
+     "name": "duck",
+     "x": 400
+    },
+    {
+     "name": "pig",
+     "x": 800
+    },
+    {
+     "name": "cow",
+     "x": 1200
+    },
+    {
+     "name": "owl",
+     "x": 1600
+    }
+   ],
+   "props": [
+    {
+     "id": "b1",
+     "icon": "banana",
+     "color": "#FFC92E",
+     "x": 1000,
+     "y": 300,
+     "size": 140
+    },
+    {
+     "id": "b2",
+     "icon": "banana",
+     "color": "#FFC92E",
+     "x": 1165,
+     "y": 300,
+     "size": 140
+    }
+   ],
+   "steps": [
+    {
+     "line": "owl",
+     "text": "I could not carry them. I am too small.",
+     "bubble": "Too heavy for me!"
+    },
+    {
+     "line": "duck",
+     "text": "Now we can all carry them together.",
+     "bubble": "Together!",
+     "act": "spin"
+    },
+    {
+     "ask": "What colour are the bananas?",
+     "answer": "Yellow! Bright yellow!",
+     "card": "What colour?",
+     "reveal": "YELLOW!",
+     "by": "owl",
+     "answer_by": "owl"
+    },
+    {
+     "act": "all",
+     "kind": "jump"
+    },
+    {
+     "sfx": "whoop"
+    },
+    {
+     "say": "Now the friends had a basket full of fruit."
+    }
+   ]
+  },
+  {
+   "bg": "forest",
+   "actors": [
+    {
+     "name": "duck",
+     "x": 500
+    },
+    {
+     "name": "pig",
+     "x": 850
+    },
+    {
+     "name": "cow",
+     "x": 1200
+    },
+    {
+     "name": "owl",
+     "x": 1550
+    }
+   ],
+   "props": [
+    {
+     "id": "g1",
+     "icon": "grapes",
+     "color": "#9B5CFF",
+     "x": 900,
+     "y": 300,
+     "size": 140
+    },
+    {
+     "id": "g2",
+     "icon": "grapes",
+     "color": "#9B5CFF",
+     "x": 1065,
+     "y": 300,
+     "size": 140
+    },
+    {
+     "id": "g3",
+     "icon": "grapes",
+     "color": "#9B5CFF",
+     "x": 1230,
+     "y": 300,
+     "size": 140
+    }
+   ],
+   "steps": [
+    {
+     "say": "Next they walked through the big green forest. Crunch, crunch, crunch!"
+    },
+    {
+     "line": "owl",
+     "text": "Whoo! Look up high. Grapes on the vine!",
+     "bubble": "Grapes up high!",
+     "act": "wave"
+    },
+    {
+     "ask": "How many bunches of grapes can you see?",
+     "answer": "Three! One, two, three!",
+     "card": "How many?",
+     "reveal": "THREE!",
+     "by": "owl",
+     "answer_by": "duck"
+    },
+    {
+     "line": "cow",
+     "text": "Moo! What colour are the grapes?",
+     "bubble": "What colour?",
+     "act": "jump"
+    },
+    {
+     "ask": "What colour are the grapes?",
+     "answer": "Purple! Juicy purple grapes!",
+     "card": "What colour?",
+     "reveal": "PURPLE!",
+     "by": "cow",
+     "answer_by": "pig"
+    },
+    {
+     "line": "pig",
+     "text": "Oink! I will only take them when we are asked.",
+     "bubble": "Ask first!"
+    },
+    {
+     "line": "owl",
+     "text": "They are my grapes. Take them for Frog!",
+     "bubble": "Take them, friends!",
+     "act": "spin"
+    },
+    {
+     "say": "Three purple bunches went into the basket. Now it was full!"
+    }
+   ]
+  },
+  {
+   "bg": "playground",
+   "actors": [
+    {
+     "name": "duck",
+     "x": 600
+    },
+    {
+     "name": "pig",
+     "x": 950
+    },
+    {
+     "name": "cow",
+     "x": 1250
+    },
+    {
+     "name": "owl",
+     "x": 1500
+    }
+   ],
+   "props": [],
+   "steps": [
+    {
+     "say": "On the way, they passed the playground. Wheee!"
+    },
+    {
+     "line": "pig",
+     "text": "Oink! Can we play on the slide?",
+     "bubble": "Can we play?",
+     "act": "jump"
+    },
+    {
+     "line": "duck",
+     "text": "Frog is waiting for us, Pig.",
+     "bubble": "Frog is waiting."
+    },
+    {
+     "line": "pig",
+     "text": "You are right. Frog comes first.",
+     "bubble": "Frog comes first!",
+     "act": "spin"
+    },
+    {
+     "line": "cow",
+     "text": "Moo! We can play when he feels better.",
+     "bubble": "Play later!"
+    },
+    {
+     "say": "Good friends put a friend in need first."
+    }
+   ]
+  },
+  {
+   "bg": "dusk",
+   "actors": [
+    {
+     "name": "duck",
+     "x": 500
+    },
+    {
+     "name": "pig",
+     "x": 850
+    },
+    {
+     "name": "cow",
+     "x": 1200
+    },
+    {
+     "name": "owl",
+     "x": 1550
+    }
+   ],
+   "props": [],
+   "steps": [
+    {
+     "say": "The sun went down. The sky turned pink and gold."
+    },
+    {
+     "line": "owl",
+     "text": "Whoo! Let us walk quietly. Frog may sleep.",
+     "bubble": "Walk quietly!"
+    },
+    {
+     "line": "duck",
+     "text": "Shh. Tiptoe, tiptoe.",
+     "bubble": "Shh..."
+    },
+    {
+     "act": "all",
+     "kind": "wave"
+    },
+    {
+     "ask": "Should we be loud or quiet at a sick friend's home?",
+     "answer": "Quiet! We must be quiet.",
+     "card": "Loud or quiet?",
+     "reveal": "QUIET!",
+     "by": "owl",
+     "answer_by": "pig"
+    },
+    {
+     "say": "Tiptoe, tiptoe, tiptoe. They reached Frog's house."
+    }
+   ]
+  },
+  {
+   "bg": "bedroom",
+   "actors": [
+    {
+     "name": "frog",
+     "x": 1500
+    },
+    {
+     "name": "duck",
+     "x": 500
+    },
+    {
+     "name": "pig",
+     "x": 800
+    },
+    {
+     "name": "cow",
+     "x": 1050
+    },
+    {
+     "name": "owl",
+     "x": 700
+    }
+   ],
+   "props": [],
+   "steps": [
+    {
+     "act": "frog",
+     "kind": "sleep"
+    },
+    {
+     "say": "Frog was fast asleep. Snore, snore.",
+     "slow": true
+    },
+    {
+     "line": "duck",
+     "text": "Shh. Let us put the basket by his bed.",
+     "bubble": "Shh..."
+    },
+    {
+     "act": "frog",
+     "kind": "wake"
+    },
+    {
+     "line": "frog",
+     "text": "Ribbit? Is that you, my friends?",
+     "bubble": "Is that you?",
+     "act": "wave"
+    },
+    {
+     "line": "duck",
+     "text": "Surprise! We brought you a basket!",
+     "bubble": "Surprise!",
+     "act": "jump"
+    }
+   ]
+  },
+  {
+   "bg": "bedroom",
+   "actors": [
+    {
+     "name": "frog",
+     "x": 1500
+    },
+    {
+     "name": "duck",
+     "x": 500
+    },
+    {
+     "name": "pig",
+     "x": 800
+    },
+    {
+     "name": "cow",
+     "x": 1050
+    },
+    {
+     "name": "owl",
+     "x": 700
+    }
+   ],
+   "props": [
+    {
+     "id": "nest",
+     "icon": "nest",
+     "color": "#B5793A",
+     "x": 1300,
+     "y": 830,
+     "size": 230
+    },
+    {
+     "id": "s1",
+     "icon": "strawberry",
+     "color": "#FF3B3B",
+     "x": 1260,
+     "y": 770,
+     "size": 140
+    },
+    {
+     "id": "s2",
+     "icon": "strawberry",
+     "color": "#FF3B3B",
+     "x": 1320,
+     "y": 770,
+     "size": 140
+    }
+   ],
+   "steps": [
+    {
+     "line": "frog",
+     "text": "Strawberries! Oranges! And bananas!",
+     "bubble": "So much fruit!",
+     "act": "spin"
+    },
+    {
+     "line": "pig",
+     "text": "I ate one strawberry. I am sorry.",
+     "bubble": "Sorry, Frog!"
+    },
+    {
+     "line": "frog",
+     "text": "That is okay. You told the truth.",
+     "bubble": "That is okay!"
+    },
+    {
+     "ask": "How many strawberries are in the basket?",
+     "answer": "Two! One, two!",
+     "card": "How many?",
+     "reveal": "TWO!",
+     "by": "frog",
+     "answer_by": "frog"
+    },
+    {
+     "line": "frog",
+     "text": "My nose still tickles. But I feel better!",
+     "bubble": "I feel better!",
+     "act": "jump"
+    }
+   ]
+  },
+  {
+   "bg": "bedroom",
+   "actors": [
+    {
+     "name": "frog",
+     "x": 1500
+    },
+    {
+     "name": "duck",
+     "x": 500
+    },
+    {
+     "name": "pig",
+     "x": 800
+    },
+    {
+     "name": "cow",
+     "x": 1050
+    },
+    {
+     "name": "owl",
+     "x": 700
+    }
+   ],
+   "props": [],
+   "steps": [
+    {
+     "ask": "How does Frog feel now?",
+     "answer": "Happy! Frog feels happy!",
+     "card": "How does he feel?",
+     "reveal": "HAPPY!",
+     "by": "duck",
+     "answer_by": "frog"
+    },
+    {
+     "line": "frog",
+     "text": "Kind friends are the best medicine.",
+     "bubble": "Kind friends!",
+     "act": "spin"
+    },
+    {
+     "act": "all",
+     "kind": "jump"
+    },
+    {
+     "sfx": "sparkle"
+    },
+    {
+     "say": "Duck, Pig, Cow and Owl gave Frog a hug. Not too close, though!"
+    },
+    {
+     "say": "Remember, when a friend is sick, a small kind gift helps a lot."
+    },
+    {
+     "say": "The end!",
+     "slow": true
+    }
+   ]
+  }
+ ]
+}
