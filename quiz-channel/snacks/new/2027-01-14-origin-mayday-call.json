@@ -1,0 +1,13 @@
+{
+  "format": "origin",
+  "title": "Would You Guess Where the Call Mayday Comes From?",
+  "summary": "Mayday has nothing to do with the month of May. It was coined in the 1920s from a French phrase for 'come help me'.",
+  "topic": "transport",
+  "beats": [
+    {"text": "Where does the call Mayday come from? A month, a name, or French?", "visual": {"kind": "hook", "emoji": "📻", "text": "Where does Mayday come from?"}},
+    {"text": "In the 1920s, planes crossed England and France. They needed one shared word.", "visual": {"kind": "emoji", "emoji": "✈️", "label": "England to France", "motion": "float"}, "hl": ["1920s", "one shared word"]},
+    {"text": "Say it slowly: may... day.", "visual": {"kind": "pair", "a": {"emoji": "📻", "label": "Mayday"}, "b": {"emoji": "🗣️", "label": "Say it slowly"}, "vs": false}},
+    {"text": "Final answer?", "visual": {"kind": "choice", "question": "Where does Mayday come from?", "options": [{"emoji": "🌸", "label": "The month of May"}, {"emoji": "✈️", "label": "A pilot's name"}, {"emoji": "🥖", "label": "A French phrase"}], "answer": 2}, "reveal": "French! It echoes venez m'aider, which means come and help me."},
+    {"text": "It is said three times, so noise cannot hide it.", "visual": {"kind": "steps", "items": [{"emoji": "📻", "label": "Mayday"}, {"emoji": "📻", "label": "Mayday"}, {"emoji": "📻", "label": "Mayday"}]}, "hl": ["three times"]}
+  ]
+}
