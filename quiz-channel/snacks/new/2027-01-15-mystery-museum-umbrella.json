@@ -1,0 +1,13 @@
+{
+  "format": "mystery",
+  "title": "Whose Wet Umbrella Is Dripping in the Museum?",
+  "summary": "A wet umbrella drips in a quiet museum gallery. Three visitors, three clues, one fair answer.",
+  "topic": "art",
+  "beats": [
+    {"text": "A wet umbrella drips in the gallery. Ola, Kai or Bea?", "visual": {"kind": "hook", "emoji": "☂️", "text": "Whose wet umbrella?"}, "hl": ["wet"]},
+    {"text": "Three visitors, one gallery.", "visual": {"kind": "suspects", "items": [{"emoji": "🖼️", "label": "Ola, at the paintings"}, {"emoji": "🧥", "label": "Kai, coat on"}, {"emoji": "📱", "label": "Bea, on her phone"}]}},
+    {"text": "Rain began ten minutes ago. Ola came at opening. Kai checked his umbrella in.", "visual": {"kind": "clues", "items": [{"emoji": "🌧️", "label": "Rain: 10 min ago"}, {"emoji": "🕘", "label": "Ola: here at opening"}, {"emoji": "🎫", "label": "Kai: umbrella checked in"}]}, "hl": ["ten minutes", "opening"]},
+    {"text": "Whose umbrella?", "visual": {"kind": "choice", "question": "Whose umbrella is dripping?", "options": [{"emoji": "🖼️", "label": "Ola"}, {"emoji": "🧥", "label": "Kai"}, {"emoji": "📱", "label": "Bea"}], "answer": 2}, "reveal": "Bea! Only she arrived after the rain began.", "hl": ["Bea"]},
+    {"text": "Ola was already inside. Kai's umbrella is in the cloakroom.", "visual": {"kind": "suspects", "items": [{"emoji": "🖼️", "label": "Ola"}, {"emoji": "🧥", "label": "Kai"}, {"emoji": "📱", "label": "Bea"}], "pick": 2}}
+  ]
+}
